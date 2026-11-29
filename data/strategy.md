@@ -1,5 +1,4 @@
-- Hook: rotate to **top3 list** (1.5x) or **contrast** (1.44x) — avoid pure question hooks (0.97x angle, though question hook style 1.46x).
-- Angle: **mistake** (1.3x, n=10) works best; **myth_bust** (1.25x) next. Stop repeating "why do customers call" / "WhatsApp enquiries end" — already used 3× in 2 weeks.
-- Format: **carousel** beats reel (23% earnings per reach). Use **desk-glow** or **silhouette** image style.
-- Service: **lead_gen** (1.62x) and **chatbot** (1.39x) outperform **website** (1.25x) — but today is website, so frame as a mistake/myth bust, not a pitch.
-- Never read like an ad: show developer thinking, not selling. No demo claims, no niche targeting, no timeframes.
+- Try contrast or top3 hooks (higher learning-loop multipliers) instead of repeated comparison/question hooks.
+- Avoid "DIY vs professional" and "cost comparison" phrasing – used 3× recently.
+- Use desk-glow or silhouette image styles; keep reels under 7s average watch.
+- Posts must read as developer sharing real work, never as ad.

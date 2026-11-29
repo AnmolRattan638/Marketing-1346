@@ -1,0 +1,744 @@
+{
+  "id": "2026-11-29-4f68f8",
+  "date": "2026-11-29",
+  "created_at": "2026-11-29T11:14:02+00:00",
+  "status": "pending",
+  "service": "animated_ads",
+  "topic": "Why does your best phone photo still get ignored in a feed full of motion?",
+  "idea_id": "ads-first-second",
+  "problem_id": "lack-of-budget-for-professional-video-sh",
+  "angle_type": "story",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "angle_type",
+    "problem_id": "lack-of-budget-for-professional-video-sh",
+    "angle_type": "story",
+    "hook_style": "question"
+  },
+  "hooks": [
+    {
+      "style": "question",
+      "text": "Here is how AI animated ads work"
+    },
+    {
+      "style": "mistake",
+      "text": "Small business owners: Stop assuming still images outperform animated reels."
+    },
+    {
+      "style": "curiosity",
+      "text": "Small business owners: Curious how 5 seconds of motion can boost sales?"
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "question",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Motion content is more likely to be pushed to new audiences than static photos",
+        "figure": null,
+        "source": "socialync.io",
+        "title": "Social Media for Photographers: The Platform Playbook Socialync",
+        "url": "https://www.socialync.io/blog/social-media-for-photographers",
+        "date": "2026-09-14",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The first second of a Reel determines whether viewers stay, and movement is essential to capture attention",
+        "figure": null,
+        "source": "mediamingles.in",
+        "title": "Instagram Reels Strategy for Indian Small Businesses",
+        "url": "https://www.mediamingles.in/insights/instagram-reels-strategy-small-business-india",
+        "date": "2026-07-14",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Post four to five Reels each month on a fixed weekly rhythm to maintain algorithmic favor",
+        "figure": "four to five",
+        "source": "mediamingles.in",
+        "title": "Instagram Reels Strategy for Indian Small Businesses",
+        "url": "https://www.mediamingles.in/insights/instagram-reels-strategy-small-business-india",
+        "date": "2026-07-14",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "72% of photo posts receive initial impressions",
+        "figure": "72%",
+        "source": "frameandfocal.com",
+        "title": "Why Your Facebook & Instagram Photos Are Losing Reach—And How to Fix It Frame & Focal",
+        "url": "https://frameandfocal.com/photography-tips/facebook-and-instagram-photos-go-down-globally",
+        "date": "2026-09-02",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Only 28% of photo posts achieve a three‑second dwell time",
+        "figure": "28%",
+        "source": "frameandfocal.com",
+        "title": "Why Your Facebook & Instagram Photos Are Losing Reach—And How to Fix It Frame & Focal",
+        "url": "https://frameandfocal.com/photography-tips/facebook-and-instagram-photos-go-down-globally",
+        "date": "2026-09-02",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Samsung's Motion Photo captures a few seconds of action before the shutter is released and can be shared as a video file",
+        "figure": null,
+        "source": "samsung.com",
+        "title": "How to use and troubleshoot Motion Photos Samsung Australia",
+        "url": "https://www.samsung.com/au/support/mobile-devices/motion-photos",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "A product that moves—rotating, being picked up, or worn—gives viewers a reason to keep watching, unlike a still photo",
+        "figure": null,
+        "source": "postola.app",
+        "title": "How to Make a Product Video from a Photo for Instagram (Step by Step) POSTOLA AI",
+        "url": "https://www.postola.app/blog/how-to-make-product-video-from-photo-for-instagram",
+        "date": "2026-08-21",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Galaxy phones offer a hyperlapse mode, a time‑lapse designed for more movement",
+        "figure": null,
+        "source": "youtube.com",
+        "title": "Best Smartphone for Vlogging in 2026: Not What You’d Expect!",
+        "url": "https://www.youtube.com/watch?v=f0QZqdEbIL4",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "Why does your best phone photo still get ignored in a feed full of motion?"
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡𝗔𝗟 𝗩𝗜𝗗𝗘𝗢 𝗦𝗛𝗢𝗢𝗧𝗦 𝗩𝗦 𝗔𝗜 𝗔𝗡𝗜𝗠𝗔𝗧𝗘𝗗 𝗔𝗗𝗦\n\n→ Sirf 3 phone photos se 5‑sec ka 𝗠𝗢𝗧𝗜𝗢𝗡 ad banao, minutes mein.\n→ 𝗔𝗜 se text aur movement add hota hai, koi camera crew ki zaroorat nahi.\n→ Real product images use karke trust banaye rakhne mein madad karta hai.\n\nComment 𝗔𝗗𝗦 aur DM karo, main bataunga kaise ye aapke business ke liye fit ho sakta hai.\n\n#FreelanceIndia #Freelancers #LeadGeneration #SmallBusinessIndia",
+    "linkedin": "My content system throws away its own scripts every day.\n\nI am Anmol Rattan, founder of AR Designs based in Himachal Pradesh. My content system is an automated system that writes short videos and posts for me, reads them out in an AI voice, and posts them every day.\n\nSometimes it breaks a rule and rejects the script before it goes live. Each rejection is saved as a lesson with the exact mistake: what was written, where, and why it failed. The next attempt reads that lesson. If a run fails, it starts again by itself.\n\nI build websites for small businesses, AI chatbots and lead generation tools, and I am open to freelance projects, collaborations and partnerships.\n\nIf you build things too, I would be glad to connect.",
+    "bluesky": "I've seen static photos get less reach while short moving clips keep viewers watching. Adding a 5‑second AI‑generated animation from the same pictures can help the algorithm favor your content. DM ADS to discuss how it could work for your business."
+  },
+  "replies": [
+    {
+      "if_they_say": "How much?",
+      "reply": "Hi, thanks for reaching out. My AI animated ads start at INR 999 and go up to INR 2,199 depending on length and complexity. You only pay after you approve the final video. What main offer would you like to showcase?"
+    },
+    {
+      "if_they_say": "Do you do this for my kind of business?",
+      "reply": "Hey, glad you asked! The animated ad works for any small business—whether you run a shop, cafe, gym or salon. It just needs a few product photos and the key message. What does your business sell?"
+    },
+    {
+      "if_they_say": "Can you share an example?",
+      "reply": "Sure! Example: I took three product photos from a bakery and turned them into a 5‑second animated ad that shows each item with a pop‑up text of the offer. It’s all done with AI, no filming required. Want a similar quick checklist?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black smartphone with brushed‑metal frame and gold edge, screen glowing cyan with a vivid still photo of a sunset cityscape, on a walnut café counter. phone fills the upper two‑thirds, shot from an eye‑level angle, leaving a lower 40% for headline. cyan from the screen, rim‑lit by an amber pendant lamp on the left, casting shadows and a subtle rim. the counter shows grain, a ceramic cup, and a café backdrop with bokeh; a swirl of motion‑blurred icons floats behind the phone, suggesting a feed. walnut brown, matte black, brushed gold, cyan accent, white highlights; calm, wistful. 85 mm lens at f/1.8, shallow depth isolates the phone, revealing brushed‑metal texture, glass reflections, dust motes in light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-11-29.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "lack-of-budget-for-professional-video-sh",
+      "angle_type": "story",
+      "style": "bold",
+      "headline": "Why does your photo stay still?",
+      "highlight": [
+        "stay still"
+      ],
+      "sub": "Add motion to phone photos without a shoot.",
+      "chat": [],
+      "cta": "Comment \"ADS\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "network"
+  },
+  "carousel": {
+    "flavor": "how-it-works",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-11-29.jpg",
+      "data/media/2026-11-29-s2.jpg",
+      "data/media/2026-11-29-s3.jpg",
+      "data/media/2026-11-29-s4.jpg",
+      "data/media/2026-11-29-s5.jpg",
+      "data/media/2026-11-29-s6.jpg",
+      "data/media/2026-11-29-s7.jpg",
+      "data/media/2026-11-29-s8.jpg"
+    ],
+    "alts": [
+      "Here is how AI animated ads work",
+      "Slide 2 of 8: Static photos get lost in a moving feed. Your best shot stays still while competitors post moving offers that grab the thumb’s attention.",
+      "Slide 3 of 8: The gap isn’t your camera, it’s missing motion. A still image can’t compete with a quick clip that shows a product in action.",
+      "Slide 4 of 8: Step 1: Provide your existing photos. Pick the best shots of your product, store, or service – no new shoot needed.",
+      "Slide 5 of 8: Step 2: AI creates motion and adds text. The system animates the image, adds a short headline, and loops it smoothly.",
+      "Slide 6 of 8: How it works – visual flow. Photo → AI motion + text → 5‑second video → Download → Ready to post.",
+      "Slide 7 of 8: how AI animated ads works. Comment ADS to get the checklist.",
+      "Slide 8 of 8: Comment ADS. Comment ADS and I’ll DM you a checklist that shows what a 20‑second ad should include."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "diagram",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Here is how AI animated ads work",
+        "body": "Turn your phone photos into motion ads that catch eyes on Instagram and Facebook."
+      },
+      {
+        "role": "problem",
+        "headline": "Static photos get lost in a moving feed",
+        "body": "Your best shot stays still while competitors post moving offers that grab the thumb’s attention."
+      },
+      {
+        "role": "problem",
+        "headline": "The gap isn’t your camera, it’s missing motion",
+        "body": "A still image can’t compete with a quick clip that shows a product in action."
+      },
+      {
+        "role": "solution",
+        "headline": "Step 1: Provide your existing photos",
+        "body": "Pick the best shots of your product, store, or service – no new shoot needed."
+      },
+      {
+        "role": "solution",
+        "headline": "Step 2: AI creates motion and adds text",
+        "body": "The system animates the image, adds a short headline, and loops it smoothly."
+      },
+      {
+        "role": "solution",
+        "headline": "How it works – visual flow",
+        "body": "Photo → AI motion + text → 5‑second video → Download → Ready to post."
+      },
+      {
+        "role": "diagram",
+        "headline": "How AI animated ads works",
+        "body": ""
+      },
+      {
+        "role": "cta",
+        "headline": "Comment ADS",
+        "body": "Comment ADS and I’ll DM you a checklist that shows what a 20‑second ad should include."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black smartphone face‑up, its glass screen showing a static white portrait on a gray background, rimmed with cyan glow. the phone fills the upper 55% of the frame, seen from an angle; the lower 45% is a dark plane for text. cool cyan key light from left‑top creates a gentle rim and soft shadows on the right. metal desk dusted with particles; midground: white angular prisms linked by cyan lines; background: black void dotted with faint cyan nodes. charcoal, black, white with cyan accent, tense focus. 85mm lens at f/1.8, shallow depth of field blurs background, glass reflections on screen, metal surface detail. New element: ghostly frames swirl around the phone, hinting at moving ads overtaking the still image. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "Black DSLR camera with brushed‑metal body and cyan‑glowing lens ring is gripped by gloved hands, fingers poised on the shutter, positioned in the upper 55% of the frame, eye‑level, leaving a dark, calm lower 45% for text. Cool left key light casts a crisp cyan rim and soft shadows on the reflective surface. Foreground shows an obsidian tabletop with dust; midground features a suspended sneaker frozen mid‑air, a broken cyan motion‑blur arc hints at missing movement; background fades to deep black with a constellation of thin white nodes linked by cyan lines. Palette of jet black, pure white, electric cyan accent gives a premium, high‑contrast, futuristic mood. Captured with 85mm lens at f/1.8, shallow depth isolates the camera, metal and glass reflections catch the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a pair of warm‑toned hands placing a glossy photo onto a matte‑black tablet that glows cyan, the photo dissolving into thumbnails. hands and tablet fill the upper 55% of the frame, seen from a slight high angle; lower 45% a smooth dark plane for overlay. cool cyan key light from right front bathes the tablet, rim light outlines the hands, deep shadows recede. brushed‑metal desk foreground, fine dust catching light, faint glass midground, charcoal wall background with a constellation of bright white nodes linked by thin cyan lines. muted charcoal and matte‑black palette with a single cyan accent, conveying calm, organized progress and relief. 85mm lens at f/1.8, shallow depth of field shows brushed‑metal texture, glass reflections, crisp photo detail. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte-black laptop with a glowing cyan screen, hinge catching rim light, hands of a figure in a sweater guiding a stylus. the laptop fills upper 55% of frame, shot from above eye level, lower 45% stays calm dark area for overlay. front‑left key light at 5600K washes screen cyan, rim‑lights the hands, casting shadows on a brushed‑metal desk. desk foreground, midground of holographic node constellation with thin white lines, deep black background with geometric shapes. charcoal navy palette with cyan accent, conveying organized progress. 85mm lens at f/1.8, depth of field blurs background, highlighting glass surface and dust, while a sweeping cyan light wave arcs across the screen, spawning glyphs drifting upward, signifying AI‑generated motion and captioning. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "A matte‑black laptop with a glowing cyan screen rests on a desk, two hands poised on the keyboard. The laptop and hands fill the upper half of the frame, seen from an eye level, leaving a dark space below. Cyan key light from the front‑left bathes the scene, a rim light outlines the shoulders, and the screen emits a halo. The desk glints, a faint constellation of white nodes linked by thin cyan lines decorates the charcoal wall, with glow catching light. Palette of charcoal, matte black, crisp white, accent cyan conveys calm, organized energy. Shot with an 85mm lens at f/1.8, depth of field keeps the hands and screen sharp, surface reflects cyan light. A holographic ribbon of cyan nodes spirals upward from the laptop, mapping the workflow steps. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "pitch",
+  "linkedin_topic": "rejects-itself",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram caption not in Hinglish as required by brand language guidelines.",
+      "Instagram caption offered a free checklist, which is not allowed (only pay-after-approval or a DM conversation is permitted).",
+      "Instagram caption contained an absolute outcome claim \"Keeps trust high\"; needed to be softened.",
+      "Bluesky caption offered a free checklist, which is not allowed.",
+      "Bluesky caption contained an absolute outcome claim about the algorithm loving the motion; needed to be softened."
+    ],
+    "revised": {
+      "instagram": "**PROFESSIONAL VIDEO SHOOTS VS AI ANIMATED ADS**\n\n→ Sirf 3 phone photos se 5‑sec ka **MOTION** ad banao, minutes mein.\n→ **AI** se text aur movement add hota hai, koi camera crew ki zaroorat nahi.\n→ Real product images use karke trust banaye rakhne mein madad karta hai.\n\nComment **ADS** aur DM karo, main bataunga kaise ye aapke business ke liye fit ho sakta hai.\n\n#FreelanceIndia #Freelancers #LeadGeneration #SmallBusinessIndia",
+      "bluesky": "I've seen static photos get less reach while short moving clips keep viewers watching. Adding a 5‑second AI‑generated animation from the same pictures can help the algorithm favor your content. DM ADS to discuss how it could work for your business."
+    }
+  },
+  "sources": [
+    {
+      "title": "How to use and troubleshoot Motion Photos Samsung Australia",
+      "url": "https://www.samsung.com/au/support/mobile-devices/motion-photos",
+      "domain": "samsung.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Instagram Reels Strategy for Indian Small Businesses",
+      "url": "https://www.mediamingles.in/insights/instagram-reels-strategy-small-business-india",
+      "domain": "mediamingles.in",
+      "date": "2026-07-14",
+      "provider": "exa"
+    },
+    {
+      "title": "Best Smartphone for Vlogging in 2026: Not What You’d Expect!",
+      "url": "https://www.youtube.com/watch?v=f0QZqdEbIL4",
+      "domain": "youtube.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Social Media for Photographers: The Platform Playbook Socialync",
+      "url": "https://www.socialync.io/blog/social-media-for-photographers",
+      "domain": "socialync.io",
+      "date": "2026-09-14",
+      "provider": "exa"
+    },
+    {
+      "title": "Ring - Always Home - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.ringapp",
+      "domain": "play.google.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Make a Product Video from a Photo for Instagram (Step by Step) POSTOLA AI",
+      "url": "https://www.postola.app/blog/how-to-make-product-video-from-photo-for-instagram",
+      "domain": "postola.app",
+      "date": "2026-08-21",
+      "provider": "exa"
+    },
+    {
+      "title": "Always up-to-date guide to social media image sizes",
+      "url": "https://sproutsocial.com/insights/social-media-image-sizes-guide",
+      "domain": "sproutsocial.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Why Your Facebook & Instagram Photos Are Losing Reach—And How to Fix It Frame & Focal",
+      "url": "https://frameandfocal.com/photography-tips/facebook-and-instagram-photos-go-down-globally",
+      "domain": "frameandfocal.com",
+      "date": "2026-09-02",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "error",
+        "reason": "APIResponseError: Writer returned empty rewrite"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 370.0,
+        "reach_p50": 742.0,
+        "reach_p90": 1670.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The content mixes Hindi and English, which may alienate non",
+          "{'category': 'class', 'severity': 'medium', 'description': 'The claim that AI can replace camera crews suggests that ski",
+          "{'category': 'disability', 'severity': 'low', 'description': 'The post does not address accessibility considerations (e."
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 7.0,
+          "educational": 4.0,
+          "novelty": 6.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 5.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 348,
+            "share": 6,
+            "reply": 6,
+            "like": 4
+          },
+          "engagement_rate": 0.044,
+          "by_role": {
+            "public": {
+              "n": 16,
+              "avg_sentiment": 0.581,
+              "share_rate": 0.375
+            }
+          },
+          "cascade_size": 7,
+          "r_effective": 2.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 24,
+          "reach_fraction": 0.034,
+          "r_effective": 0.925,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 4.2
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 4.1
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.9
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 10.1,
+        "breakout_probability": 0.0,
+        "reach_p10": 444.0,
+        "reach_p50": 893.0,
+        "reach_p90": 1857.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 6.0,
+          "educational": 4.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Give readers a next step",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 352,
+            "share": 3,
+            "like": 4,
+            "reply": 2
+          },
+          "engagement_rate": 0.0249,
+          "by_role": {
+            "public": {
+              "n": 9,
+              "avg_sentiment": 0.606,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.3,
+        "breakout_probability": 0.0,
+        "reach_p10": 214.0,
+        "reach_p50": 442.0,
+        "reach_p90": 945.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 5.0,
+          "educational": 4.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 5.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 352,
+            "share": 3,
+            "like": 4,
+            "reply": 2
+          },
+          "engagement_rate": 0.0249,
+          "by_role": {
+            "public": {
+              "n": 9,
+              "avg_sentiment": 0.594,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "mistake",
+          "p_beats_chosen": 0.53,
+          "lift_pct": -0.2,
+          "decisive": false
+        },
+        {
+          "hook": 2,
+          "style": "curiosity",
+          "p_beats_chosen": 0.71,
+          "lift_pct": 1.0,
+          "decisive": true
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Rewrite in Hinglish (Roman script) with a sharper curiosity-gap hook; keep pay-after-approval and DM keyword ADS.",
+      "linkedin: Add a DM call-to-action with a service keyword (e.g., DM WEBSITE) and pay-after-approval; connect the automation lesson to the reliability of your AI tools for small businesses.",
+      "bluesky: Sharpen the first line into a stronger hook (all caps per house style) with a relatable pain point; soften 'buried' to 'get less attention'; keep DM keyword ADS and pay-after-approval."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 10.2,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 10.1,
+      "bluesky": 10.3
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "FAILED google:gemma-4-26b-a4b-it (HTTP 503)",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED gemma: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "FAILED google:gemini-3.7-flash (ProviderDown)",
+      "FAILED gemini: all its models"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 26.8,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 6.1,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 18.1,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2482, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7996, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1750, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7974, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.9,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7976, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 33.9,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 11466, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7982, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3446, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.9,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7980, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 79.3,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 22794, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7970, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7046, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7051, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.6,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3887, Req"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 10.6,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "ProviderDown",
+        "seconds": 244.7,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7909, Req"
+      }
+    ]
+  }
+}

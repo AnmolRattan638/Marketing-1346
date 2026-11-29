@@ -1,46 +1,56 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "stage": "brand new under 100 followers",
   "followers": 7,
-  "summary": "Instagram at 7 followers (-2 in 7d) with 33 posts/30d but median engagement 0. LinkedIn growing (57 followers) but 0 posts/30d. Bio violates rules: names niches (hotels, cafes, gyms, homestays), region (Himachal), timeframe (24 hrs), and free offer outside website posts. Reels show 63-76% skip rates — first 3 seconds fail.",
-  "guidance": "- Hook: rotate to **top3 list** (1.5x) or **contrast** (1.44x) — avoid pure question hooks (0.97x angle, though question hook style 1.46x).\n- Angle: **mistake** (1.3x, n=10) works best; **myth_bust** (1.25x) next. Stop repeating \"why do customers call\" / \"WhatsApp enquiries end\" — already used 3× in 2 weeks.\n- Format: **carousel** beats reel (23% earnings per reach). Use **desk-glow** or **silhouette** image style.\n- Service: **lead_gen** (1.62x) and **chatbot** (1.39x) outperform **website** (1.25x) — but today is website, so frame as a mistake/myth bust, not a pitch.\n- Never read like an ad: show developer thinking, not selling. No demo claims, no niche targeting, no timeframes.",
+  "summary": "Instagram reels lose 63% viewers in first 3 seconds – hooks fail to stop scroll. Bio violates rules: niche/region focus, '24 hrs' promise, free offer outside website posts.",
+  "guidance": "- Try contrast or top3 hooks (higher learning-loop multipliers) instead of repeated comparison/question hooks.\n- Avoid \"DIY vs professional\" and \"cost comparison\" phrasing – used 3× recently.\n- Use desk-glow or silhouette image styles; keep reels under 7s average watch.\n- Posts must read as developer sharing real work, never as ad.",
   "instructions": {
-    "research": "Find one common website mistake Indian small businesses make (e.g. missing WhatsApp link, no clear pricing, broken mobile menu) — cite a public example type, not a client.",
-    "analysis": "Compare the last 3 website posts (Nov 14, 21, today) — all used question hooks. Confirm they got near-zero engagement; recommend switching to mistake/contrast hook for today.",
-    "writer": "Write a carousel post: hook = top3 list of website mistakes that lose enquiries. Angle = mistake. No niche, no region, no price, no timeframe. End with 'pay after approval' + DM for honest fit check. Hinglish allowed.",
-    "image": "Create 3-slide carousel: slide 1 = bold headline (top 3 mistakes), slides 2-4 = each mistake with silhouette/desk-glow code snippet or UI sketch. No logos, no client names. Text readable on mobile.",
-    "video": "Skip reel today — carousel earns 4.3× more per reach. If video needed later, use retention-v2 structure but only after 3 carousels test better."
+    "research": "Find 2-3 Indian small-business pain points about video ad production (budget, time, quality) without naming niches.",
+    "analysis": "Compare last 3 animated_ads posts' hook styles and skip rates; note which hook style had lowest skip.",
+    "writer": "Write a contrast hook comparing typical video production hassle vs AI animated ad ease, using Hinglish, no niche, end with 'DM to discuss'.",
+    "image": "Create a desk-glow style split graphic: left side chaotic shoot icons, right side clean AI animation frame, minimal text.",
+    "video": "Skip reel today; post a single image/carousel to avoid 63% first-3s drop-off."
   },
   "manual_tips": [
-    "Update Instagram bio to: 'Websites for small businesses across India. Pay after approval. DM for honest advice.' Remove niches, region, price, timeframe, free audit offer.",
-    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition (not web dev specific) — add value, don't pitch.",
-    "Post one LinkedIn text post today: share a real observation about website projects (e.g. 'Most sites I review miss a click-to-WhatsApp button'). No hashtags, no sell."
+    "Update Instagram bio: remove niche list, region, '24 hrs', free offer; keep only 'Websites & AI chatbots for Indian small businesses. Pay after approval. DM for advice.'",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition or ad creative struggles.",
+    "Reply to any story mentions or tags within 2 hours to boost visibility."
   ],
   "weak_signals": [
     {
-      "id": "zero_engagement_streak",
-      "platform": "instagram",
-      "detail": "the last 5 settled posts got zero likes, comments, shares and saves"
-    },
-    {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "13 posts in 7 days and followers changed by -2"
+      "detail": "11 posts in 7 days and followers changed by -1"
+    },
+    {
+      "id": "high_skip_rate",
+      "platform": "instagram",
+      "detail": "reels lose 63% of viewers in the first 3 seconds across 10 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'chatbot' earns 14% of what 'website' earns per person reached"
+      "detail": "by service, 'animated_ads' earns 0% of what 'website' earns per person reached"
+    },
+    {
+      "id": "weak_hook_style",
+      "platform": "instagram",
+      "detail": "by hook style, 'question' earns 29% of what 'comparison' earns per person reached"
     },
     {
       "id": "weak_format",
       "platform": "instagram",
-      "detail": "by format, 'reel' earns 23% of what 'carousel' earns per person reached"
+      "detail": "by format, 'reel' earns 20% of what 'image' earns per person reached"
+    },
+    {
+      "id": "zero_engagement_streak",
+      "platform": "bluesky",
+      "detail": "the last 3 settled posts got zero likes, comments, shares and saves"
     },
     {
       "id": "follower_stall",
       "platform": "bluesky",
-      "detail": "7 posts in 7 days and followers changed by +0"
+      "detail": "6 posts in 7 days and followers changed by +0"
     }
   ]
 }

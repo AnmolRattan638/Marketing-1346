@@ -1,4 +1,4 @@
-"""Sarvam Bulbul text-to-speech (Indian voices, Hinglish). Needs the secret SARVAM_API_KEY.
+"""Sarvam Bulbul text-to-speech (Indian voices, Hinglish). Needs the secret SARVAM_API_KEY (more accounts: SARVAM_API_KEY_2.. or SARVAM_API_KEYS; see sarvamkeys.py).
 
 * The voice reads a BILINGUAL script (Sarvam's own guidance): Hindi words in Devanagari, English/tech words in Latin. Romanised Hindi degrades quality. The captions keep
   the Roman Hinglish of the master script; only the voice-over text is converted (one batch model call, cached).
@@ -9,14 +9,13 @@ from __future__ import annotations
 
 import base64
 import json
-import os
 import re
 import time
 from pathlib import Path
 
 import requests
 
-from . import grade, speech_text
+from . import grade, sarvamkeys, speech_text
 
 from .common import log, run
 
@@ -118,6 +117,22 @@ def _request(key: str, text: str, model: str, speaker: str, params: tuple[float,
     return base64.b64decode(audios[0]) if audios else None
 
 
+def _request_any(text: str, model: str, speaker: str, params: tuple[float, float, float]) -> bytes | None:
+    """_request with key rotation: a key that is refused or stays rate limited is retired for this run and the next key takes over. Only when every key is dead does it raise."""
+    last = None
+    for key in sarvamkeys.live():
+        try:
+            return _request(key, text, model, speaker, params)
+        except (RuntimeError, requests.HTTPError) as e:
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            if isinstance(e, requests.HTTPError) and code not in (402, 429):
+                raise
+            last = e
+            log(f"sarvam: key ...{key[-4:]} out ({str(e)[:80]}), trying the next key")
+            sarvamkeys.mark_dead(key)
+    raise RuntimeError(f"all Sarvam keys failed or are out of credit: {last or 'no key set'}")
+
+
 _SENT = re.compile(r"(?<=[.?!।])\s+")
 
 
@@ -143,8 +158,7 @@ def sentence_emotions(sentences: list[str], base: str | None, beat: str | None) 
 
 
 def synth(text: str, mp3, scfg: dict, emotion: str | None = None, beat: str | None = None) -> None:
-    key = os.environ.get("SARVAM_API_KEY", "").strip()
-    if not key:
+    if not sarvamkeys.keys():
         raise RuntimeError("SARVAM_API_KEY is not set")
     spoken = PREP.get(text) or speakable(speech_text.clean(text))
     takes = speech_text.sentences(spoken)                              # [(take, silence after, sentence index)]
@@ -163,7 +177,7 @@ def synth(text: str, mp3, scfg: dict, emotion: str | None = None, beat: str | No
         params = (min(1.3, max(0.7, pace * float(scfg.get("pace_mult", 1.0)))), pitch, loud)      # voice review can ask for a slower or faster retake
         wav_bytes = None
         for cand in ([*_OK] if _OK else cands):                       # once a speaker has been accepted it is the ONLY one used for the whole reel
-            wav_bytes = _request(key, sent, cand["model"], cand["speaker"], params)      # first model/speaker the account accepts wins
+            wav_bytes = _request_any(sent, cand["model"], cand["speaker"], params)      # first model/speaker the account accepts wins
             if wav_bytes:
                 _OK[:] = [cand]
                 break

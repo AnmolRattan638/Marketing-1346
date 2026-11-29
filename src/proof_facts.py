@@ -100,10 +100,15 @@ def required(beats: list[dict], today: date | None = None) -> list[str]:
         return []
     ids = {f["id"] for f in have}
     cited = [b for b in beats if ids & {str(x) for x in (b.get("facts") or [])}]
+    # Every reason NAMES a beat ("poke: ..."), so the targeted repair rewrites just that beat. A reason with no beat name is "global" and can only be fixed by a whole new draft,
+    # which is what used to burn all three attempts without ever adding the proof.
+    names = [b.get("beat") for b in beats]
+    target = next((n for n in ("poke", "payoff") if n in names), names[0] if names else "poke")
     if not cited:
-        return [f"proof: no real proof is cited; cite exactly one of {', '.join(sorted(ids))} in the poke or payoff beat (the video shows its screenshot)"]
+        f = have[0]
+        return [f"{target}: proof: no real proof is cited. Rewrite this beat around ONE real proof and put its id in `facts`. Use {f['id']}: {f['claim']} (other ids: {', '.join(sorted(ids - {f['id']}))})"]
     if len(cited) > 1:
-        return ["proof: cite a proof in ONE beat only"]
+        return [f"{b.get('beat')}: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`" for b in cited[1:]]
     if cited[0].get("beat") not in ("poke", "payoff"):
-        return ["proof: the proof belongs in the poke or payoff beat"]
+        return [f"{cited[0].get('beat')}: proof: the proof belongs in the poke or payoff beat; remove it and its id from `facts` here"]
     return []

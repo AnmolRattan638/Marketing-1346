@@ -5,6 +5,7 @@ sys.path.insert(0, ROOT); sys.path.insert(0, os.path.join(ROOT, "video-agent"))
 from datetime import date
 from src import verticals as V
 from src.agents import scriptwriter as sw
+sw.language_problems = lambda beats: []      # fixtures here are Hinglish; the language rules have their own tests
 
 # 1. every style: hook ... poke -> rehook -> fix
 for s in sw.STYLES:
@@ -59,7 +60,7 @@ print("structure labels ok")
 os.environ.pop("REEL_SLOT", None)
 cta = lambda t: {"beats": [{"beat": "pain", "line": "x"}, {"beat": "cta", "line": t}]}
 s = cta("Comment BOT likho, main aapko setup ke steps DM kar dunga")
-assert sw.tease_carousel(s) and s["beats"][-1]["line"].endswith("Poora breakdown aaj ke carousel mein hai.") and s["carousel_tease"] and "." in s["beats"][-1]["line"][:-1]
+assert sw.tease_carousel(s) and s["beats"][-1]["line"].endswith("The full breakdown is in today's carousel.") and s["carousel_tease"] and "." in s["beats"][-1]["line"][:-1]
 assert len(s["beats"][-1]["line"].split()) <= sw.CTA_WORDS[1]
 assert s["beats"][-1]["line"].lower().count("comment") == 1, "still one ask"
 s = cta("Comment BOT likho. Poora breakdown carousel mein hai."); assert sw.tease_carousel(s) and s["beats"][-1]["line"].count("carousel") == 1

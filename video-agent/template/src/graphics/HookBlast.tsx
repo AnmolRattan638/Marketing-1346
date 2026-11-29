@@ -1,13 +1,14 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONT_HEAD, LOGO_SAFE_TOP, THEME } from "./theme";
+import { ProofShot } from "./mocks/RefMocks";
 
 // THE HOOK (hardcoded for scene 1 of every reel): a phone that breaks while the voice speaks. Every spoken word SLAMS in (huge, uppercase), the whole frame
 // shakes on each word, a crack spreads across the phone glass, missed-message notifications pile in, numbers/keywords hit harder with a flash, and the
 // last 0.45 s tears the frame into glitch slices as the transition into scene 2. No captions here: the slammed words ARE the captions.
 // Everything is drawn from the theme colours (RGB-split uses accent + text, not new hues).
 export interface HookWord { text: string; start: number; end: number }
-export interface HookSpec { notifs: string[]; variant?: "phone" | "slam" | "zig" }      // phone = the breaking phone; slam = no phone, gold bars sweep in on every word; zig = one word per line, alternating sides, an arrow pointing at him
+export interface HookSpec { notifs: string[]; variant?: "phone" | "slam" | "zig" | "proof"; proof?: { tag: string; src: string; ratio: number } }      // phone = the breaking phone; slam = no phone, gold bars sweep in on every word; zig = one word per line, alternating sides, an arrow pointing at him
 
 const rnd = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const isHeavy = (w: string, emph: string[]) => /\d|%|₹/.test(w) || emph.some((e) => e && w.toLowerCase().includes(e.toLowerCase()));
@@ -15,7 +16,7 @@ const clean = (w: string) => w.replace(/[.,!?;:]+$/g, "");
 
 // the biggest font size at which ALL the hook's words still fit in the area above the notifications (greedy line wrap, uppercase Montserrat Black ~0.66 em per letter)
 const fitSize = (words: HookWord[], emph: string[], variant?: string): number => {
-  const W = 840, H = 400;      // the lane above his head: anything lower would be hidden behind the hood
+  const W = 800, H = 400;      // the lane above his head: anything lower would be hidden behind the hood
   if (variant === "zig") {                                    // one word per line: the longest word must fit the width and all the lines the height
     const longest = Math.max(...words.map((w) => clean(w.text).length), 3);
     return Math.max(48, Math.min(150, Math.floor(W / (0.66 * longest + 0.4)), Math.floor(H / (words.length * 1.12))));
@@ -24,7 +25,7 @@ const fitSize = (words: HookWord[], emph: string[], variant?: string): number =>
     let lines = 1, x = 0;
     for (const w of words) {
       const s = size * (isHeavy(w.text, emph) ? 1.1 : 1);
-      const wd = clean(w.text).length * 0.66 * s + s * 0.18;
+      const wd = clean(w.text).length * 0.72 * s + s * 0.2;
       if (x + wd > W && x > 0) { lines++; x = 0; }
       x += wd;
     }
@@ -47,7 +48,7 @@ const cracks = (n: number) => Array.from({ length: n }, (_, k) => {
 });
 const CRACKS = cracks(14);
 
-const Board: React.FC<{ words: HookWord[]; emphasis: string[]; notifs: string[]; t: number; frame: number; fps: number; variant?: string }> = ({ words, emphasis, notifs, t, frame, fps, variant = "phone" }) => {
+const Board: React.FC<{ words: HookWord[]; emphasis: string[]; notifs: string[]; t: number; frame: number; fps: number; variant?: string; proof?: { tag: string; src: string; ratio: number } }> = ({ words, emphasis, notifs, t, frame, fps, variant = "phone", proof }) => {
   const shown = words.filter((w) => t >= w.start);
   const n = Math.max(words.length, 1);
   const size = fitSize(words, emphasis, variant);
@@ -64,6 +65,11 @@ const Board: React.FC<{ words: HookWord[]; emphasis: string[]; notifs: string[];
           })}
         </svg>
       ) : null}
+      {variant === "proof" && proof ? (
+        <div style={{ position: "absolute", left: 80, top: LOGO_SAFE_TOP - 10, transform: "scale(0.9)", transformOrigin: "50% 0" }}>
+          <ProofShot at={0.05} items={[proof.tag, proof.src, String(proof.ratio)]} times={[0.9]} />
+        </div>
+      ) : null}
       {variant === "zig" ? (
         <div style={{ position: "absolute", left: 0, right: 0, top: LOGO_SAFE_TOP + 700, textAlign: "center", fontFamily: FONT_HEAD, fontWeight: 900, fontSize: 150, color: THEME.accent, opacity: Math.min(1, t * 2) * (0.6 + 0.4 * Math.sin(t * 8)), transform: `translateY(${Math.sin(t * 6) * 14}px)` }}>↓</div>
       ) : null}
@@ -79,7 +85,7 @@ const Board: React.FC<{ words: HookWord[]; emphasis: string[]; notifs: string[];
         })}
       </svg> : null}
       {/* the words: each one slams in, the line builds up */}
-      <div style={{ position: "absolute", left: 130, right: 130, top: LOGO_SAFE_TOP + 100, display: "flex", flexWrap: variant === "zig" ? "nowrap" : "wrap", flexDirection: variant === "zig" ? "column" : "row", justifyContent: "center", alignContent: "flex-start", alignItems: variant === "zig" ? undefined : undefined, gap: `${size * 0.04}px ${size * 0.18}px` }}>
+      <div style={{ position: "absolute", left: 130, right: 130, top: variant === "proof" ? 1330 : LOGO_SAFE_TOP + 100, display: "flex", flexWrap: variant === "zig" ? "nowrap" : "wrap", flexDirection: variant === "zig" ? "column" : "row", justifyContent: "center", alignContent: "flex-start", alignItems: variant === "zig" ? undefined : undefined, gap: `${size * 0.04}px ${size * 0.18}px` }}>
         {shown.map((w, i) => {
           const age = t - w.start, heavy = isHeavy(w.text, emphasis), newest = w === last;
           const slam = Math.max(0, 1 - age * 11);                              // 1 -> 0 over ~0.09 s
@@ -125,7 +131,7 @@ export const HookBlast: React.FC<{ words: HookWord[]; emphasis?: string[]; spec?
   const amp = 26;
   const sx = (rnd(frame * 1.7) - 0.5) * 2 * amp * env, sy = (rnd(frame * 2.3 + 8) - 0.5) * 2 * amp * env, sr = (rnd(frame * 3.1 + 2) - 0.5) * 2.4 * env;
   const board = (
-    <Board words={words} emphasis={emphasis} notifs={notifs} t={t} frame={frame} fps={fps} variant={spec?.variant} />
+    <Board words={words} emphasis={emphasis} notifs={notifs} t={t} frame={frame} fps={fps} variant={spec?.variant} proof={spec?.proof} />
   );
   const BANDS = 9;
   const content = tear > 0 ? (

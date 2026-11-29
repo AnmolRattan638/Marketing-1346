@@ -62,6 +62,9 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
     log(f"service for this reel: {service}")
     scenarios.use(service)
     editor = Editor(cfg, offline, service) if hybrid_on else None
+    from . import experiment
+    arm = experiment.pick_arm(cfg)             # this reel's opening: the one variable that changes between reels
+    log(f"experiment: opening = {arm}")
     look = pick_look(f"{date.today().isoformat()}|{topic}", cfg) if not offline else {"caption": "cinematic", "transitions": "mixed", "palette": load_palette(cfg)}
     # with a master script the research is already done and fact-checked (its fact sheet), so the video does no research of its own
     ev_text, sources = ("", []) if (offline or master) else webresearch.for_topic(topic)       # real sources for the topic (Tavily + Exa), optional
@@ -132,6 +135,10 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
                 if not sc.get("graphic"):
                     log(f"{sid}: no raw clips to show, so this scene becomes a motion graphic instead of stock footage")
                     sc["graphic"] = fallback_graphic(sc)
+                if idx == 0 and (sc.get("graphic") or {}).get("layout") == "hook":
+                    pids = [str((((v[1].get("graphic") or {}).get("mock") or {}).get("items") or [""])[0]) for v in voiced if (((v[1].get("graphic") or {}).get("mock") or {}).get("type") == "proof")]
+                    sc["graphic"]["hook_variant"] = arm
+                    sc["graphic"]["hook_proof"] = (pids or [_proof.pick(f"{date.today().isoformat()}|{topic}") or ""])[0]      # the screenshot the script is about
                 gp = resolve_graphic(sc, words, sec + tail)
                 if not gp:
                     sc["graphic"] = repair_graphic(sc)          # never an empty screen: a graphic the model left unusable is rebuilt from the narration
@@ -152,6 +159,8 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
             gp = graphics.get(sid)
             if gp:
                 clip, fx, zones, camera = None, plan_fx(sc, words, seconds + tail, cfg), [], []
+                if (gp.get("hook") or {}).get("variant") == "proof":
+                    fx = []             # nothing may cover the real screenshot on the opening frame (no lower-third, no badge)
                 sfx = plan_sfx(i, sc, words, sfx_ok, None, fx, transition, gp["sfx"], cfg.get("sfx_policy"))
                 credits.append({"scene": sid, "graphic": gp["layout"]})
             else:
@@ -169,6 +178,12 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
 
         manifest = build_manifest(plan, built, cfg, look)
         (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+        _h = (manifest["scenes"][0].get("props") or {}).get("hook") or {}
+        _pm = [((m.get("props") or {}).get("mock") or {}) for m in manifest["scenes"]]
+        experiment.record(out_dir, {"topic": topic, "arm": arm, "opening_shown": _h.get("variant", "none"), "hook_line": plan["scenes"][0].get("narration", ""),
+                                    "words": sum(len(str(sc.get("narration") or "").split()) for sc in plan["scenes"]), "seconds": round(sum(m["duration"] for m in manifest["scenes"]), 1),
+                                    "proof_scene": any(m.get("type") == "proof" for m in _pm), "presenter": bool(manifest.get("presenter"))})
+        log(f"experiment logged: arm={arm}, opening shown={_h.get('variant', 'none')}")
         (out_dir / "credits.json").write_text(json.dumps(credits, indent=2), encoding="utf-8")
         summary = ""
         if editor:

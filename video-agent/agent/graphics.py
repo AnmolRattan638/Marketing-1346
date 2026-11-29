@@ -103,6 +103,7 @@ def spread(known: list[float | None], n: int, start: float, end: float, gap: flo
 
 
 HOOK_VARIANTS = ("phone", "slam", "zig")
+HOOK_ARMS = HOOK_VARIANTS + ("proof",)      # "proof" = the real screenshot full-size on the first frame (needs a usable proof id, else the phone)
 
 
 def scene_kind(scene: dict) -> str:
@@ -182,7 +183,15 @@ def resolve_graphic(scene: dict, words: list[dict], seconds: float) -> dict | No
     if layout == "hook":                                                       # the breaking-phone opening: an impact on EVERY spoken word, a whoosh into it
         from . import scenarios
         seed = sum(ord(c) for w in words for c in str(w.get("text", "")))
-        props["hook"] = {"notifs": scenarios.hook_notifs(), "variant": HOOK_VARIANTS[seed % len(HOOK_VARIANTS)] if len(words) <= 7 else HOOK_VARIANTS[seed % 2]}      # the opening is not the same picture every time
+        want = str(g.get("hook_variant") or "")
+        variant = want if want in HOOK_VARIANTS else HOOK_VARIANTS[seed % len(HOOK_VARIANTS)] if len(words) <= 7 else HOOK_VARIANTS[seed % 2]      # the opening is not the same picture every time
+        props["hook"] = {"notifs": scenarios.hook_notifs(), "variant": variant}
+        if want == "proof":
+            from . import proof as _proof
+            hp = _proof.props(str(g.get("hook_proof") or ""))
+            if hp:
+                _proof.stage(hp["id"])
+                props["hook"].update({"variant": "proof", "proof": {"tag": hp["tag"], "src": hp["src"], "ratio": hp["ratio"]}})
         props["emphasis"] = [str(w)[:20] for w in (g.get("emphasis") or [])][:6]
         cues = [{"type": "whoosh", "atSecond": 0.0, "volume": 0.5}] + [{"type": "impact", "atSecond": round(float(w["start"]), 3), "volume": 0.55 if i == 0 else 0.4} for i, w in enumerate(words[:9])]
     props["sfx"] = [c for c in cues if 0 <= c["atSecond"] < seconds - 0.1]

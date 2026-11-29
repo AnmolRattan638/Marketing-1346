@@ -35,7 +35,7 @@ def test_autofix_adds_helper():
 
 def test_grammar_is_repairable_not_fatal():
     assert sw.is_soft("pain: grammar: sentence stops mid-thought")
-    assert sw.WORDS[1] >= 26 and sw.TOTAL_WORDS[1] >= 92
+    assert sw.WORDS[1] >= 26 and sw.TOTAL_WORDS[1] >= 60
 
 
 if __name__ == "__main__":

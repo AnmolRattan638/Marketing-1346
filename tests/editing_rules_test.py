@@ -66,3 +66,31 @@ _w = [{"text": t, "start": i * 0.4, "end": i * 0.4 + 0.35} for i, t in enumerate
 _g = graphics.resolve_graphic({"narration": "x", "graphic": {"layout": "step", "heading": "CAFE", "mock": {"type": "proof", "items": ["cafe"]}}}, _w, 6.0)
 assert _g and _g["mock"]["type"] == "proof" and _g["times"]["mock"] <= 1.0, _g and _g["times"]
 print("proof early ok")
+
+# experiment arms rotate, can be forced, and never fail a reel
+import json, os, tempfile
+from agent import experiment as ex
+
+tmp = pathlib.Path(tempfile.mkdtemp()); st = tmp / "experiments.json"
+os.environ.pop("REEL_HOOK_ARM", None)
+seen = []
+for k in range(8):
+    arm = ex.pick_arm({}, st); seen.append(arm)
+    ex.record(tmp, {"arm": arm}, st)
+assert seen[:4] == seen[4:] and set(seen) == set(ex.ARMS), seen
+assert ex.pick_arm({"experiment": {"arm": "zig"}}, st) == "zig"
+os.environ["REEL_HOOK_ARM"] = "proof"; assert ex.pick_arm({}, st) == "proof"; del os.environ["REEL_HOOK_ARM"]
+assert json.loads((tmp / "experiment.json").read_text())["arm"] == seen[-1] and len(json.loads(st.read_text())) == 8
+ex.record(pathlib.Path("/nonexistent/x"), {"arm": "x"}, pathlib.Path("/nonexistent/x/s.json"))      # an unwritable folder is ignored
+
+# the proof opening: real screenshot when a proof exists, else the phone; the presenter is hidden on that scene
+g = graphics.resolve_graphic({"narration": "x", "graphic": {"layout": "hook", "hook_variant": "proof", "hook_proof": "cafe"}}, _w, 3.0)
+assert g["hook"]["variant"] == "proof" and g["hook"]["proof"]["src"].endswith("cafe.jpg"), g["hook"]
+g = graphics.resolve_graphic({"narration": "x", "graphic": {"layout": "hook", "hook_variant": "proof", "hook_proof": "nope"}}, _w, 3.0)
+assert g["hook"]["variant"] in graphics.HOOK_VARIANTS and "proof" not in g["hook"]
+g = graphics.resolve_graphic({"narration": "x", "graphic": {"layout": "hook", "hook_variant": "slam"}}, _w, 3.0)
+assert g["hook"]["variant"] == "slam"
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from src.agents import scriptwriter as _sw          # the short budget
+assert _sw.TOTAL_WORDS[1] <= 70 and _sw.TOTAL_WORDS[0] >= 40
+print("experiment ok")

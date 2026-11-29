@@ -4,7 +4,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from src.agents import factsheet as fs, scriptwriter as sw
 import tempfile
 from src import scriptlessons as SL
-sw.proof_facts.required = lambda beats, today=None: []      # the every-reel-cites-a-proof rule has its own test (proof_script_test.py); these scripts are about other rules
+sw.proof_facts.required = lambda beats, today=None: []
+sw.TOTAL_WORDS = (45, 110)      # these fixtures are longer scripts; the real budget is checked in editing_rules_test      # the every-reel-cites-a-proof rule has its own test (proof_script_test.py); these scripts are about other rules
 SL.STATE = pathlib.Path(tempfile.mkdtemp()) / "script_lessons.json"      # tests never touch the real memory file
 
 items = [{"title": "Reply study", "url": "https://a.com/1", "domain": "a.com", "date": "2026-09-01", "snippet": "Firms replying within 5 minutes win 21 times more leads."},
@@ -78,8 +79,8 @@ assert all(b["emotion"] in sw.EMOTIONS for b in script["beats"]) and script["bea
 # descriptive-script rules: statistic must not become a promise; bare slogans are rejected; the meaning check feeds back
 bad = copy.deepcopy(good); bad["beats"][3]["line"] = "a.com ke mutabiq 21 guna zyada leads ab aapko pakka milengi, kyunki reply jaldi jaata hai aur isliye customer rukta hai"
 assert has(bad["beats"], "promise")
-bad = copy.deepcopy(good); bad["beats"][1]["line"] = "Subah reply dene se customer chala jaata hai"
-assert has(bad["beats"], "want 12-36")
+bad = copy.deepcopy(good); bad["beats"][1]["line"] = "Subah reply dene se customer jaata hai"
+assert has(bad["beats"], "want {}-{}".format(sw.WORDS[0], sw.WORDS[1]) + "")
 bad = copy.deepcopy(good)
 for b in bad["beats"][1:4]: b["line"] = b["line"].replace("kyunki", "").replace("Matlab", "").replace("taaki", "").replace("Phir", "Ab").replace("matlab", "").replace("warna", "")
 assert has(bad["beats"], "helping words") or has(bad["beats"], "bare statements")

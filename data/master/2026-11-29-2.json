@@ -1,0 +1,212 @@
+{
+  "master_script": {
+    "style": "pain-poke-fix",
+    "hook": "Does your gym reply to WhatsApp at night?",
+    "hooks": [
+      {
+        "text": "Does your gym reply to WhatsApp at night?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "A customer messages your gym at 11 PM.",
+        "score": 11.9,
+        "formula": ""
+      },
+      {
+        "text": "Late replies are why your gym loses customers.",
+        "score": 11.1,
+        "formula": ""
+      },
+      {
+        "text": "If you run a gym, your WhatsApp loses customers.",
+        "score": 9.4,
+        "formula": ""
+      },
+      {
+        "text": "One gym replied to me in one minute.",
+        "score": 9.3,
+        "formula": ""
+      },
+      {
+        "text": "Most gym owners think auto-reply is enough.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Does your gym reply to WhatsApp at night?",
+        "screen": "Gym WhatsApp Losing Customers",
+        "visual": "Phone showing an unread gym WhatsApp message at night",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Subah 11 baje reply dene se kaam nahi banta.",
+        "screen": "Morning Reply Is Not Enough",
+        "visual": "Owner typing a WhatsApp reply next morning",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Par asli wajah ye nahi hai, suniye aage.",
+        "screen": "The Real Reason Waits",
+        "visual": "Developer pointing to a chatbot setup screen",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "WhatsApp par AI chatbot lagayein, kyunki raat jawab deta hai.",
+        "screen": "3 Steps to Set Up",
+        "visual": "Screen recording of three chatbot setup steps",
+        "emotion": "calm",
+        "steps": [
+          "WhatsApp par AI chatbot lagayein",
+          "Raat jawab deta hai",
+          "Ek jagah saari enquiry save hoti hai"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Mere test mein AI assistant ne 'Hi' ka reply ek minute mein diya.",
+        "screen": "AI Replied in One Minute",
+        "visual": "Blurred screenshot of test chat replying in one minute",
+        "emotion": "calm",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "chatbot"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Raat ka message bina jawab jaata hai, customer chala jaata hai.",
+        "screen": "Customer Goes Elsewhere at Night",
+        "visual": "Customer walking into a competitor gym after no reply",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment BOT for a one-page WhatsApp bot checklist in DM. The full breakdown is in today's carousel.",
+        "screen": "Comment BOT for Checklist",
+        "visual": "Text overlay Comment BOT with arrow to comments",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment BOT for a one-page WhatsApp bot checklist in DM. The full breakdown is in today's carousel.",
+    "linkedin_english": "If you run a gym, your WhatsApp is losing customers after hours. I build AI chatbots that answer questions and take enquiries automatically, day and night. Comment BOT and I will DM you a one-page checklist for your WhatsApp bot.",
+    "marketing": {
+      "keyword": "BOT",
+      "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "WhatsApp enquiries sent at night stay unread until the business replies, and customers often message other businesses in the meantime.",
+        "figure": null,
+        "source": "eravue.com",
+        "title": "WhatsApp Enquiries After Hours: What to Do at Night Eravue",
+        "url": "https://eravue.com/blog/whatsapp-enquiries-after-hours-india",
+        "date": "2026-11-17",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "If a business replies at 11 AM, it often finds the customer has already booked elsewhere.",
+        "figure": "11 AM",
+        "source": "eravue.com",
+        "title": "WhatsApp Enquiries After Hours: What to Do at Night Eravue",
+        "url": "https://eravue.com/blog/whatsapp-enquiries-after-hours-india",
+        "date": "2026-11-17",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The business closes its WhatsApp channel at 11 PM.",
+        "figure": "11 PM",
+        "source": "richautomate.in",
+        "title": "WhatsApp Auto-Reply Setup Guide for Indian SMBs (2026)",
+        "url": "https://richautomate.in/blog/whatsapp-auto-reply-setup-guide-indian-smb-2026",
+        "date": "2026-04-28",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Orders are accepted only until 10:30 PM.",
+        "figure": "10:30 PM",
+        "source": "richautomate.in",
+        "title": "WhatsApp Auto-Reply Setup Guide for Indian SMBs (2026)",
+        "url": "https://richautomate.in/blog/whatsapp-auto-reply-setup-guide-indian-smb-2026",
+        "date": "2026-04-28",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The business promises to reply the next day at 11 AM.",
+        "figure": "11 AM",
+        "source": "richautomate.in",
+        "title": "WhatsApp Auto-Reply Setup Guide for Indian SMBs (2026)",
+        "url": "https://richautomate.in/blog/whatsapp-auto-reply-setup-guide-indian-smb-2026",
+        "date": "2026-04-28",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Overnight enquiries should be answered within the first thirty minutes of the workday.",
+        "figure": "thirty minutes",
+        "source": "hydz.in",
+        "title": "How to make your business answer enquiries at 11pm Hydz",
+        "url": "https://hydz.in/blog/answer-enquiries-at-11pm/",
+        "date": "2026-08-06",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "60% of customers expect a reply within one hour of sending a message.",
+        "figure": "60%",
+        "source": "chatmaxima.com",
+        "title": "When Do Customers Actually Message? We Analysed 100,000+ Conversations to Find Out - ChatMaxima Blog",
+        "url": "https://chatmaxima.com/blog/when-do-customers-actually-message-we-analysed-100000-conversations-to-find-out/",
+        "date": "2025-12-15",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "AI agents can send a reply within the same minute after hours.",
+        "figure": null,
+        "source": "threads.com",
+        "title": "It's 11:50pm. A lead is typing to you about your service. ...",
+        "url": "https://www.threads.com/@carolinewabara/post/DgRxoR-jJZI/its-pm-a-lead-is-typing-to-you-about-your-service-youre-asleep-by-morning",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "The customer who messages at 11 PM and the reply they get at 11 AM",
+    "service": "chatbot",
+    "keyword": "BOT",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): payoff: script is 76 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 13 to 8 words max by dropping a detail, an example or a repeat; every",
+      "style remark (not blocking): recap: script is 76 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 8 words max by dropping a detail, an example or a repeat; every ",
+      "style remark (not blocking): fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"WhatsApp par AI chatbot lagayein, kyunki raat jawab deta hai\""
+    ]
+  },
+  "service": "chatbot",
+  "slot": "2"
+}

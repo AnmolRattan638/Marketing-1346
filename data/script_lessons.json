@@ -28,20 +28,20 @@
   ]
  },
  "total-length": {
-  "count": 110,
+  "count": 117,
   "rule": "The whole script stays under 85 words (about 30 s); give each beat one concrete idea and its reason, nothing more.",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "payoff: script is 72 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 12 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte ha"
+    "mistake": "poke: script is 73 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 14 to 9 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain"
    },
    {
     "on": "2026-11-29",
-    "mistake": "fix: script is 81 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 15 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain,"
+    "mistake": "payoff: script is 76 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 13 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte ha"
    },
    {
     "on": "2026-11-29",
-    "mistake": "poke: script is 81 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 13 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain"
+    "mistake": "recap: script is 76 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hai"
    }
   ]
  },
@@ -66,13 +66,9 @@
   "rule": "the ask ... is not in offers_allowed; fix to use an allowed offer like ..."
  },
  "number-unbacked": {
-  "count": 58,
+  "count": 59,
   "rule": "Every digit must come from a cited fact; if no fact has the number, say it in words with no digit.",
   "recent": [
-   {
-    "on": "2026-11-29",
-    "mistake": "fix: number(s) ['3'] not backed by a cited fact"
-   },
    {
     "on": "2026-11-29",
     "mistake": "fix: number(s) ['2', '3'] not backed by a cited fact"
@@ -80,6 +76,10 @@
    {
     "on": "2026-11-29",
     "mistake": "payoff: number(s) ['1'] not backed by a cited fact"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "recap: number(s) ['11'] not backed by a cited fact"
    }
   ]
  },
@@ -102,7 +102,7 @@
   ]
  },
  "connectors": {
-  "count": 28,
+  "count": 29,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
@@ -374,20 +374,20 @@
   ]
  },
  "other:grammar: no verb before ..., write the f": {
-  "count": 42,
+  "count": 44,
   "rule": "grammar: no verb before ..., write the full clause (not a list of nouns): ...",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "fix: grammar: no verb before 'taaki', write the full clause (not a list of nouns): \"Pehle list banayein, bot lagayein, taaki jawab de sake.\""
-   },
-   {
-    "on": "2026-11-29",
-    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehle list banayein kyunki bot unhi ka jawab de.\""
-   },
-   {
-    "on": "2026-11-29",
     "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"WhatsApp par AI chatbot lagayein, kyunki wo raat jawab deta \""
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"WhatsApp par AI chatbot lagayein, kyunki wo jawab deta hai.\""
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"WhatsApp par AI chatbot lagayein, kyunki raat jawab deta hai\""
    }
   ]
  },
@@ -430,7 +430,7 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 14,
+  "count": 15,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
@@ -660,11 +660,11 @@
   ]
  },
  "other:a percentage from a handful of tests; sa": {
-  "count": 2,
+  "count": 3,
   "rule": "a percentage from a handful of tests; say the count (...) as my own small test",
   "recent": [
    {
-    "on": "2026-11-24",
+    "on": "2026-11-29",
     "mistake": "proof: a percentage from a handful of tests; say the count ('5 mein se 4') as my own small test"
    }
   ]
@@ -1094,38 +1094,38 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 21,
+  "count": 25,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "pain: sentences: 'This might surprise you: most gym...' has 11 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "poke: sentences: 'Maine gym ko WhatsApp kiya, lekin...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
     "on": "2026-11-29",
-    "mistake": "pain: sentences: 'Ye aapko hairan kar sakta hai:...' has 14 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "pain: sentences: 'Aapke gym ka raat 11 baje...' has 12 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
     "on": "2026-11-29",
-    "mistake": "pain: sentences: 'Raat 11 baje gym par message...' has 11 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "payoff: sentences: 'Mere test mein AI assistant ne...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 13,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (hai, hota, kya); the body stays Hinglish",
+  "count": 15,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aapke, hai, ka); the body stays Hinglish",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (ka, nahi); the body stays Hinglish"
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hota, kya); the body stays Hinglish"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, hai, karta); the body stays Hinglish"
    },
    {
     "on": "2026-11-29",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, hai, ka); the body stays Hinglish"
-   },
-   {
-    "on": "2026-11-29",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hota, kya); the body stays Hinglish"
    }
   ]
  },

@@ -6,6 +6,7 @@ import json
 import os
 import re
 import datetime
+from pathlib import Path
 from .. import config, contentskills, llm, marketingskills, pronounce, scriptlessons
 from .. import hooks as hooks_mod, proof_facts, verticals
 
@@ -397,6 +398,33 @@ def fidelity(script, sheet, ask, focus=None):
         return []
 
 
+def voice_block():
+    """Delivery problems the voice reviewer found in earlier reels (empty until some repeat), so the writer avoids them."""
+    try:
+        p = Path(__file__).resolve().parents[2] / "data" / "voice_lessons.json"
+        rows = sorted(json.loads(p.read_text(encoding="utf-8")).items(), key=lambda kv: -kv[1].get("count", 0))[:3]
+        rules = [f"{r['rule']} (heard {r['count']}x)" for _, r in rows if r.get("rule") and r.get("count", 0) >= 2]
+        return ("\nVOICE FAILURES SEEN BEFORE (a reviewer listened to the voice and rejected these; write so they cannot happen):\n- " + "\n- ".join(rules) + "\n") if rules else ""
+    except Exception:
+        return ""
+
+
+def sense_check(script, ask):
+    """A second model reads the whole script as a viewer who has heard nothing else: does every sentence stand alone and mean something, does each follow from the one before?
+    Catches short fragments that are grammatical but empty ('Seedha jawab. Seedha.'). -> list of issues, each with the beat and the fix."""
+    rows = [{"beat": b.get("beat"), "line": b.get("line")} for b in script.get("beats", [])]
+    prompt = ("You are a strict listener. Read these spoken lines in order, as a viewer who has heard nothing else. Flag a beat ONLY if: (1) a sentence is a fragment or fillers that "
+              "carries no meaning by itself (e.g. 'Seedha jawab.', 'Yahi toh baat hai.'); (2) a sentence does not follow from the one before it, so the viewer loses the thread; "
+              "(3) a pronoun or 'this/that/it' points at nothing said earlier; (4) two short sentences should be one to make sense. Short sentences are GOOD when each is a complete thought. "
+              "Each issue names the beat, quotes the weak sentence and gives the exact rewrite idea.\n"
+              "Return JSON {\"issues\": [\"beat: 'sentence' -> fix\"]}, empty if everything makes sense.\nLINES: " + json.dumps(rows, ensure_ascii=False))
+    try:
+        res = llm.ask_json(ask, prompt, "You check whether short spoken sentences make sense. JSON only.")
+        return [str(x) for x in (res or {}).get("issues", [])][:4] if isinstance(res, dict) else []
+    except Exception:
+        return []
+
+
 def repair_missing(script, style, ask, focus, sheet):
     """The model sometimes stops one beat early (no `cta`). Instead of throwing the whole script away, ask for ONLY the missing beat(s), in the voice of the beats already written."""
     have = {b.get("beat"): b for b in script.get("beats") or [] if isinstance(b, dict)}
@@ -515,12 +543,14 @@ def check_all(script, sheet, style, focus, ask):
     if not bad:
         bad = [f"meaning: {x}" for x in fidelity(script, sheet, ask, focus)]
     if not bad:
+        bad = [f"sense: {x}" for x in sense_check(script, ask)]
+    if not bad:
         bad = [f"skills: {x}" for x in contentskills.audit(script, ask)] + [f"marketing: {x}" for x in marketingskills.audit(script, focus, ask)]
     return bad
 
 
 # style-only remarks: a script that is faithful, safe and on offer is never thrown away for these (they still get the repair rounds first)
-SOFT = ("language:", "sentences:", "meaning:", "skills:", "lines are bare statements", "too abstract", "grammar:", "context:", "loops:")   # grammar is repaired in the rounds first (and the safe mechanical fix runs before); only a leftover ships, with a note
+SOFT = ("sense:", "language:", "sentences:", "meaning:", "skills:", "lines are bare statements", "too abstract", "grammar:", "context:", "loops:")   # grammar is repaired in the rounds first (and the safe mechanical fix runs before); only a leftover ships, with a note
 
 
 def is_soft(problem: str) -> bool:
@@ -590,7 +620,7 @@ source is named in words when a figure is spoken; no invented clients, results o
 and cut filler. Also give 5 alternative first lines using 5 different hook formulas (question, number, myth, scene, bold claim).
 Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken", "screen": "<=8 words on screen", "visual": "what is shown", "emotion": "empathetic", "steps": ["only for the fix beat"], "facts": ["f1"]}}], "cta": "the one ask", "linkedin_english": "2-3 plain English sentences of the same idea"}}
 {hooks_mod.block(str(focus.get('id') or focus.get('name') or ''), datetime.date.fromisoformat(str(today)[:10]), int(os.getenv('REEL_SLOT') or 1) - 1)}
-{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{fixes}"""
+{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{fixes}"""
         data = llm.ask_json(ask, prompt, SYS)
         if not isinstance(data, dict):
             continue

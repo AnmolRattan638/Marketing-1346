@@ -188,12 +188,12 @@ def plan(texts: list[str], layouts: list[str | None], frames: list[int], fps: in
             alpha = c.path.suffix.lower() == ".webm"
             if alpha:         # person + table only: always on screen in front of the scene's own background (only the logo end hides him); the hook and the last scene get him bigger
                 star = lay in ("hook", "avatar") or i in (0, len(texts) - 1) or (beats is not None and i < len(beats) and beats[i] in PRESENTER_BEATS)
-                if lay == "logo" or (beats is not None and not star):
+                if lay in ("logo", "hookproof") or (beats is not None and not star):
                     frame = "none"                     # hybrid: explanation scenes are full-frame motion graphics, the presenter only opens, twists and closes
                 else:
                     frame = "full" if star else "compact"
             else:
-                frame = "none" if lay in ("hook", "logo") else ("compact" if lay in FULL or lay is None else "full")
+                frame = "none" if lay in ("hook", "logo", "hookproof") else ("compact" if lay in FULL or lay is None else "full")
             cuts.append({"f": f0, "n": f1 - f0, "src": c.name, "from": round(s, 3), "rate": round(rate, 3), "zoom": (ALPHA_ZOOMS if alpha else ZOOMS)[zi], "angle": c.angle, "type": typ,
                          "frame": frame, **({"alpha": True} if alpha else {})})
             last_clip, last_angle = c.name, c.angle

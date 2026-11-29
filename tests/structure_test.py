@@ -32,7 +32,7 @@ assert sw.open_loops(good) == 3
 assert all(sw.is_soft(p) for p in sw.structure_problems(beats("Raat ko business ka phone band hai.", "poke", "Ye hai fix.")))
 
 # 4. the rehook has its own word budget and the new beat is known downstream
-assert sw.REHOOK_WORDS == (8, 40) and sw.DEFAULT_EMOTION["rehook"] == "curious"
+assert sw.REHOOK_WORDS == (7, 26) and sw.DEFAULT_EMOTION["rehook"] == "curious"
 from agent import schema, sarvam, reel_text
 assert "rehook" in schema.BEATS and schema.BEATS.index("rehook") == schema.BEATS.index("poke") + 1
 assert "rehook" in sarvam.PAUSE_AFTER and "rehook" in reel_text.BEAT_NAMES

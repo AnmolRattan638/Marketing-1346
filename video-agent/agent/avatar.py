@@ -136,7 +136,7 @@ def presenter(built: list, scene_frames: list[int], cfg: dict, fps: int, has_out
         return None
     lib = clips.library()
     if lib:                                            # the real clips: a large presenter that gestures (no still-image window)
-        layouts = [(b.get("graphic") or {}).get("layout") for b in built]
+        layouts = ["hookproof" if ((b.get("graphic") or {}).get("hook") or {}).get("variant") == "proof" else (b.get("graphic") or {}).get("layout") for b in built]
         cuts = clips.plan(texts or [""] * len(built), layouts, scene_frames, fps, lib, beats=beats, words=words)
         srcs = clips.stage(cuts, lib)
         for c in cuts:

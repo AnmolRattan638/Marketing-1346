@@ -94,3 +94,19 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from src.agents import scriptwriter as _sw          # the short budget
 assert _sw.TOTAL_WORDS[1] <= 70 and _sw.TOTAL_WORDS[0] >= 40
 print("experiment ok")
+
+# English hook and CTA, short COMPLETE sentences everywhere
+_sw.TOTAL_WORDS = (45, 68)
+ok = [{"beat": "pain", "line": "Listen if you own a cafe. Your WhatsApp is losing customers."},
+      {"beat": "poke", "line": "Customer ne raat 11 baje message kiya. Aapne subah reply diya. Tab tak woh chala gaya."},
+      {"beat": "cta", "line": "Want this for your cafe? Comment BOT. I will send you a short checklist."}]
+assert _sw.language_problems(ok) == [], _sw.language_problems(ok)
+hi = [{"beat": "pain", "line": "Cafe ka WhatsApp raat 11 baje baja, reply subah tak nahi aaya aur customer chala gaya"}] + ok[1:2] + [{"beat": "cta", "line": "Comment BOT likho aur main checklist bhejunga"}]
+pr = _sw.language_problems(hi)
+assert any(p.startswith("pain: language:") for p in pr) and any(p.startswith("pain: sentences:") for p in pr) and any(p.startswith("cta: language:") for p in pr), pr
+assert all(_sw.is_soft(p) for p in pr)
+long_body = ok[:1] + [{"beat": "poke", "line": "Customer ne raat ko message kiya aur aapne subah reply diya isliye woh dusre business ke paas chala gaya kyunki usse jawab nahi mila."}]
+assert any(p.startswith("poke: sentences:") for p in _sw.language_problems(long_body))
+assert not _sw.language_problems(ok[:1] + [{"beat": "poke", "line": "Body can be Hinglish ya English, but short."}])
+assert "carousel" in _sw.TEASE and not _sw.HINGLISH.search(_sw.TEASE)
+print("language ok")

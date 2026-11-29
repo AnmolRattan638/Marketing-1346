@@ -5,6 +5,7 @@ from src.agents import factsheet as fs, scriptwriter as sw
 import tempfile
 from src import scriptlessons as SL
 sw.proof_facts.required = lambda beats, today=None: []
+sw.language_problems = lambda beats: []      # these fixtures are Hinglish throughout; the English hook/CTA and short-sentence rules are tested in editing_rules_test
 sw.TOTAL_WORDS = (45, 110)      # these fixtures are longer scripts; the real budget is checked in editing_rules_test      # the every-reel-cites-a-proof rule has its own test (proof_script_test.py); these scripts are about other rules
 SL.STATE = pathlib.Path(tempfile.mkdtemp()) / "script_lessons.json"      # tests never touch the real memory file
 
@@ -200,7 +201,7 @@ def ask_p(p, s="", **k):
     return json.dumps({"hooks": [], "beats": bad_p["beats"]})
 out_p = sw.run(sheet, focus_p, style, ask=ask_p, voice="v")
 assert out_p["beats"][2]["line"] == fixed_fix["line"], "the failing beat was rewritten"
-tease = " Poora breakdown aaj ke carousel mein hai."
+tease = " The full breakdown is in today's carousel."
 assert [b["line"].replace(tease, "") for i, b in enumerate(out_p["beats"]) if i != 2] == [b["line"] for i, b in enumerate(bad_p["beats"]) if i != 2], "every other beat untouched (bar the carousel pointer)"
 lessons = SL.load()
 assert lessons["pronounce-caps"]["count"] == 1 and "SERP" in lessons["pronounce-caps"]["recent"][-1]["mistake"] and lessons["pronounce-caps"]["recent"][-1]["on"], lessons

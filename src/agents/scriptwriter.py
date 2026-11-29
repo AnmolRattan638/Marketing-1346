@@ -289,7 +289,7 @@ OPEN_LOOP_WORDS = re.compile(r"\b(teesra|teesri|tisra|aakhri|sabse|asli|wahi|ek 
 LOOP_END = re.compile(r"(\?|\u2026|\.\.\.|:)\s*$")
 
 
-TEASE = "Poora breakdown aaj ke carousel mein hai."
+TEASE = "The full breakdown is in today's carousel."
 
 
 def tease_carousel(script) -> bool:
@@ -319,6 +319,32 @@ def open_loops(beats) -> int:
     return n
 
 
+HINGLISH = re.compile(r"\b(hai|hain|hota|hoti|hote|ka|ki|ke|ko|mein|nahi|nahin|aap|aapka|aapki|aapke|aapko|tum|tumhe|tumhara|ye|yeh|kya|kyun|kyunki|isliye|lekin|toh|karo|karte|karna|karta|kiya|diya|chahiye|agar|aur|bhi|wala|wali|sakte|sakta|raha|rahe|abhi|jab)\b", re.I)
+SENT_MAX = 12       # a spoken sentence: short and COMPLETE (two short ones beat one long one); the hook is one sentence of at most HOOK_SENT_MAX words
+HOOK_SENT_MAX = 10
+
+
+def sentences_of(line: str) -> list[str]:
+    return [x.strip() for x in re.split(r"(?<=[.?!\u0964])\s+|\n+", str(line or "").strip()) if x.strip()]
+
+
+def language_problems(beats) -> list[str]:
+    """The hook and the CTA are plain English (professional); every other beat is Hinglish. Every sentence is short but complete. Both soft: repaired in the rounds, then shipped with a note."""
+    out = []
+    for i, b in enumerate(beats):
+        name, line = str(b.get("beat") or ""), str(b.get("line") or "")
+        if i == 0 or name == "cta":
+            hit = HINGLISH.findall(line)
+            if len(hit) >= 1:
+                out.append(f"{name}: language: the {'hook' if i == 0 else 'CTA'} must be plain, simple English (professional), no Hindi words ({', '.join(sorted({h.lower() for h in hit})[:4])}); the body stays Hinglish")
+        for sent in sentences_of(line):
+            cap = HOOK_SENT_MAX if i == 0 else SENT_MAX
+            n = len(sent.split())
+            if n > cap:
+                out.append(f"{name}: sentences: '{' '.join(sent.split()[:6])}...' has {n} words; split it into short COMPLETE sentences of at most {cap} words each (every one with its own verb), never cut a sentence in the middle")
+    return out
+
+
 def structure_problems(beats) -> list[str]:
     """Retention structure (merged from the 'what comes right after the hook' and 'triple hook' research): the hook names the viewer's business (context in 2 seconds), a rehook
     holds the answer back, and the beats before the fix end on open loops. All soft: they are repaired in the rounds first, then shipped with a note."""
@@ -333,6 +359,7 @@ def structure_problems(beats) -> list[str]:
             out.append(f"{b.get('beat')}: clarity: write the month in full (October, November)")
     if ";" in str(beats[0].get("line") or ""):
         out.append("pain: clarity: the hook is ONE plain sentence, no semicolon")
+    out += language_problems(beats)
     rh = next((b for b in beats if b.get("beat") == "rehook"), None)
     if rh is not None:
         line = str(rh.get("line") or "")
@@ -379,7 +406,7 @@ def repair_missing(script, style, ask, focus, sheet):
     rows = [{"beat": n, "line": have[n].get("line")} for n in style["beats"] if n in have]
     kw = sheet.get("keyword") or ""
     prompt = (f"A short-video script for {focus.get('name')} is missing its beat(s) {miss}. Existing beats, in order: {json.dumps(rows, ensure_ascii=False)}\n"
-              f"Write ONLY the missing beat(s), continuing in the same Hinglish voice (Roman letters, everyday spoken Hindi). A normal beat is {WORDS[0]}-{WORDS[1]} words in 1-2 spoken sentences; "
+              f"Write ONLY the missing beat(s), continuing in the same voice (the hook and cta in plain English; every other beat Hinglish in Roman letters, everyday spoken Hindi), every sentence short (max 12 words) and complete. A normal beat is {WORDS[0]}-{WORDS[1]} words in 1-2 spoken sentences; "
               f"the cta is {CTA_WORDS[0]}-{CTA_WORDS[1]} words, ONE ask only: tell the viewer to send the word {kw or 'the keyword'} and say exactly what they get (how the setup would work, or honest advice on whether it fits; never a demo or sample). "
               f"No numbers except 3 steps style counts. Return JSON {{\"beats\": [{{\"beat\": \"{miss[0]}\", \"line\": \"spoken\", \"screen\": \"<=8 words\", \"visual\": \"what is shown\", \"emotion\": \"warm\", \"facts\": []}}], \"cta\": \"the one ask if cta is missing\"}}")
     try:
@@ -493,7 +520,7 @@ def check_all(script, sheet, style, focus, ask):
 
 
 # style-only remarks: a script that is faithful, safe and on offer is never thrown away for these (they still get the repair rounds first)
-SOFT = ("meaning:", "skills:", "lines are bare statements", "too abstract", "grammar:", "context:", "loops:")   # grammar is repaired in the rounds first (and the safe mechanical fix runs before); only a leftover ships, with a note
+SOFT = ("language:", "sentences:", "meaning:", "skills:", "lines are bare statements", "too abstract", "grammar:", "context:", "loops:")   # grammar is repaired in the rounds first (and the safe mechanical fix runs before); only a leftover ships, with a note
 
 
 def is_soft(problem: str) -> bool:
@@ -544,7 +571,7 @@ Beats, in this exact order: {style['beats']}
 VERIFIED FACTS (the ONLY facts you may use; cite by id):
 {json.dumps(sheet['facts'], ensure_ascii=False)}
 VOICE: {voice[:900]}
-LANGUAGE (strict): every spoken line is HINGLISH in Roman letters, everyday spoken Hindi with English tech words, like talking to a business owner. Say "business", never "dukaan" (it sounds like a corner shop). Example: "Raat 11 baje customer ne WhatsApp kiya, aur aapne subah reply diya. Tab tak woh dusre business ke paas chala gaya." Not translated-sounding Hindi, not plain English.
+LANGUAGE (strict): the HOOK and the CTA are plain, simple, professional ENGLISH (no Hindi words in them). Every OTHER spoken line is HINGLISH in Roman letters, everyday spoken Hindi with English tech words, like talking to a business owner. SHORT SENTENCES: every sentence is short, at most {SENT_MAX} words (the hook at most {HOOK_SENT_MAX}), and COMPLETE: subject, verb, a clear end. Two short sentences are better than one long one; never shorten a sentence by deleting its verb or helper word. Good hook: "Listen if you own a cafe. Your WhatsApp is losing customers." Good body: "Customer ne raat 11 baje message kiya. Aapne subah reply diya. Tab tak woh chala gaya." Say "business", never "dukaan" (it sounds like a corner shop). Example: "Raat 11 baje customer ne WhatsApp kiya, aur aapne subah reply diya. Tab tak woh dusre business ke paas chala gaya." Not translated-sounding Hindi, not plain English.
 
 Write ONE script with EXACTLY {len(style['beats'])} beats, in this order: {style['beats']}. The LAST beat is `{style['beats'][-1]}`; never stop early and never drop it. In the BODY, any digit you speak or put on screen (other than a clock time or an '3 steps' style count) must come from a cited fact or from the capabilities list below; otherwise say it in words with no digit. The HOOK is the exception: it may use a relatable invented number. Rules: no greeting or intro; one idea; 
 SPOKEN LINES: the hook is {HOOK_WORDS[0]}-{HOOK_WORDS[1]} words. Every other beat is {WORDS[0]}-{WORDS[1]} words in 1-2 full spoken sentences, the rehook {REHOOK_WORDS[0]}-{REHOOK_WORDS[1]} words (one line), and the CTA {CTA_WORDS[0]}-{CTA_WORDS[1]}. TOTAL budget for the whole script: {TOTAL_WORDS[0]}-{TOTAL_WORDS[1]} words (about 17-25 seconds). Be DETAILED, not padded: each beat gives its concrete idea, the reason, and one picture the viewer can see (who, when, what happens); the first 5 seconds still decide everything, so the hook and rehook stay sharp. No filler, no repeating what the last beat said. Never promise a guaranteed result or an outcome we cannot prove: say what the system does (replies to every message, instantly, day and night), not what it will earn.
@@ -556,7 +583,7 @@ Use helping words (kyunki, isliye, matlab, jaise ki, phir, taaki, lekin) so each
 CAPABILITIES: you may state what the service in focus does even when no fact says it, because it is true: {capabilities(focus)}. Never promise a business result (more sales, a number of leads).\nSTORY AND HYPE ARE ALLOWED: a short example scenario ("maan lo ek cafe owner raat 11 baje..."), and hedged hype ("game changer ban sakta hai", "kaafi help kar sakta hai") are fine; a promise stated as certain ("ban jayega", "guaranteed") is not. The HOOK may use a relatable invented number to stop the scroll; the body may use only numbers from the cited facts.\nSTATISTICS: say a figure exactly as its fact states it. "X% of calls are repeat questions" never becomes "X% of calls will stop"; do not invent an outcome the fact does not claim.
 Vary sentence length and mood inside a beat: a short punchy sentence, then a longer explaining one; a question where you are talking to the owner; "!" only for a real payoff.
 
-HOOK: a specific scene or number from the facts (a time, a thing, a loss), never a general statement or "the myth". PAIN/POKE: one concrete moment the owner has lived. FIX: walk through 2-3 concrete steps in the spoken line AND list them in `steps` (each 7 words max). PAYOFF: only a fact from the sheet, source named in words. CTA: the keyword {sheet.get('keyword', '')} plus exactly what they get and why it helps them (e.g. "Agar aapki website pe bhi yahi dikkat hai, toh comment mein BOT likho. Main aapko ek page ki checklist DM mein bhejunga, taaki aap khud dekh sako ki ye aapke liye fit hai ya nahi.")
+HOOK: a specific scene or number from the facts (a time, a thing, a loss), never a general statement or "the myth". PAIN/POKE: one concrete moment the owner has lived. FIX: walk through 2-3 concrete steps in the spoken line AND list them in `steps` (each 7 words max). PAYOFF: only a fact from the sheet, source named in words. CTA (English): the keyword {sheet.get('keyword', '')} plus exactly what they get and why it helps them (e.g. "Want this for your business? Comment BOT. I will send you a short checklist so you can see if it fits.")
 CURIOSITY: the viewer must learn something they did not know and would tell a friend (a surprising fact, a feature most owners miss, what customers silently judge). The hook opens a gap, each beat answers one piece and opens the next, the payoff delivers. No bare feature lists, no lecture..
 Give each beat an `emotion` for the voice-over, one of: curious, empathetic, urgent, calm, excited, warm. plain Hinglish; every number must come from a cited fact and the
 source is named in words when a figure is spoken; no invented clients, results or testimonials; replace any vague line with a concrete detail from the facts or delete it; read each line aloud

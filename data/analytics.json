@@ -2,6 +2,64 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18155943814552417",
+      "url": "https://www.instagram.com/p/DgUtyjhjLQ5/",
+      "published_at": "2026-11-29T11:24:22.000Z",
+      "text": "𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡𝗔𝗟 𝗩𝗜𝗗𝗘𝗢 𝗦𝗛𝗢𝗢𝗧𝗦 𝗩𝗦 𝗔𝗜 𝗔𝗡𝗜𝗠𝗔𝗧𝗘𝗗 𝗔𝗗𝗦\n\n→ Sirf 3 phone photos se 5‑sec ka 𝗠𝗢𝗧𝗜𝗢𝗡 ad banao, minutes mein.\n→ 𝗔𝗜 se text aur movement add hota hai, koi camer",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 5,
+        "reach": 2,
+        "views": 5,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-11-29",
+        "service": "animated_ads",
+        "hook_style": "question",
+        "topic": "Why does your best phone photo still get ignored in a feed full of motion?"
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n3h46jvjwg2z",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3h46jvjwg2z",
+      "published_at": "2026-11-29T11:24:20.098506+00:00",
+      "text": "I've seen static photos get less reach while short moving clips keep viewers watching. Adding a 5‑second AI‑generated animation from the same pictures can help ",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-11-29",
+        "service": "animated_ads",
+        "hook_style": "question",
+        "topic": "Why does your best phone photo still get ignored in a feed full of motion?"
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18143939446623530",
       "url": "https://www.instagram.com/p/DgSHjk-DYE2/",
       "published_at": "2026-11-28T11:11:49.000Z",
@@ -101,7 +159,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 93.2,
-        "avg_watch_s": 1.674,
+        "avg_watch_s": 1.675,
         "duration_s": 32
       },
       "matched": null
@@ -622,7 +680,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 72.4,
-        "avg_watch_s": 4.273,
+        "avg_watch_s": 4.264,
         "duration_s": 32
       },
       "matched": null
@@ -704,7 +762,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 57.4,
-        "avg_watch_s": 4.136,
+        "avg_watch_s": 4.123,
         "duration_s": 27
       },
       "matched": {
@@ -2520,7 +2578,7 @@
     "bluesky": {
       "followers": 1,
       "following": 2,
-      "posts": 43
+      "posts": 44
     }
   },
   "coverage": {
@@ -2937,5 +2995,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-11-29T07:29:44+00:00"
+  "updated_at": "2026-11-29T20:33:23+00:00"
 }

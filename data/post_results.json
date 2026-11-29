@@ -2820,6 +2820,18 @@
           "shares": 0,
           "saves": 0,
           "clicks": 0
+        },
+        "7d": {
+          "age_h": 177.9,
+          "source": "zernio",
+          "impressions": 5,
+          "reach": 1,
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
         }
       },
       "latest": {
@@ -2855,6 +2867,13 @@
       "snap": {
         "48h": {
           "age_h": 59.8,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        "7d": {
+          "age_h": 177.9,
           "source": "bluesky",
           "likes": 0,
           "comments": 0,
@@ -3134,7 +3153,85 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-11-27|instagram": {
+      "date": "2026-11-27",
+      "platform": "instagram",
+      "service": "lead_gen",
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "myth_bust",
+      "hook_style": "comparison",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "angle_type",
+      "image_style": "glass-ui",
+      "carousel_flavor": "script:pain-poke-fix",
+      "slides": 7,
+      "structure": "rehook-only",
+      "vertical": "none",
+      "hook_formula": "noticed",
+      "published_at": "2026-11-27T12:05:59.000Z",
+      "url": "https://www.instagram.com/p/DgPo62PjpNZ/",
+      "snap": {
+        "48h": {
+          "age_h": 56.5,
+          "source": "zernio",
+          "impressions": 3,
+          "reach": 1,
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 3,
+        "reach": 1,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-11-27|bluesky": {
+      "date": "2026-11-27",
+      "platform": "bluesky",
+      "service": "lead_gen",
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "myth_bust",
+      "hook_style": "comparison",
+      "format": "text",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "angle_type",
+      "image_style": "glass-ui",
+      "carousel_flavor": "script:pain-poke-fix",
+      "slides": 7,
+      "structure": "rehook-only",
+      "vertical": "none",
+      "hook_formula": "noticed",
+      "published_at": "2026-11-27T12:05:33.829938+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3c5kfxdqh27",
+      "snap": {
+        "48h": {
+          "age_h": 56.5,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-11-28T20:05:41+00:00"
+  "updated_at": "2026-11-29T20:33:26+00:00"
 }

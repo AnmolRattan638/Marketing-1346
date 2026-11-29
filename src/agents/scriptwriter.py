@@ -553,8 +553,20 @@ def check_all(script, sheet, style, focus, ask):
 SOFT = ("sense:", "language:", "sentences:", "meaning:", "skills:", "lines are bare statements", "too abstract", "grammar:", "context:", "loops:")   # grammar is repaired in the rounds first (and the safe mechanical fix runs before); only a leftover ships, with a note
 
 
+OVER_TOTAL_MAX = 95       # a reel this long still runs ~35 s: shipped with a note instead of throwing the whole day away
+OVER_BEAT_SLACK = 10
+
+
 def is_soft(problem: str) -> bool:
-    return any(k in problem for k in SOFT)
+    """Style remarks are advisory. So are a script a little over the length target and a missing proof citation: the repair rounds try first, but they never cost the whole reel
+    (the video step always adds a real proof screenshot itself)."""
+    if any(k in problem for k in SOFT) or "proof: no real proof is cited" in problem:
+        return True
+    m = re.search(r"script is (\d+) words, the reel must stay under", problem)
+    if m:
+        return int(m.group(1)) <= OVER_TOTAL_MAX
+    m = re.search(r"line has (\d+) words \(want \d+-(\d+)", problem)
+    return bool(m and int(m.group(1)) <= int(m.group(2)) + OVER_BEAT_SLACK)
 
 
 def finish(script, sheet, focus, extra=None):

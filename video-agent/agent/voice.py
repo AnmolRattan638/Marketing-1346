@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 
+from . import sarvamkeys
 from .common import log, media_duration, run
 
 
@@ -90,7 +91,7 @@ def _sarvam(text: str, mp3: Path, vcfg: dict, emotion: str | None = None, beat: 
 
 def prepare(texts: list[str], cfg: dict) -> None:
     """Engines that want the lines in another script (Sarvam: Devanagari + English) convert them once, up front."""
-    if cfg.get("voice_engine") != "sarvam" or not os.environ.get("SARVAM_API_KEY"):
+    if cfg.get("voice_engine") != "sarvam" or not sarvamkeys.keys():
         return
     from . import plan, sarvam
     sarvam.prepare(texts, lambda prompt: json.loads(plan._call_groq([{"role": "system", "content": "You prepare text for a Hindi text-to-speech engine. Reply with JSON only."},

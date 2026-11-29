@@ -28,20 +28,20 @@
   ]
  },
  "total-length": {
-  "count": 89,
+  "count": 95,
   "rule": "The whole script stays under 85 words (about 30 s); give each beat one concrete idea and its reason, nothing more.",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "poke: script is 81 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 12 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain"
+    "mistake": "fix: script is 77 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 9 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain,"
    },
    {
     "on": "2026-11-29",
-    "mistake": "fix: script is 81 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 12 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain,"
+    "mistake": "payoff: script is 74 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 12 to 9 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte ha"
    },
    {
     "on": "2026-11-29",
-    "mistake": "recap: script is 81 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hai"
+    "mistake": "poke: script is 74 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain"
    }
   ]
  },
@@ -102,7 +102,7 @@
   ]
  },
  "connectors": {
-  "count": 24,
+  "count": 25,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
@@ -130,13 +130,9 @@
   ]
  },
  "screen": {
-  "count": 15,
+  "count": 16,
   "rule": "`screen` text is a 2-6 word bold headline that works on mute; no full sentence.",
   "recent": [
-   {
-    "on": "2026-11-27",
-    "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 7)"
-   },
    {
     "on": "2026-11-27",
     "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 8)"
@@ -144,6 +140,10 @@
    {
     "on": "2026-11-29",
     "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 6)"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 7)"
    }
   ]
  },
@@ -288,7 +288,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 12,
+  "count": 13,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -430,7 +430,7 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 11,
+  "count": 12,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
@@ -440,7 +440,7 @@
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 12,
+  "count": 13,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
@@ -1082,38 +1082,38 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 13,
+  "count": 16,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "cta: sentences: 'I send you a one-page checklist...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "pain: sentences: 'Raat 11 baje cafe message aata...' has 11 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
     "on": "2026-11-29",
-    "mistake": "pain: sentences: 'A customer messaged your gym at...' has 12 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "poke: sentences: 'Maine ek cafe ko 21 October...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
     "on": "2026-11-29",
-    "mistake": "pain: sentences: 'What if your WhatsApp could answer...' has 11 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "pain: sentences: 'Maine 5 businesses ko message kiya,...' has 11 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 4,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aapke, hai, ko, kya); the body stays Hinglish",
+  "count": 6,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (diya, kiya, ko, nahi); the body stays Hinglish",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, karta); the body stays Hinglish"
-   },
-   {
-    "on": "2026-11-29",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapki, hai, ki, kya); the body stays Hinglish"
-   },
-   {
-    "on": "2026-11-29",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, hai, ko, kya); the body stays Hinglish"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, nahi); the body stays Hinglish"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (diya, kiya, ko, nahi); the body stays Hinglish"
    }
   ]
  },

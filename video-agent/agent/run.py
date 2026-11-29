@@ -30,6 +30,25 @@ from .sfx_plan import emphasis_beats, plan_sfx
 from .voice import prepare as prepare_voice, synth
 
 
+def _review_voice(sc, mp3, seconds, cfg, offline):
+    """A model listens to the take (pauses, tone, match with the emotion tag); a failing take is voiced again with the tuning it asks for. Never stops the run."""
+    if offline or cfg.get("voice_engine") != "sarvam" or not (cfg.get("voice_review", True) and os.environ.get("GEMINI_API_KEY")):
+        return seconds
+    from . import voice_review
+
+    def retake(c2):
+        return synth(sc["narration"], mp3, c2, False, sc.get("emotion"), sc.get("beat"))
+    try:
+        new, notes = voice_review.polish(mp3, sc["narration"], sc.get("beat"), sc.get("emotion"), cfg, retake)
+    except Exception as e:
+        log(f"voice review skipped: {str(e)[:100]}")
+        return media_duration(mp3)
+    for n in notes:
+        log(n)
+        captions.LISTEN.append(n)
+    return media_duration(mp3) if new else seconds
+
+
 def pick_topic(arg_topic: str | None) -> str:
     if arg_topic:
         return arg_topic
@@ -96,6 +115,7 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
                 shutil.copyfile(vcache[key][0], mp3)
             else:
                 seconds = synth(sc["narration"], mp3, cfg, offline, sc.get("emotion"), sc.get("beat"))
+                seconds = _review_voice(sc, mp3, seconds, cfg, offline)
                 words = get_words(sc["narration"], mp3, seconds, cfg, offline)
                 keep = WORK / f"keep_{len(vcache)}.mp3"
                 shutil.copyfile(mp3, keep)

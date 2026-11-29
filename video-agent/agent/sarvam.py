@@ -158,10 +158,12 @@ def synth(text: str, mp3, scfg: dict, emotion: str | None = None, beat: str | No
     cands = scfg.get("candidates") or [{"model": scfg.get("model", "bulbul:v4-flash"), "speaker": scfg.get("speaker", "aayan_hi_conversational")}]
     wavs = []
     for i, (sent, _, si) in enumerate(takes):                          # each take is its own request with its own pace/pitch/loudness
-        mood = sent_moods[si]
+        mood = scfg.get("mood_override") if scfg.get("mood_override") in EMOTION else sent_moods[si]
+        pace, pitch, loud = EMOTION[mood]
+        params = (min(1.3, max(0.7, pace * float(scfg.get("pace_mult", 1.0)))), pitch, loud)      # voice review can ask for a slower or faster retake
         wav_bytes = None
         for cand in ([*_OK] if _OK else cands):                       # once a speaker has been accepted it is the ONLY one used for the whole reel
-            wav_bytes = _request(key, sent, cand["model"], cand["speaker"], EMOTION[mood])      # first model/speaker the account accepts wins
+            wav_bytes = _request(key, sent, cand["model"], cand["speaker"], params)      # first model/speaker the account accepts wins
             if wav_bytes:
                 _OK[:] = [cand]
                 break

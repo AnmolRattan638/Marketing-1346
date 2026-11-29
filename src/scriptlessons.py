@@ -45,6 +45,7 @@ RULES = [
     (r"hook carries no price|hook is too long|opens with a greeting", "hook", "The hook is a short scene of the owner's pain: no greeting, price, brand or keyword."),
     (r"off-service|never names", "off-service", "Talk about the service in focus only."),
     (r"fix: needs 2-3 concrete steps", "steps", "The fix beat walks through 2-3 short steps and the spoken line follows them."),
+    (r"^sense: ", "sense", "Every short sentence must be a complete thought that stands alone and follows from the one before; never a fragment or filler like 'Seedha jawab.'."),
     (r"bare statements", "connectors", "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason."),
     (r"absolute result|outcomes? no fact supports|promises? (an? )?(absolute|outcome)|never have to wait", "promise", "Describe what the service does (replies instantly, collects enquiries); never promise an outcome like 'no enquiry is missed' or 'you will never lose a lead'."),
     (r"first-frame headline|`screen`", "screen", "`screen` text is a 2-6 word bold headline that works on mute; no full sentence."),

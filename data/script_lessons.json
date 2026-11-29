@@ -28,20 +28,20 @@
   ]
  },
  "total-length": {
-  "count": 95,
+  "count": 102,
   "rule": "The whole script stays under 85 words (about 30 s); give each beat one concrete idea and its reason, nothing more.",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "fix: script is 77 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 9 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain,"
+    "mistake": "poke: script is 89 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 15 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain"
    },
    {
     "on": "2026-11-29",
-    "mistake": "payoff: script is 74 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 12 to 9 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte ha"
+    "mistake": "recap: script is 89 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 13 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hai"
    },
    {
     "on": "2026-11-29",
-    "mistake": "poke: script is 74 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain"
+    "mistake": "fix: script is 89 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 12 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain,"
    }
   ]
  },
@@ -102,7 +102,7 @@
   ]
  },
  "connectors": {
-  "count": 25,
+  "count": 26,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
@@ -112,20 +112,20 @@
   ]
  },
  "words": {
-  "count": 23,
+  "count": 25,
   "rule": "Keep each beat inside its word range, in full spoken sentences.",
   "recent": [
    {
     "on": "2026-11-27",
-    "mistake": "poke: line has 10 words (want 12-36; explain it in full spoken sentences, not a slogan)"
-   },
-   {
-    "on": "2026-11-27",
-    "mistake": "fix: line has 10 words (want 12-36; explain it in full spoken sentences, not a slogan)"
-   },
-   {
-    "on": "2026-11-27",
     "mistake": "payoff: line has 10 words (want 12-36; explain it in full spoken sentences, not a slogan)"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "rehook: line has 6 words (want 7-26; explain it in full spoken sentences, not a slogan)"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "recap: line has 6 words (want 8-26; explain it in full spoken sentences, not a slogan)"
    }
   ]
  },
@@ -288,7 +288,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 13,
+  "count": 15,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -297,11 +297,11 @@
    },
    {
     "on": "2026-11-29",
-    "mistake": "recap: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
+    "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    },
    {
     "on": "2026-11-29",
-    "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
+    "mistake": "recap: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    }
   ]
  },
@@ -374,20 +374,20 @@
   ]
  },
  "other:grammar: no verb before ..., write the f": {
-  "count": 38,
+  "count": 41,
   "rule": "grammar: no verb before ..., write the full clause (not a list of nouns): ...",
   "recent": [
    {
-    "on": "2026-11-27",
-    "mistake": "cta: grammar: no verb before 'taaki', write the full clause (not a list of nouns): \"Comment ADS, main direct message mein checklist bhejunga taa\""
+    "on": "2026-11-29",
+    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehle list banayein, kyunki bot jawab de sake.\""
    },
    {
-    "on": "2026-11-28",
-    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehle mobile-first website banayein, kyunki grahak phone pe \""
+    "on": "2026-11-29",
+    "mistake": "fix: grammar: no verb before 'taaki', write the full clause (not a list of nouns): \"Pehle list banayein, bot lagayein, taaki jawab de sake.\""
    },
    {
-    "on": "2026-11-28",
-    "mistake": "fix: grammar: no verb before 'taaki', write the full clause (not a list of nouns): \"Mobile‑first website banayein, WhatsApp click‑to‑chat aur ta\""
+    "on": "2026-11-29",
+    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehle list banayein kyunki bot unhi ka jawab de.\""
    }
   ]
  },
@@ -430,7 +430,7 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 12,
+  "count": 13,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
@@ -440,7 +440,7 @@
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 13,
+  "count": 14,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
@@ -680,16 +680,20 @@
   ]
  },
  "other:grammar: sentence ends on a bare verb 'd": {
-  "count": 2,
+  "count": 4,
   "rule": "grammar: sentence ends on a bare verb 'de' with no helper (chhod deta hai / chhod dete hain): ...",
   "recent": [
    {
-    "on": "2026-11-24",
-    "mistake": "fix: grammar: sentence ends on a bare verb 'de' with no helper (chhod deta hai / chhod dete hain): \"ra, AI chatbot integrate karo, jo turant jawab de.\""
-   },
-   {
     "on": "2026-11-27",
     "mistake": "rehook: grammar: sentence ends on a bare verb 'de' with no helper (chhod deta hai / chhod dete hain): \"ol chahiye jo daily ready leads ki Excel sheet de?\""
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "recap: grammar: sentence ends on a bare verb 'de' with no helper (chhod deta hai / chhod dete hain): \"Raat message aaye, bot jawab de.\""
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "fix: grammar: sentence ends on a bare verb 'de' with no helper (chhod deta hai / chhod dete hain): \"Pehle list banayein kyunki bot unhi ka jawab de.\""
    }
   ]
  },
@@ -1082,38 +1086,38 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 16,
+  "count": 18,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "pain: sentences: 'Raat 11 baje cafe message aata...' has 11 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
-   },
-   {
-    "on": "2026-11-29",
-    "mistake": "poke: sentences: 'Maine ek cafe ko 21 October...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
-   },
-   {
-    "on": "2026-11-29",
     "mistake": "pain: sentences: 'Maine 5 businesses ko message kiya,...' has 11 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "pain: sentences: 'Maine ek gym ko 29 June...' has 12 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2026-11-29",
+    "mistake": "pain: sentences: 'Raat 11 baje cafe ko message...' has 12 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 6,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (diya, kiya, ko, nahi); the body stays Hinglish",
+  "count": 9,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aur, ko, nahi); the body stays Hinglish",
   "recent": [
    {
     "on": "2026-11-29",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, hai, ko, kya); the body stays Hinglish"
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (kiya, ko, nahi); the body stays Hinglish"
    },
    {
     "on": "2026-11-29",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, nahi); the body stays Hinglish"
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, hai, ka); the body stays Hinglish"
    },
    {
     "on": "2026-11-29",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (diya, kiya, ko, nahi); the body stays Hinglish"
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aur, ko, nahi); the body stays Hinglish"
    }
   ]
  },

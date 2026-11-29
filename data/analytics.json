@@ -67,17 +67,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 27,
-        "reach": 20,
-        "views": 27,
+        "impressions": 29,
+        "reach": 22,
+        "views": 29,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 81.8,
-        "avg_watch_s": 4.773,
+        "skip_rate": 79.2,
+        "avg_watch_s": 4.461,
         "duration_s": 35
       },
       "matched": null
@@ -101,7 +101,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 93.2,
-        "avg_watch_s": 1.668,
+        "avg_watch_s": 1.674,
         "duration_s": 32
       },
       "matched": null
@@ -241,7 +241,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 52.9,
-        "avg_watch_s": 4.907,
+        "avg_watch_s": 4.844,
         "duration_s": 53
       },
       "matched": null
@@ -294,7 +294,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 53.7,
-        "avg_watch_s": 4.562,
+        "avg_watch_s": 4.528,
         "duration_s": 43
       },
       "matched": null
@@ -376,7 +376,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 51.8,
-        "avg_watch_s": 5.336,
+        "avg_watch_s": 5.309,
         "duration_s": 57
       },
       "matched": null
@@ -400,7 +400,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 56,
-        "avg_watch_s": 5.356,
+        "avg_watch_s": 5.337,
         "duration_s": 42
       },
       "matched": null
@@ -540,7 +540,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 53.7,
-        "avg_watch_s": 6.558,
+        "avg_watch_s": 6.527,
         "duration_s": 32
       },
       "matched": null
@@ -2514,7 +2514,7 @@
       "username": "ar__designerx"
     },
     "linkedin": {
-      "followers": 57,
+      "followers": 58,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -2925,9 +2925,17 @@
         "linkedin": 57,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-11-29",
+      "followers": {
+        "instagram": 7,
+        "linkedin": 58,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-11-28T20:05:39+00:00"
+  "updated_at": "2026-11-29T07:29:44+00:00"
 }

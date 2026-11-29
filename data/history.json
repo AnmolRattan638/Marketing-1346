@@ -292,5 +292,12 @@
     "topic": "Top 3 website mistakes that force you to repeat your rates and details on WhatsApp every day.",
     "hook_style": "top3",
     "status": "published"
+  },
+  {
+    "date": "2026-11-29",
+    "service": "animated_ads",
+    "topic": "Why does your best phone photo still get ignored in a feed full of motion?",
+    "hook_style": "question",
+    "status": "published"
   }
 ]

@@ -48,5 +48,5 @@ sw.finish(script, {"facts": [{"id": "f1", "claim": "a"}]}, {"id": "bot"})
 b = script["beats"][0]
 assert b["facts"] == ["f1"] and b["proof"] and b["proof"][0] in {p["id"] for p in __import__("json").loads(pf.INDEX.read_text())["proofs"]}
 mg = (pathlib.Path(__file__).resolve().parent.parent / "video-agent/agent/master_script.py").read_text()
-assert "REAL PROOF: use graphic mock type proof" in mg
+assert "REAL PROOF: this scene MUST use layout" in mg and "mock type proof" in mg
 print("proof script ok")

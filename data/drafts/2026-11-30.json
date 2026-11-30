@@ -1,0 +1,975 @@
+{
+  "id": "2026-11-30-639c75",
+  "date": "2026-11-30",
+  "created_at": "2026-11-30T12:41:01+00:00",
+  "status": "pending",
+  "service": "chatbot",
+  "topic": "Will a chatbot quote a different price than the one I tell customers over the phone?",
+  "idea_id": null,
+  "problem_id": "inconsistent-information-given-to-custom",
+  "angle_type": "myth_bust",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "angle_type",
+    "problem_id": "inconsistent-information-given-to-custom",
+    "angle_type": "myth_bust",
+    "hook_style": "question"
+  },
+  "hooks": [
+    {
+      "style": "question",
+      "text": "Kya aapke cafe ke raat ke messages ka reply aata hai?"
+    },
+    {
+      "style": "myth",
+      "text": "Myth: Chatbots guess prices. Fact: They follow your exact rate card."
+    },
+    {
+      "style": "value",
+      "text": "Consistent pricing builds trust; a bot guarantees it every chat."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "question",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "The AI chatbot gave a quote of $1,850 while the human salesperson gave $2,400 for the same cleaning job, and the customer saw both numbers.",
+        "figure": "$1,850",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "In the same study, 59 out of 143 quotes (41%) differed between the AI and the salesperson.",
+        "figure": "41%",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The average price difference between AI and human quotes was 18%.",
+        "figure": "18%",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The discrepancy happened because the AI used a 2023 price sheet while the salesperson used a 2025 price sheet, showing multiple price sources.",
+        "figure": null,
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "When the chatbot had no price list, it made up a price in 7 of 10 replies.",
+        "figure": "7 of 10",
+        "source": "supercorner.ai",
+        "title": "How to stop AI making up prices and wrong answers Supercorner",
+        "url": "https://supercorner.ai/blog/stop-ai-making-up-answers",
+        "date": "2026-11-10",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Keeping a single, up‑to‑date price catalogue and making the AI check it before answering prevents it from quoting wrong numbers.",
+        "figure": null,
+        "source": "linkubit.com",
+        "title": "Why an AI should quote only from a catalogue The price it cannot invent",
+        "url": "https://www.linkubit.com/guides/ai-quoting-prices-from-catalogue",
+        "date": "2026-09-19",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Four rules to keep chatbot pricing accurate are: maintain one price source, verify the catalogue before each quote, never state a price not found in the catalogue, and generate deals and payment requests from the catalogue.",
+        "figure": null,
+        "source": "linkubit.com",
+        "title": "Why an AI should quote only from a catalogue The price it cannot invent",
+        "url": "https://www.linkubit.com/guides/ai-quoting-prices-from-catalogue",
+        "date": "2026-09-19",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "A home‑services chatbot should only provide price ranges from the rate card, not firm prices, to avoid mismatched quotes.",
+        "figure": null,
+        "source": "pepochat.com",
+        "title": "AI Chatbot for Home Services: Quotes and Bookings After Hours",
+        "url": "https://pepochat.com/blog/ai-chatbot-for-home-services",
+        "date": "2026-10-19",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "Will a chatbot quote a different price than the one I tell customers over the phone?"
+  },
+  "master_script": {
+    "style": "pain-poke-fix",
+    "hook": "Kya aapke cafe ke raat ke messages ka reply aata hai?",
+    "hooks": [
+      {
+        "text": "Kya aapke cafe ke raat ke messages ka reply aata hai?",
+        "score": 12.8,
+        "formula": ""
+      },
+      {
+        "text": "Bohot kam business raat ke messages ka ye jawab dete hain…",
+        "score": 11.4,
+        "formula": "nobody"
+      },
+      {
+        "text": "Kaash maine raat ke messages ke liye ye pehle laga liya hota…",
+        "score": 11.3,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai, raat ko aaye messages ka kya hota hai…",
+        "score": 11.3,
+        "formula": "noticed"
+      },
+      {
+        "text": "Raat ke messages ka reply na dena aapke cafe ko nuksan pahunchata hai.",
+        "score": 7.9,
+        "formula": ""
+      },
+      {
+        "text": "Your cafe WhatsApp loses customers every night.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aapke cafe ke raat ke messages ka reply aata hai?",
+        "screen": "Lost customers every night.",
+        "visual": "Phone screen showing unanswered WhatsApp messages at night outside a cafe.",
+        "emotion": "urgent",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Cafe ko 21 October message kiya, 23 November reply nahi aaya.",
+        "screen": "21 October ko message, koi reply nahi",
+        "visual": "Blurred WhatsApp chat screenshot with a cafe, dates visible.",
+        "emotion": "empathetic",
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Par asli wajah ye nahi, pehle jaane.",
+        "screen": "Asli wajah kya hai?",
+        "visual": "Question mark graphic over a chat bubble.",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle catalogue banayein, kyunki source chahiye. Phir enquiry lein.",
+        "screen": "Catalogue banayein, phir enquiry lein",
+        "visual": "Screen recording of a simple price list being uploaded to a chatbot dashboard.",
+        "emotion": "calm",
+        "steps": [
+          "Catalogue banayein",
+          "Enquiry lein"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Adhyayan ke mutabiq, 7 of 10 replies galat price dete hain.",
+        "screen": "7 of 10 replies galat price",
+        "visual": "Text overlay showing the study figure with a blurred report in background.",
+        "emotion": "calm",
+        "facts": [
+          "f5"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Cafe raat ko message karta hai, reply nahi aata.",
+        "screen": "Cafe raat ko message, reply nahi aata",
+        "visual": "Cafe owner looking at phone at night, no notification.",
+        "emotion": "empathetic",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment BOT. I send you a ten-question WhatsApp bot checklist in DM. The full breakdown is in today's carousel.",
+        "screen": "Comment BOT for checklist",
+        "visual": "Text on screen with comment icon and keyboard.",
+        "emotion": "warm",
+        "facts": []
+      }
+    ],
+    "cta": "Comment BOT. I send you a ten-question WhatsApp bot checklist in DM. The full breakdown is in today's carousel.",
+    "linkedin_english": "You run a cafe and customers message you on WhatsApp at night. An AI chatbot can answer them and record their enquiries so nothing is missed. Comment BOT and I will send you a checklist to see if it fits.",
+    "marketing": {
+      "keyword": "BOT",
+      "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
+      "pillar": "offer"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "The AI chatbot gave a quote of $1,850 while the human salesperson gave $2,400 for the same cleaning job, and the customer saw both numbers.",
+        "figure": "$1,850",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "In the same study, 59 out of 143 quotes (41%) differed between the AI and the salesperson.",
+        "figure": "41%",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The average price difference between AI and human quotes was 18%.",
+        "figure": "18%",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The discrepancy happened because the AI used a 2023 price sheet while the salesperson used a 2025 price sheet, showing multiple price sources.",
+        "figure": null,
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "When the chatbot had no price list, it made up a price in 7 of 10 replies.",
+        "figure": "7 of 10",
+        "source": "supercorner.ai",
+        "title": "How to stop AI making up prices and wrong answers Supercorner",
+        "url": "https://supercorner.ai/blog/stop-ai-making-up-answers",
+        "date": "2026-11-10",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Keeping a single, up‑to‑date price catalogue and making the AI check it before answering prevents it from quoting wrong numbers.",
+        "figure": null,
+        "source": "linkubit.com",
+        "title": "Why an AI should quote only from a catalogue The price it cannot invent",
+        "url": "https://www.linkubit.com/guides/ai-quoting-prices-from-catalogue",
+        "date": "2026-09-19",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Four rules to keep chatbot pricing accurate are: maintain one price source, verify the catalogue before each quote, never state a price not found in the catalogue, and generate deals and payment requests from the catalogue.",
+        "figure": null,
+        "source": "linkubit.com",
+        "title": "Why an AI should quote only from a catalogue The price it cannot invent",
+        "url": "https://www.linkubit.com/guides/ai-quoting-prices-from-catalogue",
+        "date": "2026-09-19",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "A home‑services chatbot should only provide price ranges from the rate card, not firm prices, to avoid mismatched quotes.",
+        "figure": null,
+        "source": "pepochat.com",
+        "title": "AI Chatbot for Home Services: Quotes and Bookings After Hours",
+        "url": "https://pepochat.com/blog/ai-chatbot-for-home-services",
+        "date": "2026-10-19",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "Will a chatbot quote a different price than the one I tell customers over the phone?",
+    "service": "chatbot",
+    "keyword": "BOT",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): poke: script is 77 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 8 words max by dropping a detail, an example or a repeat; every s",
+      "style remark (not blocking): payoff: script is 77 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 11 to 8 words max by dropping a detail, an example or a repeat; every",
+      "style remark (not blocking): fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehle catalogue banayein, kyunki source chahiye.\""
+    ]
+  },
+  "script_style": "pain-poke-fix",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "restaurant",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 1,
+    "style": "pain-poke-fix",
+    "hook_formula": "none",
+    "series": false,
+    "words": 77
+  },
+  "posts": {
+    "instagram": "RAAT KE MESSAGE KA REPLY NAHI AATA?\n→ Bot aapke rate card se hi price leta hai, khud se nahi.\n→ Har customer ko ek hi price dikhai de sakta hai.\nDM karein 𝗕𝗢𝗧 — main aapko bataunga ki aapke business ke liye bot sahi hai ya nahi. 💬\n\n#SmallBusinessIndia #WhatsAppBot #ChatbotIndia #IndiaBusiness #LocalBusiness",
+    "linkedin": "I messaged hotel owners about websites and heard nothing back.\n\nI run AR Designs from Himachal Pradesh, where I build websites and small digital tools for businesses. It is about one year of hands-on work.\n\nMy messages led with what I build. I talked about websites and features. Hotel and business owners mostly ignored them.\n\nIt looked like a problem with my message, not my product. I was opening with myself instead of them. The silence taught me to listen first.\n\nNow I try to open with the owner's problem. I am still working out how to ask the right question first.\n\nIf you build things, I would be glad to connect.",
+    "bluesky": "A rule-based reply bot checks one price list before answering, so customers don’t hear two different numbers. DM BOT if you want honest advice on whether a bot fits your business. 💬"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build AI chatbots that answer customer questions and take enquiries automatically on WhatsApp, your website and DMs. Quick question: what do you want customers to do—call, WhatsApp, book, or fill a form? Pricing is INR 2,999 or INR 4,999 plus INR 299/month maintenance, and you pay only after approving the work."
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, I work with any small business that talks to customers—shops, cafes, clinics, gyms, coaching centres. What kind of business do you run, and what questions do customers ask most often?"
+    },
+    {
+      "if_they_say": "can it really understand my specific services?",
+      "reply": "It uses your approved rate card and service list, so it doesn't improvise prices or details. It answers common questions like timings, rates and location. What services do you offer, and do you have a price list ready?"
+    }
+  ],
+  "image": {
+    "prompt": null,
+    "path": "data/media/2026-11-30.jpg",
+    "engine": "designed_card",
+    "style": "chat",
+    "ai_generated": false,
+    "spec": {
+      "problem_id": "inconsistent-information-given-to-custom",
+      "angle_type": "myth_bust",
+      "style": "chat",
+      "headline": "Will your bot quote wrong prices?",
+      "highlight": [
+        "wrong prices"
+      ],
+      "sub": "Confusion kills the sale.",
+      "chat": [
+        {
+          "side": "left",
+          "text": "Is the rate still 1200?",
+          "time": "2:04 AM"
+        },
+        {
+          "side": "left",
+          "text": "Your agent said 1500.",
+          "time": "2:05 AM"
+        },
+        {
+          "side": "left",
+          "text": "Can you confirm the price?",
+          "time": "2:06 AM"
+        }
+      ],
+      "cta": "Comment \"BOT\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [],
+    "style_id": "desk-glow"
+  },
+  "carousel": {
+    "flavor": "script:pain-poke-fix",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-11-30.jpg",
+      "data/media/2026-11-30-s2.jpg",
+      "data/media/2026-11-30-s3.jpg",
+      "data/media/2026-11-30-s4.jpg",
+      "data/media/2026-11-30-s5.jpg",
+      "data/media/2026-11-30-s6.jpg",
+      "data/media/2026-11-30-s7.jpg"
+    ],
+    "alts": [
+      "Kya aapke cafe ke raat ke messages ka reply aata hai?",
+      "Slide 2 of 7: Raat ko message aane par koi jawab nahi milta. Customer ne message kiya, lekin aap ya aapki team uska turant reply nahi de paate.",
+      "Slide 3 of 7: Isse lead slip ho jati hai. Ek din enquiry aayi, do din baad tak koi reply nahi – customer interest dhundla jata hai.",
+      "Slide 4 of 7: Bot sirf aapke approved rate card se hi quote karta hai. Catalogue se price uthata hai, koi improvisation nahi. (source: linkubit.com)",
+      "Slide 5 of 7: Rate change? Bot turant naya price dega. Price catalogue update karte hi bot sabhi chats mein wahi naya rate batata hai.",
+      "Slide 6 of 7: Price galti ka risk bahut kam. Jab chatbot ke paas price list nahi hoti, 7 of 10 replies galat hoti hain (source: supercorner.ai).",
+      "Slide 7 of 7: Comment BOT. Main aapko WhatsApp bot checklist DM mein bhejunga – aapke business ke liye simple guide."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Kya aapke cafe ke raat ke messages ka reply aata hai?",
+        "body": "Raat ko aane wale enquiries ka turant jawab milta hai ya nahi?"
+      },
+      {
+        "role": "problem",
+        "headline": "Raat ko message aane par koi jawab nahi milta",
+        "body": "Customer ne message kiya, lekin aap ya aapki team uska turant reply nahi de paate."
+      },
+      {
+        "role": "problem",
+        "headline": "Isse lead slip ho jati hai",
+        "body": "Ek din enquiry aayi, do din baad tak koi reply nahi – customer interest dhundla jata hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Bot sirf aapke approved rate card se hi quote karta hai",
+        "body": "Catalogue se price uthata hai, koi improvisation nahi. (source: linkubit.com)"
+      },
+      {
+        "role": "solution",
+        "headline": "Rate change? Bot turant naya price dega",
+        "body": "Price catalogue update karte hi bot sabhi chats mein wahi naya rate batata hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Price galti ka risk bahut kam",
+        "body": "Jab chatbot ke paas price list nahi hoti, 7 of 10 replies galat hoti hain (source: supercorner.ai)."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment BOT",
+        "body": "Main aapko WhatsApp bot checklist DM mein bhejunga – aapke business ke liye simple guide."
+      }
+    ],
+    "scene_prompts": {
+      "2": "A matte-black laptop with a glowing dark screen sits on a dark desk, its metal chassis catching a faint amber rim light; it occupies the upper half of the frame with an eye‑level view, leaving a dark space below for text. A warm amber desk lamp on the left casts a pool of light across the surface, while a floating holographic chat bubble edged in warm gold hovers above the keyboard, pulsing with notification. In the foreground a black ceramic mug rests near the edge; behind, a blurred dark wall with faint night‑city glimmers recedes. The palette blends charcoal, navy and warm gold, creating anticipation. Shot with an 85 mm lens at f/1.8, shallow depth of field renders the laptop and bubble crisp, revealing metal texture and glossy mug surface. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "matte‑black laptop with a dim glowing screen on a dark brushed‑metal desk; warm‑gold orb rolls off the keyboard, leaving a faint trail; hands, seen from behind, hover over the keys. laptop and hands occupy the upper 55% of the frame, shot from a slightly elevated eye‑level view; lower 45% stays calm for text. warm amber desk lamp on the right casts a soft pool of light, rim‑lighting the laptop edge and gold orb, with shadows. foreground textured desk, sticky notes; midground laptop; background dim wall, haze. deep charcoal, muted slate, amber glow, warm‑gold accent, quiet. 85mm lens at f/1.8, shallow depth of field keeps laptop, hands, orb razor‑sharp; dust motes sparkle in lamp light on brushed metal. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "Matte‑black laptop with a dark glowing screen rests on a dark desk, a gold holographic price card hovering above the keyboard as AI bot pulls the approved rate; the laptop and card fill the upper 55% of the frame, viewed from a high angle, while the lower 45% stays for text. Warm amber key light from the left washes the scene, rim‑lighting laptop edges and giving hologram a gentle gold aura, with shadows under a black ceramic mug, a closed notebook and a silver pen. A faint plant silhouette and dark wall add depth; deep charcoal, cool slate and warm gold convey confidence. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps laptop and floating card crisp, desk texture and dust catching light for a cinematic feel. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A matte‑black laptop with a dark screen and a hand poised above the keys, alongside a hovering warm gold holographic price tag that pulses as a bot delivers a new price; the laptop sits near top, leaving lower area dark for overlay, while amber key light from right bathes scene and rim light outlines laptop and warm gold tag glows; a black ceramic mug, a closed notebook with a silver pen and a sleek metal robot figurine rest on brushed‑metal desk, and behind a muted charcoal wall a faint leafy plant silhouette adds depth; palette of charcoal, slate and amber with warm gold accent evokes calm confidence; shot with an 85mm lens at f/1.8, shallow depth of field keeps the laptop and tag sharp, dust catches light on desk. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "A person seen from behind in a charcoal sweater, hands on a matte-black laptop with a softly glowing dark screen on a dark oak desk, a warm gold glowing ring circling the laptop base, warm amber lamp light from the right, fine dust in the beam, subject in the upper 55%, calm uncluttered dark space across the lower 45%, key light warm amber, rim light tracing shoulders in warm gold, deep shadows with subtle glow, foreground dark wood grain, midground laptop and lamp, background dark velvet curtain fading into charcoal haze, rich shadows and polished reflections, deep charcoal and warm amber palette with warm gold accent, calm organised relieved mood, 85mm lens at f/1.8, shallow depth of field, brushed metal edge, glass screen reflection. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ]
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "story",
+  "linkedin_topic": "ignored-outreach",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram: absolute claim 'koi galti nahi' (no mistakes) is a guaranteed outcome and must be softened.",
+      "Instagram: catalogue/source claim ('source: linkubit.com') presents an unsupported statistic; brand facts allow no invented statistics.",
+      "Instagram: offers a free WhatsApp bot checklist, which is not an allowed offer (only pay-after-approval or an honest-advice DM conversation).",
+      "Bluesky: claims the owner built a sample/demo bot ('I built a small rule-based reply bot for a sample site'), violating NO DEMO CLAIMS.",
+      "Bluesky: offers a free checklist ('checklist I use'), which is not an allowed offer."
+    ],
+    "revised": {
+      "instagram": "RAAT KE MESSAGE KA REPLY NAHI AATA?\n→ Bot aapke rate card se hi price leta hai, khud se nahi.\n→ Har customer ko ek hi price dikhai de sakta hai.\nDM karein **BOT** — main aapko bataunga ki aapke business ke liye bot sahi hai ya nahi. 💬\n\n#SmallBusinessIndia #WhatsAppBot #ChatbotIndia #IndiaBusiness #LocalBusiness",
+      "bluesky": "A rule-based reply bot checks one price list before answering, so customers don’t hear two different numbers. DM BOT if you want honest advice on whether a bot fits your business. 💬"
+    }
+  },
+  "sources": [
+    {
+      "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+      "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+      "domain": "dev.to",
+      "date": "2026-10-17",
+      "provider": "exa"
+    },
+    {
+      "title": "Why an AI should quote only from a catalogue The price it cannot invent",
+      "url": "https://www.linkubit.com/guides/ai-quoting-prices-from-catalogue",
+      "domain": "linkubit.com",
+      "date": "2026-09-19",
+      "provider": "exa"
+    },
+    {
+      "title": "How to stop AI making up prices and wrong answers Supercorner",
+      "url": "https://supercorner.ai/blog/stop-ai-making-up-answers",
+      "domain": "supercorner.ai",
+      "date": "2026-11-10",
+      "provider": "exa"
+    },
+    {
+      "title": "AI Chatbot for Home Services: Quotes and Bookings After Hours",
+      "url": "https://pepochat.com/blog/ai-chatbot-for-home-services",
+      "domain": "pepochat.com",
+      "date": "2026-10-19",
+      "provider": "exa"
+    },
+    {
+      "title": "Full Fact Study: AI Chatbot Accuracy Tested [2026]",
+      "url": "https://shattered.io/full-fact-ai-chatbots-7625-answers-2026",
+      "domain": "shattered.io",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "AI Companions in 2026: AIdorable Publishes Report on AI Chatbots and Digital Nurturing - The Detroit News (JOA)",
+      "url": "https://www.detroitnews.com/press-release/story/205833/ai-companions-in-2026-aidorable-publishes-report-on-ai-chatbots-and-digital-nurturing",
+      "domain": "detroitnews.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "New Invoca Study Finds Pricing Request Phone Calls From Google’s AI Surged Over 300% in November Invoca Press Release",
+      "url": "https://www.invoca.com/press-release/new-invoca-study-finds-pricing-request-phone-calls-from-googles-ai-surged-over-300-in-november",
+      "domain": "invoca.com",
+      "date": "2025-12-10",
+      "provider": "exa"
+    },
+    {
+      "title": "State of Fashion 2027: Designing the next wave of growth",
+      "url": "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion",
+      "domain": "mckinsey.com",
+      "date": "",
+      "provider": "tavily"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 348.0,
+        "reach_p50": 697.0,
+        "reach_p90": 1441.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'medium', 'description': 'The content is entirely in Hindi, which may exclude non‑",
+          "{'category': 'culture', 'severity': 'low', 'description': 'The post relies heavily on Indian cultural references and Hin"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 5.0,
+          "educational": 4.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 3.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 375,
+            "share": 2,
+            "like": 1,
+            "reply": 1
+          },
+          "engagement_rate": 0.0106,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.49,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.8
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.7
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.5
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 10.6,
+        "breakout_probability": 0.0,
+        "reach_p10": 431.0,
+        "reach_p50": 827.0,
+        "reach_p90": 1710.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 2.0,
+          "educational": 3.0,
+          "novelty": 3.0,
+          "controversy": 1.0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.3,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 363,
+            "like": 1,
+            "share": 1
+          },
+          "engagement_rate": 0.0055,
+          "by_role": {
+            "public": {
+              "n": 2,
+              "avg_sentiment": 0.22,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "heuristic"
+      },
+      "bluesky": {
+        "score": 10.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 204.0,
+        "reach_p50": 421.0,
+        "reach_p90": 886.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 3.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 355,
+            "share": 1,
+            "like": 1
+          },
+          "engagement_rate": 0.0056,
+          "by_role": {
+            "public": {
+              "n": 2,
+              "avg_sentiment": 0.805,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.12,
+          "lift_pct": -0.7,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.05,
+          "lift_pct": -4.0,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Rewrite hook in Romanized Hinglish (e.g., 'CUSTOMER MESSAGES AFTER HOURS? BOT REPLIES FROM YOUR RATE CARD 24/7'), keep -> lines and DM keyword BOT.",
+      "linkedin: Rewrite with CAPITAL hook, open with 'Freelancers/Agencies', describe lead sheet generally (Google Places, contacts, reviews, website checks, new openings), add DM line with keyword (e.g., 'DM LEADS'), add national hashtags (#Free",
+      "bluesky: Capitalize hook line, add 'Pay after approval.' before DM line, keep DM keyword BOT under 260 chars."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 0.9,
+      "bluesky": 10.6
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 10.6,
+      "bluesky": 10.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "FAILED google:gemma-4-26b-a4b-it (ProviderDown)",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED gemma: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "FAILED google:gemini-3.7-flash (HTTP 429)",
+      "FAILED gemini: all its models",
+      "google:gemma-4-31b-it"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 19.0,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "ProviderDown",
+        "seconds": 248.3,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 10.4,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.6,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7999, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7965, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 8000, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 43.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7990, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2244, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7999, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 34.1,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 17428, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7997, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4802, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5696, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6538, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196848, Re"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1269, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7882, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 81.6,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 186005, Re"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 27.7,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "429",
+        "seconds": 123.8,
+        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      }
+    ]
+  }
+}

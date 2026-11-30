@@ -299,5 +299,12 @@
     "topic": "Why does your best phone photo still get ignored in a feed full of motion?",
     "hook_style": "question",
     "status": "published"
+  },
+  {
+    "date": "2026-11-30",
+    "service": "chatbot",
+    "topic": "Will a chatbot quote a different price than the one I tell customers over the phone?",
+    "hook_style": "question",
+    "status": "rejected"
   }
 ]

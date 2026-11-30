@@ -123,6 +123,9 @@ def resolve_graphic(scene: dict, words: list[dict], seconds: float) -> dict | No
         proof = _proof.props(str((mock.get("items") or [""])[0]))
         if not proof:
             mock = None                           # no usable proof (unknown id or stale check): never fake one
+    if proof and mock and layout != "step":
+        layout = "step"                           # only a step scene draws a mock-up: a proof the planner put on a stat/punch/title scene (payoff = "stat") was silently dropped, so the reel had no proof picture
+        log("proof: the scene's layout is changed to 'step' so the real screenshot is drawn")
     if layout == "step" and not mock:
         layout = "title"                          # a step without a mock-up is a title
     items = [str(x)[:60] for x in ((mock or {}).get("items") if layout == "step" else g.get("items")) or []][:MAX_ITEMS]

@@ -24,3 +24,14 @@ beats[0]["facts"] = ["p1"]; beats[1]["facts"] = []
 per, glob = sw.by_beat(pf.required(beats, today), beats)
 assert list(per) == ["pain"] and not glob
 print("proof repair ok")
+
+# the picture: a proof the planner put on a stat/numeral scene must still be drawn (it used to be dropped, leaving "1 AI Reply" and no screenshot)
+import tempfile
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "video-agent"))
+from agent import graphics, proof as vproof, common
+vproof.WORK = common.WORK = pathlib.Path(tempfile.mkdtemp())
+for layout in ("numeral", "punch", "title"):
+    sc = {"graphic": {"layout": layout, "heading": "1 AI Reply", "mock": {"type": "proof", "items": ["chatbot"]}}}
+    r = graphics.resolve_graphic(sc, [], 6.0)
+    assert r and r["layout"] == "step" and r["mock"] and r["mock"]["type"] == "proof", (layout, r)
+print("proof picture ok")

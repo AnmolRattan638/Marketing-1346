@@ -32,6 +32,28 @@ def proof_indices(scenes: list[dict]) -> set[int]:
     return {i for i, s in enumerate(scenes) if ((s.get("graphic") or {}).get("mock") or {}).get("type") == "proof"}
 
 
+def is_proof(scene: dict) -> bool:
+    return ((scene.get("graphic") or {}).get("mock") or {}).get("type") == "proof"
+
+
+def place_proof(scenes: list[dict], cited: str | None, pid: str | None) -> str | None:
+    """The code, not the planner, decides where the real proof goes: the scene of the beat that cites it (poke/payoff, else the nearest middle scene). That scene becomes a step
+    scene holding the proof, and any other proof mock the planner added is removed so there is exactly one. Run BEFORE the before/after and demo scenes are chosen: they skip it."""
+    if not pid or len(scenes) < 3:
+        return None
+    mid = [i for i in range(1, len(scenes) - 1)]
+    named = [i for i in mid if cited and scenes[i].get("beat") == cited]
+    order = named + sorted((i for i in mid if i not in named), key=lambda i: (scenes[i].get("beat") not in ("poke", "payoff"), abs(i - len(scenes) * 0.6)))
+    i = order[0]
+    for j, sc in enumerate(scenes):
+        if j != i and is_proof(sc):
+            sc["graphic"]["mock"] = None
+    g = dict(scenes[i].get("graphic") or {})
+    g.update({"layout": "step", "heading": g.get("heading") or _key(scenes[i]), "mock": {"type": "proof", "title": "", "items": [pid]}})
+    scenes[i]["graphic"] = g
+    return f"scene {i + 1} ({scenes[i].get('beat')}): real proof '{pid}' placed by the code"
+
+
 def ensure_proof(scenes: list[dict], pid: str | None) -> str | None:
     """Every reel shows one real proof. When the plan has no proof scene, the poke/payoff scene (else a middle one) becomes it. Returns a note, or None."""
     if not pid or proof_indices(scenes) or len(scenes) < 3:

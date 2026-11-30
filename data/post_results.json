@@ -2917,6 +2917,18 @@
           "shares": 0,
           "saves": 0,
           "clicks": 0
+        },
+        "7d": {
+          "age_h": 170.9,
+          "source": "zernio",
+          "impressions": 3,
+          "reach": 1,
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
         }
       },
       "latest": {
@@ -2952,6 +2964,13 @@
       "snap": {
         "48h": {
           "age_h": 58.3,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        "7d": {
+          "age_h": 170.9,
           "source": "bluesky",
           "likes": 0,
           "comments": 0,
@@ -3231,7 +3250,85 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-11-28|instagram": {
+      "date": "2026-11-28",
+      "platform": "instagram",
+      "service": "website",
+      "problem_id": "repeatedly-answering-the-same-basic-ques",
+      "angle_type": "mistake",
+      "hook_style": "top3",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "silhouette",
+      "carousel_flavor": "script:pain-poke-fix",
+      "slides": 7,
+      "structure": "retention-v2",
+      "vertical": "restaurant",
+      "hook_formula": "none",
+      "published_at": "2026-11-28T11:11:49.000Z",
+      "url": "https://www.instagram.com/p/DgSHjk-DYE2/",
+      "snap": {
+        "48h": {
+          "age_h": 51.1,
+          "source": "zernio",
+          "impressions": 6,
+          "reach": 2,
+          "views": 6,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 6,
+        "reach": 2,
+        "views": 6,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-11-28|bluesky": {
+      "date": "2026-11-28",
+      "platform": "bluesky",
+      "service": "website",
+      "problem_id": "repeatedly-answering-the-same-basic-ques",
+      "angle_type": "mistake",
+      "hook_style": "top3",
+      "format": "text",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "silhouette",
+      "carousel_flavor": "script:pain-poke-fix",
+      "slides": 7,
+      "structure": "retention-v2",
+      "vertical": "restaurant",
+      "hook_formula": "none",
+      "published_at": "2026-11-28T11:11:44.117328+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3ekz3vhpj27",
+      "snap": {
+        "48h": {
+          "age_h": 51.1,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-11-29T20:33:26+00:00"
+  "updated_at": "2026-11-30T14:16:08+00:00"
 }

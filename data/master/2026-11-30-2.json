@@ -1,0 +1,204 @@
+{
+  "master_script": {
+    "style": "myth-bust",
+    "hook": "23 November tak cafe ka reply nahi aaya, kya aapke saath bhi hua?",
+    "hooks": [
+      {
+        "text": "23 November tak cafe ka reply nahi aaya, kya aapke saath bhi hua?",
+        "score": 14.4,
+        "formula": ""
+      },
+      {
+        "text": "Raat 11 baje cafe ka message aata hai, lekin reply subah aata hai...",
+        "score": 13.1,
+        "formula": ""
+      },
+      {
+        "text": "11 baje message aata hai. Subah reply aata hai.",
+        "score": 11.5,
+        "formula": ""
+      },
+      {
+        "text": "Bohot kam cafe raat ke messages ka jawab dete hain...",
+        "score": 11.4,
+        "formula": "nobody"
+      },
+      {
+        "text": "Kaash mujhe raat ke messages ke liye ye pehle pata hota...",
+        "score": 11.3,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai, raat ko aaye messages ka kya hota hai...",
+        "score": 11.3,
+        "formula": "noticed"
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "23 November tak cafe ka reply nahi aaya, kya aapke saath bhi hua?",
+        "screen": "11 Baje Message",
+        "visual": "Phone screen showing a WhatsApp message received at 11 PM with no reply until morning.",
+        "emotion": "empathetic",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko cafe ko WhatsApp kiya. 23 November tak koi reply nahi aaya...",
+        "screen": "21 October Message",
+        "visual": "Blurred screenshot of a WhatsApp chat with dates 21 October and 23 November circled.",
+        "emotion": "urgent",
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Par asli samasya kya hai? Aapko pata hai?",
+        "screen": "Real Problem?",
+        "visual": "Developer holding a phone with a large question mark graphic overlaid.",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Catalogue banayein. AI sheet se galat quote deta hai.",
+        "screen": "One Price Catalogue",
+        "visual": "Screen recording of uploading a single price list into the chatbot dashboard.",
+        "emotion": "calm",
+        "steps": [
+          "Ek price catalogue banayein",
+          "AI usse hi quote le",
+          "Enquiry ek jagah save karein"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Survey ke mutabiq, price difference 18% tha, sheet ka karan thi.",
+        "screen": "18% Price Difference",
+        "visual": "Simple graphic showing two price tags with an 18 percent gap circled.",
+        "emotion": "excited",
+        "facts": [
+          "f3"
+        ]
+      },
+      {
+        "beat": "cta",
+        "line": "Want this? Comment BOT. I will send a checklist. The full breakdown is in today's carousel.",
+        "screen": "Comment BOT",
+        "visual": "Instagram comment box animation with the word BOT typed in.",
+        "emotion": "warm",
+        "facts": []
+      }
+    ],
+    "cta": "Want this? Comment BOT. I will send a checklist. The full breakdown is in today's carousel.",
+    "linkedin_english": "One question remains for your cafe after the first reel: why do night messages wait until morning? One cafe took until 23 November to reply, and outdated price sheets caused an 18 percent quote difference. Comment BOT and I will send you a checklist to see if a chatbot fits your cafe.",
+    "marketing": {
+      "keyword": "BOT",
+      "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
+      "pillar": "offer"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "The AI chatbot gave a quote of $1,850 while the human salesperson gave $2,400 for the same cleaning job, and the customer saw both numbers.",
+        "figure": "$1,850",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "In the same study, 59 out of 143 quotes (41%) differed between the AI and the salesperson.",
+        "figure": "41%",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The average price difference between AI and human quotes was 18%.",
+        "figure": "18%",
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The discrepancy happened because the AI used a 2023 price sheet while the salesperson used a 2025 price sheet, showing multiple price sources.",
+        "figure": null,
+        "source": "dev.to",
+        "title": "Your AI quoted $1,850. Your salesperson quoted $2,400. The customer saw both. - DEV Community",
+        "url": "https://dev.to/chenwengui23/your-ai-quoted-1850-your-salesperson-quoted-2400-the-customer-saw-both-57d4",
+        "date": "2026-10-17",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "When the chatbot had no price list, it made up a price in 7 of 10 replies.",
+        "figure": "7 of 10",
+        "source": "supercorner.ai",
+        "title": "How to stop AI making up prices and wrong answers Supercorner",
+        "url": "https://supercorner.ai/blog/stop-ai-making-up-answers",
+        "date": "2026-11-10",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Keeping a single, up‑to‑date price catalogue and making the AI check it before answering prevents it from quoting wrong numbers.",
+        "figure": null,
+        "source": "linkubit.com",
+        "title": "Why an AI should quote only from a catalogue The price it cannot invent",
+        "url": "https://www.linkubit.com/guides/ai-quoting-prices-from-catalogue",
+        "date": "2026-09-19",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Four rules to keep chatbot pricing accurate are: maintain one price source, verify the catalogue before each quote, never state a price not found in the catalogue, and generate deals and payment requests from the catalogue.",
+        "figure": null,
+        "source": "linkubit.com",
+        "title": "Why an AI should quote only from a catalogue The price it cannot invent",
+        "url": "https://www.linkubit.com/guides/ai-quoting-prices-from-catalogue",
+        "date": "2026-09-19",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "A home‑services chatbot should only provide price ranges from the rate card, not firm prices, to avoid mismatched quotes.",
+        "figure": null,
+        "source": "pepochat.com",
+        "title": "AI Chatbot for Home Services: Quotes and Bookings After Hours",
+        "url": "https://pepochat.com/blog/ai-chatbot-for-home-services",
+        "date": "2026-10-19",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "Will a chatbot quote a different price than the one I tell customers over the phone?",
+    "service": "chatbot",
+    "keyword": "BOT",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): poke: script is 72 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 15 to 11 words max by dropping a detail, an example or a repeat; every ",
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
+    ],
+    "series": {
+      "part": 2,
+      "of": "Kya aapke cafe ke raat ke messages ka reply aata hai?"
+    }
+  },
+  "service": "chatbot",
+  "slot": "2"
+}

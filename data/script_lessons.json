@@ -28,20 +28,20 @@
   ]
  },
  "total-length": {
-  "count": 132,
+  "count": 134,
   "rule": "The whole script stays under 85 words (about 30 s); give each beat one concrete idea and its reason, nothing more.",
   "recent": [
    {
     "on": "2026-11-30",
-    "mistake": "payoff: script is 80 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 12 to 9 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte ha"
-   },
-   {
-    "on": "2026-11-30",
-    "mistake": "poke: script is 69 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 16 to 15 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hai"
-   },
-   {
-    "on": "2026-11-30",
     "mistake": "poke: script is 71 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 13 to 10 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hai"
+   },
+   {
+    "on": "2026-11-30",
+    "mistake": "poke: script is 82 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 20 to 8 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain"
+   },
+   {
+    "on": "2026-11-30",
+    "mistake": "poke: script is 72 words, the reel must stay under 68 (about 20-25 seconds); tighten this beat from 15 to 11 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hai"
    }
   ]
  },
@@ -84,7 +84,7 @@
   ]
  },
  "abstract": {
-  "count": 20,
+  "count": 21,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -92,17 +92,17 @@
     "mistake": "poke: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-11-29",
-    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "on": "2026-11-30",
+    "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
     "on": "2026-11-30",
-    "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 31,
+  "count": 32,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
@@ -112,13 +112,9 @@
   ]
  },
  "words": {
-  "count": 30,
+  "count": 31,
   "rule": "Keep each beat inside its word range, in full spoken sentences.",
   "recent": [
-   {
-    "on": "2026-11-30",
-    "mistake": "fix: line has 7 words (want 8-26; explain it in full spoken sentences, not a slogan)"
-   },
    {
     "on": "2026-11-30",
     "mistake": "payoff: line has 6 words (want 8-26; explain it in full spoken sentences, not a slogan)"
@@ -126,6 +122,10 @@
    {
     "on": "2026-11-30",
     "mistake": "recap: line has 6 words (want 8-26; explain it in full spoken sentences, not a slogan)"
+   },
+   {
+    "on": "2026-11-30",
+    "mistake": "pain: line has 20 words (want 5-14; explain it in full spoken sentences, not a slogan)"
    }
   ]
  },
@@ -288,7 +288,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 24,
+  "count": 25,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -378,7 +378,7 @@
   ]
  },
  "other:grammar: no verb before ..., write the f": {
-  "count": 48,
+  "count": 49,
   "rule": "grammar: no verb before ..., write the full clause (not a list of nouns): ...",
   "recent": [
    {
@@ -406,13 +406,9 @@
   ]
  },
  "hook": {
-  "count": 4,
+  "count": 5,
   "rule": "The hook is a short scene of the owner's pain: no greeting, price, brand or keyword.",
   "recent": [
-   {
-    "on": "2026-11-22",
-    "mistake": "hook is too long; 13 words max"
-   },
    {
     "on": "2026-11-26",
     "mistake": "skills: pain: hook is too long to land in ~2 seconds; trim to a concise sentence under two seconds (e.g., \"Chatbot aapke salon ke liye raat ka staff ban sakta hai.\")"
@@ -420,6 +416,10 @@
    {
     "on": "2026-11-27",
     "mistake": "hook is too long; 18 words max"
+   },
+   {
+    "on": "2026-11-30",
+    "mistake": "hook is too long; 14 words max"
    }
   ]
  },
@@ -434,7 +434,7 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 17,
+  "count": 18,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
@@ -562,7 +562,7 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 9,
+  "count": 10,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
@@ -1098,13 +1098,9 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 39,
+  "count": 40,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
-   {
-    "on": "2026-11-30",
-    "mistake": "payoff: sentences: 'Ek adhyayan ke mutabiq, AI ne...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
-   },
    {
     "on": "2026-11-30",
     "mistake": "pain: sentences: 'Maine cafe ko WhatsApp message kiya,...' has 12 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
@@ -1112,12 +1108,16 @@
    {
     "on": "2026-11-30",
     "mistake": "poke: sentences: 'AI ne purani sheet use ki,...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2026-11-30",
+    "mistake": "pain: sentences: '23 November tak cafe ka reply...' has 13 words; split it into short COMPLETE sentences of at most 10 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 24,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (nahi); the body stays Hinglish",
+  "count": 28,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aapke, bhi, ka, kya); the body stays Hinglish",
   "recent": [
    {
     "on": "2026-11-30",
@@ -1125,11 +1125,11 @@
    },
    {
     "on": "2026-11-30",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (abhi, kiya, ko, nahi); the body stays Hinglish"
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (kiya, ko, lekin, nahi); the body stays Hinglish"
    },
    {
     "on": "2026-11-30",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (nahi); the body stays Hinglish"
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, bhi, ka, kya); the body stays Hinglish"
    }
   ]
  },
@@ -1162,7 +1162,7 @@
   ]
  },
  "other:proof: the proof belongs in the poke or ": {
-  "count": 2,
+  "count": 3,
   "rule": "proof: the proof belongs in the poke or payoff beat; remove it and its id from `facts` here",
   "recent": [
    {
@@ -1182,7 +1182,7 @@
   ]
  },
  "other:proof: cite a proof in ONE beat only; re": {
-  "count": 1,
+  "count": 2,
   "rule": "proof: cite a proof in ONE beat only; remove this proof and its id from `facts`",
   "recent": [
    {

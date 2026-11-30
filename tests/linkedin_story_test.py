@@ -55,14 +55,14 @@ REAL = ("My content system once read “24x7” as “24 x 7.”\n\nIt sounded w
         "I built a pronunciation list. Now every script is checked for words the voice would say wrong before it is recorded. I do not skip this step, every time.\n\nI used to record first and fix later. Now I check first. It takes longer and sounds right every time.\n\n"
         "The voice does not forgive small mistakes. I am still working it out. If you build things, I would be glad to connect.")
 assert "context" in tags(REAL), tags(REAL)
-assert [p for p in ls.problems(REAL, "story", fx) if "[context]" in p][0].count("content system") == 1 and "writes short videos" in ls.problems(REAL, "story", fx)[0] + " ".join(ls.problems(REAL, "story", fx))
+assert [p for p in ls.problems(REAL, "story", fx) if "[context]" in p][0].count("content system") == 1 and "writes my scripts and posts" in ls.problems(REAL, "story", fx)[0] + " ".join(ls.problems(REAL, "story", fx))
 assert "context" not in tags(GOOD), "explained in the second paragraph: fine"
 assert "context" in tags(GOOD.replace("It is a program that writes short videos, reads them out in an AI voice and posts them every day. ", "")), "remove the explanation and it fails"
 assert "context" in tags(GOOD.replace("My content system", "Our Lead Finder").replace("It is a program that writes short videos, reads them out in an AI voice and posts them every day. ", "")), "every named thing needs its explanation"
 assert "context" not in tags(GOOD.replace("My content system", "My small program").replace("It is a program that writes short videos, reads them out in an AI voice and posts them every day. ", "")), "no named thing, nothing to explain"
 for tid in ("24x7", "rejects-itself", "tool-to-platform"):
     assert any("automated content system" in f or "Lead Finder is a tool" in f for f in ls.topic_facts(fx, tid)["facts"][:1]), tid     # those stories start by saying what the thing is
-assert "CONTEXT FIRST" in lw.prompt(fx, "story", "24x7") and "writes short videos" in lw.prompt(fx, "story", "24x7")
+assert "CONTEXT FIRST" in lw.prompt(fx, "story", "24x7") and "writes my scripts and posts" in lw.prompt(fx, "story", "24x7")
 # 3. a pitch day: the offer is declared word for word and is at most 30% of the post
 offer = "I build websites for small businesses and I am open to freelance projects."
 pitch_post = GOOD + "\n\n" + offer
@@ -116,3 +116,46 @@ assert humanize.humanize_posts.__defaults__ == (("linkedin",),)
 src = (config.ROOT / "src" / "publish.py").read_text(encoding="utf-8")
 assert 'no post today, nothing was posted' in src
 print("linkedin story test passed: one pitch in five, 30% cap, gate rules, concrete lessons, no post when nothing passes")
+
+# ------------------------------------------------------------------ lead with what is DIFFERENT (everyone can say "I built a lead finder")
+DIFF = ("Most lead finders only guess from Google Maps. Mine also looks for businesses that have just opened.\n\n"
+        "I built Lead Finder, a tool that finds local businesses and checks every lead before I contact it. It searches public news for a new hotel, clinic or gym opening, because a business that has just opened needs a website and customers now. "
+        "It also searches recent public posts for owners who are asking for a service, like a clinic looking for a website developer.\n\n"
+        "Then it verifies each lead in three stages. The Google listing must be open, the phone number must be a valid Indian number that matches the website, and the email domain must really accept mail.\n\n"
+        "It reads the business's own website and finds its public Instagram, Facebook and LinkedIn pages. It spots gaps such as no blog or no online booking, then writes a pitch angle and a one-line opening message from that business's own evidence.\n\n"
+        "If you build tools for finding customers, I would like to connect and hear what you check before you reach out.")
+GENERIC = ("I built a lead finder.\n\nIt is a tool that finds leads for small businesses. You pick a city and a type of business, and it gives you a list of names and phone numbers.\n\n"
+           "I made it because I needed leads for my own work. I wanted a list I could call every week without searching by hand.\n\n"
+           "It saves me time and I use it regularly. The list comes in a spreadsheet and I read it each morning with my tea. I clean it, sort it, and start calling the people at the top of the list.\n\n"
+           "It took me a few weeks to build and I learned a lot about spreadsheets and phone numbers along the way. If you build things too, I would like to connect.")
+tb = lambda text, topic="lead-finder", mode="build": sorted({p.split("]")[0].split("[")[1] for p in ls.problems(text, mode, fx, (), topic)})
+assert ls.MIN_WORDS <= len(GENERIC.split()) <= ls.MAX_WORDS and ls.MIN_WORDS <= len(DIFF.split()) <= ls.MAX_WORDS, (len(GENERIC.split()), len(DIFF.split()))
+assert tb(DIFF) == [], ls.problems(DIFF, "build", fx, (), "lead-finder")
+assert tb(GENERIC) == ["depth"], tb(GENERIC)
+depth = [p for p in ls.problems(GENERIC, "build", fx, (), "lead-finder") if "[depth]" in p][0]
+assert "DIFFERENT" in depth and "just opened" in depth or "newly opened" in depth.lower() or "asking for a service" in depth, depth
+assert tb(GENERIC, mode="story") == [] or "depth" not in tb(GENERIC, mode="story"), "the depth rule is for build posts only"
+assert "depth" not in tb(GENERIC, topic=None), "no topic, no depth rule (old callers)"
+# hype and the banned claims
+assert "hype" in tb(DIFF + " It is a game changer.") and "hype" in tb(DIFF.replace("Mine also", "Mine is the only one that also")) and "hype" in tb(DIFF + " Truly world-class work.")
+assert "never" in tb(DIFF + " It scrapes Instagram and LinkedIn profiles.") and "never" in tb(DIFF + " It logs in and scrapes Facebook pages.")
+assert "never" in tb(DIFF + " It buys contact data.") and "never" in tb(DIFF + " My clients use it every day.") and "never" in tb(DIFF + " Businesses already use it.")
+assert "never" not in tb(DIFF), "'finds their public Instagram, Facebook and LinkedIn pages' is true and allowed"
+# the facts: every project says what is different, with checked numbers and what not to imply
+for key, n in (("lead_finder", 6), ("localsignal", 4), ("content_system", 5), ("seo_agent", 3), ("sample_pages", 3)):
+    b = fx["built"][key]
+    assert len(b["different"]) >= n and all(x["say"] and x["keys"] for x in b["different"]) and b["never_imply"], key
+facts_txt = json.dumps(fx)
+assert "More than 6,000 sample pages" in facts_txt and "153" not in facts_txt, "the sample-page count is the real one (the repo holds more than 6,000)"
+assert "public pages and posts only" in facts_txt and "logs in to Instagram" in facts_txt
+assert {t["built"] for t in fx["topics"] if t["mode"] == "build"} == {"lead_finder", "sample_pages", "localsignal", "content_system", "seo_agent"}
+# the prompt leads with the differences, and the writer retries a generic draft with the exact reason
+p = lw.prompt(fx, "build", "lead-finder")
+assert "leading with what is DIFFERENT" in p and "newly opened businesses" in p and "never_imply" in p and "honest limit" not in p and "Do not mention what it cannot do" in p
+SL.STATE = pathlib.Path(tempfile.mkdtemp()) / "lessons4.json"; seen2 = []
+def ask_d(prompt, system): seen2.append(prompt); return {"post": GENERIC if len(seen2) == 1 else DIFF}
+r = lw.run("build", "lead-finder", fx, ask=ask_d)
+assert r["post"] == DIFF and r["attempts"] == 2 and "linkedin[depth]" in seen2[1] and "DIFFERENT" in seen2[1]
+assert SL.load()["linkedin-depth"]["count"] == 1 and "describes the tool in general terms" in SL.load()["linkedin-depth"]["recent"][-1]["mistake"]
+assert "A build post must lead with what is DIFFERENT" in lw.prompt(fx, "build", "lead-finder"), "the lesson reaches the next prompt"
+print("different-first test passed: generic builds rejected, differences lead, hype and false claims blocked, facts verified")

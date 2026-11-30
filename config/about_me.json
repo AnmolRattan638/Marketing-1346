@@ -1,5 +1,5 @@
 {
-  "_help": "The ONLY facts the LinkedIn writer may use about Anmol. Edit freely: change a sentence, delete a topic, add one. Anything not written here will never be claimed in a post. Topics marked check_me were written from what you told me in chat, so read them first. No prices, no client names, no results you cannot show. 'terms' = plain-words descriptions of the things you built: whenever a post uses one of these names, it must explain it near the start (the gate checks that every group in 'needs' has one of its words in the first two paragraphs).",
+  "_help": "The ONLY facts the LinkedIn writer may use about Anmol. Every build has 'different': the points that set it apart from the usual version (each checked against the code). The writer leads with those, because everyone can say 'I built a lead finder'. 'keys' = words the gate looks for to see that a point was made. 'never_imply' = things a post must not suggest. Edit freely; anything not written here is never claimed. Topics marked check_me were written from chat, so read them first. No prices, no client names, no results you cannot show.",
   "who": {
     "name": "Anmol Rattan",
     "title": "Founder, AR Designs",
@@ -13,36 +13,277 @@
   ],
   "built": {
     "lead_finder": {
-      "what": "Lead Finder, a Python tool that runs on GitHub Actions and finds local businesses through Google Maps.",
-      "how": [
-        "It checks the data is real: the listing is open, the phone number is valid, the website is live and the email domain actually receives mail.",
-        "It scores buying intent from customer reviews and public posts, using rules plus an AI check.",
-        "It shortlists the strongest leads and emails them.",
-        "It has screened more than 13,000 businesses and generated 153 sample pages for outreach."
+      "what": "Lead Finder: a tool that finds local businesses that need a website, a chatbot or more customers, and checks each lead before I contact it.",
+      "different": [
+        {
+          "say": "Most lead tools guess from Google Maps. This one also searches public posts and pages from the last few days for businesses that are asking for a service right now, like a clinic owner looking for a website developer.",
+          "keys": [
+            "asking for",
+            "looking for",
+            "right now"
+          ]
+        },
+        {
+          "say": "It finds newly opened businesses through public news (a new hotel, clinic or gym opening, a launch), because a business that has just opened needs a website, a chatbot and customers now.",
+          "keys": [
+            "newly opened",
+            "just opened",
+            "new hotel",
+            "opening"
+          ]
+        },
+        {
+          "say": "Every lead goes through a three-stage funnel: collect, verify, shortlist. It checks that the Google listing is open, the phone number is a valid Indian number and matches the website, the email domain really accepts mail, and the website is live and really belongs to that business.",
+          "keys": [
+            "verif",
+            "three-stage",
+            "three stage",
+            "accepts mail",
+            "checks that"
+          ]
+        },
+        {
+          "say": "It reads each business's own website and finds its public Instagram, Facebook and LinkedIn pages, so a lead arrives with every way to reach it in one row.",
+          "keys": [
+            "instagram",
+            "facebook",
+            "linkedin"
+          ]
+        },
+        {
+          "say": "It spots the gaps on a business's website, such as a missing page title, no meta description, no main heading, no blog, no chatbot, no online booking or no contact form.",
+          "keys": [
+            "gap",
+            "no blog",
+            "meta description",
+            "no chatbot",
+            "online booking"
+          ]
+        },
+        {
+          "say": "For each lead it writes a pitch angle and a one-line opening message of 25 words or fewer, based on that business's own evidence, such as a customer review that complains about unanswered calls.",
+          "keys": [
+            "pitch angle",
+            "opening message",
+            "opening line"
+          ]
+        },
+        {
+          "say": "It scores buying intent from 0 to 100 and shows the evidence: a customer complaint quoted from a review, or the buyer's own words with a date. Rules alone can never mark a lead as hot.",
+          "keys": [
+            "intent",
+            "evidence"
+          ]
+        },
+        {
+          "say": "It separates direct clients from agencies that could resell the work, and keeps rejected leads with the reason, such as closed, a chain, or no valid contact.",
+          "keys": [
+            "agenc",
+            "rejected"
+          ]
+        }
       ],
-      "limit": "It has no front end, so nobody else can use it yet."
+      "scale": [
+        "About 3,200 lines of Python in 7 files, running automatically on GitHub Actions.",
+        "It has screened more than 13,000 businesses."
+      ],
+      "never_imply": [
+        "that it logs in to Instagram, Facebook or LinkedIn, scrapes private data or buys contact data (it reads public pages and posts only)",
+        "that other people or clients use it"
+      ]
+    },
+    "sample_pages": {
+      "what": "Personalized sample websites for leads, generated by Lead Finder.",
+      "different": [
+        {
+          "say": "For a lead it builds a one-page sample website using the business's real Google rating and review count, so the first message can include a link to something made for that business.",
+          "keys": [
+            "sample",
+            "one-page",
+            "personalized",
+            "rating"
+          ]
+        },
+        {
+          "say": "The template is chosen from the business's Google place type: cafe, restaurant, fitness, lodging or luxury hotel.",
+          "keys": [
+            "template",
+            "cafe",
+            "restaurant",
+            "lodging",
+            "hotel"
+          ]
+        },
+        {
+          "say": "Each page is published at its own public link, so the lead can open it on a phone straight away.",
+          "keys": [
+            "public link",
+            "open it",
+            "link"
+          ]
+        }
+      ],
+      "scale": [
+        "More than 6,000 sample pages have been generated."
+      ],
+      "never_imply": [
+        "that the sample pages are websites built for paying clients"
+      ]
     },
     "localsignal": {
-      "what": "LocalSignal, the platform version of Lead Finder.",
-      "how": [
-        "Someone describes what they do and picks the business types, cities and leads per day they want.",
-        "It then finds matching local businesses and emails the leads daily.",
-        "It has a signup page, a settings dashboard, AI suggestions for which types of business to target, rate limiting and renewal reminders."
+      "what": "LocalSignal: the platform version of Lead Finder, where someone says what they sell and where, and gets matching leads by email.",
+      "different": [
+        {
+          "say": "One backend serves many clients: it runs once per client from that client's own settings (cities, business types, daily cap, email), and each client's data stays in separate files.",
+          "keys": [
+            "per client",
+            "each client",
+            "own settings",
+            "separate files"
+          ]
+        },
+        {
+          "say": "The client says what they sell in plain words and the AI suggests which types of business to target.",
+          "keys": [
+            "suggests",
+            "plain words"
+          ]
+        },
+        {
+          "say": "Clients sign up on a page, change their cities and business types themselves in a settings dashboard, and get their leads by email as a spreadsheet every day.",
+          "keys": [
+            "dashboard",
+            "sign up",
+            "signup",
+            "spreadsheet"
+          ]
+        },
+        {
+          "say": "The business side is built in: a 30-day cycle, a renewal reminder three days before it ends, suspend and reactivate a client in one step, and rate limits on signups.",
+          "keys": [
+            "renewal",
+            "suspend",
+            "rate limit",
+            "30-day"
+          ]
+        },
+        {
+          "say": "Clients never see or touch the API keys or billing; those stay with me.",
+          "keys": [
+            "api keys",
+            "billing"
+          ]
+        }
       ],
-      "limit": "I built it and I use it myself. It has no outside users yet."
+      "scale": [
+        "About 2,000 lines of Python and JavaScript plus about 1,500 lines of pages, with 5 serverless functions."
+      ],
+      "never_imply": [
+        "that it has outside users or paying customers",
+        "that anyone pays for it"
+      ]
     },
     "content_system": {
-      "what": "An automated content system that writes, checks, voices and posts content every day.",
-      "how": [
-        "It rejects its own scripts when they break a rule and saves each mistake as a lesson the next attempt reads.",
-        "If a run fails, it starts again by itself after saving the lesson."
+      "what": "An automated content system that runs my own marketing every day.",
+      "different": [
+        {
+          "say": "It does the whole job: it writes the script, fact-checks it, writes the posts for Instagram, LinkedIn and Bluesky, and makes the reel with an AI voice, captions and sound effects.",
+          "keys": [
+            "whole job",
+            "reel",
+            "captions",
+            "sound effects"
+          ]
+        },
+        {
+          "say": "It checks its own work in code: a script is rejected if the hook, the structure, the facts or the pronunciation break a rule, and only the failing line is rewritten.",
+          "keys": [
+            "rejects",
+            "rejected",
+            "checks its own"
+          ]
+        },
+        {
+          "say": "Every rejection is saved as a lesson with the exact mistake, and the next attempt reads it, so the same mistake is not repeated.",
+          "keys": [
+            "lesson"
+          ]
+        },
+        {
+          "say": "If a run fails, it starts itself again after saving the lesson.",
+          "keys": [
+            "starts itself again",
+            "starts again",
+            "restarts"
+          ]
+        },
+        {
+          "say": "Nothing is published until I approve it with one tap in Telegram.",
+          "keys": [
+            "approve",
+            "one tap",
+            "telegram"
+          ]
+        },
+        {
+          "say": "Before any voice is recorded, every script is checked for words the voice would say wrong, such as 24x7, prices and 4K, using a pronunciation list.",
+          "keys": [
+            "pronunciation"
+          ]
+        },
+        {
+          "say": "The voice speaks Hinglish, made for Indian small business owners.",
+          "keys": [
+            "hinglish"
+          ]
+        }
       ],
-      "limit": "It is AI-assisted: I design it and run it."
+      "scale": [
+        "More than 17,000 lines of Python, 84 test files and 13 automated workflows."
+      ],
+      "never_imply": [
+        "that it replaces human judgement or guarantees results"
+      ]
+    },
+    "seo_agent": {
+      "what": "An SEO agent for my own website: every two weeks it finds a keyword, drafts a page and opens it for my approval.",
+      "different": [
+        {
+          "say": "It fact-checks every draft against a facts file that is the only source it may use for prices and claims, so it cannot invent them.",
+          "keys": [
+            "facts file",
+            "fact-check",
+            "fact check"
+          ]
+        },
+        {
+          "say": "Nothing goes live without me: it opens a pull request with a preview link, merging publishes the page and closing it rejects it.",
+          "keys": [
+            "pull request",
+            "merge",
+            "preview"
+          ]
+        },
+        {
+          "say": "It can read the real search queries people use to find the site from Google Search Console, and the site is also submitted to Bing, which feeds ChatGPT search and Copilot.",
+          "keys": [
+            "search console",
+            "bing"
+          ]
+        }
+      ],
+      "scale": [
+        "About 1,300 lines of Python in 16 files."
+      ],
+      "never_imply": [
+        "any ranking, traffic or lead results"
+      ]
     },
     "websites": {
       "what": "Websites for small businesses, made with Lovable and published on Netlify.",
-      "how": [],
-      "limit": ""
+      "different": [],
+      "scale": [],
+      "never_imply": []
     }
   },
   "goals": {
@@ -66,7 +307,7 @@
       "mode": "story",
       "facts": [
         "I run an automated content system: it writes short videos, reads them out in an AI voice and posts them every day.",
-        "My content system's voice read '24x7' as '24 x 7' instead of 'twenty four by seven'.",
+        "My content system's AI voice read '24x7' as '24 x 7' instead of 'twenty four by seven'.",
         "Looking into it, I found more words and symbols the voice got wrong: prices that ran into the next word, '4K' read as '4 thousand', 'show/hide' turned into nonsense.",
         "I built a pronunciation list, and now every script is checked for words the voice would say wrong before it is recorded."
       ]
@@ -112,9 +353,14 @@
       ]
     },
     {
-      "id": "lead-finder-checks",
+      "id": "lead-finder",
       "mode": "build",
       "built": "lead_finder"
+    },
+    {
+      "id": "sample-pages",
+      "mode": "build",
+      "built": "sample_pages"
     },
     {
       "id": "localsignal",
@@ -122,9 +368,14 @@
       "built": "localsignal"
     },
     {
-      "id": "content-system",
+      "id": "content-engine",
       "mode": "build",
       "built": "content_system"
+    },
+    {
+      "id": "seo-agent",
+      "mode": "build",
+      "built": "seo_agent"
     },
     {
       "id": "verify-leads",
@@ -189,7 +440,22 @@
       "No client results I cannot show.",
       "No client name or web address.",
       "No PM visit or CM award.",
-      "Never present the 153 sample pages as websites built for clients."
+      "Never present the sample pages as websites built for paying clients.",
+      "Say Lead Finder reads public pages and posts only: it does not log in to Instagram, Facebook or LinkedIn, and does not scrape behind a login."
+    ],
+    "patterns": [
+      {
+        "rx": "scrap\\w*[^.\\n]{0,70}\\b(instagram|facebook|linkedin)\\b|\\b(instagram|facebook|linkedin)\\b[^.\\n]{0,50}scrap",
+        "why": "Lead Finder reads public pages and posts only; say it finds their public Instagram, Facebook and LinkedIn pages"
+      },
+      {
+        "rx": "\\b(buys?|bought|purchas\\w+)\\b[^.\\n]{0,25}\\b(contact|data|lists?)\\b",
+        "why": "it never buys contact data"
+      },
+      {
+        "rx": "\\b(my|our)\\s+(users|customers|clients)\\s+(use|love|rely)\\b|\\b(people|businesses|clients|customers)\\s+(already\\s+)?(use|are using|pay for)\\s+(it|localsignal|lead finder)\\b",
+        "why": "nobody besides me uses LocalSignal or Lead Finder yet"
+      }
     ]
   },
   "rules": {
@@ -198,7 +464,7 @@
   },
   "terms": {
     "content system": {
-      "say": "An automated system that writes short videos and posts for me, reads them out in an AI voice, and posts them every day.",
+      "say": "An automated system that writes my scripts and posts, makes short videos with an AI voice, and posts them every day after I approve.",
       "needs": [
         [
           "writes",
@@ -213,7 +479,7 @@
       ]
     },
     "lead finder": {
-      "say": "A tool that finds local businesses on Google Maps and checks that they are real.",
+      "say": "A tool that finds local businesses, verifies each lead in several steps and writes a pitch angle for it.",
       "needs": [
         [
           "finds",

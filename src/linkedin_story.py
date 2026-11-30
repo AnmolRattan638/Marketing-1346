@@ -23,6 +23,7 @@ COUNT_CLAIM = re.compile(r"\b(\d+|two|three|four|five|six|seven|eight|nine|ten|d
 LINK = re.compile(r"https?://|www\.|\b[\w-]+\.(com|in|org|net|io|app|dev)\b", re.I)
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")
 NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
+HYPE = re.compile(r"\b(incredible|amazing|massive|insane|ultimate|unbelievable|revolutionary|world[- ]class|cutting[- ]edge|state[- ]of[- ]the[- ]art|unmatched|unparalleled|best[- ](?:in|ever)|the only|nobody else|no one else|number one|game[- ]chang\w+|next[- ]level|powerhouse)\b", re.I)
 
 
 def facts(path=None) -> dict:
@@ -69,7 +70,7 @@ def topic_facts(fx: dict, topic_id: str) -> dict:
     t = next(x for x in fx["topics"] if x["id"] == topic_id)
     if t.get("built"):
         b = fx["built"][t["built"]]
-        return {"id": t["id"], "about": b["what"], "how_it_works": b["how"], "honest_limit": b["limit"]}
+        return {"id": t["id"], "about": b["what"], "different": [x["say"] for x in b["different"]], "scale": b.get("scale", []), "never_imply": b.get("never_imply", [])}
     return {"id": t["id"], "facts": t["facts"]}
 
 
@@ -82,7 +83,7 @@ def _never(text: str, phrases) -> list[str]:
     return out
 
 
-def problems(text: str, mode: str, fx: dict, pitch=()) -> list[str]:
+def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None) -> list[str]:
     """Why this post is not acceptable, as concrete reasons tagged linkedin[...] (empty list = fine). The tags become the keys of the lessons the writer reads next time."""
     text = (text or "").strip()
     out: list[str] = []
@@ -115,6 +116,20 @@ def problems(text: str, mode: str, fx: dict, pitch=()) -> list[str]:
             break
     for ph in _never(text, (fx.get("never_say") or {}).get("phrases", [])):
         out.append(f"linkedin[never]: the post says \"{ph}\", which the facts file bans")
+    for m in HYPE.finditer(text):
+        out.append(f"linkedin[hype]: \"{m[0]}\" is a claim that cannot be proven; say the specific thing it does instead")
+        break
+    for item in (fx.get("never_say") or {}).get("patterns", []):
+        m = re.search(item["rx"], text, re.I)
+        if m:
+            out.append(f"linkedin[never]: the post says \"{m[0][:60]}\"; {item['why']}")
+    built = fx["built"].get(next((x.get("built") for x in fx["topics"] if x["id"] == topic), None) or "", {}) if topic and mode == "build" else {}
+    items = built.get("different") or []
+    low = text.lower()
+    hit = [x for x in items if any(k.lower() in low for k in x["keys"])]
+    if items and len(hit) < min(2, len(items)):         # everyone can say "I built a lead finder": a build post must say what is DIFFERENT about this one
+        left = "; ".join(x["say"][:95] + "..." for x in items if x not in hit)
+        out.append(f"linkedin[depth]: the post describes the tool in general terms. Lead with what is DIFFERENT about it: make at least 2 of these points in your own words, each with its concrete detail: {left}"[:900])
     allowed = {x.replace(",", "") for x in NUMBER.findall(json.dumps(fx, ensure_ascii=False))}
     bad_nums = sorted({x.replace(",", "") for x in NUMBER.findall(text)} - allowed)
     if bad_nums:

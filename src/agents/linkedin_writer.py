@@ -13,7 +13,7 @@ SYS = ("You write LinkedIn posts in the first person for Anmol Rattan, a young b
 
 BRIEF = {
     "story": "Tell ONE true moment and what it taught you. Start inside the moment (what happened), not with a lesson. End with what you do differently now, or what you are still working out.",
-    "build": "Show ONE thing you built: what it does in plain words, how it works, and its honest limit. Teach; do not sell. Write it like telling a friend who builds things too.",
+    "build": "Show ONE thing you built by leading with what is DIFFERENT about it. The reader assumes anyone can build this kind of tool, so do not explain the category or the basics. Use the DIFFERENT points in the facts: the hook is the single most surprising one, then give 3 of them (most surprising first), each in one plain sentence with its concrete detail, then one line on what it means for a business owner. Do not mention what it cannot do; just never claim anything that is not in the facts (see never_imply). Teach; do not sell.",
     "question": "Share the real situation you are in and ask the readers one genuine question. The post must END with that question. Do not answer it yourself.",
     "intro": "Introduce yourself the way you would at a meetup: who you are, what you have built so far, and that you want to meet people who build things. Warm and plain, no CV list.",
     "pitch": "Write a story or build post as above, PLUS one short paragraph (at most 30% of the post, usually 1 to 2 sentences) saying what you can do for others, using the OFFER below. Calm and plain: no price, no DM, no 'pay after approval', no urgency. List those offer sentences exactly in pitch_sentences.",
@@ -62,7 +62,7 @@ def run(mode: str, topic_id: str, fx: dict | None = None, ask=None, recent_posts
     for attempt in range(1, tries + 1):
         data = ask(prompt(fx, mode, topic_id, notes, recent_posts, text_only), SYS) or {}
         text = clean(data.get("post"))
-        bad = story.problems(text, mode, fx, data.get("pitch_sentences") or [])
+        bad = story.problems(text, mode, fx, data.get("pitch_sentences") or [], topic_id)
         if not bad:
             return {"post": text, "mode": mode, "topic": topic_id, "attempts": attempt, "problems": []}
         if text:                                          # an empty or missing reply is an outage, not a writing mistake: it is retried but never becomes a lesson

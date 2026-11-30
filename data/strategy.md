@@ -1,4 +1,3 @@
-- Try contrast or top3 hooks (higher learning-loop multipliers) instead of repeated comparison/question hooks.
-- Avoid "DIY vs professional" and "cost comparison" phrasing – used 3× recently.
-- Use desk-glow or silhouette image styles; keep reels under 7s average watch.
-- Posts must read as developer sharing real work, never as ad.
+- Rotate to **top3** or **contrast** hooks (learning loop shows 1.5× and 1.44× median); stop using **question** hooks (0.97× angle, 35% of comparison per reach).
+- Avoid repeating "robotic chatbot" myth or "manual vs digital" comparison — already used 2× in 14 days.
+- Every post must read like a developer sharing real work, never an ad; no demo claims, no invented results.

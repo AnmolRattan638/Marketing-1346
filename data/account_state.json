@@ -1,22 +1,27 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "stage": "brand new under 100 followers",
   "followers": 7,
-  "summary": "Instagram reels lose 63% viewers in first 3 seconds – hooks fail to stop scroll. Bio violates rules: niche/region focus, '24 hrs' promise, free offer outside website posts.",
-  "guidance": "- Try contrast or top3 hooks (higher learning-loop multipliers) instead of repeated comparison/question hooks.\n- Avoid \"DIY vs professional\" and \"cost comparison\" phrasing – used 3× recently.\n- Use desk-glow or silhouette image styles; keep reels under 7s average watch.\n- Posts must read as developer sharing real work, never as ad.",
+  "summary": "Weakest area: hook retention — reels lose 63% viewers in first 3 seconds, last 3 posts zero engagement, median engagement 0 across platforms. Bio violates brand rules: niche, region, timeframe, free offer outside website posts.",
+  "guidance": "- Rotate to **top3** or **contrast** hooks (learning loop shows 1.5× and 1.44× median); stop using **question** hooks (0.97× angle, 35% of comparison per reach).\n- Avoid repeating \"robotic chatbot\" myth or \"manual vs digital\" comparison — already used 2× in 14 days.\n- Every post must read like a developer sharing real work, never an ad; no demo claims, no invented results.",
   "instructions": {
-    "research": "Find 2-3 Indian small-business pain points about video ad production (budget, time, quality) without naming niches.",
-    "analysis": "Compare last 3 animated_ads posts' hook styles and skip rates; note which hook style had lowest skip.",
-    "writer": "Write a contrast hook comparing typical video production hassle vs AI animated ad ease, using Hinglish, no niche, end with 'DM to discuss'.",
-    "image": "Create a desk-glow style split graphic: left side chaotic shoot icons, right side clean AI animation frame, minimal text.",
-    "video": "Skip reel today; post a single image/carousel to avoid 63% first-3s drop-off."
+    "research": "Find 2-3 common chatbot pain points Indian small businesses mention in public forums (e.g. \"same 5 questions daily\", \"lost leads after hours\") — no niche focus.",
+    "analysis": "Compare the last 2 chatbot posts (comparison + question hooks) — note which phrasing got any saves/shares; use that pattern for today's top3 hook.",
+    "writer": "Write a top3 carousel: \"3 signs your WhatsApp replies are costing you enquiries\" — generic examples (cafe, gym, coaching), soft wording, end with \"Pay after approval. DM for honest fit check.\"",
+    "image": "Create a desk-glow style carousel cover (1.44× median) showing a phone screen with 3 blurred chat bubbles — no brand logos, no business names.",
+    "video": "Skip video today; carousel format earns 100% more per reach than images per learning loop."
   },
   "manual_tips": [
-    "Update Instagram bio: remove niche list, region, '24 hrs', free offer; keep only 'Websites & AI chatbots for Indian small businesses. Pay after approval. DM for advice.'",
-    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition or ad creative struggles.",
-    "Reply to any story mentions or tags within 2 hours to boost visibility."
+    "Update Instagram bio to: \"Websites, AI chatbots & lead lists for small businesses across India. Pay after approval. DM for honest advice.\" (removes niche, region, timeframe, free offer).",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition — no self-promo, just genuine insight.",
+    "Reply to any story mentions or tags within 2 hours to signal activity to algorithm."
   ],
   "weak_signals": [
+    {
+      "id": "zero_engagement_streak",
+      "platform": "instagram",
+      "detail": "the last 3 settled posts got zero likes, comments, shares and saves"
+    },
     {
       "id": "follower_stall",
       "platform": "instagram",
@@ -30,22 +35,22 @@
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'animated_ads' earns 0% of what 'website' earns per person reached"
+      "detail": "by service, 'animated_ads' earns 0% of what 'lead_gen' earns per person reached"
     },
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'question' earns 29% of what 'comparison' earns per person reached"
+      "detail": "by hook style, 'question' earns 35% of what 'comparison' earns per person reached"
     },
     {
       "id": "weak_format",
       "platform": "instagram",
-      "detail": "by format, 'reel' earns 20% of what 'image' earns per person reached"
+      "detail": "by format, 'image' earns 0% of what 'carousel' earns per person reached"
     },
     {
       "id": "zero_engagement_streak",
       "platform": "bluesky",
-      "detail": "the last 3 settled posts got zero likes, comments, shares and saves"
+      "detail": "the last 5 settled posts got zero likes, comments, shares and saves"
     },
     {
       "id": "follower_stall",

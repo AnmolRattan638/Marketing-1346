@@ -54,14 +54,19 @@ def pick(service: str | None = None) -> dict:
     return dict(SCENARIOS.get(service or "", SCENARIOS["default"]))
 
 
+def _proof(v) -> bool:
+    return (((v[1].get("graphic") or {}).get("mock")) or {}).get("type") == "proof"
+
+
 def target_index(voiced: list) -> int | None:
     """Which scene shows the before/after: the payoff beat, else the recap beat, else a late scene (never the hook or the CTA)."""
+    free = [i for i, v in enumerate(voiced) if not _proof(v)]            # the real proof scene is never turned into a before/after or a demo
     for want in ("payoff", "recap"):
-        for i, v in enumerate(voiced):
-            if v[1].get("beat") == want:
+        for i in free:
+            if voiced[i][1].get("beat") == want:
                 return i
     n = len(voiced)
-    return int(n * 0.6) if n >= 4 else None
+    return int(n * 0.6) if n >= 4 and int(n * 0.6) in free else None
 
 
 def spec(service: str | None = None) -> dict:
@@ -85,7 +90,7 @@ def demo_target(voiced: list, avoid: int | None) -> int | None:
     n = len(voiced)
     order = [i for i, v in enumerate(voiced) if v[1].get("beat") == "fix"] + ([1] if n >= 4 else [])
     for i in order:
-        if i != avoid and (avoid is None or abs(i - avoid) > 1) and 0 < i < n - 1:
+        if not _proof(voiced[i]) and i != avoid and (avoid is None or abs(i - avoid) > 1) and 0 < i < n - 1:
             return i
     return None
 

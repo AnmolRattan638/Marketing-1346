@@ -131,6 +131,12 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
         graphics: dict[str, dict] = {}
         no_raw = bool(editor and not editor.avail["raw"])      # nothing of yours to show: pure motion graphics, with a little stock video/photo as an option
         stock_left = editor.hs.get("no_raw_stock_scenes", 2) if no_raw and (editor.avail["stock"] or editor.avail["photo"]) else 0
+        from . import effects_rule as _er, proof as _pf
+        _cited = next(((b.get("beat"), str(b["proof"][0])) for b in (master or {}).get("beats", []) if b.get("proof")), (None, None))
+        _pid = _cited[1] if _pf.entry(_cited[1] or "") else _pf.pick(f"{date.today().isoformat()}|{topic}")
+        _pn = _er.place_proof([v[1] for v in voiced], _cited[0], _pid)         # before the before/after and demo scenes are chosen: they keep away from it
+        if _pn:
+            log(f"proof: {_pn}")
         ba = scenarios.target_index(voiced)
         if ba is not None and not voiced[ba][1].get("graphic"):          # the before / after scene is always a graphic scene (templates.apply fills it)
             voiced[ba][1]["graphic"] = {"layout": "title", "heading": "Pehle vs ab"}

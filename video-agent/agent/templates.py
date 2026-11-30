@@ -140,6 +140,9 @@ def apply(graphics: dict, voiced: list, cfg: dict, seed: str, variant_hint: str 
     demo_idx = scenarios.demo_target(voiced, ba_idx) if tc.get("device_demo", True) and scenarios.demo_kind(service, seed) else None
     for idx, (sid, sc, seconds, _mp3, _words) in enumerate(voiced):
         gp = graphics.get(sid)
+        if sc.get("graphic") and (sc["graphic"].get("mock") or {}).get("type") == "proof":
+            prev_idx = idx
+            continue                                                   # the real proof scene is never replaced by a template
         if idx == demo_idx and gp and gp.get("layout") in ("title", "punch", "strike", "step"):           # a phone chat or a browser with a click, from your services
             kind = scenarios.demo_kind(service, seed)
             gp.update({"layout": kind, kind: dict(scenarios.CHAT if kind == "chat" else scenarios.SITE), "mock": None, "items": [], "chips": []})

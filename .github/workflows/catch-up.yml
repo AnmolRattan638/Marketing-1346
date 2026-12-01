@@ -1,0 +1,43 @@
+name: Catch up missed runs
+
+# GitHub's own schedule is hours late on this repo and sometimes never fires, and the outside timer can fail silently. This cheap check runs at many different times; if today's Daily draft or
+# Second reel has not been started by its cutoff it starts it and tells you in Telegram (src/catchup.py). It does nothing when the run already started, and starting a run twice is safe.
+# The times are odd minutes on purpose (GitHub delays runs at the busy :00 and :30 marks) and spread out, so several independent chances to fire are enough.
+on:
+  schedule:
+    - cron: "17 3 * * *"     # 08:47 IST
+    - cron: "47 3 * * *"
+    - cron: "27 4 * * *"
+    - cron: "7 5 * * *"
+    - cron: "47 5 * * *"
+    - cron: "27 6 * * *"
+    - cron: "17 12 * * *"    # 17:47 IST (second reel)
+    - cron: "57 12 * * *"
+    - cron: "37 13 * * *"
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: catch-up
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Start any run that is overdue
+        run: python -m src.catchup

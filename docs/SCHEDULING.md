@@ -38,3 +38,17 @@ A success returns HTTP 204 (no body). Keep the token private: it can start workf
 
 Applies to **Daily draft** and **Second reel**. Note: in Daily draft a rejected script is deliberately not fatal (the carousel and captions still go out and the reel writes its own script), so that case does not restart; Second reel exits with an error and does restart.
 
+
+## If the outside timer stops working (what to check)
+
+How to tell: open Actions > Daily draft. A run started by your timer says **workflow_dispatch**; one started by GitHub's own backup says **schedule**. On 2 Dec 2026 all of the last 10 runs said `schedule` and started 7 to 10 hours late, which means the timer was not starting anything.
+
+Check, in this order, on cron-job.org:
+1. The job is **enabled**, and its timezone is **Asia/Kolkata** (08:00 every day).
+2. Open the job's **History**. A red entry shows the reason: **401 or 403** = the GitHub token expired, was revoked, or lacks the permission; **404** = wrong repository name or workflow file in the URL; **422** = the body must be exactly `{"ref":"main"}`.
+3. **Fine-grained tokens expire.** GitHub > Settings > Developer settings > Fine-grained tokens: check the expiry date. Make a new one (repository: only `Marketing-1346`; permission: Actions, Read and write) and paste it into the job's `Authorization: Bearer ...` header.
+4. A working call returns **204**, and a new run appears within seconds.
+
+## The safety net (so a missed timer never costs a whole day)
+
+`.github/workflows/catch-up.yml` (`src/catchup.py`) runs ten short checks spread over the day at odd minutes. If it is past 08:45 IST and no Daily draft run exists today (or past 17:45 IST and no Second reel run), it starts that run and sends you a Telegram message saying neither the timer nor GitHub's schedule started it. It does nothing when the run already started, a failed run is not restarted by it (the automatic restart handles failures), and starting twice is safe. If you see that Telegram message more than now and then, the timer needs fixing.

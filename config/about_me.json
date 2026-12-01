@@ -1,11 +1,10 @@
 {
-  "_help": "The ONLY facts the LinkedIn writer may use about Anmol. Every build has 'different': the points that set it apart from the usual version (each checked against the code). The writer leads with those, because everyone can say 'I built a lead finder'. 'keys' = words the gate looks for to see that a point was made. 'never_imply' = things a post must not suggest. Edit freely; anything not written here is never claimed. Topics marked check_me were written from chat, so read them first. No prices, no client names, no results you cannot show.",
+  "_help": "The ONLY facts the LinkedIn writer may use about Anmol. Every build has 'different': the points that set it apart from the usual version (each checked against the code). The writer leads with those, because everyone can say 'I built a lead finder'. 'keys' = words the gate looks for to see that a point was made. 'never_imply' = things a post must not suggest. Edit freely; anything not written here is never claimed. Topics marked check_me were written from chat, so read them first. No prices, no client names, no results you cannot show. Cost is never a selling point: nothing about what it cost to build may appear in a post (internal_do_not_post).",
   "who": {
     "name": "Anmol Rattan",
     "title": "Founder, AR Designs",
     "based": "Himachal Pradesh, India",
-    "experience": "About one year of hands-on work: freelancing, projects and jobs.",
-    "cost": "Everything I have built was made without spending a single rupee."
+    "experience": "About one year of hands-on work: freelancing, projects and jobs."
   },
   "client_work": [
     "I built the website for a homestay in Dehradun. It was a paying client and they now have their own website.",
@@ -84,11 +83,12 @@
           ]
         },
         {
-          "say": "It is built to run on free tiers: it finds leads every day but emails the shortlist once a week, search credits are budgeted per run, and optional AI steps switch themselves off when a limit is hit. I built it without spending a single rupee.",
+          "say": "It is engineered to run lean and reliably: it finds leads every day but emails the shortlist once a week, search credits are budgeted per run, and optional AI steps switch themselves off when a limit is hit, so it keeps running without me watching it.",
           "keys": [
-            "rupee",
-            "free",
-            "budget"
+            "budget",
+            "lean",
+            "switch themselves off",
+            "without me watching"
           ]
         }
       ],
@@ -99,7 +99,7 @@
       "never_imply": [
         "that it logs in to Instagram, Facebook or LinkedIn, scrapes private data or buys contact data (it reads public pages and posts only)",
         "that other people or clients use it",
-        "that free tools have no limits or will stay free forever"
+        "anything about what it cost to build (never mention what it cost)"
       ]
     },
     "sample_pages": {
@@ -133,11 +133,11 @@
           ]
         },
         {
-          "say": "The sample pages are published for free on GitHub Pages from a separate public repo, so each lead gets a link with no hosting bill and the private lead list stays private.",
+          "say": "The sample pages are published from a separate public repo on GitHub Pages, so each lead gets a link and the private lead list stays private.",
           "keys": [
-            "free",
             "github pages",
-            "private"
+            "private",
+            "link"
           ]
         }
       ],
@@ -146,7 +146,7 @@
       ],
       "never_imply": [
         "that the sample pages are websites built for paying clients",
-        "that free tools have no limits or will stay free forever"
+        "anything about what it cost to build (never mention what it cost)"
       ]
     },
     "localsignal": {
@@ -194,11 +194,12 @@
           ]
         },
         {
-          "say": "I built it without spending a rupee: the pages and the serverless functions run on Netlify, and the daily runs use GitHub Actions.",
+          "say": "There is no server to maintain: the pages and the serverless functions run on Netlify, and the daily runs use GitHub Actions.",
           "keys": [
-            "rupee",
-            "free",
-            "netlify"
+            "no server",
+            "serverless",
+            "netlify",
+            "github actions"
           ]
         }
       ],
@@ -208,7 +209,7 @@
       "never_imply": [
         "that it has outside users or paying customers",
         "that anyone pays for it",
-        "that free tools have no limits or will stay free forever"
+        "anything about what it cost to build (never mention what it cost)"
       ]
     },
     "content_system": {
@@ -266,12 +267,12 @@
           ]
         },
         {
-          "say": "I built it without spending a single rupee. When one free AI provider or key hits its limit, it waits, then switches to another one, so the daily run keeps going.",
+          "say": "It keeps working when a provider fails: when one AI provider or key hits its limit, it waits, then switches to another one, so the daily run keeps going.",
           "keys": [
-            "rupee",
-            "free",
             "switches",
-            "limit"
+            "keeps working",
+            "keeps going",
+            "provider"
           ]
         }
       ],
@@ -280,7 +281,7 @@
       ],
       "never_imply": [
         "that it replaces human judgement or guarantees results",
-        "that free tools have no limits or will stay free forever"
+        "anything about what it cost to build (never mention what it cost)"
       ]
     },
     "seo_agent": {
@@ -310,12 +311,12 @@
           ]
         },
         {
-          "say": "I built it without spending a rupee: GitHub Actions runs it every two weeks and Netlify builds the preview of each draft.",
+          "say": "It runs on its own schedule on GitHub Actions every two weeks, with Netlify building a preview of each draft, so there is no server to look after.",
           "keys": [
-            "rupee",
-            "free",
             "github actions",
-            "netlify"
+            "netlify",
+            "no server",
+            "schedule"
           ]
         }
       ],
@@ -324,7 +325,7 @@
       ],
       "never_imply": [
         "any ranking, traffic or lead results",
-        "that free tools have no limits or will stay free forever"
+        "anything about what it cost to build (never mention what it cost)"
       ]
     },
     "websites": {
@@ -401,13 +402,13 @@
       ]
     },
     {
-      "id": "zero-rupee-stack",
+      "id": "built-to-run-lean",
       "mode": "story",
       "facts": [
-        "I built everything I have built so far without spending a single rupee.",
-        "It runs on free tiers: GitHub Actions for the scheduling, Netlify for the hosting, GitHub Pages for the sample sites, and several free AI model plans.",
-        "The hard part is staying inside the limits: search credits are budgeted per run, optional AI steps switch themselves off, the lead email goes out weekly, and the content system switches to another free provider or key when one runs out.",
-        "So what it cost me was time, not money."
+        "I design everything I build to run inside strict limits.",
+        "Every part has a budget: search credits per run, a time limit per run, optional AI steps that switch themselves off, a lead email that goes out once a week, and automatic switching to another provider or key when one runs out.",
+        "That discipline is why it keeps running every day without me watching it.",
+        "The constraint made me build the checks first and the features second."
       ]
     },
     {
@@ -515,8 +516,12 @@
         "why": "nobody besides me uses LocalSignal or Lead Finder yet"
       },
       {
+        "rx": "without spending|single rupee|\\brupees?\\b|\\bzero[- ]cost\\b|\\bcosts? (me )?nothing\\b|\\bfor free\\b|\\bfree[- ](tier|plan|tools?|stack|of cost)s?\\b|\\bat no cost\\b|\\bno money\\b|\\bcheap(ly|est)?\\b|\\bshoestring\\b|\\bzero budget\\b",
+        "why": "never say what it cost to build: to a business owner it reads as a free giveaway and kills the wish to buy. Say it was built lean and reliable, and name the specific thing it does"
+      },
+      {
         "rx": "\\bfree\\s+(for|to)\\s+(you|clients|customers|businesses|everyone|anyone)\\b",
-        "why": "the free part is how I built it, not what clients get; do not say the service is free"
+        "why": "do not suggest the service is free"
       }
     ]
   },
@@ -583,5 +588,9 @@
         ]
       ]
     }
+  },
+  "internal_do_not_post": {
+    "built_without_spending": "Everything I have built was made without spending a single rupee.",
+    "why": "Said to prospects it reads as 'he can do this for free for me too' and kills buying intent. It is told as lean, reliable engineering instead (see 'different'), never as a price."
   }
 }

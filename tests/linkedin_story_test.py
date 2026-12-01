@@ -162,14 +162,17 @@ assert SL.load()["linkedin-depth"]["count"] == 1 and "describes the tool in gene
 assert "A build post must lead with what is DIFFERENT" in lw.prompt(fx, "build", "lead-finder"), "the lesson reaches the next prompt"
 print("different-first test passed: generic builds rejected, differences lead, hype and false claims blocked, facts verified")
 
-# ------------------------------------------------------------------ built without spending a rupee (your own fact, backed by how the code is designed)
-assert fx["who"]["cost"] == "Everything I have built was made without spending a single rupee."
+# ------------------------------------------------------------------ cost is never a selling point (to a prospect "built for free" reads as "he will do mine for free")
+assert "cost" not in fx["who"] and fx["internal_do_not_post"]["built_without_spending"].startswith("Everything I have built")
+writer_facts = json.dumps({k: v for k, v in fx.items() if k not in ("internal_do_not_post", "never_say", "_help")}).lower()
+for bad in ("rupee", "without spending", "free tier", "for free", "no cost", "cheap"):
+    assert bad not in writer_facts, f"'{bad}' must not reach the writer"
+assert any(t["id"] == "built-to-run-lean" for t in fx["topics"]) and not any(t["id"] == "zero-rupee-stack" for t in fx["topics"])
+assert "internal_do_not_post" not in lw.prompt(fx, "story", "built-to-run-lean") and "single rupee" not in lw.prompt(fx, "build", "lead-finder")
+for phrase in ("I built all of it without spending a single rupee.", "It cost me nothing to build.", "I built it for free.", "Built on free tiers.", "It runs on a free plan.", "A zero-cost stack.",
+               "Built on a shoestring budget.", "Cheap to run.", "It cost me zero rupees.", "The service is free for clients.", "It is free for everyone."):
+    assert "never" in tags(GOOD + " " + phrase), phrase
+assert tags(GOOD + " I built it lean, with a budget for every part, so it keeps running without me watching it.") == [], "the same facts told as engineering are fine"
 for key in ("lead_finder", "localsignal", "content_system", "seo_agent", "sample_pages"):
-    assert any("rupee" in x["keys"] or "free" in x["keys"] for x in fx["built"][key]["different"]), key
-    assert any("free tools have no limits" in n for n in fx["built"][key]["never_imply"]), key
-zr = ls.topic_facts(fx, "zero-rupee-stack")
-assert zr["facts"][0].startswith("I built everything") and any("staying inside the limits" in f for f in zr["facts"]) and fx["topics"][5]["id"] == "zero-rupee-stack"
-assert tags(GOOD + " I built all of it without spending a single rupee.") == [], "the claim itself is allowed (no digits, no currency sign, no price)"
-assert "never" in tags(GOOD + " The service is free for clients.") and "never" in tags(GOOD + " It is free for everyone.")
-assert "pitchy" in tags(GOOD + " It costs ₹0 to run."), "a currency sign is still blocked: say rupee in words"
-print("zero-rupee facts test passed")
+    assert any(x["keys"] for x in fx["built"][key]["different"]) and any("never mention what it cost" in n for n in fx["built"][key]["never_imply"]), key
+print("cost-is-not-a-selling-point test passed")

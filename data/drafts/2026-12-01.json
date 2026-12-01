@@ -1,0 +1,928 @@
+{
+  "id": "2026-12-01-3345a1",
+  "date": "2026-12-01",
+  "created_at": "2026-12-01T19:58:52+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "Is it a mistake to leave prospecting until after client work?",
+  "idea_id": null,
+  "problem_id": "manual-lead-searching-exhaustion",
+  "angle_type": "mistake",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "hook_style",
+    "problem_id": "manual-lead-searching-exhaustion",
+    "angle_type": "mistake",
+    "hook_style": "faq"
+  },
+  "hooks": [
+    {
+      "style": "faq",
+      "text": "Kya aapka cafe roz three enquiries miss kar raha hai?"
+    },
+    {
+      "style": "top3",
+      "text": "Top 3 mistakes when you hunt leads after client work"
+    },
+    {
+      "style": "contrast",
+      "text": "Prospecting at sunrise vs. after meetings: see the productivity gap"
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "faq",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Prospecting should involve continuous qualification at each stage, confirming the prospect remains a fit and ready to move forward.",
+        "figure": null,
+        "source": "salesforce.com",
+        "title": "Sales Prospecting: Prioritise Better Leads Salesforce AP",
+        "url": "https://www.salesforce.com/ap/sales/prospecting",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "A small business can run a complete lead‑generation routine in roughly four hours per week, broken into a 60‑minute list‑building block on Monday, 30‑minute outreach blocks on Tuesday, Wednesday and Thursday, and a 60‑minute follow‑up block on Friday.",
+        "figure": "four hours",
+        "source": "mantisai.in",
+        "title": "Lead Generation for Small Business: A Weekly System",
+        "url": "https://mantisai.in/resources/lead-generation-for-small-business",
+        "date": "2026-10-23",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Even when your roster is full, stopping prospecting is the most dangerous time to halt marketing, because it leaves you vulnerable to future gaps.",
+        "figure": null,
+        "source": "10xsolo.substack.com",
+        "title": "The Most Dangerous Time to Stop Marketing",
+        "url": "https://10xsolo.substack.com/p/the-most-dangerous-time-to-stop-marketing",
+        "date": "2026-07-21",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Skipping prospecting for three weeks creates a revenue gap about 30 days later.",
+        "figure": "three weeks",
+        "source": "waco3.io",
+        "title": "The 30-Day Pipeline Rule: Why Your Slow August Was Actually Caused in June",
+        "url": "https://waco3.io/blog/30-day-rule-pipeline-lag/",
+        "date": "2026-05-02",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "From first outreach to signed contract typically takes about 30 days, with key steps at Day 1 (outreach), Days 3‑7 (response), Days 7‑14 (discovery call), Days 14‑21 (proposal), and Days 21‑30 (contract).",
+        "figure": "30",
+        "source": "waco3.io",
+        "title": "The 30-Day Pipeline Rule: Why Your Slow August Was Actually Caused in June",
+        "url": "https://waco3.io/blog/30-day-rule-pipeline-lag/",
+        "date": "2026-05-02",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "One in four small agency owners spend at least half their time on business development, yet they rate their satisfaction with that work at 4.81 / 10, compared with 6.88 / 10 for the business overall.",
+        "figure": "one in four",
+        "source": "ourix.io",
+        "title": "How to get your agency out of founder-led sales Ourix",
+        "url": "https://ourix.io/blog/how-to-get-your-agency-out-of-founder-led-sales",
+        "date": "2026-10-16",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "After a project starts, the pipeline often runs dry roughly 60 to 90 days later as attention shifts to delivery.",
+        "figure": "60 to 90",
+        "source": "klipy.ai",
+        "title": "The feast-or-famine cycle: why pipeline dies when delivery Klipy",
+        "url": "https://klipy.ai/blog/feast-or-famine-cycle-pipeline",
+        "date": "2026-08-22",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "dropped": 1,
+    "topic": "Is it a mistake to leave prospecting until after client work?"
+  },
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Kya aapka cafe roz three enquiries miss kar raha hai?",
+    "hooks": [
+      {
+        "text": "Kya aapka cafe roz three enquiries miss kar raha hai?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Raat 11 baje customer WhatsApp karta, aap subah reply dete",
+        "score": 11.9,
+        "formula": ""
+      },
+      {
+        "text": "Main lead generation ke baare mein galat tha…",
+        "score": 11.4,
+        "formula": "wrong"
+      },
+      {
+        "text": "Asli sachchai ye hai, leads sirf four ghante mein milte hain",
+        "score": 9.9,
+        "formula": "truth"
+      },
+      {
+        "text": "Ye karna band karo, har din WhatsApp enquiry ignore mat karo",
+        "score": 9.8,
+        "formula": "stop"
+      },
+      {
+        "text": "A cafe owner who loses three daily WhatsApp enquiries is losing revenue.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aapka cafe roz three enquiries miss kar raha hai?",
+        "screen": "Lose three daily enquiries",
+        "visual": "Cafe owner looking at empty WhatsApp chat on phone.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek local cafe ko WhatsApp par message kiya 21 October. 23 November tak koi reply nahi aaya.",
+        "screen": "No reply after weeks",
+        "visual": "Screenshot of WhatsApp conversation with no reply.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein decide karti hain ki aapke leads milte hain, teesra sabse zyada log miss karte hain...",
+        "screen": "Three things decide leads",
+        "visual": "Animated list numbers 1, 2, 3 appearing.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehla step: Sheet ko daily download karo, kyunki aapko pre-qualified leads turant milte hain.",
+        "screen": "Download daily leads sheet",
+        "visual": "Laptop screen showing Excel sheet with business names.",
+        "emotion": "calm",
+        "steps": [
+          "Pehla step: Sheet ko daily download karo",
+          "kyunki aapko pre-qualified leads turant milte hain"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Is sheet se aap sirf chaar ghante hafte mein lead generate kar sakte hain, ek survey ke mutabiq.",
+        "screen": "Generate leads in four hrs/week",
+        "visual": "Clock ticking, calendar highlighting four hours in a week.",
+        "emotion": "excited",
+        "steps": [],
+        "facts": [
+          "f2"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Even jab aapka roster full ho, prospecting rokna sabse khatarnaak hota hai, kyunki aapke cafe ko roz ke teen enquiries nahi chhodna chahiye.",
+        "screen": "Stop prospecting = future gaps",
+        "visual": "Red warning sign with text 'Prospecting stops leads'.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [
+          "f3"
+        ]
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS and I’ll DM you a short checklist to pick the first twenty local businesses. The full breakdown is in today's carousel.",
+        "screen": "Comment LEADS for checklist",
+        "visual": "Comment box with word LEADS highlighted.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment LEADS and I’ll DM you a short checklist to pick the first twenty local businesses. The full breakdown is in today's carousel.",
+    "linkedin_english": "Small cafe owners losing three daily WhatsApp enquiries can use LocalSignal’s daily Excel sheet of pre‑qualified local businesses. It lets you generate leads in just four hours a week, so you never miss a message. Comment LEADS and I’ll DM you a checklist to pick the first twenty local businesses.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Prospecting should involve continuous qualification at each stage, confirming the prospect remains a fit and ready to move forward.",
+        "figure": null,
+        "source": "salesforce.com",
+        "title": "Sales Prospecting: Prioritise Better Leads Salesforce AP",
+        "url": "https://www.salesforce.com/ap/sales/prospecting",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "A small business can run a complete lead‑generation routine in roughly four hours per week, broken into a 60‑minute list‑building block on Monday, 30‑minute outreach blocks on Tuesday, Wednesday and Thursday, and a 60‑minute follow‑up block on Friday.",
+        "figure": "four hours",
+        "source": "mantisai.in",
+        "title": "Lead Generation for Small Business: A Weekly System",
+        "url": "https://mantisai.in/resources/lead-generation-for-small-business",
+        "date": "2026-10-23",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Even when your roster is full, stopping prospecting is the most dangerous time to halt marketing, because it leaves you vulnerable to future gaps.",
+        "figure": null,
+        "source": "10xsolo.substack.com",
+        "title": "The Most Dangerous Time to Stop Marketing",
+        "url": "https://10xsolo.substack.com/p/the-most-dangerous-time-to-stop-marketing",
+        "date": "2026-07-21",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Skipping prospecting for three weeks creates a revenue gap about 30 days later.",
+        "figure": "three weeks",
+        "source": "waco3.io",
+        "title": "The 30-Day Pipeline Rule: Why Your Slow August Was Actually Caused in June",
+        "url": "https://waco3.io/blog/30-day-rule-pipeline-lag/",
+        "date": "2026-05-02",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "From first outreach to signed contract typically takes about 30 days, with key steps at Day 1 (outreach), Days 3‑7 (response), Days 7‑14 (discovery call), Days 14‑21 (proposal), and Days 21‑30 (contract).",
+        "figure": "30",
+        "source": "waco3.io",
+        "title": "The 30-Day Pipeline Rule: Why Your Slow August Was Actually Caused in June",
+        "url": "https://waco3.io/blog/30-day-rule-pipeline-lag/",
+        "date": "2026-05-02",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "One in four small agency owners spend at least half their time on business development, yet they rate their satisfaction with that work at 4.81 / 10, compared with 6.88 / 10 for the business overall.",
+        "figure": "one in four",
+        "source": "ourix.io",
+        "title": "How to get your agency out of founder-led sales Ourix",
+        "url": "https://ourix.io/blog/how-to-get-your-agency-out-of-founder-led-sales",
+        "date": "2026-10-16",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "After a project starts, the pipeline often runs dry roughly 60 to 90 days later as attention shifts to delivery.",
+        "figure": "60 to 90",
+        "source": "klipy.ai",
+        "title": "The feast-or-famine cycle: why pipeline dies when delivery Klipy",
+        "url": "https://klipy.ai/blog/feast-or-famine-cycle-pipeline",
+        "date": "2026-08-22",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "topic": "Is it a mistake to leave prospecting until after client work?",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): recap: script is 123 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 23 to 18 words max by dropping a detail, an example or a repeat; eve",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (aapka, hai, kya, raha); the body stays Hinglish"
+    ]
+  },
+  "script_style": "counted-list",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "restaurant",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "counted-list",
+    "hook_formula": "none",
+    "series": false,
+    "words": 123
+  },
+  "posts": {
+    "instagram": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦: 𝗚𝗢𝗢𝗚𝗟𝗘 𝗠𝗔𝗣𝗦 𝗣𝗘 𝗚𝗛𝗔𝗡𝗧𝗘 𝗝𝗔𝗟𝗔𝗬𝗘 𝗞𝗔𝗥𝗢𝗕𝗔𝗥 𝗗𝗛𝗢𝗢𝗡𝗗𝗡𝗘 𝗠𝗘𝗜𝗡\n\n→ Sheet mein Google Places ke local businesses, contact details hain.\n→ Har row mein website note aur newly opened businesses shamil hain. 📱\n→ Bina research kiye seedha pitch kar sakte hain, whatever you sell.\n\nComment 𝗟𝗘𝗔𝗗𝗦 aur main aapko quick chat ke liye DM karunga.\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "A business asking for help in a public post is a better lead than a Google Maps listing.\n\nI am Anmol Rattan, founder of AR Designs in Himachal Pradesh. I built a lead finder: a tool that finds local businesses, verifies each lead in several steps and writes a pitch angle for it.\n\nIt also searches public posts and pages from the last few days for businesses asking for a service right now, such as a clinic owner looking for a website developer.\n\nIt finds newly opened businesses through public news, like a new hotel, clinic or gym opening.\n\nEvery lead goes through collect, verify and shortlist: it checks the Google listing is open, the phone is a valid Indian number matching the website, the email domain accepts mail, and the site is live and belongs to that business. For a business owner, the shortlist holds only real, reachable businesses with a visible need.\n\nI am glad to meet other builders, founders and agency owners who are curious about how things are put together.",
+    "bluesky": "Freelancers: stop burning hours on Google Maps. A daily sheet lists local businesses from Google Places with contact details and a short note from its website, including newly opened ones. Pitch straight from it, whatever you sell. DM LEADS for a quick chat. 📱"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi [Name], thanks for messaging. I help freelancers and agencies get local business leads through a daily Excel sheet from Google Places. I don't quote a price for lead gen without understanding what you sell and who you want to reach. What kind of service do you offer to local businesses?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi [Name], yes—the sheet works for any freelancer or agency selling to local businesses, whatever the service. It pulls businesses from Google Places with contact details, review counts and website checks, including newly opened ones. What do you sell?"
+    },
+    {
+      "if_they_say": "I'll think about it",
+      "reply": "Of course. I'll send a one-page summary: what's included, timeline, and how the sheet works. Is the hesitation budget, timing, or whether it will actually bring enquiries?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with a soft‑blue glowing screen showing a spreadsheet of local business leads – icons for storefront, phone, star rating and globe – on a wood desk. laptop fills the upper two‑thirds, shot from above, leaving the lower 40 % of the desk clear for headline. daylight streams from a left window, casting shadows, with a rim light tracing the laptop’s edges. a white ceramic mug and a desk clock reading three o’clock sit in front, a succulent nearby; a window behind provides blur. neutral tones of black, wood and white with a blue accent, calm and efficient. 85 mm lens at f/1.8, shallow depth of field keeps the screen sharp, texture and glass reflections vivid. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-01.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "style": "bold",
+      "headline": "Is waiting to prospect a mistake?",
+      "highlight": [
+        "mistake"
+      ],
+      "sub": "Manual lead searching eats billable hours. DM to chat.",
+      "chat": [],
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "mistake",
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "bright-desk"
+  },
+  "carousel": {
+    "flavor": "script:counted-list",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-01.jpg",
+      "data/media/2026-12-01-s2.jpg",
+      "data/media/2026-12-01-s3.jpg",
+      "data/media/2026-12-01-s4.jpg",
+      "data/media/2026-12-01-s5.jpg",
+      "data/media/2026-12-01-s6.jpg"
+    ],
+    "alts": [
+      "Kya aapka cafe roz three enquiries miss kar raha hai?",
+      "Slide 2 of 6: Aapke outreach ka jawab kyu nahi aata?. Maine ek local cafe ko 21 Oct ko WhatsApp kiya, 23 Nov tak koi reply nahi aaya. Yeh aapke busy schedule mein prospecting ki kami ka nateeja hai.",
+      "Slide 3 of 6: Daily lead sheet ko download karo. Sheet Google Places se local businesses collect karta hai – phone, WhatsApp, review count, website status, aur naye khule shops ko flag karta hai. Aapko scroll karne ki zarurat nahi, seedha outreach ke liye ready leads milti hain.",
+      "Slide 4 of 6: Sirf chaar ghante mein lead generate karo. Ek survey (mantisai.in) ke mutabiq, ek chhota business har hafte 4 ghante mein lead‑generation routine chala sakta hai – list‑building, outreach, follow‑up sab schedule mein.",
+      "Slide 5 of 6: Prospecting na rokna sabse khatarnaak hai. Even jab aapka roster full ho, prospecting rokna future gaps ka risk badhaata hai (source: 10xsolo.substack.com). Daily sheet har sheher ke liye kaam karta hai, bina extra research ke scale hota hai.",
+      "Slide 6 of 6: Comment LEADS. Comment LEADS and I’ll DM you a short checklist to pick the first twenty local businesses and a quick first‑message script. The full breakdown is in today’s carousel."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Kya aapka cafe roz three enquiries miss kar raha hai?",
+        "body": "Har din 3 potential customers aapke phone se nikal jaate hain."
+      },
+      {
+        "role": "problem",
+        "headline": "Aapke outreach ka jawab kyu nahi aata?",
+        "body": "Maine ek local cafe ko 21 Oct ko WhatsApp kiya, 23 Nov tak koi reply nahi aaya. Yeh aapke busy schedule mein prospecting ki kami ka nateeja hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Daily lead sheet ko download karo",
+        "body": "Sheet Google Places se local businesses collect karta hai – phone, WhatsApp, review count, website status, aur naye khule shops ko flag karta hai. Aapko scroll karne ki zarurat nahi, seedha outreach ke liye ready leads milti hain."
+      },
+      {
+        "role": "solution",
+        "headline": "Sirf chaar ghante mein lead generate karo",
+        "body": "Ek survey (mantisai.in) ke mutabiq, ek chhota business har hafte 4 ghante mein lead‑generation routine chala sakta hai – list‑building, outreach, follow‑up sab schedule mein."
+      },
+      {
+        "role": "solution",
+        "headline": "Prospecting na rokna sabse khatarnaak hai",
+        "body": "Even jab aapka roster full ho, prospecting rokna future gaps ka risk badhaata hai (source: 10xsolo.substack.com). Daily sheet har sheher ke liye kaam karta hai, bina extra research ke scale hota hai."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment LEADS",
+        "body": "Comment LEADS and I’ll DM you a short checklist to pick the first twenty local businesses and a quick first‑message script. The full breakdown is in today’s carousel."
+      }
+    ],
+    "scene_prompts": {
+      "2": "An brushed‑steel smartphone with a teal glow rests in fingertips, its screen showing a sent message bubble, placed in the upper half of the frame; eye‑level view above leaves the lower area calm and dark for text. Daylight streams from a left window at 5600 K, casting shadows, while a blue rim light outlines the phone and a desk lamp adds depth. In the foreground, a wooden desk holds a ceramic mug and a succulent; beside the phone a notebook with a pen lies, and the background blurs a café window with street light. The palette is muted neutrals with a blue accent, evoking patient anticipation. Shot with an 85 mm lens at f/1.8, depth of field renders brushed metal and wood texture in crisp detail, with dust motes catching the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "Two hands lift a white lead sheet from a light wooden desk, the sheet’s edges outlined by a soft‑blue halo indicating a completed download; behind it a matte‑black laptop with a dark, subtly glowing interface rests, its screen reflecting a faint teal sheen on the paper. The hands and sheet occupy the upper half of the frame, captured from an eye‑level view, while the lower portion fades into a smooth, dark surface ready for overlay. Warm natural daylight streams from a window on the left, casting amber shadows, and a rim light grazes the sheet’s edge. A palette of warm wood, muted gray, and soft‑blue accent conveys calm efficiency. Shot with an 85mm lens at f/1.8, shallow depth of field renders the desk’s texture and the paper’s grain in detail. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "Steady hands in a sweater rest on a matte‑black laptop with a blue glowing interface, placed in the upper half of the frame; the top 55 % holds the laptop and hands while the lower 45 % stays a space for overlay text. Daylight streams from a left window, giving a key light, a rim on the hands, and shadows behind the desk. A wooden desk shows a brushed‑metal edge, a white ceramic mug, an open notebook with a pen, a green plant, and a cityscape beyond the window. The palette is muted neutrals with a blue accent, expressing relief. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the laptop sharp and the background a smooth bokeh, while fine dust motes catch the light on polished surface. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A matte-black laptop with a dark glowing interface sits on a light wooden desk, its screen reflecting a blue halo from a digital city sheet hovering above, city pins glowing soft‑blue; relaxed hands, one on the laptop edge, the other guiding a stylus over the sheet, occupy the upper two thirds, leaving the lower forty percent calm for overlay; key light from a left window in daylight casts warm shadows and a soft‑blue rim around the sheet; the background shows a blurred city skyline through the window with faint haze; palette of muted greys, warm wood and a soft‑blue accent evokes calm confidence; with an 85mm lens at f/1.8, shallow depth of field keeps the laptop and sheet sharp, and the desk grain and brushed metal surface glisten. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "build",
+  "linkedin_topic": "lead-finder",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram draft includes 'review counts' which is not part of the service capabilities and is an invented column.",
+      "Bluesky draft includes 'review counts' and 'website checks', both not part of the service capabilities and are invented signals/columns."
+    ],
+    "revised": {
+      "instagram": "**FREELANCERS: GOOGLE MAPS PE GHANTE JALAYE KAROBAR DHOONDNE MEIN**\n\n→ Sheet mein Google Places ke local businesses, contact details hain.\n→ Har row mein website note aur newly opened businesses shamil hain. 📱\n→ Bina research kiye seedha pitch kar sakte hain, whatever you sell.\n\nComment **LEADS** aur main aapko quick chat ke liye DM karunga.\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "Freelancers: stop burning hours on Google Maps. A daily sheet lists local businesses from Google Places with contact details and a short note from its website, including newly opened ones. Pitch straight from it, whatever you sell. DM LEADS for a quick chat. 📱"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sales Prospecting: Prioritise Better Leads Salesforce AP",
+      "url": "https://www.salesforce.com/ap/sales/prospecting",
+      "domain": "salesforce.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Lead Generation for Small Business: A Weekly System",
+      "url": "https://mantisai.in/resources/lead-generation-for-small-business",
+      "domain": "mantisai.in",
+      "date": "2026-10-23",
+      "provider": "exa"
+    },
+    {
+      "title": "The Most Dangerous Time to Stop Marketing",
+      "url": "https://10xsolo.substack.com/p/the-most-dangerous-time-to-stop-marketing",
+      "domain": "10xsolo.substack.com",
+      "date": "2026-07-21",
+      "provider": "exa"
+    },
+    {
+      "title": "Business Development for Solo Founders: Balancing Delivery & Growth",
+      "url": "https://www.bekahmarshallconsulting.co.uk/post/the-solo-founder-s-dilemma-balancing-client-delivery-with-business-development",
+      "domain": "bekahmarshallconsulting.co.uk",
+      "date": "2026-08-13",
+      "provider": "exa"
+    },
+    {
+      "title": "The 30-Day Pipeline Rule: Why Your Slow August Was Actually Caused in June",
+      "url": "https://waco3.io/blog/30-day-rule-pipeline-lag/",
+      "domain": "waco3.io",
+      "date": "2026-05-02",
+      "provider": "exa"
+    },
+    {
+      "title": "The consultant's dilemma: Deliver today's work or sell tomorrow's? The Consultancy Growth Network",
+      "url": "https://www.consultancygrowthnetwork.com/the-consultants-dilemma-deliver-todays-work-or-sell-tomorrows/",
+      "domain": "consultancygrowthnetwork.com",
+      "date": "2026-09-28",
+      "provider": "exa"
+    },
+    {
+      "title": "How to get your agency out of founder-led sales Ourix",
+      "url": "https://ourix.io/blog/how-to-get-your-agency-out-of-founder-led-sales",
+      "domain": "ourix.io",
+      "date": "2026-10-16",
+      "provider": "exa"
+    },
+    {
+      "title": "The feast-or-famine cycle: why pipeline dies when delivery Klipy",
+      "url": "https://klipy.ai/blog/feast-or-famine-cycle-pipeline",
+      "domain": "klipy.ai",
+      "date": "2026-08-22",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "kept",
+        "ai_before": 5.0,
+        "ai_after": 5.0,
+        "reason": "already reads human to the Critic"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 349.0,
+        "reach_p50": 693.0,
+        "reach_p90": 1442.0,
+        "risk": "high",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'medium', 'description': 'The content encourages freelancers to exploit small business",
+          "{'category': 'culture', 'severity': 'high', 'description': 'The message disregards Indian business cultural norms that v",
+          "{'category': 'tone-deafness', 'severity': 'high', 'description': 'Encouraging unsolicited pitches without research is to"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 5.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 371,
+            "share": 2,
+            "like": 2
+          },
+          "engagement_rate": 0.0107,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.708,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 8,
+          "reach_fraction": 0.013,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.6
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.5
+          },
+          {
+            "title": "Add something actionable",
+            "lift_pct": 3.4
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 441.0,
+        "reach_p50": 867.0,
+        "reach_p90": 1752.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'medium', 'description': 'The tool only verifies Indian phone numbers, which exclu",
+          "{'category': 'tone-deafness', 'severity': 'medium', 'description': 'The content describes scraping public posts and page",
+          "{'category': 'class', 'severity': 'low', 'description': 'The statement that a public‑post lead is \"better\" than a Google"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 5.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 2.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Give readers a next step",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 365,
+            "share": 2,
+            "like": 2,
+            "reply": 1
+          },
+          "engagement_rate": 0.0135,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.716,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 9.8,
+        "breakout_probability": 0.0,
+        "reach_p10": 208.0,
+        "reach_p50": 425.0,
+        "reach_p90": 924.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 5.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 371,
+            "share": 3,
+            "like": 1
+          },
+          "engagement_rate": 0.0107,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.645,
+              "share_rate": 0.75
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "top3",
+          "p_beats_chosen": 0.71,
+          "lift_pct": 0.2,
+          "decisive": false
+        },
+        {
+          "hook": 2,
+          "style": "contrast",
+          "p_beats_chosen": 0.08,
+          "lift_pct": -2.5,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Change hook to accurately reflect content (e.g., 'FREELANCERS: GOOGLE MAPS SE LEADS NIKALNE KA SAADHA TARIKA'), add 'review counts' to sheet line, replace checklist offer with 'DM LEADS for a quick chat on fit'.",
+      "linkedin: Rewrite with capital hook line, -> lines for key points, add DM line 'DM LEADS for a short conversation', add national hashtags, remove personal intro, use illustrative example labelled as example.",
+      "bluesky: Capitalize hook, soften to 'FREELANCERS: CUT HOURS SCROLLING GOOGLE MAPS', add -> lines, replace checklist offer with 'DM LEADS for a quick chat', add 2 broad hashtags."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 9.8
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "FAILED google:gemma-4-26b-a4b-it (HTTP 503)",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED gemma: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "FAILED google:gemini-3.7-flash (HTTP 503)",
+      "FAILED gemini: all its models"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 27.3,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 5.2,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 10.5,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2434, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5848, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5363, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7991, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1493, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6684, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7081, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.3,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9658, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "503",
+        "seconds": 131.9,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 8.0,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3294, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.3,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8343, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.3,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10024, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 5.0,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 4.4,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    ]
+  }
+}

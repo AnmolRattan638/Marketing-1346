@@ -1210,5 +1210,15 @@
     "mistake": "sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question"
    }
   ]
+ },
+ "linkedin-pitchy": {
+  "count": 1,
+  "rule": "LinkedIn is personal, not an ad: no DM, price, 'pay after approval', discount, urgency or hire-me language; say it in plain words.",
+  "recent": [
+   {
+    "on": "2026-12-01",
+    "mistake": "linkedin[pitchy]: \"need a website\" sells; today is not a pitch day. Remove every offer and invitation to hire"
+   }
+  ]
  }
 }

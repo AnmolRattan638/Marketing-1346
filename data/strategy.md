@@ -1,3 +1,5 @@
-- Rotate to **top3** or **contrast** hooks (learning loop shows 1.5× and 1.44× median); stop using **question** hooks (0.97× angle, 35% of comparison per reach).
-- Avoid repeating "robotic chatbot" myth or "manual vs digital" comparison — already used 2× in 14 days.
-- Every post must read like a developer sharing real work, never an ad; no demo claims, no invented results.
+- Rotate to **contrast** or **top3** hooks for lead gen; stop using only question hooks.
+- Use **carousel** format (self-test-signs or bold-slow-reveal) instead of reels/images; reels lose 63% in 3s.
+- Write as a developer showing real work, never ad copy; no demos, samples, or niche targeting.
+- Describe lead sheet generally: local businesses from Google Places with contact details, review counts, website checks, including newly opened ones.
+- End every post with a soft CTA to DM for a short conversation or pay-after-approval offer.

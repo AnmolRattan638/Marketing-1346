@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "stage": "brand new under 100 followers",
   "followers": 7,
-  "summary": "Weakest area: hook retention — reels lose 63% viewers in first 3 seconds, last 3 posts zero engagement, median engagement 0 across platforms. Bio violates brand rules: niche, region, timeframe, free offer outside website posts.",
-  "guidance": "- Rotate to **top3** or **contrast** hooks (learning loop shows 1.5× and 1.44× median); stop using **question** hooks (0.97× angle, 35% of comparison per reach).\n- Avoid repeating \"robotic chatbot\" myth or \"manual vs digital\" comparison — already used 2× in 14 days.\n- Every post must read like a developer sharing real work, never an ad; no demo claims, no invented results.",
+  "summary": "Instagram has 7 followers, -1 in 7 days, last 3 posts zero engagement, 63% reel skip rate in first 3s. Bio violates rules: niche targets (hotels/cafes/gyms/homestays), region lock (Himachal), promises '24 hrs' and free site check outside website posts. Lead gen is top service (1.53x) but only 9 posts. Contrast/top3/question hooks and carousel formats work best.",
+  "guidance": "- Rotate to **contrast** or **top3** hooks for lead gen; stop using only question hooks.\n- Use **carousel** format (self-test-signs or bold-slow-reveal) instead of reels/images; reels lose 63% in 3s.\n- Write as a developer showing real work, never ad copy; no demos, samples, or niche targeting.\n- Describe lead sheet generally: local businesses from Google Places with contact details, review counts, website checks, including newly opened ones.\n- End every post with a soft CTA to DM for a short conversation or pay-after-approval offer.",
   "instructions": {
-    "research": "Find 2-3 common chatbot pain points Indian small businesses mention in public forums (e.g. \"same 5 questions daily\", \"lost leads after hours\") — no niche focus.",
-    "analysis": "Compare the last 2 chatbot posts (comparison + question hooks) — note which phrasing got any saves/shares; use that pattern for today's top3 hook.",
-    "writer": "Write a top3 carousel: \"3 signs your WhatsApp replies are costing you enquiries\" — generic examples (cafe, gym, coaching), soft wording, end with \"Pay after approval. DM for honest fit check.\"",
-    "image": "Create a desk-glow style carousel cover (1.44× median) showing a phone screen with 3 blurred chat bubbles — no brand logos, no business names.",
-    "video": "Skip video today; carousel format earns 100% more per reach than images per learning loop."
+    "research": "Find 3-5 real examples of Indian freelancers/agencies complaining on LinkedIn/Twitter about wasting hours on Google Maps finding contact details; note exact phrases they use.",
+    "analysis": "Compare the last 3 lead gen posts (Nov 19, 23, 27) — all used comparison hooks; today must use a **top3** or **contrast** hook instead.",
+    "writer": "Write a lead gen post using a **top3** hook: 'Top 3 ways freelancers burn hours on Google Maps instead of closing deals.' Keep it under 130 words, no niche/region, end with 'DM me — pay after approval or just a quick chat.'",
+    "image": "Create a carousel (3 slides) using **bold-slow-reveal** style: slide 1 shows a blurred spreadsheet, slide 2 reveals '3 hours lost', slide 3 shows '1 curated list → 0 hours searching'. Use desk-glow aesthetic.",
+    "video": "Skip video today; carousel format outperforms reels 3x on this account."
   },
   "manual_tips": [
-    "Update Instagram bio to: \"Websites, AI chatbots & lead lists for small businesses across India. Pay after approval. DM for honest advice.\" (removes niche, region, timeframe, free offer).",
-    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition — no self-promo, just genuine insight.",
-    "Reply to any story mentions or tags within 2 hours to signal activity to algorithm."
+    "Update Instagram bio to: 'AI chatbots • Animated ads • Lead lists • Websites for small businesses across India. Pay after approval. DM for a quick chat.' (removes niche, region, timeframe, free offer)",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing lead gen pain points — no pitching, just empathy or a useful observation.",
+    "Post the carousel to LinkedIn as well (first post in 30 days); tag no one, use broad hashtags #FreelanceIndia #LeadGeneration #GetClients"
   ],
   "weak_signals": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "11 posts in 7 days and followers changed by -1"
+      "detail": "8 posts in 7 days and followers changed by -1"
     },
     {
       "id": "high_skip_rate",
@@ -35,12 +35,12 @@
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'animated_ads' earns 0% of what 'lead_gen' earns per person reached"
+      "detail": "by service, 'animated_ads' earns 0% of what 'website' earns per person reached"
     },
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'question' earns 35% of what 'comparison' earns per person reached"
+      "detail": "by hook style, 'comparison' earns 37% of what 'contrast' earns per person reached"
     },
     {
       "id": "weak_format",
@@ -55,7 +55,7 @@
     {
       "id": "follower_stall",
       "platform": "bluesky",
-      "detail": "6 posts in 7 days and followers changed by +0"
+      "detail": "5 posts in 7 days and followers changed by +0"
     }
   ]
 }

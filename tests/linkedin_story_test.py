@@ -22,6 +22,8 @@ for _ in range(15):
     m, t = ls.choose(fx, h); seq.append(m); h.append({"mode": m, "topic": t})
 assert seq[0] == "intro" and seq.count("pitch") == 3 and [i for i, m in enumerate(seq) if m == "pitch"] == [4, 9, 14], seq
 assert "pitch" not in seq[:4] and all(seq[i] != "pitch" or seq[i - 1] != "pitch" for i in range(1, 15))
+for _ in range(25):                                          # a longer run, so every story topic has had its turn
+    m, t = ls.choose(fx, h); h.append({"mode": m, "topic": t})
 pool = {t["id"] for t in fx["topics"] if t["mode"] == "story"}
 seen_t = set()
 for x in h:                                                  # a story topic (told on a story day or under a pitch) repeats only after ALL of them were used
@@ -30,7 +32,7 @@ for x in h:                                                  # a story topic (to
             assert seen_t == pool, (x["topic"], seen_t)
             break
         seen_t.add(x["topic"])
-assert seen_t == pool or len(h) < 13
+assert seen_t == pool
 # 2. the gate: each of your rules, with a concrete reason
 def tags(text, mode="story", pitch=()): return sorted({p.split("]")[0].split("[")[1] for p in ls.problems(text, mode, fx, pitch)})
 assert "pitchy" in tags(GOOD + "\n\nDM SITE and pay after approval.") and "pitchy" in tags(GOOD.replace("connect", "connect, prices start at ₹999"))
@@ -159,3 +161,15 @@ assert r["post"] == DIFF and r["attempts"] == 2 and "linkedin[depth]" in seen2[1
 assert SL.load()["linkedin-depth"]["count"] == 1 and "describes the tool in general terms" in SL.load()["linkedin-depth"]["recent"][-1]["mistake"]
 assert "A build post must lead with what is DIFFERENT" in lw.prompt(fx, "build", "lead-finder"), "the lesson reaches the next prompt"
 print("different-first test passed: generic builds rejected, differences lead, hype and false claims blocked, facts verified")
+
+# ------------------------------------------------------------------ built without spending a rupee (your own fact, backed by how the code is designed)
+assert fx["who"]["cost"] == "Everything I have built was made without spending a single rupee."
+for key in ("lead_finder", "localsignal", "content_system", "seo_agent", "sample_pages"):
+    assert any("rupee" in x["keys"] or "free" in x["keys"] for x in fx["built"][key]["different"]), key
+    assert any("free tools have no limits" in n for n in fx["built"][key]["never_imply"]), key
+zr = ls.topic_facts(fx, "zero-rupee-stack")
+assert zr["facts"][0].startswith("I built everything") and any("staying inside the limits" in f for f in zr["facts"]) and fx["topics"][5]["id"] == "zero-rupee-stack"
+assert tags(GOOD + " I built all of it without spending a single rupee.") == [], "the claim itself is allowed (no digits, no currency sign, no price)"
+assert "never" in tags(GOOD + " The service is free for clients.") and "never" in tags(GOOD + " It is free for everyone.")
+assert "pitchy" in tags(GOOD + " It costs ₹0 to run."), "a currency sign is still blocked: say rupee in words"
+print("zero-rupee facts test passed")

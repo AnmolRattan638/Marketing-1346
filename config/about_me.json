@@ -4,7 +4,8 @@
     "name": "Anmol Rattan",
     "title": "Founder, AR Designs",
     "based": "Himachal Pradesh, India",
-    "experience": "About one year of hands-on work: freelancing, projects and jobs."
+    "experience": "About one year of hands-on work: freelancing, projects and jobs.",
+    "cost": "Everything I have built was made without spending a single rupee."
   },
   "client_work": [
     "I built the website for a homestay in Dehradun. It was a paying client and they now have their own website.",
@@ -81,6 +82,14 @@
             "agenc",
             "rejected"
           ]
+        },
+        {
+          "say": "It is built to run on free tiers: it finds leads every day but emails the shortlist once a week, search credits are budgeted per run, and optional AI steps switch themselves off when a limit is hit. I built it without spending a single rupee.",
+          "keys": [
+            "rupee",
+            "free",
+            "budget"
+          ]
         }
       ],
       "scale": [
@@ -89,7 +98,8 @@
       ],
       "never_imply": [
         "that it logs in to Instagram, Facebook or LinkedIn, scrapes private data or buys contact data (it reads public pages and posts only)",
-        "that other people or clients use it"
+        "that other people or clients use it",
+        "that free tools have no limits or will stay free forever"
       ]
     },
     "sample_pages": {
@@ -121,13 +131,22 @@
             "open it",
             "link"
           ]
+        },
+        {
+          "say": "The sample pages are published for free on GitHub Pages from a separate public repo, so each lead gets a link with no hosting bill and the private lead list stays private.",
+          "keys": [
+            "free",
+            "github pages",
+            "private"
+          ]
         }
       ],
       "scale": [
         "More than 6,000 sample pages have been generated."
       ],
       "never_imply": [
-        "that the sample pages are websites built for paying clients"
+        "that the sample pages are websites built for paying clients",
+        "that free tools have no limits or will stay free forever"
       ]
     },
     "localsignal": {
@@ -173,6 +192,14 @@
             "api keys",
             "billing"
           ]
+        },
+        {
+          "say": "I built it without spending a rupee: the pages and the serverless functions run on Netlify, and the daily runs use GitHub Actions.",
+          "keys": [
+            "rupee",
+            "free",
+            "netlify"
+          ]
         }
       ],
       "scale": [
@@ -180,7 +207,8 @@
       ],
       "never_imply": [
         "that it has outside users or paying customers",
-        "that anyone pays for it"
+        "that anyone pays for it",
+        "that free tools have no limits or will stay free forever"
       ]
     },
     "content_system": {
@@ -236,13 +264,23 @@
           "keys": [
             "hinglish"
           ]
+        },
+        {
+          "say": "I built it without spending a single rupee. When one free AI provider or key hits its limit, it waits, then switches to another one, so the daily run keeps going.",
+          "keys": [
+            "rupee",
+            "free",
+            "switches",
+            "limit"
+          ]
         }
       ],
       "scale": [
         "More than 17,000 lines of Python, 84 test files and 13 automated workflows."
       ],
       "never_imply": [
-        "that it replaces human judgement or guarantees results"
+        "that it replaces human judgement or guarantees results",
+        "that free tools have no limits or will stay free forever"
       ]
     },
     "seo_agent": {
@@ -270,13 +308,23 @@
             "search console",
             "bing"
           ]
+        },
+        {
+          "say": "I built it without spending a rupee: GitHub Actions runs it every two weeks and Netlify builds the preview of each draft.",
+          "keys": [
+            "rupee",
+            "free",
+            "github actions",
+            "netlify"
+          ]
         }
       ],
       "scale": [
         "About 1,300 lines of Python in 16 files."
       ],
       "never_imply": [
-        "any ranking, traffic or lead results"
+        "any ranking, traffic or lead results",
+        "that free tools have no limits or will stay free forever"
       ]
     },
     "websites": {
@@ -350,6 +398,16 @@
         "I built Lead Finder for my own outreach.",
         "Then I turned it into a platform, LocalSignal, where anyone picks what they sell and where, and gets leads by email.",
         "So far I am the only user."
+      ]
+    },
+    {
+      "id": "zero-rupee-stack",
+      "mode": "story",
+      "facts": [
+        "I built everything I have built so far without spending a single rupee.",
+        "It runs on free tiers: GitHub Actions for the scheduling, Netlify for the hosting, GitHub Pages for the sample sites, and several free AI model plans.",
+        "The hard part is staying inside the limits: search credits are budgeted per run, optional AI steps switch themselves off, the lead email goes out weekly, and the content system switches to another free provider or key when one runs out.",
+        "So what it cost me was time, not money."
       ]
     },
     {
@@ -455,6 +513,10 @@
       {
         "rx": "\\b(my|our)\\s+(users|customers|clients)\\s+(use|love|rely)\\b|\\b(people|businesses|clients|customers)\\s+(already\\s+)?(use|are using|pay for)\\s+(it|localsignal|lead finder)\\b",
         "why": "nobody besides me uses LocalSignal or Lead Finder yet"
+      },
+      {
+        "rx": "\\bfree\\s+(for|to)\\s+(you|clients|customers|businesses|everyone|anyone)\\b",
+        "why": "the free part is how I built it, not what clients get; do not say the service is free"
       }
     ]
   },

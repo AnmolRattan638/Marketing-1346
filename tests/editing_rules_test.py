@@ -92,16 +92,16 @@ g = graphics.resolve_graphic({"narration": "x", "graphic": {"layout": "hook", "h
 assert g["hook"]["variant"] == "slam"
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from src.agents import scriptwriter as _sw          # the short budget
-assert _sw.TOTAL_WORDS[1] <= 70 and _sw.TOTAL_WORDS[0] >= 40
+assert _sw.TOTAL_WORDS == (80, 118)          # 30-45 s, the length the viral reels share
 print("experiment ok")
 
 # English hook and CTA, short COMPLETE sentences everywhere
-_sw.TOTAL_WORDS = (45, 68)
+_sw.TOTAL_WORDS = (45, 68)      # these short fixtures only test the language rules
 ok = [{"beat": "pain", "line": "Listen if you own a cafe. Your WhatsApp is losing customers."},
       {"beat": "poke", "line": "Customer ne raat 11 baje message kiya. Aapne subah reply diya. Tab tak woh chala gaya."},
       {"beat": "cta", "line": "Want this for your cafe? Comment BOT. I will send you a short checklist."}]
 assert _sw.language_problems(ok) == [], _sw.language_problems(ok)
-hi = [{"beat": "pain", "line": "Cafe ka WhatsApp raat 11 baje baja, reply subah tak nahi aaya aur customer chala gaya"}] + ok[1:2] + [{"beat": "cta", "line": "Comment BOT likho aur main checklist bhejunga"}]
+hi = [{"beat": "pain", "line": "Cafe ka WhatsApp raat 11 baje baja, reply subah tak nahi aaya aur customer chala gaya kyunki kisi ne usse jawab nahi diya aur woh seedha dusri jagah chala gaya"}] + ok[1:2] + [{"beat": "cta", "line": "Comment BOT likho aur main checklist bhejunga"}]
 pr = _sw.language_problems(hi)
 assert any(p.startswith("pain: language:") for p in pr) and any(p.startswith("pain: sentences:") for p in pr) and any(p.startswith("cta: language:") for p in pr), pr
 assert all(_sw.is_soft(p) for p in pr)

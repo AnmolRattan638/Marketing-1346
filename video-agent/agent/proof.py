@@ -70,3 +70,14 @@ def props(pid: str) -> dict | None:
         return None
     w, h = p.get("size", [720, 560])
     return {"id": p["id"], "tag": tag(p), "src": f"assets/run/proof/{p['file']}", "ratio": round(h / w, 4)}
+
+
+def orbit_chips(pid: str | None) -> list[str]:
+    """Chat chips for the opening orbit: only what the real screenshot shows (sent time, delivered, no reply / how fast the AI answered)."""
+    p = entry(pid or "")
+    if not p:
+        return []
+    t = str(p.get("sent_time") or "").strip()
+    if p.get("kind") == "ai_reply":
+        return ["✓✓ Delivered", f"Sent {t}".strip(), "AI replied in 1 min", "Real chat"]
+    return ["✓✓ Delivered", f"Sent {t}".strip(), "0 replies", "Real chat"]

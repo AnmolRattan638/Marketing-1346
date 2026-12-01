@@ -128,7 +128,7 @@ def behind_word(text: str, cuts: list[dict], hook_frames: int) -> dict | None:
     return {"text": max(ws, key=len).upper()[:14], "f": 6, "n": hook_frames - 6}
 
 
-def presenter(built: list, scene_frames: list[int], cfg: dict, fps: int, has_outro: bool, texts: list[str] | None = None, beats: list[str | None] | None = None, words: list[list[dict]] | None = None) -> dict | None:
+def presenter(built: list, scene_frames: list[int], cfg: dict, fps: int, has_outro: bool, texts: list[str] | None = None, beats: list[str | None] | None = None, words: list[list[dict]] | None = None, orbit_chips: list[str] | None = None) -> dict | None:
     """The permanent presenter: one block for the whole reel (poses, voice loudness for every frame, pose cuts, and where he is hidden). None when switched off.
     The window stays out of the hook (first scene, a full-screen opening), out of the big avatar scenes (he is already there) and out of the logo end."""
     a = cfg.get("avatar") or {}
@@ -154,7 +154,8 @@ def presenter(built: list, scene_frames: list[int], cfg: dict, fps: int, has_out
         log(f"avatar: presenter clips ({len(lib)} clips in the library), {len(cuts)} cuts: {clips.summary(cuts)}")
         logo = _wall_logo(cuts, scene_frames, a)
         word = behind_word((texts or [""])[0], cuts, scene_frames[0] if scene_frames else 0)
-        return {"mode": "video", "clips": cuts, "hide": hide, "src": [], "energy": [], "frame": a.get("frame") or {}, **({"logo": logo} if logo else {}), **({"word": word} if word else {})}
+        orbit = {"chips": orbit_chips, "f": 0, "n": scene_frames[0]} if orbit_chips and scene_frames and layouts[0] != "hookproof" else None     # the proof opening already shows the real chat
+        return {"mode": "video", "clips": cuts, "hide": hide, "src": [], "energy": [], "frame": a.get("frame") or {}, **({"logo": logo} if logo else {}), **({"word": word} if word else {}), **({"orbit": orbit} if orbit else {})}
     files = stage()
     if not files:
         return None

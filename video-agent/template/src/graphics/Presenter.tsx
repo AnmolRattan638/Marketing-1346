@@ -21,6 +21,7 @@ export interface PresenterSpec {
   energy: number[];                    // voice loudness 0..1 for EVERY frame of the whole reel
   cuts: { f: number; i: number }[];    // from frame f the pose is src[i] (a new pose on every scene and every few seconds, like a camera cut)
   word?: { text: string; f: number; n: number; y?: number };   // a giant word BEHIND his head (drawn under his cut-out, so the head and shoulders overlap the letters)
+  orbit?: { chips: string[]; f: number; n: number; y?: number };   // real chat facts circling him in the opening: the back half passes behind him, the front half crosses over his chest
   hide: [number, number][];            // frame ranges where the character is not drawn (the hook, the big avatar scenes, the logo end)
 }
 
@@ -78,11 +79,37 @@ const BehindWord: React.FC<{ w: NonNullable<PresenterSpec["word"]> }> = ({ w }) 
   );
 };
 
+// Chat bubbles on a tilted ellipse around his head and chest. Back half (sin<0): smaller, dimmer, drawn BEFORE his clips so his head covers them; front half: drawn after, crossing over him.
+const OrbitChips: React.FC<{ o: NonNullable<PresenterSpec["orbit"]>; front: boolean }> = ({ o, front }) => {
+  const frame = useCurrentFrame() - o.f;
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const pop = spring({ frame, fps, config: { damping: 13, stiffness: 110, mass: 0.9 } });
+  const out = interpolate(frame, [o.n - 8, o.n], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const cy = o.y ?? 1100;      // the front pass crosses his chest, never his face
+  return (
+    <>
+      {o.chips.map((c, i) => {
+        const a = t * 0.85 + (i / o.chips.length) * Math.PI * 2 + 0.5;
+        const depth = (Math.sin(a) + 1) / 2;                          // 0 = behind him, 1 = in front
+        if ((depth > 0.5) !== front) return null;
+        const x = Math.cos(a) * 320, y = Math.sin(a) * 120;
+        return (
+          <div key={i} style={{ position: "absolute", left: 540, top: cy, padding: "14px 30px", borderRadius: "28px 28px 28px 6px", whiteSpace: "nowrap", background: THEME.card, border: `2px solid ${THEME.accent2}`,
+            color: THEME.text, fontFamily: "Montserrat, 'Arial Black', sans-serif", fontWeight: 800, fontSize: 38, boxShadow: "0 14px 34px rgba(0,0,0,.6)",
+            opacity: Math.min(1, pop * 1.8) * out * (0.55 + 0.45 * depth), transform: `translate(-50%, -50%) translate(${x}px, ${y}px) scale(${(0.7 + 0.4 * depth) * Math.min(1, pop)})` }}>{c}</div>
+        );
+      })}
+    </>
+  );
+};
+
 const VideoPresenter: React.FC<{ spec: PresenterSpec }> = ({ spec }) => {
   const { fps } = useVideoConfig();
   const fr = spec.frame ?? {};
   return (
     <AbsoluteFill style={{ pointerEvents: "none", zIndex: 10 }}>      {/* under the captions (zIndex 30): his body never hides a spoken word */}
+      {spec.orbit ? <Sequence from={spec.orbit.f} durationInFrames={Math.max(1, spec.orbit.n)} layout="none"><OrbitChips o={spec.orbit} front={false} /></Sequence> : null}
       {spec.word ? <Sequence from={spec.word.f} durationInFrames={Math.max(1, spec.word.n)} layout="none"><BehindWord w={spec.word} /></Sequence> : null}
       {(spec.clips ?? []).filter((c) => c.frame !== "none").map((c, i) => {
         if (c.alpha) return <AlphaCut key={i} c={c} full={fr.alphaFull ?? 0.66} compact={fr.alphaCompact ?? 0.6} fps={fps} />;
@@ -98,6 +125,7 @@ const VideoPresenter: React.FC<{ spec: PresenterSpec }> = ({ spec }) => {
           </Sequence>
         );
       })}
+      {spec.orbit ? <Sequence from={spec.orbit.f} durationInFrames={Math.max(1, spec.orbit.n)} layout="none"><OrbitChips o={spec.orbit} front /></Sequence> : null}
     </AbsoluteFill>
   );
 };

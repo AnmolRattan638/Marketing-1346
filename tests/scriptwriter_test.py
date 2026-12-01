@@ -27,11 +27,14 @@ raw["facts"] = raw["facts"][:2]
 assert not fs.build("t", items, ask=lambda p, s="", **k: __import__("json").dumps(raw))["ok"]       # <3 verified -> skip topic
 assert not fs.build("t", [])["ok"]
 
-# style rotation: least recently used, never yesterday's
+# style rotation: least recently used, never yesterday's (rotation is switched on only for this check; the live setting is one structure)
+assert sw.ONLY_STYLE == "counted-list" and sw.pick_style([])["id"] == "counted-list"
+_only, sw.ONLY_STYLE = sw.ONLY_STYLE, None
 hist = [{"script_style": s["id"]} for s in sw.STYLES[:-1]]
 assert sw.pick_style(hist)["id"] == sw.STYLES[-1]["id"]
 assert sw.pick_style([])["id"] in sw.BY_ID
 assert sw.pick_style(hist + [{"script_style": sw.STYLES[-1]["id"]}])["id"] == sw.STYLES[0]["id"]
+sw.ONLY_STYLE = _only
 
 style = {**sw.BY_ID["myth-bust"], "beats": [b for b in sw.BY_ID["myth-bust"]["beats"] if b != "rehook"]}      # the legacy 5-beat shape; the rehook shape is tested in structure_test.py
 good = {"hooks": ["Raat 11 baje clinic mein patient ka message aaya, jawab nahi gaya", "Aapke clinic ke leads raat ko kahan jaate hain?", "21 guna zyada leads, bas ek aadat se", "Customer ne raat ko WhatsApp kiya", "Website se sale nahi hoti"],

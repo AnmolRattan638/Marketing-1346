@@ -11,6 +11,8 @@ from .. import config, contentskills, llm, marketingskills, pronounce, scriptles
 from .. import hooks as hooks_mod, proof_facts, verticals
 
 STYLES = [
+    {"id": "counted-list", "name": "Counted list (viral structure)", "beats": ["pain", "poke", "fix", "payoff", "recap", "cta"],
+     "how": "COUNTED LIST: pain = the HOOK; poke = YOUR OWN first-hand proof; rehook = names the count and promises the list; fix = item 1; payoff = item 2; recap = item 3, the one most owners miss; cta = keyword for a named deliverable."},
     {"id": "pain-poke-fix", "name": "6-beat framework", "beats": ["pain", "poke", "fix", "payoff", "recap", "cta"],
      "how": "pain = one pain the viewer already felt; poke = the obvious fix that does not work; fix = 2-3 short steps; payoff = a verified figure; recap = loops back to the pain; cta."},
     {"id": "myth-bust", "name": "Myth bust", "beats": ["pain", "poke", "fix", "payoff", "cta"],
@@ -34,6 +36,7 @@ for _s in STYLES:                                  # every style holds the answe
     _s["beats"].insert(_s["beats"].index("fix"), "rehook")
     _s["how"] += REHOOK_HOW
 BY_ID = {s["id"]: s for s in STYLES}
+ONLY_STYLE = "counted-list"      # one structure while it is being tested (14 reels that went viral: promise, counted items, ask); None = rotate through every style again
 SYS = ("You write short vertical-video scripts for a solo web and AI developer in India talking to small-business owners. Plain, specific, spoken. "
        "CLARITY RULES (a viewer hears each line once, with no context): (1) the HOOK is ONE plain sentence that states a situation a stranger understands at once: who, what happened. "
        "Good: 'Maine ek cafe ko WhatsApp kiya, aaj tak reply nahi aaya.' / 'Cafe owner ne raat 11 baje message padha hi nahi.' Bad: metaphors, riddles or verbs that do not fit the noun ('WhatsApp baja', 'phone bajta hai lekin koi nahi'). "
@@ -45,10 +48,10 @@ _NUM = re.compile(r"\d[\d,\.]*")
 # TOTAL_WORDS = 85 is a ~30 s reel. Short is not weak: every beat keeps ONE concrete idea plus its reason, nothing is cut by machine; an over-long script is sent back to the
 # model with per-beat "tighten to N words" feedback (see budget_problems), and the content/meaning checks still run on the tightened script.
 WORDS = (8, 26)      # a body beat: 1-2 spoken sentences, one concrete idea and its reason (26: a beat that names its source, gives the figure AND the consequence needs the room, or the verbs get cut)
-HOOK_WORDS = (5, 14)
+HOOK_WORDS = (5, 22)      # the 14 viral hooks were ONE complete sentence of 9-21 words (median ~14): the audience, a number, a stake; a 10-word cap only produced fragments
 CTA_WORDS = (7, 26)      # 28 + room for the carousel pointer (see tease_carousel)
 REHOOK_WORDS = (7, 26)    # a short scene (who, when, what goes wrong) ending in the open question
-TOTAL_WORDS = (45, 68)   # whole spoken script: ~17-25 seconds (the first 8 reels, 27-57 s long, lost 90% of viewers by second 3 and the longest did worst). Shorter by FEWER details per beat, never by cutting words out of a sentence (the model rewrites tighter, complete sentences are checked)
+TOTAL_WORDS = (80, 118)   # whole spoken script: ~30-45 seconds (the 14 viral reels: median ~47 s, one under 30 s). The 17-25 s test got 100-230 views with 1-6 s average watch: length was not the problem, the hook was
 # helping words that join a thought to its reason or example; a script made only of short bare statements fails
 CONNECT = re.compile(r"\b(kyunki|kyuki|isliye|isiliye|matlab|yaani|jaise|jaise ki|maan lo|socho|yani|toh phir|phir|isse|taaki|warna|lekin|par asli|asli baat|dhyan rakho|iska matlab)\b", re.I)
 # a statistic describes how things are; a line must not turn it into a promise (e.g. "70-90% of calls are repeat questions" is not "70-90% of calls will stop")
@@ -166,8 +169,21 @@ def autofix_endings(line: str) -> str:
     return "".join(out)
 
 
+COUNTED = '''
+COUNTED LIST (this overrides every beat meaning above and the "hook ends on a question" rule; it is the structure 14 reels that went viral share; the reel runs 30-45 seconds):
+- pain = the HOOK: ONE complete English sentence of 12-18 words, never a question. It names who it is for (cafe owner, hotel owner, gym owner) AND holds a number or a stake. Good: "A hotel website with only an enquiry form can lose guests to MakeMyTrip while you sleep." Bad: "Kya aapke hotel website par booking button hai?"
+- poke = YOUR OWN first-hand proof, the real number: what you did, when, and what happened (cite the proof id). First-hand numbers only, never a blog statistic.
+- rehook = names the count and promises the list, ending on an unfinished thought: "Three things decide this. The third one is the one most owners miss." Say the count (three / teen).
+- fix = item 1, payoff = item 2, recap = item 3, the most surprising. EACH item is one idea with ONE concrete thing (a number from a fact, a rupee amount, an object, a time) and its reason. No item restates another, nothing repeats the hook.
+- cta = the keyword, then exactly what they get (a named checklist or list), after the value was delivered.
+Everything else (Hinglish body, complete sentences, only cited numbers) still applies.
+'''
+
+
 def pick_style(history):
-    """Least recently used style; never the same as yesterday."""
+    """The structure under test; with ONLY_STYLE unset, the least recently used style, never the same as yesterday."""
+    if ONLY_STYLE in BY_ID:
+        return BY_ID[os.getenv("SCRIPT_STYLE") if os.getenv("SCRIPT_STYLE") in BY_ID else ONLY_STYLE]
     last = [h.get("script_style") for h in history if h.get("script_style")]
     order = {s["id"]: (len(last) - 1 - max((i for i, x in enumerate(last) if x == s["id"]), default=-10 ** 6)) for s in STYLES}
     cand = sorted(STYLES, key=lambda s: -order[s["id"]])
@@ -211,7 +227,7 @@ def budget_problems(beats) -> list[str]:
                 body.pop(0)
         by = {name: n for name, n in counts}
         for name, c in cut.items():
-            out.append(f"{name}: script is {total} words, the reel must stay under {hi} (about 20-25 seconds); tighten this beat from {by[name]} to {by[name] - c} words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain, mein, tak), never delete small words to save space")
+            out.append(f"{name}: script is {total} words, the reel must stay under {hi} (about 30-45 seconds); tighten this beat from {by[name]} to {by[name] - c} words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte hain, mein, tak), never delete small words to save space")
     elif beats and total < lo:
         out.append(f"{beats[min(1, len(beats) - 1)].get('beat')}: script is only {total} words (min {lo}); the reel is too thin, add one concrete detail and its reason")
     return out
@@ -222,6 +238,13 @@ def problems(script, sheet, style, focus=None):
     out, facts = [], {f["id"]: f for f in sheet.get("facts", [])}
     beats = script.get("beats") or []
     names = [b.get("beat") for b in beats]
+    if style.get("id") == "counted-list":
+        hook = str(beats[0].get("line") or "") if beats else ""
+        if hook.rstrip().endswith("?"):
+            out.append("sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question")
+        rh = next((str(b.get("line") or "") for b in beats if b.get("beat") == "rehook"), "")
+        if rh and not re.search(r"\b(3|three|teen)\b", rh, re.I):
+            out.append("loops: the rehook must name the count ('three things') and promise the last one, so the list is an open loop")
     if names != style["beats"]:
         out.append(f"beats must be exactly {style['beats']}, got {names}")
     for b in beats:
@@ -322,7 +345,7 @@ def open_loops(beats) -> int:
 
 HINGLISH = re.compile(r"\b(hai|hain|hota|hoti|hote|ka|ki|ke|ko|mein|nahi|nahin|aap|aapka|aapki|aapke|aapko|tum|tumhe|tumhara|ye|yeh|kya|kyun|kyunki|isliye|lekin|toh|karo|karte|karna|karta|kiya|diya|chahiye|agar|aur|bhi|wala|wali|sakte|sakta|raha|rahe|abhi|jab)\b", re.I)
 SENT_MAX = 12       # a spoken sentence: short and COMPLETE (two short ones beat one long one); the hook is one sentence of at most HOOK_SENT_MAX words
-HOOK_SENT_MAX = 10
+HOOK_SENT_MAX = 22
 
 
 def sentences_of(line: str) -> list[str]:
@@ -553,7 +576,7 @@ def check_all(script, sheet, style, focus, ask):
 SOFT = ("sense:", "language:", "sentences:", "meaning:", "skills:", "lines are bare statements", "too abstract", "grammar:", "context:", "loops:")   # grammar is repaired in the rounds first (and the safe mechanical fix runs before); only a leftover ships, with a note
 
 
-OVER_TOTAL_MAX = 95       # a reel this long still runs ~35 s: shipped with a note instead of throwing the whole day away
+OVER_TOTAL_MAX = 140      # a reel this long still runs ~35 s: shipped with a note instead of throwing the whole day away
 OVER_BEAT_SLACK = 10
 
 
@@ -616,11 +639,11 @@ VOICE: {voice[:900]}
 LANGUAGE (strict): the HOOK and the CTA are plain, simple, professional ENGLISH (no Hindi words in them). Every OTHER spoken line is HINGLISH in Roman letters, everyday spoken Hindi with English tech words, like talking to a business owner. SHORT SENTENCES: every sentence is short, at most {SENT_MAX} words (the hook at most {HOOK_SENT_MAX}), and COMPLETE: subject, verb, a clear end. Two short sentences are better than one long one; never shorten a sentence by deleting its verb or helper word. Good hook: "Listen if you own a cafe. Your WhatsApp is losing customers." Good body: "Customer ne raat 11 baje message kiya. Aapne subah reply diya. Tab tak woh chala gaya." Say "business", never "dukaan" (it sounds like a corner shop). Example: "Raat 11 baje customer ne WhatsApp kiya, aur aapne subah reply diya. Tab tak woh dusre business ke paas chala gaya." Not translated-sounding Hindi, not plain English.
 
 Write ONE script with EXACTLY {len(style['beats'])} beats, in this order: {style['beats']}. The LAST beat is `{style['beats'][-1]}`; never stop early and never drop it. In the BODY, any digit you speak or put on screen (other than a clock time or an '3 steps' style count) must come from a cited fact or from the capabilities list below; otherwise say it in words with no digit. The HOOK is the exception: it may use a relatable invented number. Rules: no greeting or intro; one idea; 
-SPOKEN LINES: the hook is {HOOK_WORDS[0]}-{HOOK_WORDS[1]} words. Every other beat is {WORDS[0]}-{WORDS[1]} words in 1-2 full spoken sentences, the rehook {REHOOK_WORDS[0]}-{REHOOK_WORDS[1]} words (one line), and the CTA {CTA_WORDS[0]}-{CTA_WORDS[1]}. TOTAL budget for the whole script: {TOTAL_WORDS[0]}-{TOTAL_WORDS[1]} words (about 17-25 seconds). Be DETAILED, not padded: each beat gives its concrete idea, the reason, and one picture the viewer can see (who, when, what happens); the first 5 seconds still decide everything, so the hook and rehook stay sharp. No filler, no repeating what the last beat said. Never promise a guaranteed result or an outcome we cannot prove: say what the system does (replies to every message, instantly, day and night), not what it will earn.
+SPOKEN LINES: the hook is {HOOK_WORDS[0]}-{HOOK_WORDS[1]} words. Every other beat is {WORDS[0]}-{WORDS[1]} words in 1-2 full spoken sentences, the rehook {REHOOK_WORDS[0]}-{REHOOK_WORDS[1]} words (one line), and the CTA {CTA_WORDS[0]}-{CTA_WORDS[1]}. TOTAL budget for the whole script: {TOTAL_WORDS[0]}-{TOTAL_WORDS[1]} words (about 30-45 seconds). Be DETAILED, not padded: each beat gives its concrete idea, the reason, and one picture the viewer can see (who, when, what happens); the first 5 seconds still decide everything, so the hook and rehook stay sharp. No filler, no repeating what the last beat said. Never promise a guaranteed result or an outcome we cannot prove: say what the system does (replies to every message, instantly, day and night), not what it will earn.
 COMPLETE SENTENCES (the voice reads exactly what you write): every sentence needs its verb and helper word ("karte hain", "chhod dete hain", "hota hai", "sakte hain") and must end where the thought ends, never on ki/ke/se/mein/aur/kyunki or on a bare verb. Write "3 second mein" never "3 sec se" or "5 second batana". After "kyunki" and before it there must be a full clause, not a list of nouns. If a beat is too long, DROP a detail (a second source, an example) instead of dropping grammar; telegram-style fragments are rejected. BAD: "75% Indians mobile se browse karte; 3 sec se zyada load ho to site visitors chhod." GOOD: "75% Indians mobile se browse karte hain, aur site 3 second mein load na ho to zyadatar visitors chhod dete hain."
 {proof_facts.block()}{verticals.block(str(focus.get('id') or focus.get('name') or ''), datetime.date.fromisoformat(str(today)[:10]), int(os.getenv('REEL_SLOT') or 1) - 1, force=str((series or {}).get('vertical') or ''))}{series_block(series)}HOLD THE ANSWER BACK: after the poke comes the REHOOK, one short line that keeps the viewer waiting (a question or a held-back promise), and only then the fix. The hook, the poke and the rehook should end on a question or an unfinished thought, so each beat answers the last one and opens the next.
 FIRST 8 SECONDS: the hook ends on an unfinished consequence or a question; the POKE (beat 2) must then give the first surprising, specific answer (a thing, a time, a cost) so there is a reason to keep watching; never spend beat 2 only restating the problem.
-EXPLAIN, don't announce: pain = the moment AND why it hurts (what it costs: time, a lost customer); poke = why the obvious fix fails, the reason in plain words; fix = each step with a one-clause reason ("pehle ..., kyunki ..."); payoff = what the fact MEANS for this owner in plain words (do the arithmetic only if every number comes from a fact); recap = loop back to the pain.
+EXPLAIN, don't announce (for the COUNTED LIST style the block below replaces these beat meanings): pain = the moment AND why it hurts (what it costs: time, a lost customer); poke = why the obvious fix fails, the reason in plain words; fix = each step with a one-clause reason ("pehle ..., kyunki ..."); payoff = what the fact MEANS for this owner in plain words (do the arithmetic only if every number comes from a fact); recap = loop back to the pain.
 Use helping words (kyunki, isliye, matlab, jaise ki, phir, taaki, lekin) so each line connects to the one before it. A line must make sense when heard once, with no screen.
 CAPABILITIES: you may state what the service in focus does even when no fact says it, because it is true: {capabilities(focus)}. Never promise a business result (more sales, a number of leads).\nSTORY AND HYPE ARE ALLOWED: a short example scenario ("maan lo ek cafe owner raat 11 baje..."), and hedged hype ("game changer ban sakta hai", "kaafi help kar sakta hai") are fine; a promise stated as certain ("ban jayega", "guaranteed") is not. The HOOK may use a relatable invented number to stop the scroll; the body may use only numbers from the cited facts.\nSTATISTICS: say a figure exactly as its fact states it. "X% of calls are repeat questions" never becomes "X% of calls will stop"; do not invent an outcome the fact does not claim.
 Vary sentence length and mood inside a beat: a short punchy sentence, then a longer explaining one; a question where you are talking to the owner; "!" only for a real payoff.
@@ -632,7 +655,7 @@ source is named in words when a figure is spoken; no invented clients, results o
 and cut filler. Also give 5 alternative first lines using 5 different hook formulas (question, number, myth, scene, bold claim).
 Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken", "screen": "<=8 words on screen", "visual": "what is shown", "emotion": "empathetic", "steps": ["only for the fix beat"], "facts": ["f1"]}}], "cta": "the one ask", "linkedin_english": "2-3 plain English sentences of the same idea"}}
 {hooks_mod.block(str(focus.get('id') or focus.get('name') or ''), datetime.date.fromisoformat(str(today)[:10]), int(os.getenv('REEL_SLOT') or 1) - 1)}
-{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{fixes}"""
+{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{COUNTED if style['id'] == 'counted-list' else ''}{fixes}"""
         data = llm.ask_json(ask, prompt, SYS)
         if not isinstance(data, dict):
             continue

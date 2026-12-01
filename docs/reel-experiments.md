@@ -3,7 +3,7 @@
 **Why:** 8 reels, ~100–230 views each, 0 follows, 0 shares. Every retention curve dropped to ~5–10% by second 1–3; avg watch 1–6 s on 27–57 s reels; skip rate 52–93%. The 27–32 s reels did best; the 42–57 s ones worst.
 
 **What changed in the agent**
-- Script budget 45–68 words (≈17–25 s) instead of 60–100.
+- Script budget 80–118 words (≈30–45 s), counted-list structure (hook statement with a stake → first-hand proof → count promise → 3 items → keyword ask). Replaced the 45–68 word (17–25 s) pain-poke-recap test after the 14-reel viral analysis (median ~47 s).
 - Every reel's *opening* is one experiment arm; everything else stays fixed:
   `proof` (real screenshot + orbit on frame 1, he appears on the twist) · `phone` · `slam` · `zig`.
   The arm rotates per reel. Force one: env `REEL_HOOK_ARM=proof` or `config.json -> experiment.arm`.

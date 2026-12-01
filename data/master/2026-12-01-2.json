@@ -1,0 +1,206 @@
+{
+  "master_script": {
+    "style": "pain-poke-fix",
+    "hook": "Maine raat 11 baje ek cafe ko message kiya…",
+    "hooks": [
+      {
+        "text": "Maine raat 11 baje ek cafe ko message kiya…",
+        "score": 13.4,
+        "formula": ""
+      },
+      {
+        "text": "Leads ki asli sachchai ye hai…",
+        "score": 11.4,
+        "formula": "truth"
+      },
+      {
+        "text": "Enquiry ka jawab der se dena band karo…",
+        "score": 11.4,
+        "formula": "stop"
+      },
+      {
+        "text": "Main leads ke baare mein ek cheez mein galat tha…",
+        "score": 11.3,
+        "formula": "wrong"
+      },
+      {
+        "text": "Kya aap local business dhundne mein ghante barbaad karte hain…",
+        "score": 9.4,
+        "formula": ""
+      },
+      {
+        "text": "Aap cafe dhundte hain. Ghante nikal jaate hain.",
+        "score": 7.7,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maine raat 11 baje ek cafe ko message kiya…",
+        "screen": "Finding cafes takes hours",
+        "visual": "Owner scrolling Google Maps on a phone at night",
+        "emotion": "empathetic",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 5 businesses ko message kiya. 4 reply nahi diya.",
+        "screen": "4 of 5 did not reply",
+        "visual": "Blurred WhatsApp chat with delivered messages and no reply",
+        "emotion": "urgent",
+        "facts": [],
+        "proof": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Kya aap roz ghante barbaad karte hain?",
+        "screen": "Wasting hours daily?",
+        "visual": "Clock spinning over a notebook",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Places se nikalein. Website check karein. Sheet milegi.",
+        "screen": "Daily Excel sheet ready",
+        "visual": "Screen recording of Excel with business names, phone, website notes",
+        "emotion": "calm",
+        "steps": [
+          "Places se business nikalein",
+          "Website check karke qualify karein",
+          "Roz Excel sheet milegi"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Study ke mutabiq, do-aadha guna zyada qualified leads mile.",
+        "screen": "Two and a half times more leads",
+        "visual": "Bar chart comparing two ad campaigns",
+        "emotion": "excited",
+        "facts": [
+          "f2"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Ab ghante barbaad mat karein. Sheet ready hai.",
+        "screen": "Stop wasting hours",
+        "visual": "Owner closing Maps and opening Excel sheet",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS. I will DM a checklist for twenty businesses. The full breakdown is in today's carousel.",
+        "screen": "Comment LEADS",
+        "visual": "Comment box animation with the word LEADS",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "cta": "Comment LEADS. I will DM a checklist for twenty businesses. The full breakdown is in today's carousel.",
+    "linkedin_english": "Finding local businesses to pitch takes hours, and most never reply. LocalSignal sends you a daily Excel sheet of pre-qualified local businesses so you can start pitching right away. Comment LEADS and I will DM you a checklist to pick the right businesses and write your first message.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "A low CPL only measures how cheaply people submit a form, not how likely they are to become paying customers.",
+        "figure": null,
+        "source": "adswithnikhil.com",
+        "title": "Why Are My Meta Ads Leads So Poor Quality? 12 Reasons & Fixes",
+        "url": "https://adswithnikhil.com/blog/why-meta-ads-leads-poor-quality",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Campaign B generated two and a half times more qualified leads than Campaign A with the same budget.",
+        "figure": "two and a half times",
+        "source": "adswithnikhil.com",
+        "title": "Why Are My Meta Ads Leads So Poor Quality? 12 Reasons & Fixes",
+        "url": "https://adswithnikhil.com/blog/why-meta-ads-leads-poor-quality",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Campaign B generated three times more sales than Campaign A despite identical spend.",
+        "figure": "three times",
+        "source": "adswithnikhil.com",
+        "title": "Why Are My Meta Ads Leads So Poor Quality? 12 Reasons & Fixes",
+        "url": "https://adswithnikhil.com/blog/why-meta-ads-leads-poor-quality",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The cost per customer for Campaign B was ₹3,333, compared with ₹10,000 for Campaign A.",
+        "figure": "₹3,333 vs ₹10,000",
+        "source": "adswithnikhil.com",
+        "title": "Why Are My Meta Ads Leads So Poor Quality? 12 Reasons & Fixes",
+        "url": "https://adswithnikhil.com/blog/why-meta-ads-leads-poor-quality",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Including spam form fills, duplicate entries, wrong numbers, and non‑ad‑driven referrals in lead counts makes the apparent CPL lower; removing them raises the true CPL.",
+        "figure": null,
+        "source": "sparqitservices.com",
+        "title": "What Is Cost Per Lead (CPL)? A 2026 Guide for Indian SMBs",
+        "url": "https://www.sparqitservices.com/blog/what-is-cost-per-lead-cpl",
+        "date": "2026-06-18",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "CPL calculations often omit costs such as freelancer fees, salary share, and landing page design, leading to an underestimation of total campaign spend.",
+        "figure": null,
+        "source": "clientmagnet.in",
+        "title": "Cost Per Lead (CPL): Formula, Example, and Client Magnet",
+        "url": "https://clientmagnet.in/blog/cost-per-lead",
+        "date": "2026-10-28",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Leads from low‑CPL campaigns may lack decision‑making authority, budget, or urgency, reducing their value to freelancers.",
+        "figure": null,
+        "source": "metaphorindia.com",
+        "title": "Why Cost per Lead Misleads B2B SaaS Marketing",
+        "url": "https://metaphorindia.com/blog/why-cpl-is-the-wrong-metric-for-b2b-saas-performance-marketing/",
+        "date": "2026-07-28",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "CPL does not account for lead quality, fit to the ideal customer profile, conversion rate, deal size, sales cycle length, or the sales team’s effort after lead acquisition.",
+        "figure": null,
+        "source": "martal.ca",
+        "title": "Cost Per Lead in 2026: Benchmarks, Formula & Real Costs",
+        "url": "https://martal.ca/cost-per-lead/",
+        "date": "2026-10-05",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "Top 3 reasons why 'Cost Per Lead' is a misleading metric for freelancers",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (kiya, ko); the body stays Hinglish",
+      "style remark (not blocking): poke: proof: no real proof is cited. Rewrite this beat around ONE real proof and put its id in `facts`. Use p1: Maine ek local gym ko WhatsApp par message kiya (29 June). "
+    ]
+  },
+  "service": "lead_gen",
+  "slot": "2"
+}

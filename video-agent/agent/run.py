@@ -246,12 +246,11 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
         notify.send_message(viral.report(vres, history[best], history))
     else:
         notify.send_message(viral.report(vres))
-    notify.send_video(final, ((f"Reel {os.environ['REEL_SLOT']} of today (its own script and service). Post it yourself. Its script and caption are in the next message.\n" if os.environ.get("REEL_SLOT") else "Reel for today's draft (same script as the carousel). Approving the draft posts the carousel; post this Reel yourself. Its script and caption are in the next message.\n") if master else "") + f"{plan['title']}\nTopic: {topic}{summary}" + ("\n" + "\n".join(sorted(set(captions.LISTEN))) if captions.LISTEN else "") + f"{webresearch.caption_line(plan.get('sources') or [])}")
+    notify.send_video(final, ((f"Reel {os.environ['REEL_SLOT']} of today (its own script and service). Post it yourself. Its script and its caption are in the next two messages.\n" if os.environ.get("REEL_SLOT") else "Reel for today's draft (same script as the carousel). Approving the draft posts the carousel; post this Reel yourself. Its script and its caption are in the next two messages.\n") if master else "") + f"{plan['title']}\nTopic: {topic}{summary}" + ("\n" + "\n".join(sorted(set(captions.LISTEN))) if captions.LISTEN else "") + f"{webresearch.caption_line(plan.get('sources') or [])}")
     if not offline:
         try:
-            txt = reel_text.message(plan, master, service)
-            if txt:
-                notify.send_message(txt)                   # the spoken script and a paste-ready caption, right after the reel
+            for txt in reel_text.messages(plan, master, service):
+                notify.send_message(txt)                   # message 1: the spoken script. message 2: the caption alone, paste-ready, right after the reel
         except Exception as e:
             log(f"script/caption message skipped: {e}")
         try:

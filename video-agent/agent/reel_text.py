@@ -60,3 +60,11 @@ def message(plan: dict, master: dict | None, service: str = "") -> str:
     s, c = script_text(plan, master), caption_text(plan, master, service)
     note = "PART 2 of today's series: post it AFTER reel 1 (it answers what reel 1 left open)." if (master or {}).get("series") else ""
     return "\n\n".join(x for x in (note, s, ("CAPTION (copy and paste under the reel)\n" + "-" * 24 + "\n" + c) if c else "") if x)
+
+
+def messages(plan: dict, master: dict | None, service: str = "") -> list[str]:
+    """The script and the caption as TWO messages: the caption alone, with nothing else in it, so one long press copies exactly what goes under the reel."""
+    s, c = script_text(plan, master), caption_text(plan, master, service)
+    note = "PART 2 of today's series: post it AFTER reel 1 (it answers what reel 1 left open)." if (master or {}).get("series") else ""
+    first = "\n\n".join(x for x in (note, s) if x)
+    return [x for x in (first, c) if x]

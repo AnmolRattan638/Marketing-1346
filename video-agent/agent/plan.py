@@ -59,7 +59,13 @@ def _call_groq(messages: list[dict], cfg: dict) -> str:
                 # HIGH reasoning gives stronger decisions; thinking tokens count against the limit, so the limit is large and an empty answer is retried at low effort below
                 body["reasoning_effort"] = os.environ.get("GROQ_REASONING_EFFORT") or "high"
                 body["max_tokens"] = 16000
-            for n, key in enumerate(keys, 1):
+            mkeys = groqkeys.pick(model)
+            if not mkeys:
+                log(f"every Groq key is out of its daily limit for {model}, trying the next model")
+                limited += 1
+                continue
+            for n, key in enumerate(mkeys, 1):
+                groqkeys.pace(key, model)
                 for attempt in (1, 2):
                     r = requests.post(GROQ_CHAT_URL, headers={"Authorization": f"Bearer {key}"}, json=body, timeout=240)
                     while r.status_code == 413 and body["max_tokens"] > 2000:
@@ -75,7 +81,8 @@ def _call_groq(messages: list[dict], cfg: dict) -> str:
                     break
                 if r.status_code == 429:
                     limited += 1
-                    log(f"groq key {n}/{len(keys)} rate limited on {model}, trying the next key")
+                    groqkeys.cool(key, model, r.text[:300])
+                    log(f"groq key {n}/{len(mkeys)} rate limited on {model}, resting it and trying the next key")
                     continue
                 if r.status_code in (400, 403, 404, 413):
                     errors.append(f"{model}: {r.status_code} {r.text[:160]}")

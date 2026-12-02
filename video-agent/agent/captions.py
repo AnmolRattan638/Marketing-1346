@@ -18,14 +18,16 @@ STT_MODEL = "whisper-large-v3-turbo"        # used when config.json has no capti
 
 def _transcribe(mp3, lang: str, cfg: dict, prompt: str = "", model: str = "") -> list[dict]:
     r = None
-    for key in groqkeys.rotated():
+    wmodel = model or (cfg.get("captions") or {}).get("model") or STT_MODEL
+    for key in (groqkeys.pick(wmodel) or groqkeys.rotated()):
+        groqkeys.pace(key, wmodel)
         with open(mp3, "rb") as fh:
             r = requests.post(
                 GROQ_STT_URL,
                 headers={"Authorization": f"Bearer {key}"},
                 files={"file": (mp3.name, fh, "audio/mpeg")},
                 data={
-                    "model": model or (cfg.get("captions") or {}).get("model") or STT_MODEL,
+                    "model": wmodel,
                     "response_format": "verbose_json",
                     "timestamp_granularities[]": "word",
                     "language": lang,
@@ -35,6 +37,7 @@ def _transcribe(mp3, lang: str, cfg: dict, prompt: str = "", model: str = "") ->
             )
         if r.status_code != 429:
             break
+        groqkeys.cool(key, wmodel, r.text[:300])
     r.raise_for_status()
     return [
         {"text": w["word"].strip(), "start": float(w["start"]), "end": float(w["end"])}

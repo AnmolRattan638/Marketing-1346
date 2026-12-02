@@ -35,6 +35,41 @@ def groq_keys():
     return ks
 
 
+_GSTATE: dict = {}      # (key, model) -> {"until": time it may be used again, "last": time of its last call}; Groq limits are per organization AND per model
+DAY_RX = re.compile(r"per day|\bRPD\b|\bTPD\b|\bASD\b", re.I)
+GROQ_PACE = 6.2         # seconds between two calls of one key on one model: the free tier allows 10 requests a minute
+DAY_COOLDOWN, MIN_COOLDOWN = 6 * 3600, 65
+
+
+def groq_cool(key, model, message=""):
+    """A 429 on this key for this model: a daily limit rests it for the rest of the run, a per-minute one for about a minute (the key stays usable on other models)."""
+    _GSTATE.setdefault((key, model), {})["until"] = time.time() + (DAY_COOLDOWN if DAY_RX.search(str(message)) else MIN_COOLDOWN)
+
+
+def groq_pick(model):
+    """Keys in the order to try for this model: least recently used first (so calls rotate evenly and each key stays under 10 a minute), skipping keys that are resting.
+    When every key is resting: a short rest is waited out, a daily one raises at once (no call is wasted; the caller falls through to the next provider)."""
+    ks, now = groq_keys(), time.time()
+    if not ks:
+        return []
+    ready = [k for k in ks if _GSTATE.get((k, model), {}).get("until", 0) <= now]
+    if not ready:
+        wake = min(_GSTATE[(k, model)]["until"] for k in ks)
+        if wake - now > 120:
+            raise RateLimited(f"every Groq key is out of its daily limit for {model}")
+        time.sleep(max(0, wake - now) + 0.5)
+        ready = ks
+    return sorted(ready, key=lambda k: _GSTATE.get((k, model), {}).get("last", 0))
+
+
+def groq_pace(key, model):
+    st = _GSTATE.setdefault((key, model), {})
+    wait = GROQ_PACE - (time.time() - st.get("last", 0))
+    if wait > 0:
+        time.sleep(wait)
+    st["last"] = time.time()
+
+
 def _retry_after(r):
     """Seconds the provider asks us to wait: Retry-After header, or Gemini's retryDelay / 'retry in 12s' in the body."""
     try:
@@ -329,12 +364,15 @@ def _gemma(prompt, system="", temperature=0.7):
 
 
 def _groq(prompt, system="", model=None, temperature=0.6):
-    ks = groq_keys()
-    for n, key in enumerate(ks, 1):                       # a rate limit on one organization's key moves on to the next key at once
+    model = model or config.GROQ_MODEL
+    ks = groq_pick(model)
+    for n, key in enumerate(ks, 1):                       # a rate limit on one organization's key moves on to the next key at once, and that key rests for this model
+        groq_pace(key, model)
         try:
-            return _chat("https://api.groq.com/openai/v1/chat/completions", key, prompt, system, model or config.GROQ_MODEL, temperature,
+            return _chat("https://api.groq.com/openai/v1/chat/completions", key, prompt, system, model, temperature,
                          tries=1 if n < len(ks) else 3)
-        except RateLimited:
+        except RateLimited as e:
+            groq_cool(key, model, e)
             if n == len(ks):
                 raise
     raise RuntimeError("GROQ_API_KEY is not set")

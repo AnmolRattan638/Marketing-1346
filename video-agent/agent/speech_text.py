@@ -193,6 +193,7 @@ def _short(m: re.Match) -> str:
 def expand(text: str) -> str:
     """Short forms, ratios, percentages, money, multipliers, 24x7, phone numbers, web addresses: all as the words a person says."""
     t = untranslate(text)
+    t = re.sub(r"\bI['’‘`]ll\b", "I will", t, flags=re.I)                                  # I'll -> I will: the voice slurs the contraction; captions keep what was written
     t = _symbols(t)
     t = re.sub(r"(?<!\d)(\d{1,2}):(\d{1,2})(?!\d)(?!\s*(?:am|pm|baje|बजे))", lambda m: f"{_word(int(m[1]))} by {_word(int(m[2]))}" if int(m[1]) <= 21 and int(m[2]) <= 21 else m[0], t, flags=re.I)  # 9:16 is a ratio, never a clock
     t = re.sub(r"(\d)\s*%", r"\1 percent", t)

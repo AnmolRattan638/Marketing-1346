@@ -18,3 +18,8 @@ assert "twenty two November" in _st.clean("Aaj 22.11 ko") and "fifteen August" i
 assert "ten point one two" in _st.clean("10.12 ka offer"), "a day of 12 or less is ambiguous: stays a decimal"
 assert "32.13.2026" in _st.clean("32.13.2026") and "10 to 15" in _st.clean("10-15 din")
 print("dates ok")
+# I'll is spoken "I will" (straight, curly and backtick apostrophes); other words are left alone
+assert _st.clean("I'll show you") == "I will show you." or _st.clean("I'll show you").startswith("I will show you"), _st.clean("I'll show you")
+assert "I will" in _st.clean("Today I’ll build it") and "I will" in _st.clean("i`ll check")
+assert "ill" not in _st.clean("I'll fix it").lower().replace("will", "")
+print("i will ok")

@@ -329,10 +329,65 @@
       ]
     },
     "websites": {
-      "what": "Websites for small businesses, made with Lovable and published on Netlify.",
-      "different": [],
-      "scale": [],
-      "never_imply": []
+      "what": "Websites for small businesses, hotels, cafes, gyms and homestays, made with Lovable and published on Netlify, with AI chatbots and lead tools around them.",
+      "different": [
+        {
+          "say": "I build the website and the AI around it: an AI chatbot for enquiries, a Google Business Profile setup, and lead tools, so the owner deals with one person instead of three vendors.",
+          "keys": [
+            "chatbot",
+            "google business",
+            "one person"
+          ]
+        },
+        {
+          "say": "I have made sample websites for a luxury resort, a cafe, a gym and a Himalayan homestay, so an owner can open one that looks like their own kind of business.",
+          "keys": [
+            "sample",
+            "resort",
+            "cafe",
+            "gym",
+            "homestay"
+          ]
+        },
+        {
+          "say": "My AI systems run in a chain (strategist, research, analysis, writer, fact-check) and nothing is published or sent without the owner's approval. They use public data only.",
+          "keys": [
+            "approval",
+            "fact-check",
+            "public data",
+            "chain"
+          ]
+        },
+        {
+          "say": "Many hotel and homestay websites use an enquiry form and call it a booking system. A form only collects a request and someone has to confirm the booking by hand. A booking engine takes the booking itself, so the guest books at any hour without waiting for a reply.",
+          "keys": [
+            "enquiry form",
+            "booking engine",
+            "by hand",
+            "manual",
+            "automat"
+          ],
+          "check_me": true
+        },
+        {
+          "say": "For hotels and homestays I connect the site to a real booking engine (NoBeds), so the booking happens on their own website.",
+          "keys": [
+            "nobeds",
+            "booking engine",
+            "own website"
+          ],
+          "check_me": true
+        }
+      ],
+      "scale": [
+        "Sample sites live for a resort, a cafe, a gym and a homestay."
+      ],
+      "never_imply": [
+        "that the booking engine will rank the site on Goibibo or MakeMyTrip, bring bookings or raise sales (no results are proven)",
+        "that any client uses the booking engine yet",
+        "a price, a delivery time or a free offer",
+        "any result: no number of clients, leads converted or sales"
+      ]
     }
   },
   "goals": {
@@ -349,7 +404,7 @@
     ],
     "tone": "Friendly and curious."
   },
-  "offer": "I build websites for small businesses, AI chatbots and lead generation tools, and I am open to freelance projects, collaborations and partnerships.",
+  "offer": "I build websites for hotels, cafes and small businesses, with a real booking engine for stays, plus AI chatbots and lead generation tools, and I am open to freelance projects, collaborations and partnerships.",
   "topics": [
     {
       "id": "24x7",
@@ -468,6 +523,16 @@
         "I am Anmol, founder of AR Designs, based in Himachal Pradesh.",
         "I build websites, AI tools and lead generation systems for small businesses.",
         "I have about a year of hands-on work behind me, and I am looking to meet people who build things."
+      ]
+    },
+    {
+      "id": "booking-gap",
+      "mode": "story",
+      "check_me": true,
+      "facts": [
+        "Many hotel and homestay websites use an enquiry form and call it a booking system.",
+        "A form only collects a request, and someone has to confirm the booking by hand.",
+        "A booking engine takes the booking itself, at any hour, without waiting for a reply."
       ]
     }
   ],
@@ -592,5 +657,15 @@
   "internal_do_not_post": {
     "built_without_spending": "Everything I have built was made without spending a single rupee.",
     "why": "Said to prospects it reads as 'he can do this for free for me too' and kills buying intent. It is told as lean, reliable engineering instead (see 'different'), never as a price."
+  },
+  "reel_why_us": {
+    "_help": "What the REEL writer may say about what we build and why choose us. Points marked check_me are spoken as how things work, never as a promise or a result. No prices, no client names.",
+    "website": [
+      "I build the website and the AI around it: an AI chatbot for enquiries, a Google Business Profile setup, and lead tools, so the owner deals with one person instead of three vendors.",
+      "I have made sample websites for a luxury resort, a cafe, a gym and a Himalayan homestay, so an owner can open one that looks like their own kind of business.",
+      "My AI systems run in a chain (strategist, research, analysis, writer, fact-check) and nothing is published or sent without the owner's approval. They use public data only.",
+      "Many hotel and homestay websites use an enquiry form and call it a booking system. A form only collects a request and someone has to confirm the booking by hand. A booking engine takes the booking itself, so the guest books at any hour without waiting for a reply.",
+      "For hotels and homestays I connect the site to a real booking engine (NoBeds), so the booking happens on their own website."
+    ]
   }
 }

@@ -2572,7 +2572,7 @@
       "username": "ar__designerx"
     },
     "linkedin": {
-      "followers": 61,
+      "followers": 63,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -3007,9 +3007,17 @@
         "linkedin": 61,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-02",
+      "followers": {
+        "instagram": 7,
+        "linkedin": 63,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-01T02:07:51+00:00"
+  "updated_at": "2026-12-02T02:34:48+00:00"
 }

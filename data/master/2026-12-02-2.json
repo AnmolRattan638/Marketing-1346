@@ -1,0 +1,202 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Ek cafe owner har roz teen enquiries lose karta hai, kyunki uska blog Google pe rank nahi karta?",
+    "hooks": [
+      {
+        "text": "A cafe owner who loses three daily enquiries because his blog never ranks.",
+        "score": 11.6,
+        "formula": ""
+      },
+      {
+        "text": "Shayad aap agree na karo, par blog Google ke liye likhna chahiye…",
+        "score": 11.4,
+        "formula": "disagree"
+      },
+      {
+        "text": "Ye aapko hairan kar sakta hai: log Google par kya search karte hain…",
+        "score": 11.4,
+        "formula": "surprise"
+      },
+      {
+        "text": "Galat keywords hi wajah hai ki aapka blog Google par nahi dikhta…",
+        "score": 11.4,
+        "formula": "reason"
+      },
+      {
+        "text": "A cafe loses enquiries when its blog doesn't speak customers.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek cafe owner har roz teen enquiries lose karta hai, kyunki uska blog Google pe rank nahi karta?",
+        "screen": "Cafe loses teen daily enquiries",
+        "visual": "Cafe owner looking at empty inbox",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f5"
+        ]
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek local cafe ko WhatsApp par 21 October ko message kiya. 23 November tak koi reply nahi aaya?",
+        "screen": "WhatsApp message ignored till late November",
+        "visual": "WhatsApp chat with sent message, no reply",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein decide karti hain ki aapka blog rang laata hai. Teesra sabse chhupa hota hai...",
+        "screen": "Three steps, third hidden",
+        "visual": "Animated list numbers 1,2,3 appearing one by one",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Step one: eleven baje ki unread enquiry ko note karo. Phir usko Hinglish keywords se likho.",
+        "screen": "Map enquiry to Hinglish keywords",
+        "visual": "Notebook with eleven baje note, keyword list",
+        "emotion": "warm",
+        "steps": [
+          "Note unread enquiry",
+          "Add Hinglish keywords"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Indian customers mixed language mein price puchte hain. Aapka blog unki bhasha mein hona chahiye.",
+        "screen": "Customers search in mixed language",
+        "visual": "Search results with Hinglish queries",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f1"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Agar aapka blog customers ki casual language nahi dikhata. Enquiries chhoot jayenge.",
+        "screen": "No casual language, lose enquiries",
+        "visual": "Blog page with formal English text",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f2"
+        ]
+      },
+      {
+        "beat": "cta",
+        "line": "Comment BLOG. Main aapko ek checklist DM karunga. Checklist mein aapke customers ke sawaal honge. The full breakdown is in today's carousel.",
+        "screen": "Comment BLOG for checklist",
+        "visual": "Comment bubble with word BLOG",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment BLOG. Main aapko ek checklist DM karunga. Checklist mein aapke customers ke sawaal honge. The full breakdown is in today's carousel.",
+    "linkedin_english": "If you own a cafe and your blog never appears in search, you lose enquiries. I tested a local cafe and got no reply for weeks. Use Hinglish keyword research and write blogs in customers' language. Comment BLOG to receive a checklist of 12 real search questions you can turn into posts.",
+    "marketing": {
+      "keyword": "BLOG",
+      "gets": "a one-page checklist: 12 questions your customers type into Google, and how to turn each into a blog post",
+      "pillar": "offer"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Indian customers typically phrase search queries in casual, mixed language and often add price-related questions.",
+        "figure": null,
+        "source": "leegrowth.com",
+        "title": "Hinglish Keyword Research: Find What Indians Search",
+        "url": "https://leegrowth.com/hinglish-keyword-research/",
+        "date": "2026-10-02",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Businesses usually write in formal, English, brochure‑like language, while customers write in the language of their problem, using casual and specific terms.",
+        "figure": null,
+        "source": "leegrowth.com",
+        "title": "Hinglish Keyword Research: Find What Indians Search",
+        "url": "https://leegrowth.com/hinglish-keyword-research/",
+        "date": "2026-10-02",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Only 0.55% of searches match the exact wording of your content, and 72% share less than half the words with it.",
+        "figure": "0.55% and 72%",
+        "source": "trakkr.ai",
+        "title": "How AI Rewrites Your Search Queries: 112,119 Pairs Analyzed Trakkr Research",
+        "url": "https://trakkr.ai/trakkr-research/query-translation",
+        "date": "2026-01-29",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Write for your customer first before focusing on keywords, SEO scores, or AI.",
+        "figure": null,
+        "source": "startupproduction.com",
+        "title": "10 Things to Consider When Writing Content for Your ...",
+        "url": "https://startupproduction.com/10-things-to-consider-when-writing-content-for-your-website",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Search engine optimization helps your website rank higher in search results so customers can find you when they’re looking for businesses like yours.",
+        "figure": null,
+        "source": "salesforce.com",
+        "title": "11 Free Advertising Ideas For Small Businesses That Actually Work",
+        "url": "https://www.salesforce.com/blog/small-business/free-advertising-ideas-for-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Analyzing search terms reports reveals the exact words customers type, which can be used to craft ad copy in their own language.",
+        "figure": null,
+        "source": "vickylalwani.net",
+        "title": "How to Write Ad Copy in Your Customers' Own Words",
+        "url": "https://www.vickylalwani.net/insights/customer-focused-ad-copy",
+        "date": "2026-11-02",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Voice‑of‑customer research helps you discover the language that connects with your market, even though you still choose what to write.",
+        "figure": null,
+        "source": "sarahsambles.com",
+        "title": "Write Copy That Sounds Like Your Customer Sarah Sambles",
+        "url": "https://sarahsambles.com/how-to-write-copy-that-sounds-like-your-customer/",
+        "date": "2026-05-11",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "topic": "Writing what you want to say vs. Writing what customers are searching for",
+    "service": "seo_blogs",
+    "keyword": "BLOG",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, karta, kyunki, nahi); the body stays Hinglish"
+    ]
+  },
+  "service": "seo_blogs",
+  "slot": "2"
+}

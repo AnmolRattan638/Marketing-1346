@@ -1,36 +1,60 @@
-"""Offline test: a 429 on one organization's Groq key moves to the next key; all limited -> clear error."""
-import os, pathlib, sys
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "video-agent"))
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
-for k in list(os.environ):
-    if k.startswith("GROQ_API_KEY"): del os.environ[k]
-os.environ.update(GROQ_API_KEY="k1", GROQ_API_KEY_2="k2", GROQ_API_KEY_3="", GROQ_API_KEY_4="k4")
-from agent import groqkeys, plan as planmod
-assert sorted(groqkeys.keys()) == ["k1", "k2", "k4"] and sorted(groqkeys.rotated()) == ["k1", "k2", "k4"]
-class R:
-    def __init__(s, c, body=""): s.status_code, s.text, s._b = c, "x", body
-    def json(s): return {"choices": [{"message": {"content": s._b}}]}
-    def raise_for_status(s): pass
-used = []
-def post(url, headers, json=None, timeout=0, **k):
-    used.append(headers["Authorization"][7:]); return R(200, "ok") if headers["Authorization"].endswith("k4") else R(429)
-planmod.requests.post = post; planmod.time.sleep = lambda s: None
-cfg = {"planner": {"model": "m1", "fallback_models": []}}
-assert planmod._call_groq([], cfg) == "ok" and used[-1] == "k4"
-planmod.requests.post = lambda *a, **k: R(429)
-try: planmod._call_groq([], cfg); assert False
-except RuntimeError as e: assert "all 3 key(s)" in str(e)
-# main repo
+"""Groq limits are per organization and per model: a resting key is skipped, keys rotate least-recently-used, calls are paced."""
+import os, sys, time
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "video-agent"))
 from src import llm
-assert sorted(llm.groq_keys()) == ["k1", "k2", "k4"]
-seen = []
-def chat(url, key, prompt, system, model, temp, tries=3):
-    seen.append((key, tries))
-    if key != "k4": raise llm.RateLimited("429")
-    return "fine"
-llm._chat = chat
-assert llm._groq("p") == "fine" and seen[-1][0] == "k4"
-llm._chat = lambda *a, **k: (_ for _ in ()).throw(llm.RateLimited("429"))
-try: llm._groq("p"); assert False
-except llm.RateLimited: pass
-print("groq rotation ok")
+from agent import groqkeys
+def test_llm_daily_limit_rests_key_for_that_model_only():
+    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
+    llm.groq_cool("a", "m1", "Rate limit reached ... requests per day (RPD): Limit 100")
+    assert llm.groq_pick("m1") == ["b"]
+    assert sorted(llm.groq_pick("m2")) == ["a", "b"]          # other model = other bucket
+
+
+def test_llm_least_recently_used_first():
+    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
+    llm._GSTATE[("a", "m")] = {"last": time.time()}
+    llm._GSTATE[("b", "m")] = {"last": time.time() - 100}
+    assert llm.groq_pick("m")[0] == "b"
+
+
+def test_llm_all_daily_dead_raises_without_waiting():
+    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a"]
+    llm.groq_cool("a", "m", "tokens per day (TPD)")
+    t = time.time()
+    try:
+        llm.groq_pick("m"); assert False
+    except llm.RateLimited:
+        pass
+    assert time.time() - t < 1
+
+
+def test_llm_minute_limit_is_short():
+    llm._GSTATE.clear(); llm.groq_cool("a", "m", "requests per minute")
+    assert llm._GSTATE[("a", "m")]["until"] - time.time() < 70
+
+
+def test_llm_pacer_spaces_calls():
+    llm._GSTATE.clear(); old = llm.GROQ_PACE; llm.GROQ_PACE = 0.3
+    llm.groq_pace("a", "m"); t = time.time(); llm.groq_pace("a", "m")
+    llm.GROQ_PACE = old
+    assert time.time() - t >= 0.25
+
+
+def test_agent_side_same_rules():
+    groqkeys._STATE.clear(); groqkeys.keys = lambda: ["a", "b"]
+    groqkeys.cool("a", "m", "per day")
+    assert groqkeys.pick("m") == ["b"] and sorted(groqkeys.pick("x")) == ["a", "b"]
+    groqkeys.cool("b", "m", "per day")
+    assert groqkeys.pick("m") == []
+
+
+if __name__ == "__main__":
+    keep = llm.groq_keys, groqkeys.keys
+    try:
+        for name, fn in list(globals().items()):
+            if name.startswith("test_"):
+                fn()
+    finally:
+        llm.groq_keys, groqkeys.keys = keep
+    print("groq rotation ok")

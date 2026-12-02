@@ -21,4 +21,9 @@ assert "1. Scene 1:" in reel_text.script_text({"scenes": [{"narration": "Ek line
 assert reel_text.message({"scenes": []}, None) == ""
 long = reel_text.caption_text({"scenes": [{"narration": "Hook line?"}, {"narration": "x " * 100}, {"narration": "Cta"}]}, {"service": "chatbot", "beats": []})
 assert "→" not in long and "#WhatsAppBot" in long                                              # a line too long for a caption is skipped, not cut mid-sentence
+# the script and the caption come as TWO messages; the second is the caption alone
+ms = reel_text.messages(plan, master)
+assert len(ms) == 2 and ms[0].startswith("REEL SCRIPT") and "CAPTION" not in ms[0] and ms[1] == c, ms
+assert reel_text.messages({"scenes": []}, None) == []
+assert reel_text.messages(plan, {**master, "series": {"part": 2}})[0].startswith("PART 2")
 print("reel text test passed")

@@ -39,3 +39,7 @@ Everyone can say "I built a lead finder". So every project in `config/about_me.j
 ## Cost is never a selling point
 
 What it cost to build never appears in a post. To a business owner "built without spending a rupee" reads as "he can set this up for free for me too" and kills the wish to buy. The same true facts are told as lean, reliable engineering instead (budgets, switching providers, no server to maintain). The gate rejects any cost phrase (without spending, rupee, free tier, for free, cheap, zero cost...), and the original fact is kept in `internal_do_not_post` in `config/about_me.json`, out of the writer's reach.
+
+## No introductions, no stock closing
+
+Only the **introduction post** (the first one, then rarely: never twice within 30 posts) gets your profile in its prompt and may say who you are. Every other post starts with the story or the point; "I am Anmol", a job title, "founder of" and (outside a pitch day) "AR Designs" are rejected (`linkedin[intro]`). A closing that is almost the same as one of the last three posts' closings is rejected too (`linkedin[repeat]`), and the writer is shown the recent closing lines to avoid.

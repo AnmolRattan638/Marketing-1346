@@ -22,6 +22,7 @@ OFFER = re.compile(r"\b(i build|i can build|i can help|i offer|open to (freelanc
 COUNT_CLAIM = re.compile(r"\b(\d+|two|three|four|five|six|seven|eight|nine|ten|dozens?|hundreds?|several|many)\s+(paying\s+|happy\s+|new\s+|real\s+)?(clients|customers)\b", re.I)
 LINK = re.compile(r"https?://|www\.|\b[\w-]+\.(com|in|org|net|io|app|dev)\b", re.I)
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")
+SELF_INTRO = re.compile(r"\b(?:I am|I'm|my name is|this is)\s+Anmol\b|\bfounder (?:of|at)\b|\bfounder,? AR Designs\b|\b(?:I am|I'm)\s+(?:the |a |an )?(?:founder|freelance\w*|web developer|developer|builder from)\b", re.I)
 NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
 HYPE = re.compile(r"\b(incredible|amazing|massive|insane|ultimate|unbelievable|revolutionary|world[- ]class|cutting[- ]edge|state[- ]of[- ]the[- ]art|unmatched|unparalleled|best[- ](?:in|ever)|the only|nobody else|no one else|number one|game[- ]chang\w+|next[- ]level|powerhouse)\b", re.I)
 
@@ -53,7 +54,7 @@ def choose(fx: dict, history: list[dict]) -> tuple[str, str]:
         since_pitch = modes[::-1].index("pitch") if "pitch" in modes else len(modes)      # posts since the last pitch
         if len(modes) >= every - 1 and since_pitch >= every - 1:
             mode = "pitch"
-        elif "intro" not in modes[-12:] and len(modes) >= 6:
+        elif "intro" not in modes[-30:] and len(modes) >= 6:                      # the introduction returns rarely: it is what readers tire of
             mode = "intro"
         else:
             last_used = {m: (len(modes) - 1 - modes[::-1].index(m)) if m in modes else -1 for m in ROTATION}
@@ -83,7 +84,17 @@ def _never(text: str, phrases) -> list[str]:
     return out
 
 
-def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None) -> list[str]:
+def _last_para(t: str) -> str:
+    paras = [p for p in re.split(r"\n\s*\n", (t or "").strip()) if p.strip()]
+    return paras[-1] if paras else ""
+
+
+def _alike(a: str, b: str) -> bool:
+    wa, wb = set(re.findall(r"[a-z']+", a.lower())), set(re.findall(r"[a-z']+", b.lower()))
+    return bool(wa and wb) and len(wa & wb) / len(wa | wb) >= 0.6
+
+
+def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None, recent=()) -> list[str]:
     """Why this post is not acceptable, as concrete reasons tagged linkedin[...] (empty list = fine). The tags become the keys of the lessons the writer reads next time."""
     text = (text or "").strip()
     out: list[str] = []
@@ -116,6 +127,15 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None)
             break
     for ph in _never(text, (fx.get("never_say") or {}).get("phrases", [])):
         out.append(f"linkedin[never]: the post says \"{ph}\", which the facts file bans")
+    if mode != "intro":
+        m = SELF_INTRO.search(text) or (re.search(r"AR Designs", text) if mode != "pitch" else None)
+        if m:
+            out.append(f"linkedin[intro]: the post introduces the writer (\"{m[0]}\"); your profile already shows who you are. Leave out your name, job title and company and start with the story or the point")
+    closing = _last_para(text)
+    for old in list(recent)[-3:]:
+        if old and _alike(closing, _last_para(old)):
+            out.append(f"linkedin[repeat]: the closing \"{closing[:70]}\" is almost the same as the closing of a recent post; end differently: the question, a specific closing thought, or a freshly worded invitation")
+            break
     for m in HYPE.finditer(text):
         out.append(f"linkedin[hype]: \"{m[0]}\" is a claim that cannot be proven; say the specific thing it does instead")
         break

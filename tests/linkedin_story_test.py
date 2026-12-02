@@ -176,3 +176,47 @@ assert tags(GOOD + " I built it lean, with a budget for every part, so it keeps 
 for key in ("lead_finder", "localsignal", "content_system", "seo_agent", "sample_pages"):
     assert any(x["keys"] for x in fx["built"][key]["different"]) and any("never mention what it cost" in n for n in fx["built"][key]["never_imply"]), key
 print("cost-is-not-a-selling-point test passed")
+
+# ------------------------------------------------------------------ no self-introduction (and no stock closing) outside the introduction post
+INTRO2 = GOOD.replace("My content system once read", "I am Anmol, and my content system once read", 1)
+assert tags(INTRO2, "intro") == [] and "intro" in tags(INTRO2, "story") and "intro" in tags(INTRO2, "build") and "intro" in tags(INTRO2, "question") and "intro" in tags(INTRO2, "pitch", []), "only the introduction post may introduce"
+for phrase in ("I am Anmol, founder of AR Designs, based in Himachal Pradesh.", "I'm Anmol and I build things.", "My name is Anmol.", "This is Anmol.", "I am a freelance web developer.", "I am the founder of a small studio.", "As a founder of AR Designs I see this daily."):
+    assert "intro" in tags(GOOD + " " + phrase), phrase
+assert "intro" in tags(GOOD + " At AR Designs I do this daily.") and "intro" not in tags(GOOD + " At AR Designs I do this daily.", "pitch", []), "the company name may appear on a pitch day only"
+for ok in ("I am still working it out.", "This is a small fix.", "I am open to freelance projects.", "I am a big fan of spreadsheets."):
+    assert "intro" not in tags(GOOD + " " + ok), ok
+r = [p for p in ls.problems(GOOD + " I am Anmol, founder of AR Designs.", "story", fx) if "[intro]" in p][0]
+assert "I am Anmol" in r and "profile already shows who you are" in r, r
+# the prompt: only the introduction post is given the profile (that is what the writer kept repeating)
+ps, pi = lw.prompt(fx, "story", "24x7"), lw.prompt(fx, "intro", "who-i-am")
+for w in ("Founder, AR Designs", "Himachal Pradesh", "homestay in Dehradun", "who is talking"):
+    assert w not in ps, w
+assert "NEVER INTRODUCE YOURSELF:" in ps and 'no "I am Anmol"' in ps and "reader must know what the thing is" in ps
+assert "Founder, AR Designs" in pi and "Himachal Pradesh" in pi and "write the introduction" in pi and "(except in this introduction post)" in pi
+assert "never the same closing sentence twice" in ps and "invites people who build things to connect" not in ps
+# the introduction returns rarely
+h2, seq2 = [], []
+for _ in range(31):
+    m, t = ls.choose(fx, h2); seq2.append(m); h2.append({"mode": m, "topic": t})
+assert seq2.count("intro") == 1 and seq2[0] == "intro", seq2
+# the same closing line every post is rejected (the real closings of the last posts)
+c1, c2, c3 = "If you build things too, I would love to connect.", "If you build things, I would be glad to connect.", "What other checks do you trust when you verify a lead before messaging it?"
+assert ls._alike(c1, c2) and not ls._alike(c1, c3)
+last = GOOD.split("\n\n")[-1]
+assert "repeat" in sorted({p.split("]")[0].split("[")[1] for p in ls.problems(GOOD, "story", fx, (), None, [GOOD])}), "identical closing"
+assert "repeat" in sorted({p.split("]")[0].split("[")[1] for p in ls.problems(GOOD.replace(last, c1), "story", fx, (), None, [GOOD.replace(last, c2)])}), "the stock closing, reworded"
+assert "repeat" not in sorted({p.split("]")[0].split("[")[1] for p in ls.problems(GOOD.replace(last, c3), "story", fx, (), None, [GOOD.replace(last, c2)])}), "a different closing is fine"
+assert "repeat" not in sorted({p.split("]")[0].split("[")[1] for p in ls.problems(GOOD, "story", fx)}), "no recent posts, nothing to repeat"
+# the writer retries a self-introduction and a repeated closing, with the exact reason, and records lessons
+SL.STATE = pathlib.Path(tempfile.mkdtemp()) / "lessons5.json"; seen3 = []
+def ask_i(prompt, system): seen3.append(prompt); return {"post": GOOD.replace("My content system once read", "I am Anmol, founder of AR Designs. My content system once read", 1)} if len(seen3) == 1 else {"post": GOOD}
+r1 = lw.run("story", "24x7", fx, ask=ask_i)
+assert r1["post"] == GOOD and r1["attempts"] == 2 and "linkedin[intro]" in seen3[1] and "I am Anmol" in seen3[1]
+assert SL.load()["linkedin-intro"]["count"] == 1 and "I am Anmol" in SL.load()["linkedin-intro"]["recent"][-1]["mistake"]
+assert "Never introduce yourself" in lw.prompt(fx, "story", "24x7"), "the lesson reaches the next prompt"
+seen4 = []
+def ask_r(prompt, system): seen4.append(prompt); return {"post": GOOD} if len(seen4) == 1 else {"post": GOOD.replace(last, c3)}
+r2 = lw.run("story", "24x7", fx, ask=ask_r, recent_posts=[GOOD])
+assert r2["attempts"] == 2 and "linkedin[repeat]" in seen4[1] and r2["post"].rstrip().endswith("?")
+assert "RECENT CLOSING LINES" in seen4[0] and last in seen4[0], "the writer is shown the recent closings to avoid"
+print("no-introduction test passed: profile only in the intro post, self-introductions and stock closings rejected, intro is rare")

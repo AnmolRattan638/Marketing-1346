@@ -19,6 +19,8 @@ SEED = [
 ]
 RULES = [
     (r"linkedin\[pitchy\]", "linkedin-pitchy", "LinkedIn is personal, not an ad: no DM, price, 'pay after approval', discount, urgency or hire-me language; say it in plain words."),
+    (r"linkedin\[intro\]", "linkedin-intro", "Never introduce yourself (no 'I am Anmol', no job title, no 'founder of', no company name) outside the introduction post: the profile already shows who you are. Start with the story or the point."),
+    (r"linkedin\[repeat\]", "linkedin-repeat", "Never end with the same closing line as a recent post (especially the stock 'If you build things too, I would love to connect'): end with the question, a specific closing thought, or a freshly worded invitation."),
     (r"linkedin\[hype\]", "linkedin-hype", "No hype words (incredible, massive, world-class, the only, game changer): say the specific thing it does."),
     (r"linkedin\[depth\]", "linkedin-depth", "A build post must lead with what is DIFFERENT about the tool (at least two of the points in the facts), never describe the category: everyone can say they built a lead finder."),
     (r"linkedin\[context\]", "linkedin-context", "Assume the reader has never heard of anything you built: the first time you name it (content system, Lead Finder, LocalSignal, the voice), say in one plain sentence what it is and does, within the first two paragraphs, before the story's point."),

@@ -25,13 +25,14 @@ HOOKS = ("HOOK (the first line only; 18 words or fewer; sentence case): make a r
 
 
 def prompt(fx: dict, mode: str, topic_id: str, notes: str = "", recent_posts=(), text_only: bool = True) -> str:
-    about = {"who": fx["who"], "client_work": fx["client_work"], "goals": fx["goals"]}
+    about = ({"who": fx["who"], "client_work": fx["client_work"], "goals": fx["goals"]} if mode == "intro" else {"goals": fx["goals"]})   # only the introduction post gets your profile: it is what the writer repeats
     firsts = [p.strip().splitlines()[0] for p in recent_posts if p and p.strip()][-4:]
-    avoid = ("\nRECENT FIRST LINES (do not reuse their wording or shape):\n- " + "\n- ".join(firsts) + "\n") if firsts else ""
+    lasts = [p.strip().splitlines()[-1] for p in recent_posts if p and p.strip()][-4:]
+    avoid = (("\nRECENT FIRST LINES (do not reuse their wording or shape):\n- " + "\n- ".join(firsts) + "\n") if firsts else "") + (("RECENT CLOSING LINES (end differently: do not reuse their wording):\n- " + "\n- ".join(lasts) + "\n") if lasts else "")
     pic = ("TODAY THE POST HAS NO PICTURE (text only): it must stand on its words alone; never refer to an image, card, screenshot or 'above'. LinkedIn shows only the first 2-3 lines before 'see more', "
            "so the first line carries the hook and the second gives the reason to keep reading.\n") if text_only else ""
     offer = f"\nOFFER (the only thing you may offer, and only today): {fx['offer']}\n" if mode == "pitch" else ""
-    return f"""ABOUT ANMOL (the only facts you may use about him; add nothing):
+    return f"""ABOUT ANMOL (the only facts you may use about him; add nothing){' and write the introduction' if mode == 'intro' else ''}:
 {json.dumps(about, ensure_ascii=False)}
 
 TODAY'S POST: mode = {mode}. {BRIEF[mode]}
@@ -40,11 +41,12 @@ TOPIC FACTS (the heart of the post; use them and add nothing that is not here):
 {offer}
 {HOOKS}
 {pic}
-CONTEXT FIRST: assume the reader has never heard of anything you built. The first time you name one of these, explain it in one plain sentence within the first two paragraphs, BEFORE the point of the story. The first line may be curious, but the second or third line must make clear who is talking and what the thing is.
+CONTEXT FIRST: assume the reader has never heard of anything you built. The first time you name one of these, explain it in one plain sentence within the first two paragraphs, BEFORE the point of the story. The first line may be curious, but by the second or third line the reader must know what the thing is.
 PLAIN DESCRIPTIONS you may use: {json.dumps({k: v["say"] for k, v in (fx.get("terms") or {}).items()}, ensure_ascii=False)}
 
 SHAPE: {story.MIN_WORDS} to {story.MAX_WORDS} words. First line = the hook. Then 3 to 5 short paragraphs (1 to 3 sentences each), a blank line between them. First person ("I", "my"). Plain English, short sentences, concrete detail.
-End with a calm line that invites people who build things to connect, or with the question. No hashtags, no links, no exclamation marks, no percentages, at most one emoji.
+End with something different each time: the question, a specific closing thought, or a short invitation worded freshly (never the same closing sentence twice). No hashtags, no links, no exclamation marks, no percentages, at most one emoji.
+NEVER INTRODUCE YOURSELF{' (except in this introduction post)' if mode == 'intro' else ''}: {'' if mode == 'intro' else 'no name, no job title, no company, no "I am Anmol", no "founder of": your profile already shows who you are, so start with the story or the point.'}
 BANNED: DM, prices, 'pay after approval', discounts, urgency, 'game changer', hire-me language, client names, any number or count that is not in the facts above, claims about results.
 {scriptlessons.prompt_block(scope="linkedin")}{avoid}{notes}
 Return JSON: {{"post": "the full post text", "pitch_sentences": [{'"each offer sentence, copied exactly from the post"' if mode == 'pitch' else ''}]}}"""
@@ -62,7 +64,7 @@ def run(mode: str, topic_id: str, fx: dict | None = None, ask=None, recent_posts
     for attempt in range(1, tries + 1):
         data = ask(prompt(fx, mode, topic_id, notes, recent_posts, text_only), SYS) or {}
         text = clean(data.get("post"))
-        bad = story.problems(text, mode, fx, data.get("pitch_sentences") or [], topic_id)
+        bad = story.problems(text, mode, fx, data.get("pitch_sentences") or [], topic_id, recent_posts)
         if not bad:
             return {"post": text, "mode": mode, "topic": topic_id, "attempts": attempt, "problems": []}
         if text:                                          # an empty or missing reply is an outage, not a writing mistake: it is retried but never becomes a lesson

@@ -306,5 +306,12 @@
     "topic": "Will a chatbot quote a different price than the one I tell customers over the phone?",
     "hook_style": "question",
     "status": "rejected"
+  },
+  {
+    "date": "2026-12-01",
+    "service": "lead_gen",
+    "topic": "Is it a mistake to leave prospecting until after client work?",
+    "hook_style": "faq",
+    "status": "published"
   }
 ]

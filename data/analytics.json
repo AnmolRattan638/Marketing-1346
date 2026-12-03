@@ -1,6 +1,141 @@
 {
   "posts": [
     {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n3qoixhebr2v",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3qoixhebr2v",
+      "published_at": "2026-12-03T06:46:14.373788+00:00",
+      "text": "PHONE PHOTO → ANIMATED AD: add subtle motion, clear text overlay, and consistent brand colors. It works as an Instagram or Facebook ad, reel or story. DM ADS to",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-03",
+        "service": "animated_ads",
+        "hook_style": "top3",
+        "topic": "Top 3 ways to turn a single phone photo into a high-performing Instagram ad"
+      }
+    },
+    {
+      "platform": "instagram",
+      "id": "18102202322426997",
+      "url": "https://www.instagram.com/reel/DgcQ7prJH-2/",
+      "published_at": "2026-12-02T09:49:02.000Z",
+      "text": "EK CAFE OWNER HAR ROZ TEEN ENQUIRIES LOSE KARTA HAI, KYUNKI USKA BLOG GOOGLE PE RANK NAHI KARTA?\n\n→ Maine ek local cafe ko WhatsApp par 21 October ko message ki",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 30,
+        "reach": 18,
+        "views": 30,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 59.3,
+        "avg_watch_s": 5.665,
+        "duration_s": 47
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "17885067084631352",
+      "url": "https://www.instagram.com/reel/DgbsPqeIGYS/",
+      "published_at": "2026-12-02T04:28:47.000Z",
+      "text": "KYA AAPKA CAFE ROZ THREE ENQUIRIES MISS KAR RAHA HAI?\n\n→ Maine ek local cafe ko WhatsApp par message kiya 21 October. 23 November tak koi reply nahi aaya.\n→ Tee",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 65,
+        "reach": 56,
+        "views": 65,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 69.4,
+        "avg_watch_s": 4.894,
+        "duration_s": 49
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18118728875025338",
+      "url": "https://www.instagram.com/p/DgbpN0ziLV5/",
+      "published_at": "2026-12-02T03:59:08.000Z",
+      "text": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦: 𝗚𝗢𝗢𝗚𝗟𝗘 𝗠𝗔𝗣𝗦 𝗣𝗘 𝗚𝗛𝗔𝗡𝗧𝗘 𝗝𝗔𝗟𝗔𝗬𝗘 𝗞𝗔𝗥𝗢𝗕𝗔𝗥 𝗗𝗛𝗢𝗢𝗡𝗗𝗡𝗘 𝗠𝗘𝗜𝗡\n\n→ Sheet mein Google Places ke local businesses, contact details hain.\n→ Har row mein website no",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 4,
+        "reach": 2,
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-01",
+        "service": "lead_gen",
+        "hook_style": "faq",
+        "topic": "Is it a mistake to leave prospecting until after client work?"
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n3nup2nj2k2i",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3nup2nj2k2i",
+      "published_at": "2026-12-02T03:59:05.717Z",
+      "text": "Freelancers: stop burning hours on Google Maps. A daily sheet lists local businesses from Google Places with contact details and a short note from its website, ",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-01",
+        "service": "lead_gen",
+        "hook_style": "faq",
+        "topic": "Is it a mistake to leave prospecting until after client work?"
+      }
+    },
+    {
       "platform": "instagram",
       "id": "18155943814552417",
       "url": "https://www.instagram.com/p/DgUtyjhjLQ5/",
@@ -9,9 +144,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 7,
+        "impressions": 8,
         "reach": 3,
-        "views": 7,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -67,9 +202,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 6,
-        "reach": 2,
-        "views": 6,
+        "impressions": 8,
+        "reach": 3,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -149,9 +284,9 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 138,
-        "reach": 134,
-        "views": 138,
+        "impressions": 139,
+        "reach": 135,
+        "views": 139,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -159,7 +294,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 93.2,
-        "avg_watch_s": 1.675,
+        "avg_watch_s": 1.668,
         "duration_s": 32
       },
       "matched": null
@@ -342,17 +477,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 140,
-        "reach": 131,
-        "views": 140,
+        "impressions": 141,
+        "reach": 132,
+        "views": 141,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 53.7,
-        "avg_watch_s": 4.528,
+        "skip_rate": 54.1,
+        "avg_watch_s": 4.5,
         "duration_s": 43
       },
       "matched": null
@@ -366,9 +501,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
-        "reach": 1,
-        "views": 2,
+        "impressions": 3,
+        "reach": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -472,9 +607,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 3,
-        "reach": 1,
-        "views": 3,
+        "impressions": 5,
+        "reach": 2,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -2572,13 +2707,13 @@
       "username": "ar__designerx"
     },
     "linkedin": {
-      "followers": 63,
+      "followers": 65,
       "username": "Anmol Rattan"
     },
     "bluesky": {
       "followers": 1,
       "following": 2,
-      "posts": 44
+      "posts": 46
     }
   },
   "coverage": {
@@ -3015,9 +3150,17 @@
         "linkedin": 63,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-03",
+      "followers": {
+        "instagram": 7,
+        "linkedin": 65,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-02T02:34:48+00:00"
+  "updated_at": "2026-12-03T07:25:05+00:00"
 }

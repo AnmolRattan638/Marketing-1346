@@ -1,0 +1,204 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Bohot kam log raat ke WhatsApp messages ka turant jawab dete hain…",
+    "hooks": [
+      {
+        "text": "Bohot kam log raat ke WhatsApp messages ka turant jawab dete hain…",
+        "score": 11.4,
+        "formula": "nobody"
+      },
+      {
+        "text": "Kaash mujhe ye pehle pata hota ki ek minute mein reply mil sakta hai…",
+        "score": 11.4,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai, aapke cafe ke WhatsApp messages miss ho rahe hain…",
+        "score": 11.4,
+        "formula": "noticed"
+      },
+      {
+        "text": "Din das customers WhatsApp pe aate hain, par aap unhe miss karte ho…",
+        "score": 9.4,
+        "formula": ""
+      },
+      {
+        "text": "Aapke cafe ki sabse badi problem: WhatsApp pe koi reply nahi dena…",
+        "score": 9.4,
+        "formula": ""
+      },
+      {
+        "text": "If you run a cafe, WhatsApp messages lose customers.",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "nobody",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Bohot kam log raat ke WhatsApp messages ka turant jawab dete hain…",
+        "screen": "Missed WhatsApp messages lose customers",
+        "visual": "Cafe owner looking at phone, sees no replies to incoming messages.",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Business ka WhatsApp AI assistant, mystery customer ke 'Hi' ka reply ek minute mein de deta hai.",
+        "screen": "AI reply in one minute",
+        "visual": "Screenshot of WhatsApp chat where AI bot replies within a minute.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "chatbot"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein decide karti hain, teesri sabse zyada chhuti jati hai...",
+        "screen": "Three steps, third most missed",
+        "visual": "Animated list with number 3 and a question mark.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Chatbot install karo, FAQs set karo, enquiries sheet mein save karo.",
+        "screen": "Install, set FAQs, save enquiries",
+        "visual": "Screen recording of setting up a WhatsApp chatbot, adding FAQs, enabling enquiry logging.",
+        "emotion": "calm",
+        "steps": [
+          "Chatbot install karo",
+          "FAQs set karo",
+          "Enquiries sheet mein save karo"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Agar galat‑answer high hai, human handle kare, low‑risk queries bot se milte hain.",
+        "screen": "Low‑risk queries bot, high‑risk human",
+        "visual": "Diagram showing decision flow: low‑risk to bot, high‑risk to human.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [
+          "f7"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Isliye aapke cafe ke messages ab miss nahi honge, customers turant reply paayenge.",
+        "screen": "No more missed messages",
+        "visual": "Happy cafe owner receiving instant replies on phone.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment BOT and I’ll DM you a one‑page WhatsApp bot checklist. The full breakdown is in today's carousel.",
+        "screen": "Comment BOT for checklist",
+        "visual": "Call‑to‑action graphic with the word BOT highlighted.",
+        "emotion": "excited",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment BOT and I’ll DM you a one‑page WhatsApp bot checklist. The full breakdown is in today's carousel.",
+    "linkedin_english": "Running a cafe and missing WhatsApp enquiries can cost you customers. A simple AI chatbot can answer common questions instantly while high‑risk requests stay with you. Comment BOT to receive a one‑page checklist for your WhatsApp bot.",
+    "marketing": {
+      "keyword": "BOT",
+      "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "AI chatbots must not handle any task that influences money, inventory, taxes, or customer information without a human reviewing and confirming it.",
+        "figure": null,
+        "source": "matruos.com",
+        "title": "Using AI safely in a small business: approvals, checks and data",
+        "url": "https://matruos.com/learn/using-ai-safely-in-business",
+        "date": "2026-10-30",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Updates to customer or supplier details—especially bank account numbers—should always be verified by a person before being applied.",
+        "figure": null,
+        "source": "matruos.com",
+        "title": "Using AI safely in a small business: approvals, checks and data",
+        "url": "https://matruos.com/learn/using-ai-safely-in-business",
+        "date": "2026-10-30",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Refunds, credit adjustments, invoicing exceptions, price changes, contract wording, tax statements, financial advice, and other legal commitments must be overseen by a human; AI should not finalize them.",
+        "figure": null,
+        "source": "websolutioncentre.com",
+        "title": "AI Agents for Small Business: 2026 Practical Guide",
+        "url": "https://www.websolutioncentre.com/in/blog/ai-agents-small-business-2026-what-to-automate-what-to-keep-human",
+        "date": "2026-09-02",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "If a query’s potential wrong‑answer cost is high (for example, pricing or contract information), a person should handle it; bots are only safe for low‑risk items like directions.",
+        "figure": null,
+        "source": "infoways.in",
+        "title": "AI Chatbots for Business: An Honest 2026 Guide Infoways",
+        "url": "https://infoways.in/blog/ai-chatbots-for-business.html",
+        "date": "2026-05-26",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "AI tools should be used as a draft or starting point, not as the final authority, when creating communications such as supplier emails.",
+        "figure": null,
+        "source": "youtube.com",
+        "title": "10 Best AI Tools For Small Business Owners in 2026 - How To Start Your Business With AI",
+        "url": "https://www.youtube.com/watch?v=sLFuHRZcYW8",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Any content that will be sent outside the business should be reviewed by a human after AI preparation.",
+        "figure": null,
+        "source": "matruos.com",
+        "title": "Using AI safely in a small business: approvals, checks and data",
+        "url": "https://matruos.com/learn/using-ai-safely-in-business",
+        "date": "2026-10-30",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The recommended decision framework says: if both the task is not wide‑open and the cost of a wrong answer is low, the bot can answer; otherwise a human must intervene.",
+        "figure": null,
+        "source": "infoways.in",
+        "title": "AI Chatbots for Business: An Honest 2026 Guide Infoways",
+        "url": "https://infoways.in/blog/ai-chatbots-for-business.html",
+        "date": "2026-05-26",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "topic": "Top 3 things you should NEVER let an AI chatbot handle alone.",
+    "service": "chatbot",
+    "keyword": "BOT",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; ne",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (hain, ka, ke); the body stays Hinglish"
+    ]
+  },
+  "service": "chatbot",
+  "slot": "2"
+}

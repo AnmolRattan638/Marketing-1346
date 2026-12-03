@@ -1,0 +1,950 @@
+{
+  "id": "2026-12-03-ade55c",
+  "date": "2026-12-03",
+  "created_at": "2026-12-03T01:13:08+00:00",
+  "status": "pending",
+  "service": "animated_ads",
+  "topic": "Top 3 ways to turn a single phone photo into a high-performing Instagram ad",
+  "idea_id": null,
+  "problem_id": "lack-of-budget-for-professional-video-sh",
+  "angle_type": "how_to",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "hook_style",
+    "problem_id": "lack-of-budget-for-professional-video-sh",
+    "angle_type": null,
+    "hook_style": "top3"
+  },
+  "hooks": [
+    {
+      "style": "top3",
+      "text": "Kya aapke cafe ke ads scroll mein kho jate hain?"
+    },
+    {
+      "style": "myth",
+      "text": "Small biz owners: Myth: Phone photos cheap. Fact: AI motion upgrades instantly"
+    },
+    {
+      "style": "mistake",
+      "text": "Small biz owners: Mistake: Using static images only. Fix: Add subtle motion"
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "top3",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Shoot in the morning, roughly 8 to 11 am, or late afternoon for optimal natural light.",
+        "figure": "8 to 11",
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Position the product next to a window, not under it, to use side light that gives shape and texture.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Switch off ceiling tubelight and any yellow bulbs while shooting near a window to avoid colour mismatch.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Use a plain white or grey bedsheet as a clean background for product photos.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Every Instagram ad should have one clear visual message and a primary element that dominates the composition.",
+        "figure": null,
+        "source": "futuristicmarketingservices.com",
+        "title": "Instagram Ad Design: The Complete 2026 Guide to Ads That Convert",
+        "url": "https://futuristicmarketingservices.com/Blogs/graphic-designing/instagram-ad-design-the-complete-2026-guide-to-ads-that-convert/",
+        "date": "2026-10-26",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A great Instagram image ad can capture attention in under two seconds by leading with a strong visual.",
+        "figure": "2",
+        "source": "gethookd.ai",
+        "title": "8 Instagram Image Ad Examples & Best Practices GetHookd",
+        "url": "https://www.gethookd.ai/learn/8-instagram-image-ad-examples-best-practices/",
+        "date": "2026-06-02",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The ad angles library offers 48 different angles to choose from when turning a photo into an ad.",
+        "figure": "48",
+        "source": "flyroas.com",
+        "title": "Product Photos for Ads: Phone Shots That Stop the Scroll",
+        "url": "https://www.flyroas.com/blog/product-photos-for-ads",
+        "date": "2026-10-26",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "LowFi phone photography achieved a median of 550 likes, compared with 188 for styled campaign shoots, a 2.9x gap.",
+        "figure": "550",
+        "source": "samonsocials.substack.com",
+        "title": "It's official: The photo dump is beating the campaign shoot",
+        "url": "https://samonsocials.substack.com/p/its-official-the-photo-dump-is-beating",
+        "date": "2026-07-21",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "Top 3 ways to turn a single phone photo into a high-performing Instagram ad"
+  },
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Kya aapke cafe ke ads scroll mein kho jate hain?",
+    "hooks": [
+      {
+        "text": "Kya aapke cafe ke ads scroll mein kho jate hain?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Bohot kam log animated ads mein ye cheez karte hain...",
+        "score": 11.4,
+        "formula": "nobody"
+      },
+      {
+        "text": "Kaash mujhe ye ad trick pehle pata hoti...",
+        "score": 11.4,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai ki log ad mein pehle kya dekhte hain...",
+        "score": 11.4,
+        "formula": "noticed"
+      },
+      {
+        "text": "Animated ads se zyada koi cheez dhyan nahi khinchti...",
+        "score": 9.4,
+        "formula": ""
+      },
+      {
+        "text": "A cafe owner's static ad gets scrolled past in just two seconds.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aapke cafe ke ads scroll mein kho jate hain?",
+        "screen": "Ad scrolled past fast",
+        "visual": "A hand scrolls past a static cafe ad on a phone.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek cafe ko message kiya 21 October ko. Message deliver hua, lekin 23 November tak koi reply nahi aaya.",
+        "screen": "No reply till 23 November",
+        "visual": "A blurred WhatsApp screenshot shows a delivered message with no reply.",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein ad ko theek karti hain. Teesri zyadatar log miss karte hain...",
+        "screen": "Teen cheezein, teesri sabse zaroori",
+        "visual": "Three numbered points appear one by one on a plain background.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle: ek hi offer dikhao, kyunki zyada cheezein confuse karti hain.",
+        "screen": "Ek hi offer dikhao",
+        "visual": "A simple animated ad shows one offer with bold text on a phone.",
+        "emotion": "calm",
+        "steps": [
+          "Ek hi offer dikhao",
+          "Zyada cheezein na rakho"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Ad do second se kam mein dhyan khinchta hai agar ek strong visual ho.",
+        "screen": "Do second se kam dhyan",
+        "visual": "A weak visual is ignored while a strong visual stops the scroll.",
+        "emotion": "excited",
+        "steps": [],
+        "facts": [
+          "f6"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Sabse badi galti: koi clear message nahi, isliye customer chala jata hai.",
+        "screen": "No clear message, customer leaves",
+        "visual": "A customer walks away from a phone screen showing a confusing ad.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS. I will DM a one-page checklist for a short animated ad. The full breakdown is in today's carousel.",
+        "screen": "Comment ADS for checklist",
+        "visual": "Text overlay with the keyword ADS and a comment icon.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment ADS. I will DM a one-page checklist for a short animated ad. The full breakdown is in today's carousel.",
+    "linkedin_english": "A cafe owner's ad gets scrolled past in a few seconds. Three things can fix it, starting with one clear visual message. Comment ADS and I will send you a one-page checklist for a short animated ad.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Shoot in the morning, roughly 8 to 11 am, or late afternoon for optimal natural light.",
+        "figure": "8 to 11",
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Position the product next to a window, not under it, to use side light that gives shape and texture.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Switch off ceiling tubelight and any yellow bulbs while shooting near a window to avoid colour mismatch.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Use a plain white or grey bedsheet as a clean background for product photos.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Every Instagram ad should have one clear visual message and a primary element that dominates the composition.",
+        "figure": null,
+        "source": "futuristicmarketingservices.com",
+        "title": "Instagram Ad Design: The Complete 2026 Guide to Ads That Convert",
+        "url": "https://futuristicmarketingservices.com/Blogs/graphic-designing/instagram-ad-design-the-complete-2026-guide-to-ads-that-convert/",
+        "date": "2026-10-26",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A great Instagram image ad can capture attention in under two seconds by leading with a strong visual.",
+        "figure": "2",
+        "source": "gethookd.ai",
+        "title": "8 Instagram Image Ad Examples & Best Practices GetHookd",
+        "url": "https://www.gethookd.ai/learn/8-instagram-image-ad-examples-best-practices/",
+        "date": "2026-06-02",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The ad angles library offers 48 different angles to choose from when turning a photo into an ad.",
+        "figure": "48",
+        "source": "flyroas.com",
+        "title": "Product Photos for Ads: Phone Shots That Stop the Scroll",
+        "url": "https://www.flyroas.com/blog/product-photos-for-ads",
+        "date": "2026-10-26",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "LowFi phone photography achieved a median of 550 likes, compared with 188 for styled campaign shoots, a 2.9x gap.",
+        "figure": "550",
+        "source": "samonsocials.substack.com",
+        "title": "It's official: The photo dump is beating the campaign shoot",
+        "url": "https://samonsocials.substack.com/p/its-official-the-photo-dump-is-beating",
+        "date": "2026-07-21",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "Top 3 ways to turn a single phone photo into a high-performing Instagram ad",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): poke: grammar: sentence stops mid-thought on 'ko': \"Maine ek cafe ko message kiya 21 October ko.\"",
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    ]
+  },
+  "script_style": "counted-list",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "restaurant",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "counted-list",
+    "hook_formula": "none",
+    "series": false,
+    "words": 100
+  },
+  "posts": {
+    "instagram": "𝗣𝗛𝗢𝗡𝗘 𝗣𝗛𝗢𝗧𝗢 𝗦𝗘 𝗔𝗗 𝗕𝗔𝗡𝗡𝗘 𝗞𝗘 𝟯 𝗧𝗔𝗥𝗜𝗞𝗘\n→ 𝗣𝗛𝗢𝗧𝗢 mein halka 𝗠𝗢𝗧𝗜𝗢𝗡 daalein scroll rokne mein madad kare\n→ 𝗧𝗘𝗫𝗧 overlay se kahani batayein aur offer samjhayein\n→ 𝗖𝗢𝗟𝗢𝗥𝗦 same rakhein taaki trust bane\n\nComment 𝗔𝗗𝗦 aur main aapke business ke liye animated ad ka idea discuss karunga. Pay after approval. 📱\n\n#SmallBusinessIndia #AnimatedAds #InstagramAds #IndiaBusiness #OnlineBusiness",
+    "linkedin": "I built a website for a client and I am unsure how to talk about it.\n\nA website is pages on the internet that people can visit. I built a website for a client and I would like to mention it publicly. I am still figuring out the right way to do that.\n\nI am not sure how builders ask a client for permission to name them. I do not want to assume it is okay.\n\nSome builders share screenshots. Others write a short note about the work. I have not done either yet.\n\nI want to get this right before I post anything. I am open to learning from people who have done this before. How do you ask a client if you can name them?",
+    "bluesky": "PHONE PHOTO → ANIMATED AD: add subtle motion, clear text overlay, and consistent brand colors. It works as an Instagram or Facebook ad, reel or story. DM ADS to discuss if it fits your business. #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I make short animated ads for Instagram and Facebook. The price is INR 999, 1,499 or 2,199 depending on what you need. What do you want customers to do after seeing the ad? You pay only after you approve the work."
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Thanks for messaging. I work with small businesses across India — shops, cafes, clinics, salons and more. What does your business sell, and what do customers usually ask you?"
+    },
+    {
+      "if_they_say": "can I see a sample?",
+      "reply": "Thanks for reaching out. I take a phone photo, add subtle motion and text, and export it sized for mobile. It can run as an ad, reel or story. What does your business sell?"
+    }
+  ],
+  "image": {
+    "prompt": "A smartphone propped on a cafe counter playing a short colourful animated ad, in the upper two thirds of the frame. A near-black or deep navy background with soft neon rim light and a gentle glow. Lit by a cool cyan rim light from behind and a soft violet fill from the left, with long glossy reflections on the floor. With a few floating glass-like interface cards in soft perspective, showing only blank bars, simple glowing line charts and round icons, with a glowing reflection on the floor below. Surfaces: frosted glass, brushed metal edges and a polished reflective floor. Accent colour: electric cyan. Shot with an 85mm lens at f/1.8 with a shallow depth of field. Soft, calm, uncluttered space across the lower 40% of the frame. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-03.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "lack-of-budget-for-professional-video-sh",
+      "angle_type": "top3",
+      "style": "bold",
+      "headline": "3 ways to upgrade phone photos",
+      "highlight": [
+        "upgrade phone photos"
+      ],
+      "sub": "Turn static shots into moving ads.",
+      "chat": [],
+      "cta": "Comment \"ADS\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "glass-ui"
+  },
+  "carousel": {
+    "flavor": "script:counted-list",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-03.jpg",
+      "data/media/2026-12-03-s2.jpg",
+      "data/media/2026-12-03-s3.jpg",
+      "data/media/2026-12-03-s4.jpg",
+      "data/media/2026-12-03-s5.jpg",
+      "data/media/2026-12-03-s6.jpg",
+      "data/media/2026-12-03-s7.jpg"
+    ],
+    "alts": [
+      "Kya aapke cafe ke ads scroll mein kho jate hain?",
+      "Slide 2 of 7: Aapki photo ad Instagram feed mein disappear ho jati hai.. Log aapki post ko skip kar dete hain, koi engagement nahi.",
+      "Slide 3 of 7: Maine cafe ko message kiya, lekin mahine baad bhi koi reply nahi aaya.. Message deliver hua, lekin ad se koi response nahi aaya.",
+      "Slide 4 of 7: Pehle: ek hi offer dikhao, zyada cheezein confuse karti hain.. Simple, clear call‑to‑action se audience turant samajh jaati hai.",
+      "Slide 5 of 7: Strong visual se ad 2 second se kam mein dhyan khinchta hai.. Gethookd.ai ke mutabik, strong visual under 2 seconds attention pakad leta hai.",
+      "Slide 6 of 7: Sabse badi galti: koi clear message nahi, isliye customer chala jata hai.. Ek single visual aur ek offer se ad ko impactful banaye.",
+      "Slide 7 of 7: Comment ADS. Main DM mein ek one-page checklist bhejunga jo 20‑second animated ad ke liye zaroori steps batata hai."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Kya aapke cafe ke ads scroll mein kho jate hain?",
+        "body": "Har din aapke ads ko log dekh hi nahi paate."
+      },
+      {
+        "role": "problem",
+        "headline": "Aapki photo ad Instagram feed mein disappear ho jati hai.",
+        "body": "Log aapki post ko skip kar dete hain, koi engagement nahi."
+      },
+      {
+        "role": "problem",
+        "headline": "Maine cafe ko message kiya, lekin mahine baad bhi koi reply nahi aaya.",
+        "body": "Message deliver hua, lekin ad se koi response nahi aaya."
+      },
+      {
+        "role": "solution",
+        "headline": "Pehle: ek hi offer dikhao, zyada cheezein confuse karti hain.",
+        "body": "Simple, clear call‑to‑action se audience turant samajh jaati hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Strong visual se ad 2 second se kam mein dhyan khinchta hai.",
+        "body": "Gethookd.ai ke mutabik, strong visual under 2 seconds attention pakad leta hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Sabse badi galti: koi clear message nahi, isliye customer chala jata hai.",
+        "body": "Ek single visual aur ek offer se ad ko impactful banaye."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment ADS",
+        "body": "Main DM mein ek one-page checklist bhejunga jo 20‑second animated ad ke liye zaroori steps batata hai."
+      }
+    ],
+    "scene_prompts": {
+      "2": "Matte‑black smartphone with a softly glowing screen cradled by slender fingertips, its cyan wash lighting the hand; the phone occupies the upper half, captured from an elevated eye level, leaving a dark lower area; left key light creates a cyan rim, screen casts a cool glow and shadows on the desk; floating glass cards drift in soft perspective with blank bars and faint cyan outlines, while a navy wall with neon haze recedes behind; palette of navy, charcoal and cyan accent, mood of tension; shot with an 85mm lens at f/1.8, depth of field keeps phone and hand sharp, background bokeh, metal and glass reflections catching cyan light; a translucent photo frame hovers above the feed, its edges dissolving into pixelated mist, suggesting the ad fading from view. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a brushed‑steel smartphone glowing electric cyan, a thumb hovering over the send button, a half‑filled ceramic coffee mug with a curl of steam beside it; phone and mug sit in the upper half, shot from a slightly elevated eye‑level view, leaving the lower area calm and dark for a future text overlay; cool left key light rims the phone in cyan, warm amber spill from a nearby lamp casts soft shadows; matte‑black desk foreground, two translucent glass cards float near the phone showing blank bars and a thin cyan line chart, faint particle haze above; deep navy base with electric cyan accent, quiet anticipation; 85mm lens at f/1.8, shallow depth isolates the phone, brushed metal surface and glossy reflections on desk and cards. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "Matte‑black laptop with a single electric‑cyan glowing button rests on a brushed‑metal desk; relaxed hands hover over the keyboard, seen from behind, filling the upper 55% of the frame, while the camera looks above eye level, leaving the lower 45% a calm dark area for overlay. Cool key light from the upper left washes the scene in white and adds a thin cyan rim around the laptop, casting subtle shadows. Two glass‑like cards hover in perspective, showing blank bars and a line curve, their edges reflecting cyan onto the floor. Background fades into navy. Palette: charcoal, brushed steel, electric cyan for a focused, organized mood. Shot with an 85mm lens at f/1.8, shallow depth of field keeps hands and laptop crisp, metal grain catching dust motes lit by cyan. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A matte-black glass tablet with an electric cyan pulse occupies the upper half of the frame, viewed from behind a figure with shoulders turned, hands resting on the surface; the tablet glows against a navy backdrop while glass cards float nearby, each showing bars and cyan curves, their edges rimmed with glow that reflects on a floor; the lower portion stays dark and uncluttered, forming a canvas for overlay; cool light from above casts shadows and highlights a metal edge, while a cyan rim outlines the figure’s back, creating a calm mood; palette of charcoal, navy, steel with electric cyan accent; captured with an 85mm lens at f/1.8, depth of field renders foreground crisp and background bokeh, motes catch the cyan glow, metal and glass reflections add richness. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "A matte-black laptop with a glowing electric cyan holographic progress bar hovers above the keyboard, relaxed hands rest lightly on the touchpad; the laptop fills the upper 55% of the frame, seen from an eye‑level view, while the lower 45% stays calm and dark for overlay. Front‑left key light washes the scene in cyan, edged by a rim glow outlining the device. In front, a desk with a coaster reflects light; behind, two glass‑like interface cards display blank bars and line charts, casting a reflection on a floor; the backdrop fades to navy with haze. Palette: navy, charcoal, electric cyan accent, feeling calm confidence and organized clarity. Shot with an 85mm lens at f/1.8, shallow depth of field highlights metal grain, glass sheen, and motes catching the cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "question",
+  "linkedin_topic": "name-a-client",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Free checklist offer is not allowed (only pay after approval or DM conversation).",
+      "Absolute outcome claim 'scroll rokne ke liye' was softened to 'scroll rokne mein madad kare'.",
+      "Missing required 'pay after approval' phrase for service offer."
+    ],
+    "revised": {
+      "instagram": "**PHONE PHOTO SE AD BANNE KE 3 TARIKE**\n→ **PHOTO** mein halka **MOTION** daalein scroll rokne mein madad kare\n→ **TEXT** overlay se kahani batayein aur offer samjhayein\n→ **COLORS** same rakhein taaki trust bane\n\nComment **ADS** aur main aapke business ke liye animated ad ka idea discuss karunga. **Pay after approval**. 📱\n\n#SmallBusinessIndia #AnimatedAds #InstagramAds #IndiaBusiness #OnlineBusiness",
+      "bluesky": "PHONE PHOTO → ANIMATED AD: add subtle motion, clear text overlay, and consistent brand colors. It works as an Instagram or Facebook ad, reel or story. DM ADS to discuss if it fits your business. #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "The BEST Instagram Ads Tutorial for Beginners in 2026",
+      "url": "https://www.youtube.com/watch?v=q7W4hgLb2mE",
+      "domain": "youtube.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+      "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+      "domain": "trymarkpilot.com",
+      "date": "2026-08-07",
+      "provider": "exa"
+    },
+    {
+      "title": "Instagram",
+      "url": "https://tavily.com/knowledge/company/Dzg29Dc14Dc7",
+      "domain": "tavily.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Instagram Ad Design: The Complete 2026 Guide to Ads That Convert",
+      "url": "https://futuristicmarketingservices.com/Blogs/graphic-designing/instagram-ad-design-the-complete-2026-guide-to-ads-that-convert/",
+      "domain": "futuristicmarketingservices.com",
+      "date": "2026-10-26",
+      "provider": "exa"
+    },
+    {
+      "title": "8 Instagram Image Ad Examples & Best Practices GetHookd",
+      "url": "https://www.gethookd.ai/learn/8-instagram-image-ad-examples-best-practices/",
+      "domain": "gethookd.ai",
+      "date": "2026-06-02",
+      "provider": "exa"
+    },
+    {
+      "title": "How to Create High-Converting Ad Images With AI for Social Media Campaigns — CreateImage.in",
+      "url": "https://createimage.in/how-to-create-high-converting-ad-images-with-ai-for-social",
+      "domain": "createimage.in",
+      "date": "2026-08-19",
+      "provider": "exa"
+    },
+    {
+      "title": "Product Photos for Ads: Phone Shots That Stop the Scroll",
+      "url": "https://www.flyroas.com/blog/product-photos-for-ads",
+      "domain": "flyroas.com",
+      "date": "2026-10-26",
+      "provider": "exa"
+    },
+    {
+      "title": "It's official: The photo dump is beating the campaign shoot",
+      "url": "https://samonsocials.substack.com/p/its-official-the-photo-dump-is-beating",
+      "domain": "samonsocials.substack.com",
+      "date": "2026-07-21",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 350.0,
+        "reach_p50": 703.0,
+        "reach_p90": 1476.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'cultural/linguistic exclusion', 'severity': 'medium', 'description': \"The copy is primarily in Hindi with "
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 6.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 5.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 353,
+            "share": 1,
+            "reply": 2,
+            "like": 5
+          },
+          "engagement_rate": 0.0222,
+          "by_role": {
+            "public": {
+              "n": 8,
+              "avg_sentiment": 0.614,
+              "share_rate": 0.125
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 8,
+          "reach_fraction": 0.013,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.4
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.4
+          },
+          {
+            "title": "Add something actionable",
+            "lift_pct": 3.3
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 12.6,
+        "breakout_probability": 0.0,
+        "reach_p10": 419.0,
+        "reach_p50": 804.0,
+        "reach_p90": 1628.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 2.0,
+          "novelty": 1.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 6.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 357,
+            "like": 1
+          },
+          "engagement_rate": 0.0028,
+          "by_role": {
+            "public": {
+              "n": 1,
+              "avg_sentiment": 0.64,
+              "share_rate": 0.0
+            }
+          },
+          "cascade_size": 1,
+          "r_effective": 0.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0135,
+          "r_effective": 0.4667,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 9.9,
+        "breakout_probability": 0.0,
+        "reach_p10": 197.0,
+        "reach_p50": 407.0,
+        "reach_p90": 863.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 351,
+            "like": 4,
+            "reply": 1
+          },
+          "engagement_rate": 0.014,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.656,
+              "share_rate": 0.0
+            }
+          },
+          "cascade_size": 1,
+          "r_effective": 0.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0135,
+          "r_effective": 0.4667,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.99,
+          "lift_pct": 16.2,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "mistake",
+          "p_beats_chosen": 0.08,
+          "lift_pct": -2.5,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace 'TOP 3 TIPS' hook with a myth/mistake hook (e.g., 'MYTH: You need a video crew for scroll-stopping ads') and change DM offer to a conversation starter (e.g., 'Comment ADS and I'll DM you to discuss if animated ads fit you",
+      "linkedin: Rewrite as a plain-sentence lead-gen post opening with 'Freelancers' or 'Agencies', describing the Google Places lead sheet generally, ending with 'DM LEADS for a conversation' and broad hashtags.",
+      "bluesky: Add a capital hook line (e.g., 'PHONE PHOTO → ANIMATED AD:'), append national hashtags (#FreelanceIndia #SmallBusinessIndia), and change 'DM ADS for a checklist' to 'DM ADS to discuss fit'."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 12.5,
+      "bluesky": 10.7
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 12.6,
+      "bluesky": 9.9
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED google:gemini-3.7-flash (HTTP 429)",
+      "FAILED gemini: all its models"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 6.1,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7980, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.9,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7980, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 34.2,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 23263, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6104, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3996, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6314, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 60.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7603, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3829, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6974, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7202, Req"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 11.0,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "429",
+        "seconds": 9.2,
+        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7993, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3084, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1777, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4092, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 45.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9534, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 5.2,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4532, Req"
+      }
+    ]
+  }
+}

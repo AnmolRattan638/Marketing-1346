@@ -1,0 +1,212 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Kya aapke cafe ke ads scroll mein kho jate hain?",
+    "hooks": [
+      {
+        "text": "Kya aapke cafe ke ads scroll mein kho jate hain?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Bohot kam log animated ads mein ye cheez karte hain...",
+        "score": 11.4,
+        "formula": "nobody"
+      },
+      {
+        "text": "Kaash mujhe ye ad trick pehle pata hoti...",
+        "score": 11.4,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai ki log ad mein pehle kya dekhte hain...",
+        "score": 11.4,
+        "formula": "noticed"
+      },
+      {
+        "text": "Animated ads se zyada koi cheez dhyan nahi khinchti...",
+        "score": 9.4,
+        "formula": ""
+      },
+      {
+        "text": "A cafe owner's static ad gets scrolled past in just two seconds.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aapke cafe ke ads scroll mein kho jate hain?",
+        "screen": "Ad scrolled past fast",
+        "visual": "A hand scrolls past a static cafe ad on a phone.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek cafe ko message kiya 21 October ko. Message deliver hua, lekin 23 November tak koi reply nahi aaya.",
+        "screen": "No reply till 23 November",
+        "visual": "A blurred WhatsApp screenshot shows a delivered message with no reply.",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein ad ko theek karti hain. Teesri zyadatar log miss karte hain...",
+        "screen": "Teen cheezein, teesri sabse zaroori",
+        "visual": "Three numbered points appear one by one on a plain background.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle: ek hi offer dikhao, kyunki zyada cheezein confuse karti hain.",
+        "screen": "Ek hi offer dikhao",
+        "visual": "A simple animated ad shows one offer with bold text on a phone.",
+        "emotion": "calm",
+        "steps": [
+          "Ek hi offer dikhao",
+          "Zyada cheezein na rakho"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Ad do second se kam mein dhyan khinchta hai agar ek strong visual ho.",
+        "screen": "Do second se kam dhyan",
+        "visual": "A weak visual is ignored while a strong visual stops the scroll.",
+        "emotion": "excited",
+        "steps": [],
+        "facts": [
+          "f6"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Sabse badi galti: koi clear message nahi, isliye customer chala jata hai.",
+        "screen": "No clear message, customer leaves",
+        "visual": "A customer walks away from a phone screen showing a confusing ad.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS. I will DM a one-page checklist for a short animated ad. The full breakdown is in today's carousel.",
+        "screen": "Comment ADS for checklist",
+        "visual": "Text overlay with the keyword ADS and a comment icon.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment ADS. I will DM a one-page checklist for a short animated ad. The full breakdown is in today's carousel.",
+    "linkedin_english": "A cafe owner's ad gets scrolled past in a few seconds. Three things can fix it, starting with one clear visual message. Comment ADS and I will send you a one-page checklist for a short animated ad.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Shoot in the morning, roughly 8 to 11 am, or late afternoon for optimal natural light.",
+        "figure": "8 to 11",
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Position the product next to a window, not under it, to use side light that gives shape and texture.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Switch off ceiling tubelight and any yellow bulbs while shooting near a window to avoid colour mismatch.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Use a plain white or grey bedsheet as a clean background for product photos.",
+        "figure": null,
+        "source": "trymarkpilot.com",
+        "title": "Product Photography on a Phone for Instagram (India Guide) — MarkPilot",
+        "url": "https://trymarkpilot.com/blog/product-photography-phone-instagram-india",
+        "date": "2026-08-07",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Every Instagram ad should have one clear visual message and a primary element that dominates the composition.",
+        "figure": null,
+        "source": "futuristicmarketingservices.com",
+        "title": "Instagram Ad Design: The Complete 2026 Guide to Ads That Convert",
+        "url": "https://futuristicmarketingservices.com/Blogs/graphic-designing/instagram-ad-design-the-complete-2026-guide-to-ads-that-convert/",
+        "date": "2026-10-26",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A great Instagram image ad can capture attention in under two seconds by leading with a strong visual.",
+        "figure": "2",
+        "source": "gethookd.ai",
+        "title": "8 Instagram Image Ad Examples & Best Practices GetHookd",
+        "url": "https://www.gethookd.ai/learn/8-instagram-image-ad-examples-best-practices/",
+        "date": "2026-06-02",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The ad angles library offers 48 different angles to choose from when turning a photo into an ad.",
+        "figure": "48",
+        "source": "flyroas.com",
+        "title": "Product Photos for Ads: Phone Shots That Stop the Scroll",
+        "url": "https://www.flyroas.com/blog/product-photos-for-ads",
+        "date": "2026-10-26",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "LowFi phone photography achieved a median of 550 likes, compared with 188 for styled campaign shoots, a 2.9x gap.",
+        "figure": "550",
+        "source": "samonsocials.substack.com",
+        "title": "It's official: The photo dump is beating the campaign shoot",
+        "url": "https://samonsocials.substack.com/p/its-official-the-photo-dump-is-beating",
+        "date": "2026-07-21",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "Top 3 ways to turn a single phone photo into a high-performing Instagram ad",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): poke: grammar: sentence stops mid-thought on 'ko': \"Maine ek cafe ko message kiya 21 October ko.\"",
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    ]
+  },
+  "service": "animated_ads"
+}

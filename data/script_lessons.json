@@ -32,20 +32,20 @@
   ]
  },
  "total-length": {
-  "count": 143,
+  "count": 146,
   "rule": "The whole script stays under 85 words (about 30 s); give each beat one concrete idea and its reason, nothing more.",
   "recent": [
    {
-    "on": "2026-12-02",
-    "mistake": "recap: script is 120 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 17 to 16 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte "
+    "on": "2026-12-03",
+    "mistake": "poke: script is 123 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 20 to 17 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte h"
    },
    {
-    "on": "2026-12-02",
-    "mistake": "poke: script is 122 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 21 to 17 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte h"
+    "on": "2026-12-03",
+    "mistake": "payoff: script is 123 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 19 to 18 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte"
    },
    {
-    "on": "2026-12-02",
-    "mistake": "poke: script is 120 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 22 to 20 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte h"
+    "on": "2026-12-03",
+    "mistake": "fix: script is 123 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 19 to 18 words max by dropping a detail, an example or a repeat; every sentence must stay grammatically complete with its verb and helper (hain/hai/ho/sakte ha"
    }
   ]
  },
@@ -70,25 +70,25 @@
   "rule": "the ask ... is not in offers_allowed; fix to use an allowed offer like ..."
  },
  "number-unbacked": {
-  "count": 67,
+  "count": 70,
   "rule": "Every digit must come from a cited fact; if no fact has the number, say it in words with no digit.",
   "recent": [
    {
-    "on": "2026-12-01",
-    "mistake": "payoff: number(s) ['4'] not backed by a cited fact"
+    "on": "2026-12-03",
+    "mistake": "poke: number(s) ['1', '4', '5'] not backed by a cited fact"
    },
    {
-    "on": "2026-12-02",
-    "mistake": "cta: number(s) ['12'] not backed by a cited fact"
+    "on": "2026-12-03",
+    "mistake": "poke: number(s) ['1'] not backed by a cited fact"
    },
    {
-    "on": "2026-12-02",
+    "on": "2026-12-03",
     "mistake": "rehook: number(s) ['3'] not backed by a cited fact"
    }
   ]
  },
  "abstract": {
-  "count": 24,
+  "count": 25,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -100,17 +100,17 @@
     "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-02",
+    "on": "2026-12-03",
     "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 34,
+  "count": 35,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-02",
+    "on": "2026-12-03",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -292,7 +292,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 28,
+  "count": 29,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -304,7 +304,7 @@
     "mistake": "payoff: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    },
    {
-    "on": "2026-12-02",
+    "on": "2026-12-03",
     "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    }
   ]
@@ -364,13 +364,9 @@
   "rule": "promises a result (...) instead of describing capability; fix: rephrase to ..."
  },
  "other:grammar: sentence stops mid-thought on '": {
-  "count": 5,
-  "rule": "grammar: sentence stops mid-thought on 'se': ...",
+  "count": 6,
+  "rule": "grammar: sentence stops mid-thought on 'ko': ...",
   "recent": [
-   {
-    "on": "2026-11-26",
-    "mistake": "pain: grammar: sentence stops mid-thought on 'ke': \"kta hai: 55% leads aate hain bina phone number ke.\""
-   },
    {
     "on": "2026-11-30",
     "mistake": "fix: grammar: sentence stops mid-thought on 'se': \"in, chatbot quote verify kare, reply catalogue se.\""
@@ -378,17 +374,17 @@
    {
     "on": "2026-12-02",
     "mistake": "rehook: grammar: sentence stops mid-thought on 'se': \"Kuch cheezon se.\""
+   },
+   {
+    "on": "2026-12-03",
+    "mistake": "poke: grammar: sentence stops mid-thought on 'ko': \"Maine ek cafe ko message kiya 21 October ko.\""
    }
   ]
  },
  "other:grammar: no verb before ..., write the f": {
-  "count": 51,
+  "count": 52,
   "rule": "grammar: no verb before ..., write the full clause (not a list of nouns): ...",
   "recent": [
-   {
-    "on": "2026-11-30",
-    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehle catalogue banayein, kyunki AI galat price nahi dega.\""
-   },
    {
     "on": "2026-12-01",
     "mistake": "recap: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Teesra step: Prospecting kabhi na rokna, kyunki rukne se fut\""
@@ -396,6 +392,10 @@
    {
     "on": "2026-12-02",
     "mistake": "payoff: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Doosra step: blog ko customers ki casual language mein likho\""
+   },
+   {
+    "on": "2026-12-03",
+    "mistake": "recap: grammar: no verb before 'isliye', write the full clause (not a list of nouns): \"Sabse badi galti: koi clear message nahi, isliye customer ch\""
    }
   ]
  },
@@ -428,31 +428,31 @@
   ]
  },
  "other:loops: it must hold the answer back with": {
-  "count": 4,
+  "count": 5,
   "rule": "loops: it must hold the answer back with a question or a promise (..., ...), not state the fix",
   "recent": [
    {
-    "on": "2026-11-26",
+    "on": "2026-12-03",
     "mistake": "rehook: loops: it must hold the answer back with a question or a promise ('aur ye teesra step zyada log chhod dete hain', 'par asli wajah ye nahi hai'), not state the fix"
    }
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 20,
+  "count": 21,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
-    "on": "2026-12-02",
+    "on": "2026-12-03",
     "mistake": "poke: loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer; at least two of them"
    }
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 16,
+  "count": 17,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
-    "on": "2026-12-01",
+    "on": "2026-12-03",
     "mistake": "pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; never just 'business owners'"
    }
   ]
@@ -566,11 +566,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 12,
+  "count": 13,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-02",
+    "on": "2026-12-03",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -1102,49 +1102,45 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 66,
+  "count": 73,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
-    "on": "2026-12-02",
-    "mistake": "payoff: sentences: 'Indian customers aksar mixed language mein...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-03",
+    "mistake": "recap: sentences: 'Teesra step: ad angles library se...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-02",
-    "mistake": "recap: sentences: 'Agar aapka blog customers ki casual...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-03",
+    "mistake": "cta: sentences: 'Comment ADS and I will DM...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-02",
-    "mistake": "cta: sentences: 'Comment BLOG and I’ll DM you...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-03",
+    "mistake": "payoff: sentences: 'Ad do second se kam mein...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 34,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (hai, karta, kyunki, nahi); the body stays Hinglis",
+  "count": 36,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aapke, hain, ke, kya); the body stays Hinglish",
   "recent": [
    {
     "on": "2026-12-02",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hain, isliye, ka); the body stays Hinglish"
-   },
-   {
-    "on": "2026-12-02",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapka, hai, karta, ke); the body stays Hinglish"
-   },
-   {
-    "on": "2026-12-02",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, karta, kyunki, nahi); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-03",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (kiya, ko, nahi); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-03",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, hain, ke, kya); the body stays Hinglish"
    }
   ]
  },
  "other:language: the CTA must be plain, simple ": {
-  "count": 8,
-  "rule": "language: the CTA must be plain, simple English (professional), no Hindi words (aapke, aapko, ke, mein); the body stays Hinglish",
+  "count": 9,
+  "rule": "language: the CTA must be plain, simple English (professional), no Hindi words (aapko); the body stays Hinglish",
   "recent": [
-   {
-    "on": "2026-12-02",
-    "mistake": "cta: language: the CTA must be plain, simple English (professional), no Hindi words (aapko, hain, mein); the body stays Hinglish"
-   },
    {
     "on": "2026-12-02",
     "mistake": "cta: language: the CTA must be plain, simple English (professional), no Hindi words (aapko, aur); the body stays Hinglish"
@@ -1152,6 +1148,10 @@
    {
     "on": "2026-12-02",
     "mistake": "cta: language: the CTA must be plain, simple English (professional), no Hindi words (aapke, aapko, ke, mein); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-03",
+    "mistake": "cta: language: the CTA must be plain, simple English (professional), no Hindi words (aapko); the body stays Hinglish"
    }
   ]
  },
@@ -1186,11 +1186,11 @@
   ]
  },
  "other:proof: cite a proof in ONE beat only; re": {
-  "count": 2,
+  "count": 3,
   "rule": "proof: cite a proof in ONE beat only; remove this proof and its id from `facts`",
   "recent": [
    {
-    "on": "2026-11-30",
+    "on": "2026-12-03",
     "mistake": "poke: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
    }
   ]
@@ -1206,11 +1206,11 @@
   ]
  },
  "other:the hook must be a statement with a stak": {
-  "count": 2,
+  "count": 3,
   "rule": "the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
   "recent": [
    {
-    "on": "2026-12-02",
+    "on": "2026-12-03",
     "mistake": "sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question"
    }
   ]
@@ -1226,11 +1226,11 @@
   ]
  },
  "other:the rehook must name the count (...) and": {
-  "count": 1,
+  "count": 2,
   "rule": "the rehook must name the count (...) and promise the last one, so the list is an open loop",
   "recent": [
    {
-    "on": "2026-12-02",
+    "on": "2026-12-03",
     "mistake": "loops: the rehook must name the count ('three things') and promise the last one, so the list is an open loop"
    }
   ]

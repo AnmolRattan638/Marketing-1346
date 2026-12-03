@@ -1,5 +1,5 @@
-- Rotate to **contrast** or **top3** hooks for lead gen; stop using only question hooks.
-- Use **carousel** format (self-test-signs or bold-slow-reveal) instead of reels/images; reels lose 63% in 3s.
-- Write as a developer showing real work, never ad copy; no demos, samples, or niche targeting.
-- Describe lead sheet generally: local businesses from Google Places with contact details, review counts, website checks, including newly opened ones.
-- End every post with a soft CTA to DM for a short conversation or pay-after-approval offer.
+- Next hook style: try **contrast** or **top‑3** (both >1.4× median) instead of another question.
+- Avoid re‑using “DIY vs professional” comparison and “Does your ad look like everyone else?” question – they’ve appeared twice recently.
+- Use a **carousel** with a **bold‑slow‑reveal** or **self‑test‑signs** layout (2.0–2.75× median) rather than a single image.
+- Image style: prefer **desk‑glow** or **silhouette** (1.3–1.4×).
+- Remember: every post must read like a developer showing real work, never like an ad; no demo claims, no fabricated work.

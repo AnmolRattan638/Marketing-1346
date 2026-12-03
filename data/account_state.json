@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "stage": "brand new under 100 followers",
   "followers": 7,
-  "summary": "Instagram has 7 followers, -1 in 7 days, last 3 posts zero engagement, 63% reel skip rate in first 3s. Bio violates rules: niche targets (hotels/cafes/gyms/homestays), region lock (Himachal), promises '24 hrs' and free site check outside website posts. Lead gen is top service (1.53x) but only 9 posts. Contrast/top3/question hooks and carousel formats work best.",
-  "guidance": "- Rotate to **contrast** or **top3** hooks for lead gen; stop using only question hooks.\n- Use **carousel** format (self-test-signs or bold-slow-reveal) instead of reels/images; reels lose 63% in 3s.\n- Write as a developer showing real work, never ad copy; no demos, samples, or niche targeting.\n- Describe lead sheet generally: local businesses from Google Places with contact details, review counts, website checks, including newly opened ones.\n- End every post with a soft CTA to DM for a short conversation or pay-after-approval offer.",
+  "summary": "Reel hooks fail: 63% drop in first 3 s; animated ads get zero engagement per reach. Contrast and top‑3 hooks outperform; recent posts repeat question/comparison hooks.",
+  "guidance": "- Next hook style: try **contrast** or **top‑3** (both >1.4× median) instead of another question.\n- Avoid re‑using “DIY vs professional” comparison and “Does your ad look like everyone else?” question – they’ve appeared twice recently.\n- Use a **carousel** with a **bold‑slow‑reveal** or **self‑test‑signs** layout (2.0–2.75× median) rather than a single image.\n- Image style: prefer **desk‑glow** or **silhouette** (1.3–1.4×).\n- Remember: every post must read like a developer showing real work, never like an ad; no demo claims, no fabricated work.",
   "instructions": {
-    "research": "Find 3-5 real examples of Indian freelancers/agencies complaining on LinkedIn/Twitter about wasting hours on Google Maps finding contact details; note exact phrases they use.",
-    "analysis": "Compare the last 3 lead gen posts (Nov 19, 23, 27) — all used comparison hooks; today must use a **top3** or **contrast** hook instead.",
-    "writer": "Write a lead gen post using a **top3** hook: 'Top 3 ways freelancers burn hours on Google Maps instead of closing deals.' Keep it under 130 words, no niche/region, end with 'DM me — pay after approval or just a quick chat.'",
-    "image": "Create a carousel (3 slides) using **bold-slow-reveal** style: slide 1 shows a blurred spreadsheet, slide 2 reveals '3 hours lost', slide 3 shows '1 curated list → 0 hours searching'. Use desk-glow aesthetic.",
-    "video": "Skip video today; carousel format outperforms reels 3x on this account."
+    "research": "Find 3 recent Instagram Reels from Indian small‑business accounts that use a contrast hook in the first 3 s and note their visual pacing.",
+    "analysis": "Compare the skip‑rate of your last 3 animated‑ads Reels (≈63%) with the benchmark skip‑rate of the contrast‑hook Reels you collected.",
+    "writer": "Draft a 90‑second Reel script that opens with a contrast hook (“Static photo vs motion ad – watch the difference”) and ends with a soft CTA (“DM if you want to see how it works for your business”).",
+    "image": "Create a carousel cover using a desk‑glow aesthetic; first slide shows a static product photo, second slide shows the same product in an AI‑animated ad frame.",
+    "video": "Record a 5‑second screen capture of the animated ad playing (no branding), then overlay the contrast hook text; keep total Reel under 15 s."
   },
   "manual_tips": [
-    "Update Instagram bio to: 'AI chatbots • Animated ads • Lead lists • Websites for small businesses across India. Pay after approval. DM for a quick chat.' (removes niche, region, timeframe, free offer)",
-    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing lead gen pain points — no pitching, just empathy or a useful observation.",
-    "Post the carousel to LinkedIn as well (first post in 30 days); tag no one, use broad hashtags #FreelanceIndia #LeadGeneration #GetClients"
+    "Update Instagram bio: remove niche list, region, ‘24 hrs’ promise, and free site‑check offer; keep only name, services, and a generic DM invitation.",
+    "Comment thoughtfully on 5 posts from Indian small‑business pages (cafés, gyms, clinics) using your handle – ask a relevant question about their current ads.",
+    "Reply to any DM within 2 hours with a brief, honest note on whether AI animated ads suit their business (no pitch, just advice)."
   ],
   "weak_signals": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "8 posts in 7 days and followers changed by -1"
+      "detail": "6 posts in 7 days and followers changed by +0"
     },
     {
       "id": "high_skip_rate",
@@ -55,7 +55,7 @@
     {
       "id": "follower_stall",
       "platform": "bluesky",
-      "detail": "5 posts in 7 days and followers changed by +0"
+      "detail": "4 posts in 7 days and followers changed by +0"
     }
   ]
 }

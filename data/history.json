@@ -313,5 +313,12 @@
     "topic": "Is it a mistake to leave prospecting until after client work?",
     "hook_style": "faq",
     "status": "published"
+  },
+  {
+    "date": "2026-12-03",
+    "service": "animated_ads",
+    "topic": "Top 3 ways to turn a single phone photo into a high-performing Instagram ad",
+    "hook_style": "top3",
+    "status": "published"
   }
 ]

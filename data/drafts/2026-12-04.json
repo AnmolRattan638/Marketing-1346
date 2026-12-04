@@ -1,0 +1,676 @@
+{
+  "id": "2026-12-04-f6871b",
+  "date": "2026-12-04",
+  "created_at": "2026-12-04T03:47:48+00:00",
+  "status": "pending",
+  "service": "chatbot",
+  "topic": "The Scaling Myth: Consistency requires a team",
+  "idea_id": null,
+  "problem_id": "inconsistent-information-given-to-custom",
+  "angle_type": "myth_bust",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "angle_type",
+    "problem_id": "inconsistent-information-given-to-custom",
+    "angle_type": "myth_bust",
+    "hook_style": "question"
+  },
+  "hooks": [
+    {
+      "style": "question",
+      "text": "Human memory slips. A bot can keep track."
+    },
+    {
+      "style": "contrast",
+      "text": "Small business owners: Human replies vs. bots—who actually prevents pricing mistakes?"
+    },
+    {
+      "style": "top3",
+      "text": "Small business owners: 3 ways bots keep pricing consistent every day."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "question",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Adding people can increase capacity, but it also adds communication paths, onboarding, coordination, and decision overhead.",
+        "figure": null,
+        "source": "cio.com",
+        "title": "The unit of scale is not headcount CIO",
+        "url": "https://www.cio.com/article/4243953/the-unit-of-scale-is-not-headcount.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Ownership, not headcount, is the true unit of scale for an organization.",
+        "figure": null,
+        "source": "cio.com",
+        "title": "The unit of scale is not headcount CIO",
+        "url": "https://www.cio.com/article/4243953/the-unit-of-scale-is-not-headcount.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "When a business depends entirely on the founder, the founder becomes a bottleneck and the business cannot scale.",
+        "figure": null,
+        "source": "pxconsulting.in",
+        "title": "The Founder Dependency Trap — Why You Can't Scale Alone - PX Consulting",
+        "url": "https://pxconsulting.in/the-founder-dependency-trap-why-you-cant-scale-alone/",
+        "date": "2025-12-30",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Most founders never document their knowledge into standard operating procedures, which limits scalability.",
+        "figure": null,
+        "source": "pxconsulting.in",
+        "title": "The Founder Dependency Trap — Why You Can't Scale Alone - PX Consulting",
+        "url": "https://pxconsulting.in/the-founder-dependency-trap-why-you-cant-scale-alone/",
+        "date": "2025-12-30",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "AI automation enables small businesses to scale without hiring additional staff.",
+        "figure": null,
+        "source": "katprotech.com",
+        "title": "AI Automation for Small Businesses Katpro",
+        "url": "https://www.katprotech.com/ai-automation-for-small-businesses-scale-faster-cut-costs-work-smarter",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A scalable business lets revenue grow without a proportional increase in the owner's personal time and effort.",
+        "figure": null,
+        "source": "tbmentors.com",
+        "title": "How Small Business Owners in India Can Build a Scalable Business Without Burning Out -",
+        "url": "https://tbmentors.com/how-small-business-owners-in-india-can-build-a-scalable-business-without-burning-out/",
+        "date": "2026-02-17",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Scaling requires repeatable work, documented methods, and consistent quality, whereas growth simply adds resources at the same effort per rupee.",
+        "figure": null,
+        "source": "gullybusiness.com",
+        "title": "Growing vs scaling a business: what changes GullyBusiness",
+        "url": "https://www.gullybusiness.com/insights/growing-vs-scaling-a-business",
+        "date": "2026-10-29",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "The BDO report screened more than 2,800 academic studies published in the last 25 years.",
+        "figure": "2,800",
+        "source": "bdo.be",
+        "title": "Scaling beyond the myths report - BDO",
+        "url": "https://www.bdo.be/en-gb/insights/reports/2026/scaling-beyond-the-myths",
+        "date": "2026-06-16",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "The Scaling Myth: Consistency requires a team"
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗛𝗨𝗠𝗔𝗡 𝗠𝗘𝗠𝗢𝗥𝗬 𝗦𝗟𝗜𝗣𝗦. 𝗕𝗢𝗧 𝗥𝗔𝗞𝗛𝗘𝗚𝗔 𝗧𝗥𝗔𝗖𝗞.\n→ Staff aksar PRICE bhool jaate hain, galat quotes milte hain.\n→ Bot ek hi jagah pe pricing store karta hai, hamesha 𝗖𝗢𝗡𝗦𝗜𝗦𝗧𝗘𝗡𝗧 reply deta hai.\n→ Aap decide karte ho ki bot kya share karega, poora 𝗖𝗢𝗡𝗧𝗥𝗢𝗟 aapke haath mein.\nComment 𝗕𝗢𝗧 aur main DM karunga 10‑question checklist.\n\n#SmallBusinessIndia #Chatbot #Automation #Freelancers",
+    "linkedin": "I keep following up with warm leads within hours and watching them go cold.\n\nI messaged warm leads again within hours or days, and several conversations went cold. I know the rule: one follow-up after a day or two, one last one after three days, then stop.\n\nI still break it when I get excited about a lead. The reply feels close, so I message again too fast, hoping for an answer.\n\nNow I try to wait before I write back. I am still working out how to hold back when I really want to talk to someone, especially when the lead feels promising.\n\nHow do you handle the gap between excitement and patience?",
+    "bluesky": "FAQ bots can help reduce WhatsApp copy‑paste for shops, salons and clinics. They answer the same 20 FAQs instantly, 24/7. DM BOT for a 10‑question checklist."
+  },
+  "replies": [
+    {
+      "if_they_say": "How much?",
+      "reply": "Hi, thanks for reaching out. I build simple WhatsApp/website bots that answer FAQs and capture leads. What is the main action you want customers to take – call, book, or fill a form?"
+    },
+    {
+      "if_they_say": "Do you do this for my kind of business?",
+      "reply": "Hi, glad you’re interested. I can set up a bot for any small business – shop, salon, clinic, etc. What are the top questions your customers ask right now?"
+    },
+    {
+      "if_they_say": "Can it handle multiple languages?",
+      "reply": "Hi, thanks for the question. The bot can be trained with responses in any language you need. Which languages do you want it to support for your customers?"
+    }
+  ],
+  "image": {
+    "prompt": "Matte‑black laptop with a glowing screen rests on a dark indigo desk, its blue‑violet glow illuminating chatbot bubbles; the laptop fills the upper part of the frame, shot from an angle, leaving space below for headline text. Amber rim light outlines the brushed‑metal chassis, casting shadows on a ceramic coffee mug and a potted succulent. A dark silhouette of a team member in the background, traced by light particles and network lines, hints at collaboration and busts the scaling myth. Indigo with blue‑violet accent and amber palette creates a calm, focused mood. Shot with an 85 mm lens at f/1.8, shallow depth of field highlights brushed metal, glass reflections and dust motes lit by the screen, while the surrounding space stays blurred for a cinematic look. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-04.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "inconsistent-information-given-to-custom",
+      "angle_type": "myth_bust",
+      "style": "chat",
+      "headline": "Why are your customers confused?",
+      "highlight": [
+        "customers confused"
+      ],
+      "sub": "Lost trust in seconds.",
+      "chat": [
+        {
+          "side": "left",
+          "text": "You said you're open until 8.",
+          "time": "11:00 PM"
+        },
+        {
+          "side": "left",
+          "text": "Why is the shop closed?",
+          "time": "11:01 PM"
+        }
+      ],
+      "cta": "Comment \"BOT\"",
+      "tag": "FOR EVERY SMALL BUSINESS",
+      "chat_overlay": true
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "silhouette"
+  },
+  "carousel": {
+    "flavor": "bold-slow-reveal",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-04.jpg",
+      "data/media/2026-12-04-s2.jpg",
+      "data/media/2026-12-04-s3.jpg",
+      "data/media/2026-12-04-s4.jpg",
+      "data/media/2026-12-04-s5.jpg",
+      "data/media/2026-12-04-s6.jpg",
+      "data/media/2026-12-04-s7.jpg"
+    ],
+    "alts": [
+      "Human memory slips. A bot can keep track.",
+      "Slide 2 of 7: A missed price detail can lose a buyer.. When you can't reply instantly, the customer may walk away.",
+      "Slide 3 of 7: Human staff often forget rates, causing errors.. Price or timing mistakes happen when memory is the only record.",
+      "Slide 4 of 7: Bot stores all pricing in one place.. All rates live in a single source, so no one has to remember.",
+      "Slide 5 of 7: Bot helps give consistent, up‑to‑date answers.. Each customer receives the latest info, reducing mismatched replies.",
+      "Slide 6 of 7: You set the limits, bot follows them.. Define exactly what the bot can share, keeping full control.",
+      "Slide 7 of 7: Comment BOT. Want to see if a WhatsApp bot fits your shop? Comment BOT and I'll DM you a checklist of key questions to ask."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Human memory slips. A bot can keep track.",
+        "body": "Imagine every price staying exact, each time you share them."
+      },
+      {
+        "role": "problem",
+        "headline": "A missed price detail can lose a buyer.",
+        "body": "When you can't reply instantly, the customer may walk away."
+      },
+      {
+        "role": "problem",
+        "headline": "Human staff often forget rates, causing errors.",
+        "body": "Price or timing mistakes happen when memory is the only record."
+      },
+      {
+        "role": "solution",
+        "headline": "Bot stores all pricing in one place.",
+        "body": "All rates live in a single source, so no one has to remember."
+      },
+      {
+        "role": "solution",
+        "headline": "Bot helps give consistent, up‑to‑date answers.",
+        "body": "Each customer receives the latest info, reducing mismatched replies."
+      },
+      {
+        "role": "solution",
+        "headline": "You set the limits, bot follows them.",
+        "body": "Define exactly what the bot can share, keeping full control."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment BOT",
+        "body": "Want to see if a WhatsApp bot fits your shop? Comment BOT and I'll DM you a checklist of key questions to ask."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black laptop with a glowing blue screen rests on a dark desk, its keyboard lit by faint violet backlight, while hands reach for a semi‑transparent price tag with an empty slot, and a translucent chat bubble hovers above. the laptop, hands, and elements fill the upper 55% of the frame, seen from above, leaving dark lower 45% for text. a blue key light from left rim‑lights silhouette’s shoulders, with violet fill easing shadows. metal desk contrasts with indigo wall that fades into violet gradient suggesting city view. indigo base, deep‑blue violet accents, conveying urgent focus. 85mm lens at f/1.8, depth of field blurs background, while laptop’s matte finish and price tag’s translucency catch light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a dark silhouette at a matte‑black desk, shoulders turned, hands hovering over a floating translucent holographic bar chart with missing bars and a top bar, a stack of paper slipping from the fingertips. silhouette fills the upper 55% of the frame, view, lower 45% a calm dark area for text. cool blue key light from left casts shadows, violet rim light outlines the silhouette and a violet glow radiates from the hologram. brushed‑metal desk, ceramic mug, dust particles catching light, indigo wall with faint network lines and drifting particles. indigo palette with a deep‑blue accent and violet highlights, focused tension. 85 mm lens at f/1.8, shallow depth of field keeps hands and hologram sharp, brushed metal sheen and glass reflections visible. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "an indigo brushed‑metal desk holds a hovering translucent sphere dotted with blue‑violet price‑tag icons converging to a core; a dark silhouette from behind rests hands on sphere’s rim. the sphere and silhouette fill the upper 55% of the frame, viewed from an angle, leaving a dark area in the lower 45% for text. blue key light from left caresses the sphere, a violet rim light outlines the silhouette, and glows highlight the tags, casting shadows. foreground desk, midground floating sphere, background indigo wall with soft haze. indigo base with a blue‑violet accent, conveying organized relief and progress. 85mm lens at f/1.8, shallow depth isolates the sphere, revealing grain and glass reflections illuminated glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "Silhouette of a person at a metal desk, hands on a matte‑black keyboard, illuminated by a floating cascade of translucent answer bubbles that pulse blue and link by thin silver lines, showing knowledge. The figure fills the upper half of the frame, while the lower portion fades into a deep indigo plane ready for overlay. Cool blue key light glows from bubbles, rim‑lighting the shoulders with a subtle violet edge and casting shadows on the desk. Foreground shows the desk and a ceramic mug; background is an indigo wall speckled with drifting particles and faint network traces. Palette of deep indigo, cyan‑blue and violet accent conveys calm, organized relief and confident progress. Shot with an 85mm lens at f/1.8, shallow depth of field keeps silhouette and bubbles sharp, metal gleams. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "slender light‑skin hands adjusting floating translucent deep‑blue sliders that emit a violet halo, while a small violet AI sphere hovers and moves within the sliders’ set range. hands and sliders fill the upper 55% of the frame, shot from an elevated view, leaving the lower 45% a dark soft‑focus area for text. cool blue key light from the left rim‑lights the sphere, with subtle violet glow from the sliders and shadows on a matte‑black desk. brushed‑metal desk foreground, floating sliders and AI sphere midground, indigo wall background. palette indigo, charcoal, muted steel with a deep‑blue accent, feeling calm, controlled, empowered. 85mm lens at f/1.8, shallow depth of field, crisp focus on hands and sliders, bokeh behind, brushed‑metal surface, glassy translucency. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "story",
+  "linkedin_topic": "too-many-follow-ups",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram copy is not written in Hinglish as required by brand language guidelines.",
+      "Bluesky post includes an unsupported statistic (\"up to 90%\") without a source.",
+      "Bluesky post makes an unverified result claim about reduction in WhatsApp copy‑paste, which is not allowed."
+    ],
+    "revised": {
+      "instagram": "**HUMAN MEMORY SLIPS. BOT RAKHEGA TRACK.**\n→ Staff aksar PRICE bhool jaate hain, galat quotes milte hain.\n→ Bot ek hi jagah pe pricing store karta hai, hamesha **CONSISTENT** reply deta hai.\n→ Aap decide karte ho ki bot kya share karega, poora **CONTROL** aapke haath mein.\nComment **BOT** aur main DM karunga 10‑question checklist.\n\n#SmallBusinessIndia #Chatbot #Automation #Freelancers",
+      "bluesky": "FAQ bots can help reduce WhatsApp copy‑paste for shops, salons and clinics. They answer the same 20 FAQs instantly, 24/7. DM BOT for a 10‑question checklist."
+    }
+  },
+  "sources": [
+    {
+      "title": "The unit of scale is not headcount CIO",
+      "url": "https://www.cio.com/article/4243953/the-unit-of-scale-is-not-headcount.html",
+      "domain": "cio.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "The Founder Dependency Trap — Why You Can't Scale Alone - PX Consulting",
+      "url": "https://pxconsulting.in/the-founder-dependency-trap-why-you-cant-scale-alone/",
+      "domain": "pxconsulting.in",
+      "date": "2025-12-30",
+      "provider": "exa"
+    },
+    {
+      "title": "AI Automation for Small Businesses Katpro",
+      "url": "https://www.katprotech.com/ai-automation-for-small-businesses-scale-faster-cut-costs-work-smarter",
+      "domain": "katprotech.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How Small Business Owners in India Can Build a Scalable Business Without Burning Out -",
+      "url": "https://tbmentors.com/how-small-business-owners-in-india-can-build-a-scalable-business-without-burning-out/",
+      "domain": "tbmentors.com",
+      "date": "2026-02-17",
+      "provider": "exa"
+    },
+    {
+      "title": "Social Media Marketing for Small Businesses in India",
+      "url": "https://creativeline.co.in/blog/social-media-marketing-for-small-businesses-in-india",
+      "domain": "creativeline.co.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Growing vs scaling a business: what changes GullyBusiness",
+      "url": "https://www.gullybusiness.com/insights/growing-vs-scaling-a-business",
+      "domain": "gullybusiness.com",
+      "date": "2026-10-29",
+      "provider": "exa"
+    },
+    {
+      "title": "Annual Employee Engagement Survey: Myths, Benefits, and Best Practices",
+      "url": "https://blog.perceptyx.com/annual-employee-engagement-surveys-fresh-take",
+      "domain": "blog.perceptyx.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Scaling beyond the myths report - BDO",
+      "url": "https://www.bdo.be/en-gb/insights/reports/2026/scaling-beyond-the-myths",
+      "domain": "bdo.be",
+      "date": "2026-06-16",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 9,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 347.0,
+        "reach_p50": 705.0,
+        "reach_p90": 1503.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'class / employment', 'severity': 'medium', 'description': 'The copy contrasts human staff with bots by sta",
+          "{'category': 'exclusion (language)', 'severity': 'low', 'description': 'The content mixes Hindi and English without prov"
+        ],
+        "dims": {
+          "humor": 3.0,
+          "curiosity": 6.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 5.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 362,
+            "share": 3,
+            "like": 2,
+            "reply": 1
+          },
+          "engagement_rate": 0.0163,
+          "by_role": {
+            "public": {
+              "n": 6,
+              "avg_sentiment": 0.553,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.5
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.5
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.4
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 13.1,
+        "breakout_probability": 0.0,
+        "reach_p10": 458.0,
+        "reach_p50": 889.0,
+        "reach_p90": 1889.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 5.0,
+          "relatability": 7.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 331,
+            "share": 4,
+            "reply": 3,
+            "like": 5
+          },
+          "engagement_rate": 0.035,
+          "by_role": {
+            "public": {
+              "n": 11,
+              "avg_sentiment": 0.689,
+              "share_rate": 0.364
+            },
+            "competitor": {
+              "n": 1,
+              "avg_sentiment": 0.52,
+              "share_rate": 0.0
+            }
+          },
+          "cascade_size": 5,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 30,
+          "reach_fraction": 0.048,
+          "r_effective": 0.95,
+          "polarization": 0.48,
+          "echo_chamber": 0.071
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.7,
+        "breakout_probability": 0.0,
+        "reach_p10": 208.0,
+        "reach_p50": 433.0,
+        "reach_p90": 923.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 4.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 4.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 369,
+            "share": 2,
+            "like": 2
+          },
+          "engagement_rate": 0.0107,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.583,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "contrast",
+          "p_beats_chosen": 0.98,
+          "lift_pct": 16.2,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "top3",
+          "p_beats_chosen": 0.99,
+          "lift_pct": 17.2,
+          "decisive": true
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace hook with contrast or top3 style; change '20×' to 'baar-baar'; soften 'robotic nahi lagta' to 'feels natural'.",
+      "linkedin: Rewrite fully: add CAPITAL hook, -> lines, DM keyword, hashtags; promote one service (e.g., lead sheet).",
+      "bluesky: Rephrase first line to avoid mocking tone; ensure under 260 chars."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 13.1,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 13.1,
+      "bluesky": 10.7
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED google:gemini-3.7-flash (HTTP 503)",
+      "FAILED gemini: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "google:gemma-4-31b-it"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 4.5,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7993, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 8000, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7997, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4997, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6213, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5617, Req"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 181.9,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "503",
+        "seconds": 131.8,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7971, Req"
+      }
+    ]
+  }
+}

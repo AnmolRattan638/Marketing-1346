@@ -4,10 +4,10 @@
       "n": 34,
       "spearman": 0.6,
       "p_value": 0.0,
-      "score_spread": 13.5,
+      "score_spread": 13.4,
       "llm_scored": 21,
       "median_actual_reach": 4.0,
-      "median_predicted_reach": 696.0,
+      "median_predicted_reach": 690.0,
       "reach_ratio": 0.006,
       "verdict": "some signal"
     },
@@ -18,7 +18,7 @@
       "score_spread": 0.4,
       "llm_scored": 0,
       "median_actual_reach": 57.0,
-      "median_predicted_reach": 858.0,
+      "median_predicted_reach": 859.0,
       "reach_ratio": 0.066,
       "verdict": "too early"
     }

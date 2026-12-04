@@ -1,5 +1,5 @@
-- Next hook style: try **contrast** or **top‑3** (both >1.4× median) instead of another question.
-- Avoid re‑using “DIY vs professional” comparison and “Does your ad look like everyone else?” question – they’ve appeared twice recently.
-- Use a **carousel** with a **bold‑slow‑reveal** or **self‑test‑signs** layout (2.0–2.75× median) rather than a single image.
-- Image style: prefer **desk‑glow** or **silhouette** (1.3–1.4×).
-- Remember: every post must read like a developer showing real work, never like an ad; no demo claims, no fabricated work.
+- Hook: rotate to **contrast** (1.44x) or **top3** (1.42x); stop using **comparison** (1.24x) and **question** (overused).
+- Format: only **carousel** or **text+image**; drop reels and single images until hook/retention improves.
+- Angle: try **mistake** (1.23x) or **myth_bust** (1.08x) with broad business examples (2–3 types max).
+- Visual: **desk-glow** (1.44x) or **silhouette** (1.29x) static carousels; no presenter video.
+- Copy: show developer's real work, never ad tone. No demos, no niche targeting, no guarantees. Goal: DMs only.

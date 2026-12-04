@@ -1,36 +1,31 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stage": "brand new under 100 followers",
   "followers": 7,
-  "summary": "Reel hooks fail: 63% drop in first 3 s; animated ads get zero engagement per reach. Contrast and top‑3 hooks outperform; recent posts repeat question/comparison hooks.",
-  "guidance": "- Next hook style: try **contrast** or **top‑3** (both >1.4× median) instead of another question.\n- Avoid re‑using “DIY vs professional” comparison and “Does your ad look like everyone else?” question – they’ve appeared twice recently.\n- Use a **carousel** with a **bold‑slow‑reveal** or **self‑test‑signs** layout (2.0–2.75× median) rather than a single image.\n- Image style: prefer **desk‑glow** or **silhouette** (1.3–1.4×).\n- Remember: every post must read like a developer showing real work, never like an ad; no demo claims, no fabricated work.",
+  "summary": "Posting heavily (33 posts/30d) but zero follower growth and near-zero engagement. Reels lose 64% viewers in first 3s; images earn 0% of carousels. Bio violates rules: niche/region targeting, timeframe claim, free offer outside website posts.",
+  "guidance": "- Hook: rotate to **contrast** (1.44x) or **top3** (1.42x); stop using **comparison** (1.24x) and **question** (overused).\n- Format: only **carousel** or **text+image**; drop reels and single images until hook/retention improves.\n- Angle: try **mistake** (1.23x) or **myth_bust** (1.08x) with broad business examples (2–3 types max).\n- Visual: **desk-glow** (1.44x) or **silhouette** (1.29x) static carousels; no presenter video.\n- Copy: show developer's real work, never ad tone. No demos, no niche targeting, no guarantees. Goal: DMs only.",
   "instructions": {
-    "research": "Find 3 recent Instagram Reels from Indian small‑business accounts that use a contrast hook in the first 3 s and note their visual pacing.",
-    "analysis": "Compare the skip‑rate of your last 3 animated‑ads Reels (≈63%) with the benchmark skip‑rate of the contrast‑hook Reels you collected.",
-    "writer": "Draft a 90‑second Reel script that opens with a contrast hook (“Static photo vs motion ad – watch the difference”) and ends with a soft CTA (“DM if you want to see how it works for your business”).",
-    "image": "Create a carousel cover using a desk‑glow aesthetic; first slide shows a static product photo, second slide shows the same product in an AI‑animated ad frame.",
-    "video": "Record a 5‑second screen capture of the animated ad playing (no branding), then overlay the contrast hook text; keep total Reel under 15 s."
+    "research": "Find 3 real Indian small-business pain points about repeated customer queries (pricing, hours, booking) from public forums/Reddit/Quora — no niche focus.",
+    "analysis": "Compare last 5 chatbot posts: which hook style (contrast/question/top3) got any saves/shares? Note exact phrasing of the one with highest save rate.",
+    "writer": "Write a carousel post (5–7 slides) using **contrast** hook: slide 1 = common mistake (business owner types same reply 20×/day), slide 2 = what a trained chatbot actually does (answers from your price list, hours, FAQs), slide 3 = what it doesn't do (invent prices, sound robotic), slide 4 = pay after approval + short DM chat offer. No demo claims.",
+    "image": "Create 5–7 carousel slides in **desk-glow** style: dark desk, warm screen glow showing chat bubbles (example conversation labelled 'Example'), simple icons for 'price list', 'hours', 'FAQs'. No client logos, no 'live demo' text.",
+    "video": "Skip video today. Reel retention is 0.83x median; static carousel outperforms."
   },
   "manual_tips": [
-    "Update Instagram bio: remove niche list, region, ‘24 hrs’ promise, and free site‑check offer; keep only name, services, and a generic DM invitation.",
-    "Comment thoughtfully on 5 posts from Indian small‑business pages (cafés, gyms, clinics) using your handle – ask a relevant question about their current ads.",
-    "Reply to any DM within 2 hours with a brief, honest note on whether AI animated ads suit their business (no pitch, just advice)."
+    "Update Instagram bio: remove niches (hotels, cafes, gyms, homestays), region (Himachal), price/timeframe (Rs 1499, 24 hrs), and free offer. Replace with: 'AI chatbots, animated ads, lead lists & websites for small businesses across India. Pay after approval. DM for honest advice.'",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition or chatbot use — ask a genuine question, don't pitch.",
+    "Reply to every story mention or tag within 2 hours; keep replies helpful, not promotional."
   ],
   "weak_signals": [
     {
-      "id": "zero_engagement_streak",
-      "platform": "instagram",
-      "detail": "the last 3 settled posts got zero likes, comments, shares and saves"
-    },
-    {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "6 posts in 7 days and followers changed by +0"
+      "detail": "8 posts in 7 days and followers changed by +0"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 63% of viewers in the first 3 seconds across 10 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 64% of viewers in the first 3 seconds across 12 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
@@ -50,12 +45,12 @@
     {
       "id": "zero_engagement_streak",
       "platform": "bluesky",
-      "detail": "the last 5 settled posts got zero likes, comments, shares and saves"
+      "detail": "the last 6 settled posts got zero likes, comments, shares and saves"
     },
     {
       "id": "follower_stall",
       "platform": "bluesky",
-      "detail": "4 posts in 7 days and followers changed by +0"
+      "detail": "5 posts in 7 days and followers changed by +0"
     }
   ]
 }

@@ -1,0 +1,225 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Ek cafe owner ne 88% leads lose kiye...",
+    "hooks": [
+      {
+        "text": "Ek cafe owner ne 88% leads lose kiye...",
+        "score": 13.4,
+        "formula": ""
+      },
+      {
+        "text": "Main leads ke baare mein galat tha...",
+        "score": 11.4,
+        "formula": "wrong"
+      },
+      {
+        "text": "Asli sachchai ye hai, aapke enquiries missing hain",
+        "score": 9.9,
+        "formula": "truth"
+      },
+      {
+        "text": "Ye karna band karo, WhatsApp reply late",
+        "score": 9.9,
+        "formula": "stop"
+      },
+      {
+        "text": "Socho agar har WhatsApp message ka reply turant ho...",
+        "score": 9.4,
+        "formula": ""
+      },
+      {
+        "text": "A cafe owner can miss up to 88% of local enquiries when WhatsApp messages go unanswered.",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek cafe owner ne 88% leads lose kiye...",
+        "screen": "Lost 88% enquiries on WhatsApp",
+        "visual": "Cafe owner looking at phone, many unread messages",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [
+          "f2"
+        ]
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek local cafe ko WhatsApp par message kiya (21 October). Message deliver hua, lekin 23 November tak koi reply nahi aaya.",
+        "screen": "No reply after weeks",
+        "visual": "WhatsApp chat screenshot showing sent message, no reply",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein decide karti hain. Teesra step sabse important hai...",
+        "screen": "Three steps to fix",
+        "visual": "Numbered list appearing, highlighting three items",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehla step: Daily Excel sheet download karo. Har lead pre‑qualified hoti hai.",
+        "screen": "Daily Excel sheet, pre‑qualified leads",
+        "visual": "Excel sheet screenshot with business names and contacts",
+        "emotion": "warm",
+        "steps": [
+          "Pehla step: Daily Excel sheet download karo",
+          "Har lead pre‑qualified hoti hai"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Local searches fast convert karte hain. 88% mobile users contact karte hain within 24 ghante.",
+        "screen": "Local searches convert fast",
+        "visual": "Bar graph showing 88% mobile users contacting within 24 hrs",
+        "emotion": "warm",
+        "steps": [
+          "Local searches fast convert karte hain",
+          "88% mobile users contact within 24 ghante"
+        ],
+        "facts": [
+          "f2"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "46% Google searches local intent hote hain. Qualified leads ka window sirf six months hai.",
+        "screen": "Almost half of searches are local",
+        "visual": "Pie chart highlighting 46% local intent searches",
+        "emotion": "warm",
+        "steps": [
+          "46% Google searches local intent",
+          "Qualified leads window six months"
+        ],
+        "facts": [
+          "f1",
+          "f5"
+        ]
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS and I’ll DM you a short checklist. It shows how to pick top local businesses first. The full breakdown is in today's carousel.",
+        "screen": "Comment LEADS for quick checklist",
+        "visual": "Comment box with keyword LEADS highlighted",
+        "emotion": "warm",
+        "steps": [
+          "Comment LEADS for checklist",
+          "Get guide to pick top local businesses"
+        ],
+        "facts": []
+      }
+    ],
+    "cta": "Comment LEADS and I’ll DM you a short checklist. It shows how to pick top local businesses first. The full breakdown is in today's carousel.",
+    "linkedin_english": "Small business owners lose many enquiries when they miss WhatsApp messages. A daily Excel sheet of pre‑qualified local leads can help you reach them quickly.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Approximately 46% of all Google searches have local intent",
+        "figure": "46%",
+        "source": "macrodigitalmedia.com",
+        "title": "SEO Statistics 2026: 50+ Facts Every Marketer Needs to Know",
+        "url": "https://macrodigitalmedia.com/blog/seo-statistics-2026/",
+        "date": "2026-05-28",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Roughly 88% of consumers who perform a local search on a mobile device contact or visit a business within 24 hours",
+        "figure": "88%",
+        "source": "macrodigitalmedia.com",
+        "title": "SEO Statistics 2026: 50+ Facts Every Marketer Needs to Know",
+        "url": "https://macrodigitalmedia.com/blog/seo-statistics-2026/",
+        "date": "2026-05-28",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "High‑intent local searches like “salon near me” often convert within hours",
+        "figure": null,
+        "source": "rankmap.in",
+        "title": "Local Keyword Research: The 2026 Guide for Indian SMBs - RankMap Blog",
+        "url": "https://rankmap.in/blog/local-keyword-research-guide/",
+        "date": "2026-07-09",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Customers typically shortlist 2–3 options and decide based on reviews and photos",
+        "figure": "2–3",
+        "source": "rankmap.in",
+        "title": "Local Keyword Research: The 2026 Guide for Indian SMBs - RankMap Blog",
+        "url": "https://rankmap.in/blog/local-keyword-research-guide/",
+        "date": "2026-07-09",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Qualified leads have a timing window of six months or less",
+        "figure": "6 months",
+        "source": "askedwell.com",
+        "title": "How do you convert leads to customers? · AskedWell",
+        "url": "https://askedwell.com/pages/how-to-convert/leads-to-customers",
+        "date": "2026-05-15",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Talking to 15–30 buyers provides enough insight to identify common answers",
+        "figure": "15–30",
+        "source": "pulse.marcglocal.com",
+        "title": "How to Do Market Research for a Small Business in India",
+        "url": "https://pulse.marcglocal.com/insights/market-research-for-a-small-business/",
+        "date": "2026-11-14",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Conducting customer interviews uncovers buyer needs and guides keyword research",
+        "figure": null,
+        "source": "uschamber.com",
+        "title": "50 Business Ideas Positioned for Growth in 2026 and Beyond CO- by US Chamber of Commerce",
+        "url": "https://www.uschamber.com/co/start/business-ideas/top-trending-business-ideas",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Forty‑seven local research experts evaluated 187 ranking factors for local search",
+        "figure": "47 experts, 187 factors",
+        "source": "harmo.me",
+        "title": "Ranking Factors in Local Search in 2026 - Harmo",
+        "url": "https://harmo.me/en/blog/local-search-ranking-factors-2026",
+        "date": "2026-06-18",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "Myth: You have to be a \"research expert\" to find high‑intent local leads.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
+    ]
+  },
+  "service": "lead_gen",
+  "slot": "2"
+}

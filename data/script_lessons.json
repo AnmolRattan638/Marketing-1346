@@ -106,7 +106,7 @@
   ]
  },
  "connectors": {
-  "count": 39,
+  "count": 40,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
@@ -1102,16 +1102,16 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 128,
+  "count": 132,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
     "on": "2026-12-04",
-    "mistake": "payoff: sentences: 'Har row mein website se note...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "payoff: sentences: 'Local searches fast convert karte hain:...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
     "on": "2026-12-04",
-    "mistake": "recap: sentences: 'Sabse badi galti: personalization ke liye...' has 18 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "recap: sentences: '46% Google searches local intent hote...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
     "on": "2026-12-04",

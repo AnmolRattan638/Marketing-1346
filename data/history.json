@@ -320,5 +320,12 @@
     "topic": "Top 3 ways to turn a single phone photo into a high-performing Instagram ad",
     "hook_style": "top3",
     "status": "published"
+  },
+  {
+    "date": "2026-12-04",
+    "service": "chatbot",
+    "topic": "The Scaling Myth: Consistency requires a team",
+    "hook_style": "question",
+    "status": "published"
   }
 ]

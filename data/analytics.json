@@ -1,6 +1,93 @@
 {
   "posts": [
     {
+      "platform": "instagram",
+      "id": "18111759872211038",
+      "url": "https://www.instagram.com/p/DggzfFrCHIt/",
+      "published_at": "2026-12-04T04:05:05.000Z",
+      "text": "𝗛𝗨𝗠𝗔𝗡 𝗠𝗘𝗠𝗢𝗥𝗬 𝗦𝗟𝗜𝗣𝗦. 𝗕𝗢𝗧 𝗥𝗔𝗞𝗛𝗘𝗚𝗔 𝗧𝗥𝗔𝗖𝗞.\n→ Staff aksar PRICE bhool jaate hain, galat quotes milte hain.\n→ Bot ek hi jagah pe pricing store karta hai, hamesha 𝗖𝗢𝗡𝗦",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-04",
+        "service": "chatbot",
+        "hook_style": "question",
+        "topic": "The Scaling Myth: Consistency requires a team"
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n3svxljjc52i",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3svxljjc52i",
+      "published_at": "2026-12-04T04:05:01.266505+00:00",
+      "text": "FAQ bots can help reduce WhatsApp copy‑paste for shops, salons and clinics. They answer the same 20 FAQs instantly, 24/7. DM BOT for a 10‑question checklist.",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-04",
+        "service": "chatbot",
+        "hook_style": "question",
+        "topic": "The Scaling Myth: Consistency requires a team"
+      }
+    },
+    {
+      "platform": "instagram",
+      "id": "18124699924967207",
+      "url": "https://www.instagram.com/p/DgehI1ZiPgx/",
+      "published_at": "2026-12-03T06:46:17.000Z",
+      "text": "𝗣𝗛𝗢𝗡𝗘 𝗣𝗛𝗢𝗧𝗢 𝗦𝗘 𝗔𝗗 𝗕𝗔𝗡𝗡𝗘 𝗞𝗘 𝟯 𝗧𝗔𝗥𝗜𝗞𝗘\n→ 𝗣𝗛𝗢𝗧𝗢 mein halka 𝗠𝗢𝗧𝗜𝗢𝗡 daalein scroll rokne mein madad kare\n→ 𝗧𝗘𝗫𝗧 overlay se kahani batayein aur offer samjhayein\n→ 𝗖𝗢𝗟𝗢",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 4,
+        "reach": 1,
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-03",
+        "service": "animated_ads",
+        "hook_style": "top3",
+        "topic": "Top 3 ways to turn a single phone photo into a high-performing Instagram ad"
+      }
+    },
+    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n3qoixhebr2v",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3qoixhebr2v",
@@ -31,6 +118,30 @@
     },
     {
       "platform": "instagram",
+      "id": "18380373571240697",
+      "url": "https://www.instagram.com/reel/Dgeg0LoNY-c/",
+      "published_at": "2026-12-03T06:45:09.000Z",
+      "text": "BOHOT KAM LOG RAAT KE WHATSAPP MESSAGES KA TURANT JAWAB DETE HAIN\n\n→ Business ka WhatsApp AI assistant, mystery customer ke 'Hi' ka reply ek minute mein de deta",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 17,
+        "reach": 15,
+        "views": 17,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 82.4,
+        "avg_watch_s": 2.69,
+        "duration_s": 39
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
       "id": "18102202322426997",
       "url": "https://www.instagram.com/reel/DgcQ7prJH-2/",
       "published_at": "2026-12-02T09:49:02.000Z",
@@ -38,17 +149,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 30,
-        "reach": 18,
-        "views": 30,
-        "likes": 1,
+        "impressions": 46,
+        "reach": 33,
+        "views": 46,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 59.3,
-        "avg_watch_s": 5.665,
+        "skip_rate": 66.7,
+        "avg_watch_s": 5.497,
         "duration_s": 47
       },
       "matched": null
@@ -63,7 +174,7 @@
       "source": "zernio",
       "metrics": {
         "impressions": 65,
-        "reach": 56,
+        "reach": 57,
         "views": 65,
         "likes": 0,
         "comments": 0,
@@ -72,7 +183,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 69.4,
-        "avg_watch_s": 4.894,
+        "avg_watch_s": 4.873,
         "duration_s": 49
       },
       "matched": null
@@ -2703,17 +2814,17 @@
   ],
   "accounts": {
     "instagram": {
-      "followers": 7,
+      "followers": 8,
       "username": "ar__designerx"
     },
     "linkedin": {
-      "followers": 65,
+      "followers": 70,
       "username": "Anmol Rattan"
     },
     "bluesky": {
       "followers": 1,
       "following": 2,
-      "posts": 46
+      "posts": 47
     }
   },
   "coverage": {
@@ -3158,9 +3269,17 @@
         "linkedin": 65,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-04",
+      "followers": {
+        "instagram": 8,
+        "linkedin": 70,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-03T07:25:05+00:00"
+  "updated_at": "2026-12-04T07:56:56+00:00"
 }

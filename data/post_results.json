@@ -3152,6 +3152,18 @@
           "shares": 0,
           "saves": 0,
           "clicks": 0
+        },
+        "7d": {
+          "age_h": 186.1,
+          "source": "zernio",
+          "impressions": 2,
+          "reach": 1,
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
         }
       },
       "latest": {
@@ -3187,6 +3199,13 @@
       "snap": {
         "48h": {
           "age_h": 54.2,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        "7d": {
+          "age_h": 186.1,
           "source": "bluesky",
           "likes": 0,
           "comments": 0,
@@ -3432,7 +3451,85 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-12-01|instagram": {
+      "date": "2026-12-01",
+      "platform": "instagram",
+      "service": "lead_gen",
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "mistake",
+      "hook_style": "faq",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "bright-desk",
+      "carousel_flavor": "script:counted-list",
+      "slides": 6,
+      "structure": "retention-v2",
+      "vertical": "restaurant",
+      "hook_formula": "none",
+      "published_at": "2026-12-02T03:59:08.000Z",
+      "url": "https://www.instagram.com/p/DgbpN0ziLV5/",
+      "snap": {
+        "48h": {
+          "age_h": 52.0,
+          "source": "zernio",
+          "impressions": 4,
+          "reach": 2,
+          "views": 4,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 4,
+        "reach": 2,
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-01|bluesky": {
+      "date": "2026-12-01",
+      "platform": "bluesky",
+      "service": "lead_gen",
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "mistake",
+      "hook_style": "faq",
+      "format": "text",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "bright-desk",
+      "carousel_flavor": "script:counted-list",
+      "slides": 6,
+      "structure": "retention-v2",
+      "vertical": "restaurant",
+      "hook_formula": "none",
+      "published_at": "2026-12-02T03:59:05.717Z",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3nup2nj2k2i",
+      "snap": {
+        "48h": {
+          "age_h": 52.0,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-12-03T07:25:07+00:00"
+  "updated_at": "2026-12-04T07:56:58+00:00"
 }

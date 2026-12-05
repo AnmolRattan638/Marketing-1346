@@ -43,3 +43,7 @@ What it cost to build never appears in a post. To a business owner "built withou
 ## No introductions, no stock closing
 
 Only the **introduction post** (the first one, then rarely: never twice within 30 posts) gets your profile in its prompt and may say who you are. Every other post starts with the story or the point; "I am Anmol", a job title, "founder of" and (outside a pitch day) "AR Designs" are rejected (`linkedin[intro]`). A closing that is almost the same as one of the last three posts' closings is rejected too (`linkedin[repeat]`), and the writer is shown the recent closing lines to avoid.
+
+## Reputation: friendly is not self-critical
+
+A post never admits weakness, doubt, confusion, failure or inexperience in public ("I am unsure", "I keep failing", "I am still figuring it out", "I have not done it yet", "heard nothing back"). `linkedin[weakness]` rejects it. Stories are told as a decision and what it taught you, never a confession; a question post first says what you do or think, then asks how others handle it. A mistake may be told only as something a **system** got wrong and you fixed (the 24x7 story). The weakness-based topics (ignored outreach, too many follow-ups, "how do I name a client") were rewritten as confident points from experience (open with the owner's problem, the follow-up rule, "I name a client only after they say yes"). `booking-gap` is the model for the style: a calm point about how the work is done.

@@ -220,3 +220,38 @@ r2 = lw.run("story", "24x7", fx, ask=ask_r, recent_posts=[GOOD])
 assert r2["attempts"] == 2 and "linkedin[repeat]" in seen4[1] and r2["post"].rstrip().endswith("?")
 assert "RECENT CLOSING LINES" in seen4[0] and last in seen4[0], "the writer is shown the recent closings to avoid"
 print("no-introduction test passed: profile only in the intro post, self-introductions and stock closings rejected, intro is rare")
+
+# ------------------------------------------------------------------ reputation: friendly never means self-critical (the two posts that went out on 3 and 4 Dec)
+weak_lines = ("I built a website for a client and I am unsure how to talk about it.", "I am still figuring out the right way to do that.", "I am not sure how builders ask a client for permission to name them.",
+              "I do not want to assume it is okay.", "I have not done either yet.", "I want to get this right before I post anything.", "I keep following up with warm leads within hours and watching them go cold.",
+              "I still break it when I get excited about a lead.", "I am still working out how to hold back when I really want to talk to someone.", "I messaged hotel owners about websites and heard nothing back.",
+              "I made the same mistake again.", "I keep making the same mistake.", "I don't know how to price this.", "I am new to this.", "I am a beginner at sales.", "That was my biggest mistake.", "I need advice on this.",
+              "I am struggling with follow-ups.", "My outreach was mostly ignored.")
+for line in weak_lines:
+    assert "weakness" in tags(GOOD + " " + line), line
+r = [p for p in ls.problems(GOOD + " I built a website for a client and I am unsure how to talk about it.", "question", fx) if "[weakness]" in p][0]
+assert "I am unsure" in r and "hurts your reputation" in r and "from a position of experience" in r, r
+for ok in ("I name a client in public only after they say yes.", "My content system once read “24x7” wrongly and I fixed it.", "I open a first message with the owner's problem, not with what I build.",
+           "A form only collects a request, and someone has to confirm the booking by hand.", "I check every lead before I message it.", "I decided to build the checks first.", "It taught me to test the voice before it records."):
+    assert "weakness" not in tags(GOOD + " " + ok), ok
+# the facts the writer can see contain no weakness, no 'only user', and the confessional topics are gone
+vis = json.dumps({k: v for k, v in fx.items() if k not in ("never_say", "internal_do_not_post", "_help")})
+assert not ls.WEAK.search(vis) and "only user" not in vis
+ids = {t["id"]: t["mode"] for t in fx["topics"]}
+assert not {"ignored-outreach", "too-many-follow-ups", "name-a-client", "cold-opener"} & set(ids), ids
+assert ids["open-with-the-problem"] == ids["follow-up-rule"] == "story" and ids["feature-a-client"] == ids["first-message"] == "question"
+assert fx["goals"]["tone"] == "Warm, calm and confident: friendly and curious, never self-critical."
+# the prompt: confident tone, no confession in the briefs or the hook examples
+for mode, tid in (("story", "follow-up-rule"), ("question", "feature-a-client"), ("build", "lead-finder"), ("intro", "who-i-am")):
+    pr = lw.prompt(fx, mode, tid)
+    assert "TONE: warm, calm and confident" in pr and "never admit weakness, doubt, confusion, failure, inexperience" in pr, mode
+    assert "honest admission" not in pr and "still working out" not in pr and "what you are still working out" not in pr and "real situation you are in" not in pr, mode
+assert "never a confession" in lw.BRIEF["story"] and "your own working answer" in lw.BRIEF["question"] and "Do not say you are unsure" in lw.BRIEF["question"]
+# the writer retries a confession with the exact reason, records a lesson, and the lesson reaches the next prompt
+SL.STATE = pathlib.Path(tempfile.mkdtemp()) / "lessons6.json"; seen5 = []
+def ask_w(prompt, system): seen5.append(prompt); return {"post": GOOD + " I am unsure how to do this."} if len(seen5) == 1 else {"post": GOOD}
+rw = lw.run("story", "follow-up-rule", fx, ask=ask_w)
+assert rw["post"] == GOOD and rw["attempts"] == 2 and "linkedin[weakness]" in seen5[1] and "I am unsure" in seen5[1]
+assert SL.load()["linkedin-weakness"]["count"] == 1 and "I am unsure" in SL.load()["linkedin-weakness"]["recent"][-1]["mistake"]
+assert "Never admit weakness" in lw.prompt(fx, "story", "follow-up-rule") and "LAST TIME you wrote this and it was rejected" in lw.prompt(fx, "story", "follow-up-rule")
+print("reputation test passed: no confessions, no doubt, no failure stories; confident from experience")

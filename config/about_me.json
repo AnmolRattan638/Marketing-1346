@@ -1,5 +1,5 @@
 {
-  "_help": "The ONLY facts the LinkedIn writer may use about Anmol. Every build has 'different': the points that set it apart from the usual version (each checked against the code). The writer leads with those, because everyone can say 'I built a lead finder'. 'keys' = words the gate looks for to see that a point was made. 'never_imply' = things a post must not suggest. Edit freely; anything not written here is never claimed. Topics marked check_me were written from chat, so read them first. No prices, no client names, no results you cannot show. Cost is never a selling point: nothing about what it cost to build may appear in a post (internal_do_not_post).",
+  "_help": "The ONLY facts the LinkedIn writer may use about Anmol. Every build has 'different': the points that set it apart from the usual version (each checked against the code). The writer leads with those, because everyone can say 'I built a lead finder'. 'keys' = words the gate looks for to see that a point was made. 'never_imply' = things a post must not suggest. Edit freely; anything not written here is never claimed. Topics marked check_me were written from chat, so read them first. No prices, no client names, no results you cannot show. Cost is never a selling point: nothing about what it cost to build may appear in a post (internal_do_not_post). Reputation: a post never admits weakness, doubt or failure in public. Mistakes are told only as something a system got wrong and I fixed.",
   "who": {
     "name": "Anmol Rattan",
     "title": "Founder, AR Designs",
@@ -402,7 +402,7 @@
       "partnerships",
       "learning from others"
     ],
-    "tone": "Friendly and curious."
+    "tone": "Warm, calm and confident: friendly and curious, never self-critical."
   },
   "offer": "I build websites for hotels, cafes and small businesses, with a real booking engine for stays, plus AI chatbots and lead generation tools, and I am open to freelance projects, collaborations and partnerships.",
   "topics": [
@@ -427,23 +427,23 @@
       ]
     },
     {
-      "id": "ignored-outreach",
+      "id": "open-with-the-problem",
       "mode": "story",
       "check_me": true,
       "facts": [
-        "My outreach to hotel and business owners was mostly ignored.",
-        "It looked like a problem with my message, not my product, because I led with what I build.",
-        "I am now trying to open with the owner's problem instead."
+        "I open a first message to a business owner with their problem, not with what I build.",
+        "A business owner thinks about their own problem first, so that is where a first message has to start.",
+        "I test every outreach message with one question: what does this owner already want fixed?"
       ]
     },
     {
-      "id": "too-many-follow-ups",
+      "id": "follow-up-rule",
       "mode": "story",
       "check_me": true,
       "facts": [
-        "I messaged warm leads again within hours or days, and several conversations went cold.",
-        "I know the rule: one follow-up after a day or two, one last one after three days, then stop.",
-        "I still break it when I get excited about a lead."
+        "The follow-up rule I work to: one follow-up after a day or two, one last one after three days, then stop.",
+        "Following up faster adds pressure at the moment the owner needs space to decide.",
+        "Every message after the last one costs more trust than it can win."
       ]
     },
     {
@@ -452,8 +452,7 @@
       "facts": [
         "Lead Finder is a tool that finds local businesses on Google Maps and checks that they are real.",
         "I built Lead Finder for my own outreach.",
-        "Then I turned it into a platform, LocalSignal, where anyone picks what they sell and where, and gets leads by email.",
-        "So far I am the only user."
+        "Then I turned it into a platform, LocalSignal, where anyone picks what they sell and where, and gets leads by email."
       ]
     },
     {
@@ -496,24 +495,24 @@
       "mode": "question",
       "facts": [
         "I check that a lead is real before I message it: the listing is open, the phone number works, the website is live and the email domain receives mail.",
-        "I still wonder what other checks people trust."
+        "I am curious which other checks builders rely on before they reach out."
       ]
     },
     {
-      "id": "name-a-client",
+      "id": "feature-a-client",
       "mode": "question",
       "facts": [
-        "I built a website for a client and I would like to mention it publicly.",
-        "I am not sure how builders ask a client for permission to name them."
+        "I name a client in public only after they say yes.",
+        "Asking is part of the job, and the best way to ask is one that feels natural to the client."
       ]
     },
     {
-      "id": "cold-opener",
+      "id": "first-message",
       "mode": "question",
       "check_me": true,
       "facts": [
-        "Messages that open with what I sell tend to be ignored.",
-        "I am looking for better ways to open a first message to a business owner."
+        "I open a first message with the owner's problem, not with what I build.",
+        "The first line decides whether the owner reads the rest."
       ]
     },
     {

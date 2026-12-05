@@ -12,15 +12,15 @@ SYS = ("You write LinkedIn posts in the first person for Anmol Rattan, a young b
        "no clients, no results, no numbers, no names that are not in the facts. You do not sound like an advertisement.")
 
 BRIEF = {
-    "story": "Tell ONE true moment and what it taught you. Start inside the moment (what happened), not with a lesson. End with what you do differently now, or what you are still working out.",
+    "story": "Tell ONE true moment, the decision you made, and what it taught you. Start inside the moment (what happened), not with a lesson. End with what you do now or the principle you hold. Calm and confident: it is a story about a decision, never a confession.",
     "build": "Show ONE thing you built by leading with what is DIFFERENT about it. The reader assumes anyone can build this kind of tool, so do not explain the category or the basics. Use the DIFFERENT points in the facts: the hook is the single most surprising one, then give 3 of them (most surprising first), each in one plain sentence with its concrete detail, then one line on what it means for a business owner. Do not mention what it cannot do; just never claim anything that is not in the facts (see never_imply). Teach; do not sell.",
-    "question": "Share the real situation you are in and ask the readers one genuine question. The post must END with that question. Do not answer it yourself.",
+    "question": "Say what you do or think about one situation in your work (your own working answer, one or two sentences), then ask the readers one genuine question about how they handle it. The post must END with that question. Do not say you are unsure, stuck or still learning.",
     "intro": "Introduce yourself the way you would at a meetup: who you are, what you have built so far, and that you want to meet people who build things. Warm and plain, no CV list.",
     "pitch": "Write a story or build post as above, PLUS one short paragraph (at most 30% of the post, usually 1 to 2 sentences) saying what you can do for others, using the OFFER below. Calm and plain: no price, no DM, no 'pay after approval', no urgency. List those offer sentences exactly in pitch_sentences.",
 }
 
 HOOKS = ("HOOK (the first line only; 18 words or fewer; sentence case): make a reader curious about something TRUE that the post then explains. Good shapes: a specific odd detail "
-         "('My content system once read “24x7” as “24 times 7.”'), an honest admission ('I keep making the same mistake with warm leads.'), a real question ('How do you know a lead is real before you message it?'). "
+         "('My content system once read “24x7” as “24 times 7.”'), a specific decision ('I open every first message with the owner\'s problem, not my service.'), a real question ('How do you know a lead is real before you message it?'). "
          "Never open with 'Small businesses...', 'Many owners...', 'Are you...', 'Did you know' or a greeting. Never promise something the post does not deliver.")
 
 
@@ -41,6 +41,7 @@ TOPIC FACTS (the heart of the post; use them and add nothing that is not here):
 {offer}
 {HOOKS}
 {pic}
+TONE: warm, calm and confident, like a capable professional talking to peers. Friendly does not mean self-critical: never admit weakness, doubt, confusion, failure, inexperience or a mistake you keep making. Say what you built, what you decided and what you learned, as insight. A mistake may be told only as something a system got wrong and you fixed.
 CONTEXT FIRST: assume the reader has never heard of anything you built. The first time you name one of these, explain it in one plain sentence within the first two paragraphs, BEFORE the point of the story. The first line may be curious, but by the second or third line the reader must know what the thing is.
 PLAIN DESCRIPTIONS you may use: {json.dumps({k: v["say"] for k, v in (fx.get("terms") or {}).items()}, ensure_ascii=False)}
 

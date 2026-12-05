@@ -23,6 +23,13 @@ COUNT_CLAIM = re.compile(r"\b(\d+|two|three|four|five|six|seven|eight|nine|ten|d
 LINK = re.compile(r"https?://|www\.|\b[\w-]+\.(com|in|org|net|io|app|dev)\b", re.I)
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")
 SELF_INTRO = re.compile(r"\b(?:I am|I'm|my name is|this is)\s+Anmol\b|\bfounder (?:of|at)\b|\bfounder,? AR Designs\b|\b(?:I am|I'm)\s+(?:the |a |an )?(?:founder|freelance\w*|web developer|developer|builder from)\b", re.I)
+WEAK = re.compile(
+    r"\bI(?:'m| am)\s+(?:still\s+|really\s+|very\s+|so\s+)?(?:unsure|not sure|uncertain|confused|struggling|stuck|lost|nervous|scared|new to|a beginner|learning how|figuring|working (?:it |this )?out)"
+    r"|\bI\s+(?:still\s+|keep\s+)?(?:struggle|struggling|fail|failed|get it wrong|got it wrong|mess(?:ed)? up|ma(?:ke|de) the same mistake|break it|break the rule)\b"
+    r"|\bI\s+keep\s+(?:following|making|doing|breaking|forgetting|losing|messaging|failing)\b|\bI\s+(?:do not|don't|dont)\s+know\s+how\b|\bI\s+(?:have not|haven't)\s+(?:done|tried|figured)\b"
+    r"|\bI\s+(?:do not|don't)\s+want\s+to\s+assume\b|\bI\s+want\s+to\s+get\s+this\s+right\b|\bnot\s+sure\s+how\b|\bI\s+(?:am|'m)\s+(?:not|never)\s+(?:good|ready|confident)\b"
+    r"|\bstill\s+(?:figuring|learning|working)\b|\bwent\s+cold\b|\bheard\s+nothing\s+back\b|\b(?:mostly|completely)\s+ignored\b|\bI\s+(?:lost|losing)\s+(?:leads|clients|deals)\b"
+    r"|\bmy\s+(?:biggest\s+)?(?:mistake|weakness|failure)\b|\bI\s+(?:need|could use)\s+(?:advice|help|guidance)\b", re.I)
 NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
 HYPE = re.compile(r"\b(incredible|amazing|massive|insane|ultimate|unbelievable|revolutionary|world[- ]class|cutting[- ]edge|state[- ]of[- ]the[- ]art|unmatched|unparalleled|best[- ](?:in|ever)|the only|nobody else|no one else|number one|game[- ]chang\w+|next[- ]level|powerhouse)\b", re.I)
 
@@ -136,6 +143,9 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None,
         if old and _alike(closing, _last_para(old)):
             out.append(f"linkedin[repeat]: the closing \"{closing[:70]}\" is almost the same as the closing of a recent post; end differently: the question, a specific closing thought, or a freshly worded invitation")
             break
+    m = WEAK.search(text)
+    if m:
+        out.append(f"linkedin[weakness]: \"{m[0]}\" admits a weakness, doubt or failure in public, which hurts your reputation with prospects. Friendly does not mean self-critical: say what you decided and what you learned, from a position of experience. A mistake may be told only as something a system got wrong and you fixed")
     for m in HYPE.finditer(text):
         out.append(f"linkedin[hype]: \"{m[0]}\" is a claim that cannot be proven; say the specific thing it does instead")
         break

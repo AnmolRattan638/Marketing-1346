@@ -3548,7 +3548,85 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-12-03|instagram": {
+      "date": "2026-12-03",
+      "platform": "instagram",
+      "service": "animated_ads",
+      "problem_id": "lack-of-budget-for-professional-video-sh",
+      "angle_type": "how_to",
+      "hook_style": "top3",
+      "format": "carousel",
+      "cta": "none",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "glass-ui",
+      "carousel_flavor": "script:counted-list",
+      "slides": 7,
+      "structure": "retention-v2",
+      "vertical": "restaurant",
+      "hook_formula": "none",
+      "published_at": "2026-12-03T06:46:17.000Z",
+      "url": "https://www.instagram.com/p/DgehI1ZiPgx/",
+      "snap": {
+        "48h": {
+          "age_h": 49.0,
+          "source": "zernio",
+          "impressions": 4,
+          "reach": 1,
+          "views": 4,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 4,
+        "reach": 1,
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-03|bluesky": {
+      "date": "2026-12-03",
+      "platform": "bluesky",
+      "service": "animated_ads",
+      "problem_id": "lack-of-budget-for-professional-video-sh",
+      "angle_type": "how_to",
+      "hook_style": "top3",
+      "format": "text",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "glass-ui",
+      "carousel_flavor": "script:counted-list",
+      "slides": 7,
+      "structure": "retention-v2",
+      "vertical": "restaurant",
+      "hook_formula": "none",
+      "published_at": "2026-12-03T06:46:14.373788+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3qoixhebr2v",
+      "snap": {
+        "48h": {
+          "age_h": 49.0,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-12-04T20:52:33+00:00"
+  "updated_at": "2026-12-05T07:49:03+00:00"
 }

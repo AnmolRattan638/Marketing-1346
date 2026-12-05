@@ -2,6 +2,30 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18122511359039740",
+      "url": "https://www.instagram.com/reel/DgjZOYrzOUw/",
+      "published_at": "2026-12-05T04:18:46.000Z",
+      "text": "EK CAFE OWNER NE 88% LEADS LOSE KIYE\n\n→ Teen cheezein decide karti hain. Teesra step sabse important hai...\n→ Pehla step: Daily Excel sheet download karo. Har l",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 21,
+        "reach": 12,
+        "views": 21,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 85,
+        "avg_watch_s": 1.55,
+        "duration_s": 46
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
       "id": "17919072732664601",
       "url": "https://www.instagram.com/reel/DghPoArTVQg/",
       "published_at": "2026-12-04T08:39:11.000Z",
@@ -9,17 +33,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 72,
-        "reach": 63,
-        "views": 72,
+        "impressions": 123,
+        "reach": 110,
+        "views": 123,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 97,
-        "avg_watch_s": 1.252,
+        "skip_rate": 96.5,
+        "avg_watch_s": 2.043,
         "duration_s": 38
       },
       "matched": null
@@ -159,7 +183,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 83.3,
-        "avg_watch_s": 2.594,
+        "avg_watch_s": 2.618,
         "duration_s": 39
       },
       "matched": null
@@ -2842,7 +2866,7 @@
       "username": "ar__designerx"
     },
     "linkedin": {
-      "followers": 70,
+      "followers": 73,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -3301,9 +3325,17 @@
         "linkedin": 70,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-05",
+      "followers": {
+        "instagram": 8,
+        "linkedin": 73,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-04T20:52:30+00:00"
+  "updated_at": "2026-12-05T07:49:00+00:00"
 }

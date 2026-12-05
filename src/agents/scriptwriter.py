@@ -172,6 +172,8 @@ def autofix_endings(line: str) -> str:
 COUNTED = '''
 COUNTED LIST (this overrides every beat meaning above and the "hook ends on a question" rule; it is the structure 14 reels that went viral share; the reel runs 30-45 seconds):
 - pain = the HOOK: ONE complete English sentence of 12-18 words, never a question. It names who it is for (cafe owner, hotel owner, gym owner) AND holds a number or a stake. Good: "A hotel website with only an enquiry form can lose guests to MakeMyTrip while you sleep." Bad: "Kya aapke hotel website par booking button hai?"
+- HOOK TEST (both must be yes): (a) would an owner who HAS a website and an owner who does NOT both learn something they did not know? A hook that states the obvious ("does your website work at night") is dead. Hook on a gap: what looks like it is working but is not. (b) does every later beat answer THIS hook's own claim? If the hook is about enquiry forms, the proof, the three items and the ask are about enquiry forms, not mobile speed, AI crawlers or anything else.
+- The five `hooks` you list are ALSO plain English statements that name the business type, never questions, never Hindi.
 - poke = YOUR OWN first-hand proof, the real number: what you did, when, and what happened (cite the proof id). First-hand numbers only, never a blog statistic.
 - rehook = names the count and promises the list, ending on an unfinished thought: "Three things decide this. The third one is the one most owners miss." Say the count (three / teen).
 - fix = item 1, payoff = item 2, recap = item 3, the most surprising. EACH item is one idea with ONE concrete thing (a number from a fact, a rupee amount, an object, a time) and its reason. No item restates another, nothing repeats the hook.
@@ -204,6 +206,17 @@ def score_hook(text):
         return round(c.shareability + c.saveability + d.get("curiosity", 0) + d.get("relatability", 0), 2)
     except Exception:
         return 0.0
+
+
+EN_WORDS = frozenset("a an the with without can your you is are of to in on at and or for no not only every each most still while when that this it its by from will would lose loses cost costs but than into out".split())
+
+
+def hook_fits(text) -> bool:
+    """A counted-list hook: one English statement (no Hindi words, no question), 8-22 words."""
+    t = str(text or "").strip()
+    n = len(t.split())
+    english = sum(1 for w in re.findall(r"[a-z']+", t.lower()) if w in EN_WORDS)       # the Hindi word list is never complete ("maan lo ... kare ... aaye"): real English carries function words
+    return bool(t) and english >= 3 and "?" not in t and not HINGLISH.findall(t) and 8 <= n <= HOOK_SENT_MAX and not re.match(r"(?i)\s*(kya|kaise|kyun|what|why|how|do you|are you|is your|does your|can you)\b", t)
 
 
 def budget_problems(beats) -> list[str]:
@@ -438,7 +451,7 @@ def sense_check(script, ask):
     rows = [{"beat": b.get("beat"), "line": b.get("line")} for b in script.get("beats", [])]
     prompt = ("You are a strict listener. Read these spoken lines in order, as a viewer who has heard nothing else. Flag a beat ONLY if: (1) a sentence is a fragment or fillers that "
               "carries no meaning by itself (e.g. 'Seedha jawab.', 'Yahi toh baat hai.'); (2) a sentence does not follow from the one before it, so the viewer loses the thread; "
-              "(3) a pronoun or 'this/that/it' points at nothing said earlier; (4) two short sentences should be one to make sense. Short sentences are GOOD when each is a complete thought. "
+              "(3) a pronoun or 'this/that/it' points at nothing said earlier; (4) two short sentences should be one to make sense; (5) THE HOOK THREAD: the first line makes a claim or names a subject (a time, a thing, a loss). Flag the beat that drifts if the later beats never address it, and flag the first line if it states something every business owner already knows or only matters to a person who does not own a business. For this one name the beat and write the fix as: rewrite the body around the hook's own claim. Short sentences are GOOD when each is a complete thought. "
               "Each issue names the beat, quotes the weak sentence and gives the exact rewrite idea.\n"
               "Return JSON {\"issues\": [\"beat: 'sentence' -> fix\"]}, empty if everything makes sense.\nLINES: " + json.dumps(rows, ensure_ascii=False))
     try:
@@ -664,6 +677,8 @@ Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken",
         if beats and beats[0].get("beat") == "pain" and beats[0].get("line"):
             hooks.append(str(beats[0]["line"]))       # the pain line is itself a candidate
         scored = sorted(({"text": h, "score": score_hook(h) + (hooks_mod.BONUS if hooks_mod.formula_of(h) else 0), "formula": hooks_mod.formula_of(h)} for h in dict.fromkeys(hooks) if not BAD_OPEN.search(h)), key=lambda x: -x["score"])
+        if style["id"] == "counted-list":              # the counted-list hook is a plain English statement: the viewer-attention score alone ranked a Hindi question first and replaced the hook the beats were written for
+            scored = [x for x in scored if hook_fits(x["text"])] or [x for x in scored if x["text"] == (beats[0].get("line") if beats else "")]
         if scored and beats:
             beats[0]["line"] = scored[0]["text"]       # best hook wins; it must still pass the checks below
         script = {"style": style["id"], "hook": scored[0]["text"] if scored else "", "hooks": scored[:6], "hook_formula": (scored[0].get("formula") if scored else "") or "", "beats": beats,

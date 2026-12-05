@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 21,
-        "reach": 12,
-        "views": 21,
+        "impressions": 54,
+        "reach": 34,
+        "views": 54,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 85,
-        "avg_watch_s": 1.55,
+        "skip_rate": 83.7,
+        "avg_watch_s": 1.886,
         "duration_s": 46
       },
       "matched": null
@@ -33,17 +33,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 123,
-        "reach": 110,
-        "views": 123,
+        "impressions": 124,
+        "reach": 112,
+        "views": 124,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 96.5,
-        "avg_watch_s": 2.043,
+        "skip_rate": 96.6,
+        "avg_watch_s": 2.056,
         "duration_s": 38
       },
       "matched": null
@@ -3337,5 +3337,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-05T07:49:00+00:00"
+  "updated_at": "2026-12-05T20:31:22+00:00"
 }

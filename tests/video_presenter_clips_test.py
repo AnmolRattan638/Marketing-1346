@@ -79,7 +79,7 @@ clips.folder = lambda: a
 al = clips.library()
 assert len(al) == 9 and all(c.path.suffix == ".webm" for c in al)
 ac = clips.plan(texts, layouts, frames, 30, al, seed="2026-11-21")
-assert all(c.get("alpha") for c in ac) and all(c["zoom"] in clips.ALPHA_ZOOMS for c in ac)
+assert all(c.get("alpha") for c in ac) and all(c["zoom"] in (clips.ALPHA_ZOOMS + clips.HOOK_ZOOMS + clips.CLOSE_ZOOMS) for c in ac)
 assert ac[0]["frame"] == "full" and ac[-1]["frame"] == "full" and all(c["frame"] in ("full", "compact") for c in ac), [c["frame"] for c in ac]
 assert max(c["n"] for c in ac) <= 100, "a new clip about every 2.4 s (the call to action is one clean cut of up to 3.3 s)"
 ac2 = clips.plan(["a", "b"], ["title", "logo"], [90, 60], 30, al, seed="x")
@@ -99,3 +99,6 @@ for i in range(len(texts)):
     want = layouts[i] == "logo" or not (layouts[i] in ("hook", "avatar") or i in (0, len(texts) - 1) or b in clips.PRESENTER_BEATS)
     assert all((f == "none") == want for f in by_scene[i]), (i, b, by_scene[i])
 print("hybrid ok")
+# a real zoom toward his face on the big non-opening cuts; the opening stops short of the headline above his head
+assert max(clips.CLOSE_ZOOMS) >= 1.5 and max(clips.HOOK_ZOOMS) <= 1.12 and max(clips.ALPHA_ZOOMS) <= 1.14
+print("zoom sets ok")

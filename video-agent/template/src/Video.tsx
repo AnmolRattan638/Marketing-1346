@@ -13,6 +13,7 @@ import { LogoBug } from "./components/LogoBug";
 import { applyTheme } from "./graphics/themes";
 import { Presenter } from "./graphics/Presenter";
 import { StageContext } from "./graphics/theme";
+import { PresenterLaneContext } from "./components/presenterLane";
 
 // Map of component path (as used in manifest.scenes[].component) to the
 // actual React component. Add entries here as you create new scene files.
@@ -69,6 +70,7 @@ export const Video: React.FC = () => {
         const hidden = (((manifest as any).presenter?.hide ?? []) as number[][]).some((r) => mid >= r[0] && mid < r[1]);
         return (
           <StageContext.Provider key={scene.id} value={hidden ? 1 : stage}>
+          <PresenterLaneContext.Provider value={{ clips: (manifest as any).presenter?.clips ?? [], start: startFrame, full: (manifest as any).presenter?.frame?.alphaFull ?? 0.66, compact: (manifest as any).presenter?.frame?.alphaCompact ?? 0.6 }}>
           <Sequence
             from={startFrame}
             durationInFrames={durationFrames}
@@ -80,6 +82,7 @@ export const Video: React.FC = () => {
               <SFXCue key={i} src={cue.src} atSecond={cue.atSecond} volume={cue.volume} />
             ))}
           </Sequence>
+          </PresenterLaneContext.Provider>
           </StageContext.Provider>
         );
       })}

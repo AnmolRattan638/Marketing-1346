@@ -1,0 +1,215 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Kya aapki website raat gyarah baje kaam karti hai?",
+    "hooks": [
+      {
+        "text": "Kya aapki website raat gyarah baje kaam karti hai?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Shayad aap agree na karo, website bina business dhundhna mushkil hai...",
+        "score": 11.4,
+        "formula": "disagree"
+      },
+      {
+        "text": "Website na hona ek wajah hai ki aap customers kho dete hain...",
+        "score": 11.4,
+        "formula": "reason"
+      },
+      {
+        "text": "Ye aapko hairan kar sakta hai: AI crawlers image ka text nahi padhte.",
+        "score": 9.9,
+        "formula": "surprise"
+      },
+      {
+        "text": "Maan lo cafe owner raat gyarah baje message kare, koi reply na aaye.",
+        "score": 7.9,
+        "formula": ""
+      },
+      {
+        "text": "A cafe owner with no booking button can lose guests every night.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aapki website raat gyarah baje kaam karti hai?",
+        "screen": "Cafe Website Loses Guests",
+        "visual": "A cafe owner stares at a phone at night with no booking button on the site.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko cafe ko WhatsApp kiya. Message deliver hua, lekin 23 November tak koi reply nahi aaya.",
+        "screen": "No Reply by November",
+        "visual": "A blurred WhatsApp chat screenshot shows a sent message with no reply.",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein yeh decide karti hain. Teesri owners miss kar dete hain.",
+        "screen": "Three Things Decide This",
+        "visual": "Text on screen lists three points, with the third point highlighted.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle, site mobile pe fast load honi chahiye, kyunki customers phone pe browse karte hain.",
+        "screen": "Mobile First Fast Site",
+        "visual": "A developer tests website speed on a mobile phone.",
+        "emotion": "calm",
+        "steps": [
+          "Mobile pe fast load ho",
+          "Chhote images use karein",
+          "Clear text likhein"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Ek survey ke mutabiq, AI crawlers asli text padhte hain. Image ya PDF ka text unhein dikhta nahi.",
+        "screen": "AI Reads Real Text Only",
+        "visual": "A split screen shows text inside an image versus plain text on a page.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [
+          "f3"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Survey mein 94% websites AI ke liye padhna mushkil payi gayi, isliye customers aapko dhundh nahi paate.",
+        "screen": "94 Percent Websites Fail",
+        "visual": "A bar chart shows 94 percent against one percent.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [
+          "f1"
+        ]
+      },
+      {
+        "beat": "cta",
+        "line": "Comment SITE. I will send you a checklist: ten things customers judge on your website, to see if you need a new one.",
+        "screen": "Comment SITE for Checklist",
+        "visual": "A phone screen shows a comment box typing the word SITE.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment SITE. I will send you a checklist: ten things customers judge on your website, to see if you need a new one.",
+    "linkedin_english": "I build fast, mobile-first websites for small businesses across India. Your site should work on phones and be easy for AI to read. Comment SITE and I will send you a one-page checklist of ten things customers judge on your website.",
+    "marketing": {
+      "keyword": "SITE",
+      "gets": "a one-page checklist: 10 things a customer judges your website on, with an honest note on whether you need a new one",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "A survey of 951 mid-market and enterprise brands found that 94% failed basic AI visibility benchmarks.",
+        "figure": "94%",
+        "source": "business-standard.com",
+        "title": "India Inc built websites for people. AI bots are struggling to read them Artificial Intelligence News - Business Standard",
+        "url": "https://www.business-standard.com/technology/artificial-intelligence/india-inc-built-websites-for-people-ai-bots-are-struggling-to-read-them-126112600498_1.html",
+        "date": "2026-11-26",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Only one brand out of the 951 surveyed achieved strong AI consumption readiness.",
+        "figure": "1",
+        "source": "business-standard.com",
+        "title": "India Inc built websites for people. AI bots are struggling to read them Artificial Intelligence News - Business Standard",
+        "url": "https://www.business-standard.com/technology/artificial-intelligence/india-inc-built-websites-for-people-ai-bots-are-struggling-to-read-them-126112600498_1.html",
+        "date": "2026-11-26",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "AI crawlers can only read real text on a page; text placed inside images or PDFs is invisible to them.",
+        "figure": null,
+        "source": "deepconnects.com",
+        "title": "Website Design for Small Business AI-Ready Sites",
+        "url": "https://deepconnects.com/blog/website-design-small-business-ai-reads",
+        "date": "2026-11-03",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "All essential information must be present as plain text on the page, not hidden in admin panels, for AI assistants to detect it.",
+        "figure": null,
+        "source": "deepconnects.com",
+        "title": "Website Design for Small Business AI-Ready Sites",
+        "url": "https://deepconnects.com/blog/website-design-small-business-ai-reads",
+        "date": "2026-11-03",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Many Indian websites use JavaScript to assemble content in the browser, but AI crawlers often do not process this, so they see only a fraction of the page.",
+        "figure": null,
+        "source": "indiaeducationdiary.in",
+        "title": "94% of India’s Biggest Brands Can't be read by AI, Finds Publive Study - India Education Latest Education News Global Educational News...",
+        "url": "https://indiaeducationdiary.in/94-of-indias-biggest-brands-cant-be-read-by-ai-finds-publive-study",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Humans are drawn to visual storytelling such as hero images, videos, and subtle animations, whereas AI crawlers prioritize clear, text‑first content.",
+        "figure": null,
+        "source": "b3net.net",
+        "title": "Designing Websites for AI Crawlers Without Sacrificing Human UX",
+        "url": "https://b3net.net/machine-readable-website-ai-crawlers-human-ux/",
+        "date": "2026-08-17",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Human users skim visually, using bold colors and layout to highlight key information, while AI crawlers focus on textual clarity.",
+        "figure": null,
+        "source": "b3net.net",
+        "title": "Designing Websites for AI Crawlers Without Sacrificing Human UX",
+        "url": "https://b3net.net/machine-readable-website-ai-crawlers-human-ux/",
+        "date": "2026-08-17",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "A forensic audit of 1,500 active websites identified the \"AI Readability Gap\" as the difference between visual richness for humans and structural emptiness for AI agents.",
+        "figure": "1,500",
+        "source": "websiteaiscore.com",
+        "title": "Case Study: AI Readability Analysis of 1,500 Websites Website AI Score",
+        "url": "https://websiteaiscore.com/blog/case-study-1500-websites-ai-readability-audit",
+        "date": "2026-01-12",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "A site that looks good to people vs. a site that is readable by AI bots.",
+    "service": "website",
+    "keyword": "SITE",
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): recap: grammar: no verb before 'isliye', write the full clause (not a list of nouns): \"Survey mein 94% websites AI ke liye padhna mushkil payi gayi\"",
+      "style remark (not blocking): pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; ne"
+    ]
+  },
+  "service": "website",
+  "slot": "2"
+}

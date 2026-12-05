@@ -1,11 +1,11 @@
 {
   "platforms": {
     "instagram": {
-      "n": 34,
-      "spearman": 0.6,
+      "n": 36,
+      "spearman": 0.61,
       "p_value": 0.0,
       "score_spread": 13.4,
-      "llm_scored": 21,
+      "llm_scored": 23,
       "median_actual_reach": 4.0,
       "median_predicted_reach": 690.0,
       "reach_ratio": 0.006,
@@ -18,7 +18,7 @@
       "score_spread": 0.4,
       "llm_scored": 0,
       "median_actual_reach": 57.0,
-      "median_predicted_reach": 859.0,
+      "median_predicted_reach": 860.0,
       "reach_ratio": 0.066,
       "verdict": "too early"
     }

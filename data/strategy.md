@@ -1,5 +1,3 @@
-- Hook: rotate to **contrast** (1.44x) or **top3** (1.42x); stop using **comparison** (1.24x) and **question** (overused).
-- Format: only **carousel** or **text+image**; drop reels and single images until hook/retention improves.
-- Angle: try **mistake** (1.23x) or **myth_bust** (1.08x) with broad business examples (2–3 types max).
-- Visual: **desk-glow** (1.44x) or **silhouette** (1.29x) static carousels; no presenter video.
-- Copy: show developer's real work, never ad tone. No demos, no niche targeting, no guarantees. Goal: DMs only.
+- Hook style: rotate to **contrast** (1.44×) or **top3** (1.32×); stop defaulting to question hooks (overused last 7 days).
+- Avoid: repeating "Are you…?" / "Why does…?" openings; any niche-specific language (hotels, cafes, Himachal).
+- Reminder: every post must read like a developer showing real work — no ad copy, no guarantees, no demo offers.

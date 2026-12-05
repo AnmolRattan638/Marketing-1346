@@ -1,0 +1,649 @@
+{
+  "id": "2026-12-05-fe555e",
+  "date": "2026-12-05",
+  "created_at": "2026-12-05T11:12:49+00:00",
+  "status": "pending",
+  "service": "website",
+  "topic": "10 back-and-forth WhatsApp messages vs a mobile data test that answers everything in one scroll",
+  "idea_id": "web-mobile-test",
+  "problem_id": "repeatedly-answering-the-same-basic-ques",
+  "angle_type": "story",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "angle_type",
+    "problem_id": "repeatedly-answering-the-same-basic-ques",
+    "angle_type": "story",
+    "hook_style": "contrast"
+  },
+  "hooks": [
+    {
+      "style": "comparison",
+      "text": "Myth: A long WhatsApp chat is the fastest way to share prices"
+    },
+    {
+      "style": "myth",
+      "text": "Owners: Myth: PDFs stop repeat questions. Fact: Mobile pages end them."
+    },
+    {
+      "style": "value",
+      "text": "Owners: One link replaces endless chat, freeing hours each day."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "comparison",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Meta offered rival AI chatbots free access to WhatsApp for one month.",
+        "figure": "one month",
+        "source": "reuters.com",
+        "title": "Meta seeks to avoid EU fine with free WhatsApp access for ...",
+        "url": "https://www.reuters.com/sustainability/boards-policy-regulation/meta-offers-rival-ai-chatbots-free-access-whatsapp-month-2026-05-12",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "WhatsApp click-to-chat messages are opened 95–98% of the time within 3 minutes.",
+        "figure": "95–98%",
+        "source": "prateeksha.com",
+        "title": "WhatsApp vs Contact Forms: More Leads for Indian Business",
+        "url": "https://prateeksha.com/blog/whatsapp-vs-contact-forms-enquiries-indian-business",
+        "date": "2026-06-19",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Email enquiries have a reply rate of 20–35%.",
+        "figure": "20–35%",
+        "source": "prateeksha.com",
+        "title": "WhatsApp vs Contact Forms: More Leads for Indian Business",
+        "url": "https://prateeksha.com/blog/whatsapp-vs-contact-forms-enquiries-indian-business",
+        "date": "2026-06-19",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "WhatsApp survey response rates are 29.8%, nearly four times higher than SMS at 7.6%.",
+        "figure": "29.8%; 7.6%",
+        "source": "responsly.com",
+        "title": "Survey Response Rate: Benchmarks and How to Improve It - Responsly",
+        "url": "https://www.responsly.com/blog/survey-response-rate/",
+        "date": "2026-09-07",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Small businesses often have ten frequently asked questions that can be automated in WhatsApp.",
+        "figure": "ten",
+        "source": "dev.to",
+        "title": "WhatsApp Automation for Small Business: What to Automate First - DEV Community",
+        "url": "https://dev.to/qasimmehmoodqadri/whatsapp-automation-for-small-business-what-to-automate-first-3iol",
+        "date": "2026-12-01",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "WhatsApp Business can answer ten common questions automatically, such as packages, prices, location, parking, and timings.",
+        "figure": "ten",
+        "source": "pakkawork.com",
+        "title": "WhatsApp Business vs a website: do you need both?",
+        "url": "https://pakkawork.com/blog/whatsapp-business-vs-website",
+        "date": "2026-10-30",
+        "verdict": "verified",
+        "id": "f6"
+      }
+    ],
+    "dropped": 1,
+    "topic": "10 back-and-forth WhatsApp messages vs a mobile data test that answers everything in one scroll"
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗠𝗬𝗧𝗛: लंबी 𝗪𝗵𝗮𝘁𝘀𝗔𝗽𝗽 चैट रेट्स बताने का सबसे तेज़ तरीका है\n→ आपका पेज 𝗥𝗔𝗧𝗘𝗦 और 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 बटन एक 𝗦𝗖𝗥𝗢𝗟𝗟 में दिखा सकता है 📱\n→ ग्राहक रात को भी सवाल पूछें, जवाब पेज पर मौजूद रहेगा\n→ बार-बार टाइप करने की जरूरत नहीं, समय बचेगा\nDM 𝗦𝗜𝗧𝗘 और मैं एक पेज की चेकलिस्ट भेजूंगा 🙂\n\n#SmallBusinessIndia #BusinessWebsite #IndiaSmallBusiness #MobileWebsite",
+    "linkedin": "I test every outreach message with one question: what does this owner already want fixed?\n\nA business owner thinks about their own problem first, so that is where a first message has to start. If a message begins with what I make, it ignores what the owner is thinking about when they read it.\n\nThat is why I start a first message with their problem instead of talking about what I make. Before sending anything, I check the message against that single question. If it does not address something they already want fixed, it is not ready to send.\n\nI build websites for hotels, cafes and small businesses, with a real booking engine for stays, plus AI chatbots and lead generation tools, and I am open to freelance projects, collaborations and partnerships.\n\nHow do you approach a first message when reaching out to an owner?",
+    "bluesky": "MYTH: A long WhatsApp chat is the fastest way to share prices\n→ Your page can show rates and a WhatsApp button in one scroll\n→ Customers get answers even when you are not online\nDM SITE #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "How much does a website cost?",
+      "reply": "I don’t quote a price before knowing what you want customers to do—call, WhatsApp, book, or fill a form. Website packages start at INR 1,499 and go up to INR 3,599, with domain setup at INR 800. You pay only after you approve the work. Tell me what your customers ask most, and I’ll tell you if a site fits."
+    },
+    {
+      "if_they_say": "Do you build websites for my kind of business?",
+      "reply": "I build mobile-first websites for small businesses across India—shops, clinics, salons, coaching centres, and more. What do you sell, and which questions do you keep answering on WhatsApp?"
+    },
+    {
+      "if_they_say": "Can I see a demo or sample?",
+      "reply": "I don’t share ready examples for specific business types. I can explain how a simple page with rates and a WhatsApp button works, and whether it fits your situation. What’s the one thing customers message you about most?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black smartphone with brushed‑metal frame and gold edge lies on a walnut table, screen glowing with a clean pricing webpage. the phone fills the upper two‑thirds, shot from a top‑down angle, leaving a lower 40% empty for overlay. cool key light from the left adds a subtle cyan rim on the edges, with gentle fill from the right casting soft wood shadows. walnut grain, a brushed‑steel pen nearby, and a dark blurred wall with faint white geometric lines. charcoal and wood tones, highlights and a single cyan accent, modern focus. Camera: 85mm lens at f/1.8, depth of field while bokeh reveals ten translucent chat bubbles and a single glowing scroll icon, visualizing many messages versus one link. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-05.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "repeatedly-answering-the-same-basic-ques",
+      "angle_type": "story",
+      "style": "bold",
+      "headline": "Ten messages to explain pricing vs one link",
+      "highlight": [
+        "Ten messages"
+      ],
+      "sub": "Forty minutes lost every morning.",
+      "chat": [],
+      "cta": "Comment \"SITE\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "network"
+  },
+  "carousel": {
+    "flavor": "myth-bust",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-05.jpg",
+      "data/media/2026-12-05-s2.jpg",
+      "data/media/2026-12-05-s3.jpg",
+      "data/media/2026-12-05-s4.jpg",
+      "data/media/2026-12-05-s5.jpg",
+      "data/media/2026-12-05-s6.jpg",
+      "data/media/2026-12-05-s7.jpg"
+    ],
+    "alts": [
+      "Myth: A long WhatsApp chat is the fastest way to share prices",
+      "Slide 2 of 7: Repeated typing steals your evenings. You spend minutes on every inquiry, often after business hours, and still risk missing a reply.",
+      "Slide 3 of 7: Customers judge your business on the first mobile view. If your price and contact button are hidden, they leave before you can answer.",
+      "Slide 4 of 7: Put prices and a WhatsApp button on the home screen. A mobile‑first page loads instantly on cellular data, showing rates and a click‑to‑chat button without scrolling.",
+      "Slide 5 of 7: Share one link, answer many questions. Send the same URL in every chat; the page answers pricing, timings, and contact, even after you log off.",
+      "Slide 6 of 7: Spare up evenings and reduce back‑and‑forth. With the website handling routine queries, you can focus on the shop floor or personal time, and fewer messages need a manual reply.",
+      "Slide 7 of 7: Comment SITE. I’ll DM you a one‑page checklist: 10 things customers judge on your site and what to check next."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Myth: A long WhatsApp chat is the fastest way to share prices",
+        "body": "Many think typing rates each time is the quickest way."
+      },
+      {
+        "role": "problem",
+        "headline": "Repeated typing steals your evenings",
+        "body": "You spend minutes on every inquiry, often after business hours, and still risk missing a reply."
+      },
+      {
+        "role": "problem",
+        "headline": "Customers judge your business on the first mobile view",
+        "body": "If your price and contact button are hidden, they leave before you can answer."
+      },
+      {
+        "role": "solution",
+        "headline": "Put prices and a WhatsApp button on the home screen",
+        "body": "A mobile‑first page loads instantly on cellular data, showing rates and a click‑to‑chat button without scrolling."
+      },
+      {
+        "role": "solution",
+        "headline": "Share one link, answer many questions",
+        "body": "Send the same URL in every chat; the page answers pricing, timings, and contact, even after you log off."
+      },
+      {
+        "role": "solution",
+        "headline": "Spare up evenings and reduce back‑and‑forth",
+        "body": "With the website handling routine queries, you can focus on the shop floor or personal time, and fewer messages need a manual reply."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment SITE",
+        "body": "I’ll DM you a one‑page checklist: 10 things customers judge on your site and what to check next."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black mechanical keyboard with cyan backlit keys, hands typing, wrist rest; hands and keyboard fill the 55% of the frame from an angle, lower 45% a calm space for overlay; cool cyan key glow as key light from front‑left, soft white‑cyan rim outlines the hands, subtle shadows on a steel desk; foreground a half‑filled coffee mug, sticky notes, midground the keyboard on polished surface, background a black wall with a constellation of bright nodes linked by thin cyan lines and a flowing cyan wave, plus a ghostly analog clock with blurred hands showing late hour; Colour & Mood: black, charcoal, white with cyan accent, tense late‑evening focus; Camera & Texture: 85mm lens at f/1.8, shallow depth of field, metal reflections, dust catching the cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "An matte-black smartphone with a glowing cyan edge is held in hands, the screen showing a blurred UI where faint outlines of a price‑tag icon and a contact‑phone icon hide behind a dark overlay, fingers hovering near the top; the device occupies the upper 55% of the frame, captured from an above eye‑level angle, leaving the lower 45% a dark space for overlay; cool cyan key light from front‑left creates a rim on the phone and subtle shadows, backlight adds depth; metal desk reflects the glow, a constellation of bright white nodes linked by thin cyan lines and a flowing cyan light wave drifts, background a black void with haze; black, white, cyan palette conveys sleek urgency; 85mm lens at f/1.8, depth isolates phone, reflections and dust catch cyan light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "Matte‑black smartphone with brushed‑metal edges rests in hands, its glass screen glowing cyan with a floating price‑tag icon and a chat‑bubble icon, suggesting rates and instant chat; the phone fills the upper 55% of the frame, seen from a slightly elevated eye‑level angle, while the lower 45% fades into a calm dark space for overlay. Cool front‑left key light at 5600 K adds a cyan rim and soft back halo, casting subtle shadows. A brushed metal desk lies in the foreground, a faint lamp silhouette in the midground, and a black backdrop dotted with white nodes linked by thin cyan lines. Palette: black, white, cyan accent, calm and organized. Captured with an 85 mm lens at f/1.8, shallow focus blurs the background, highlighting glass reflections and brushed texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a brushed‑steel tablet with a glass screen showing a cyan‑glowing chain‑link icon, cradled by matte‑black hands tapping the icon. the tablet fills the upper 55% of the frame, seen from an angle, leaving a dark lower area for overlay. a front‑left key light washes screen in cyan, a rim light outlines edges, casting shadows on desk. a matte‑black desk with a metal edge reflects the glow; a dark wall behind holds a constellation of nodes linked by cyan lines, and haze catches stray light. charcoal, white, and cyan accent convey calm confidence, organized efficiency. 85mm lens at f/1.8, depth of field keeps tablet sharp, background soft bokeh, highlighting metal texture, reflections, and particles sparkling in cyan light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "a matte‑black tablet, brushed‑metal edges, screen glowing cyan, relaxed hands resting on it, fingertips hovering over a floating holographic button. the tablet occupies the upper 55% of the frame, seen from an eye‑level angle, while the lower 40% stays calm, dark and empty for text. cyan key light from front‑left creates a rim on the hands, with amber fill for shadows. a polished gray desk foreground, a glass stand holding a tiny cyan hourglass in the midground, and a black backdrop dotted with a constellation of white nodes linked by thin cyan lines. charcoal base, white, cyan accent, feeling organized and relieved. 85mm lens at f/1.8, depth of field focused on the tablet, texture, glass reflections, dust catching the cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "pitch",
+  "linkedin_topic": "open-with-the-problem",
+  "video": {},
+  "factcheck": {
+    "ok": true,
+    "issues": [],
+    "revised": {
+      "instagram": "**MYTH: लंबी WhatsApp चैट रेट्स बताने का सबसे तेज़ तरीका है**\n→ आपका पेज **RATES** और **WHATSAPP** बटन एक **SCROLL** में दिखा सकता है 📱\n→ ग्राहक रात को भी सवाल पूछें, जवाब पेज पर मौजूद रहेगा\n→ बार-बार टाइप करने की जरूरत नहीं, समय बचेगा\nDM **SITE** और मैं एक पेज की चेकलिस्ट भेजूंगा 🙂\n\n#SmallBusinessIndia #BusinessWebsite #IndiaSmallBusiness #MobileWebsite",
+      "bluesky": "MYTH: A long WhatsApp chat is the fastest way to share prices\n→ Your page can show rates and a WhatsApp button in one scroll\n→ Customers get answers even when you are not online\nDM SITE #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "WhatsApp",
+      "url": "https://tavily.com/knowledge/company/1sPw42GqnpEX",
+      "domain": "tavily.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "WhatsApp Ordering for Business: Stop the Manual Chaos",
+      "url": "https://blogs.buildmystore.io/whatsapp-ordering-for-business-growth/",
+      "domain": "blogs.buildmystore.io",
+      "date": "2026-09-06",
+      "provider": "exa"
+    },
+    {
+      "title": "Meta seeks to avoid EU fine with free WhatsApp access for ...",
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/meta-offers-rival-ai-chatbots-free-access-whatsapp-month-2026-05-12",
+      "domain": "reuters.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "WhatsApp vs Contact Forms: More Leads for Indian Business",
+      "url": "https://prateeksha.com/blog/whatsapp-vs-contact-forms-enquiries-indian-business",
+      "domain": "prateeksha.com",
+      "date": "2026-06-19",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Business vs a website: do you need both?",
+      "url": "https://pakkawork.com/blog/whatsapp-business-vs-website",
+      "domain": "pakkawork.com",
+      "date": "2026-10-30",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Automation for Small Business: What to Automate First - DEV Community",
+      "url": "https://dev.to/qasimmehmoodqadri/whatsapp-automation-for-small-business-what-to-automate-first-3iol",
+      "domain": "dev.to",
+      "date": "2026-12-01",
+      "provider": "exa"
+    },
+    {
+      "title": "D-101-CV-2023-02838-Final-FOFCOL-and-Judgment-of- ...",
+      "url": "https://nmcourts.gov/wp-content/uploads/2026/08/D-101-CV-2023-02838-Final-FOFCOL-and-Judgment-of-the-Court.pdf",
+      "domain": "nmcourts.gov",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Survey Response Rate: Benchmarks and How to Improve It - Responsly",
+      "url": "https://www.responsly.com/blog/survey-response-rate/",
+      "domain": "responsly.com",
+      "date": "2026-09-07",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 368.0,
+        "reach_p50": 748.0,
+        "reach_p90": 1714.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'medium', 'description': \"The content is written entirely in Hindi, which excludes",
+          "{'category': 'culture', 'severity': 'medium', 'description': 'Using Hindi script and culturally specific phrasing may no",
+          "{'category': 'class', 'severity': 'low', 'description': 'The message assumes that all customers have smartphones, intern"
+        ],
+        "dims": {
+          "humor": 3.0,
+          "curiosity": 5.0,
+          "educational": 6.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 5.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 345,
+            "share": 5,
+            "reply": 5,
+            "like": 4
+          },
+          "engagement_rate": 0.039,
+          "by_role": {
+            "public": {
+              "n": 14,
+              "avg_sentiment": 0.554,
+              "share_rate": 0.357
+            }
+          },
+          "cascade_size": 6,
+          "r_effective": 2.125,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 19,
+          "reach_fraction": 0.031,
+          "r_effective": 0.9333,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 4.3
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 4.1
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 4.0
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 12.7,
+        "breakout_probability": 0.0,
+        "reach_p10": 478.0,
+        "reach_p50": 943.0,
+        "reach_p90": 2055.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 7.0,
+          "novelty": 4.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 6.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 350,
+            "share": 1,
+            "reply": 7,
+            "like": 4
+          },
+          "engagement_rate": 0.0331,
+          "by_role": {
+            "public": {
+              "n": 12,
+              "avg_sentiment": 0.922,
+              "share_rate": 0.083
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 209.0,
+        "reach_p50": 433.0,
+        "reach_p90": 928.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'Age', 'severity': 'medium', 'description': 'The content assumes that all customers are comfortable using W",
+          "{'category': 'Class / Digital Divide', 'severity': 'medium', 'description': 'The suggestion that customers can get answe",
+          "{'category': 'Disability', 'severity': 'medium', 'description': 'The reliance on WhatsApp as the primary channel does no"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 6.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 362,
+            "share": 2,
+            "like": 2,
+            "reply": 2
+          },
+          "engagement_rate": 0.0163,
+          "by_role": {
+            "public": {
+              "n": 6,
+              "avg_sentiment": 0.692,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.93,
+          "lift_pct": 2.6,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.05,
+          "lift_pct": -3.2,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace \"Comment SITE\" with \"DM SITE\" in the call-to-action line.",
+      "linkedin: Append a final sentence: \"DM CHAT to discuss your needs — pay after approval.\"",
+      "bluesky: Rewrite as a capital MYTH hook with two short \"→\" lines, keep DM SITE and #SmallBusinessIndia under 260 chars."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 12.7,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 12.7,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "FAILED google:gemma-4-26b-a4b-it (HTTP 503)",
+      "google:gemini-3.8-flash",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 25.4,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 4.4,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7991, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7199, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7208, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.3,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9594, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9807, please reduce your message size and try again. Need more tokens? Upgrad"
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 import React, { useMemo } from "react";
 import { AbsoluteFill, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { THEME } from "./theme";
+import { alphaScale } from "./presenterGeometry";
 
 export interface VideoCut {
   f: number; n: number;                // global start frame and length in frames
@@ -51,14 +52,13 @@ const AlphaCut: React.FC<{ c: VideoCut; full: number; compact: number; fps: numb
 
 const AlphaInner: React.FC<{ c: VideoCut; full: number; compact: number; fps: number }> = ({ c, full, compact, fps }) => {
   const f = useCurrentFrame();
-  const base = (c.frame === "full" ? full : compact) * c.zoom;
-  const punch = interpolate(f, [0, 7], [1.07, 1], { extrapolateRight: "clamp", easing: (t) => 1 - Math.pow(1 - t, 3) });
+  const scale = alphaScale(c, f, full, compact);      // the cut's zoom, a slow push-in while it plays and the punch at the cut (agent/clips.py picks the zoom, graphics/presenterGeometry.ts is shared with the captions)
   const flash = interpolate(f, [0, 2, 8], [0, 0.55, 0], { extrapolateRight: "clamp" });
   const fadeIn = interpolate(f, [0, 3], [0.35, 1], { extrapolateRight: "clamp" });
   return (
     <>
       <AbsoluteFill style={{ background: `radial-gradient(60% 45% at 50% 62%, ${THEME.accent} 0%, transparent 70%)`, opacity: flash * 0.6, mixBlendMode: "screen" }} />
-      <AbsoluteFill style={{ opacity: fadeIn, transform: `scale(${base * punch})`, transformOrigin: "50% 100%" }}>
+      <AbsoluteFill style={{ opacity: fadeIn, transform: `scale(${scale})`, transformOrigin: "50% 100%" }}>
         <OffthreadVideo src={staticFile(c.src)} muted transparent startFrom={Math.round(c.from * fps)} playbackRate={c.rate}
           style={{ position: "absolute", left: "-33.3333%", top: 0, width: "166.6667%", height: "100%", objectFit: "cover" }} />      {/* the clip is 1800 wide: the table runs past the frame, so it reaches both edges at any size */}
       </AbsoluteFill>

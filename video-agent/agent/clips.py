@@ -27,7 +27,9 @@ ACTION = {"question", "excited", "pointr", "pointl", "pointdown", "leanin", "pai
 FALLBACK = {"pointl": ("pointr",), "pointr": ("pointl",), "hook": ("excited", "leanin"), "count": ("agree", "explain"), "but": ("question", "explain"), "pain": ("leanin", "explain"),
             "agree": ("explain",), "excited": ("explain",), "leanin": ("explain",), "question": ("explain",), "pointdown": ("pointr", "explain"), "idle": ("explain",), "explain": ("idle",)}
 NAME = re.compile(r"^(?P<type>[a-z]+)_(?P<angle>[FLR])_(?P<take>\d+)\.(?:mp4|webm)$", re.I)
-ALPHA_ZOOMS = (1.0, 1.07, 1.14)    # transparent clips sit in front of the scene: a small punch-in only, a big one would cover the picture
+ALPHA_ZOOMS = (1.0, 1.07, 1.14)    # a small presenter under a full-screen picture: a small punch-in only, a big one would cover the picture
+HOOK_ZOOMS = (1.0, 1.06, 1.12)     # the opening: the headline sits right above his head, so the zoom stops short of it
+CLOSE_ZOOMS = (1.0, 1.25, 1.5)     # a big presenter (not the opening): a real zoom toward his face (with the slow push-in on top the head fills the upper half); the captions move to his chest
 FRONT_ONLY = True                 # front-facing clips only (side angles look stiff and make the head jump between cuts)
 
 
@@ -194,7 +196,7 @@ def plan(texts: list[str], layouts: list[str | None], frames: list[int], fps: in
                     frame = "full" if star else "compact"
             else:
                 frame = "none" if lay in ("hook", "logo", "hookproof") else ("compact" if lay in FULL or lay is None else "full")
-            cuts.append({"f": f0, "n": f1 - f0, "src": c.name, "from": round(s, 3), "rate": round(rate, 3), "zoom": (ALPHA_ZOOMS if alpha else ZOOMS)[zi], "angle": c.angle, "type": typ,
+            cuts.append({"f": f0, "n": f1 - f0, "src": c.name, "from": round(s, 3), "rate": round(rate, 3), "zoom": ((HOOK_ZOOMS if (lay == "hook" or i == 0) else CLOSE_ZOOMS) if (alpha and frame == "full") else ALPHA_ZOOMS if alpha else ZOOMS)[zi], "angle": c.angle, "type": typ,
                          "frame": frame, **({"alpha": True} if alpha else {})})
             last_clip, last_angle = c.name, c.angle
         start += fr

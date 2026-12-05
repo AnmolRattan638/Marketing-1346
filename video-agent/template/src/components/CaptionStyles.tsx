@@ -5,6 +5,8 @@ import { FONT_SERIF, THEME } from "../graphics/theme";
 import { CaptionStyle, CaptionZone, DEFAULT_Y, MONO, Props, SANS, Box, norm, useChunk } from "./captionKit";
 import { REF_CAPTIONS, REF_FIXED } from "./RefCaptions";
 import { StageContext } from "../graphics/theme";
+import { PresenterLaneContext } from "./presenterLane";
+import { captionCentreAt } from "../graphics/presenterGeometry";
 export type { CaptionStyle, CaptionZone };
 export const CAPTION_STYLES: CaptionStyle[] = ["pill", "cinematic", "karaoke", "stack", "typewriter", ...(Object.keys(REF_CAPTIONS) as CaptionStyle[])];
 
@@ -150,13 +152,20 @@ const useZoneShift = (zones?: CaptionZone[]) => {
   return prev + (cur - prev) * ease - DEFAULT_Y;
 };
 
+const LOW_STYLES = new Set(["goldcta", "orbit"]);      // already low on the frame (below his chin) or circling him: never moved
 const ALPHA_LANE_SHIFT = -700;      // with the transparent presenter the captions sit in the lane just above his head (their usual place is over his hands)
 
 export const CaptionLayer: React.FC<Props> = (p) => {
   const stage = React.useContext(StageContext);
-  const dy = useZoneShift(p.zones) + (stage < 1 ? ALPHA_LANE_SHIFT : 0);
+  const lane = React.useContext(PresenterLaneContext);
+  const frame = useCurrentFrame();
+  const centre = stage < 1 && lane ? captionCentreAt(lane.clips, frame + lane.start, lane.full, lane.compact) : null;      // follows his head: above it, or on his chest when he is zoomed in close
+  const dy = useZoneShift(p.zones) + (stage < 1 ? (centre === null ? ALPHA_LANE_SHIFT : centre - DEFAULT_Y) : 0);
   if (p.style && stage < 1 && !REF_FIXED.has(p.style)) return <AbsoluteFill style={{ zIndex: 30, transform: `translateY(${dy}px)` }}><CaptionStyleSwitch {...p} /></AbsoluteFill>;
-  if (p.style && REF_FIXED.has(p.style)) return <AbsoluteFill style={{ zIndex: 30 }}><CaptionStyleSwitch {...p} /></AbsoluteFill>;     // these sit at their own place on the frame
+  if (p.style && REF_FIXED.has(p.style)) {      // these sit at their own place on the frame (about y 700); when he is zoomed in close that is his face, so they drop to his chest with the rest
+    const drop = stage < 1 && centre !== null && !LOW_STYLES.has(p.style) ? Math.max(0, centre - 690) : 0;
+    return <AbsoluteFill style={{ zIndex: 30, transform: drop ? `translateY(${drop}px)` : undefined }}><CaptionStyleSwitch {...p} /></AbsoluteFill>;
+  }
   return (
     <AbsoluteFill style={{ zIndex: 30, transform: dy ? `translateY(${dy}px)` : undefined }}>
       <CaptionStyleSwitch {...p} />

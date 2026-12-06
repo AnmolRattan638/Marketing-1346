@@ -2,24 +2,32 @@
 import os, sys, time
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "video-agent"))
+import tempfile
+_TMP = tempfile.mkdtemp()
+os.environ["GROQ_STATE_FILE"] = os.path.join(_TMP, "state.json")
 from src import llm
 from agent import groqkeys
+def _reset():
+    for f in os.listdir(_TMP):
+        os.remove(os.path.join(_TMP, f))
+
+
 def test_llm_daily_limit_rests_key_for_that_model_only():
-    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
+    _reset(); llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
     llm.groq_cool("a", "m1", "Rate limit reached ... requests per day (RPD): Limit 100")
     assert llm.groq_pick("m1") == ["b"]
     assert sorted(llm.groq_pick("m2")) == ["a", "b"]          # other model = other bucket
 
 
 def test_llm_least_recently_used_first():
-    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
+    _reset(); llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
     llm._GSTATE[("a", "m")] = {"last": time.time()}
     llm._GSTATE[("b", "m")] = {"last": time.time() - 100}
     assert llm.groq_pick("m")[0] == "b"
 
 
 def test_llm_all_daily_dead_raises_without_waiting():
-    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a"]
+    _reset(); llm._GSTATE.clear(); llm.groq_keys = lambda: ["a"]
     llm.groq_cool("a", "m", "tokens per day (TPD)")
     t = time.time()
     try:
@@ -30,19 +38,19 @@ def test_llm_all_daily_dead_raises_without_waiting():
 
 
 def test_llm_minute_limit_is_short():
-    llm._GSTATE.clear(); llm.groq_cool("a", "m", "requests per minute")
+    _reset(); llm._GSTATE.clear(); llm.groq_cool("a", "m", "requests per minute")
     assert llm._GSTATE[("a", "m")]["until"] - time.time() < 70
 
 
 def test_llm_pacer_spaces_calls():
-    llm._GSTATE.clear(); old = llm.GROQ_PACE; llm.GROQ_PACE = 0.3
+    _reset(); llm._GSTATE.clear(); old = llm.GROQ_PACE; llm.GROQ_PACE = 0.3
     llm.groq_pace("a", "m"); t = time.time(); llm.groq_pace("a", "m")
     llm.GROQ_PACE = old
     assert time.time() - t >= 0.25
 
 
 def test_agent_side_same_rules():
-    groqkeys._STATE.clear(); groqkeys.keys = lambda: ["a", "b"]
+    _reset(); groqkeys._STATE.clear(); groqkeys.keys = lambda: ["a", "b"]
     groqkeys.cool("a", "m", "per day")
     assert groqkeys.pick("m") == ["b"] and sorted(groqkeys.pick("x")) == ["a", "b"]
     groqkeys.cool("b", "m", "per day")
@@ -50,21 +58,21 @@ def test_agent_side_same_rules():
 
 
 def test_llm_mixed_rest_never_reuses_the_daily_dead_key():
-    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
+    _reset(); llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
     llm.groq_cool("a", "m", "tokens per day (TPD)")
     llm._GSTATE[("b", "m")] = {"until": time.time() + 0.2}          # b only rests a moment
     assert llm.groq_pick("m") == ["b"]                              # after the wait only b is used (a stayed dead)
 
 
 def test_agent_mixed_rest_never_reuses_the_daily_dead_key():
-    groqkeys._STATE.clear(); groqkeys.keys = lambda: ["a", "b"]
+    _reset(); groqkeys._STATE.clear(); groqkeys.keys = lambda: ["a", "b"]
     groqkeys.cool("a", "m", "per day")
     groqkeys._STATE[("b", "m")] = {"until": time.time() + 0.2}
     assert groqkeys.pick("m") == ["b"]
 
 
 def test_groq_call_rests_the_key_and_does_not_repeat_it():
-    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
+    _reset(); llm._GSTATE.clear(); llm.groq_keys = lambda: ["a", "b"]
     old_pace, llm.GROQ_PACE = llm.GROQ_PACE, 0
     calls = []
 
@@ -84,7 +92,7 @@ def test_groq_call_rests_the_key_and_does_not_repeat_it():
 
 
 def test_llm_no_wait_when_out_of_time_or_another_provider():
-    llm._GSTATE.clear(); llm.groq_keys = lambda: ["a"]
+    _reset(); llm._GSTATE.clear(); llm.groq_keys = lambda: ["a"]
     llm._GSTATE[("a", "m")] = {"until": time.time() + 40}
     os.environ["GEMINI_API_KEY"] = "x"
     t = time.time()
@@ -95,6 +103,19 @@ def test_llm_no_wait_when_out_of_time_or_another_provider():
     finally:
         os.environ.pop("GEMINI_API_KEY", None)
     assert time.time() - t < 2                                      # with Gemini configured it hands over instead of sleeping 40 s
+
+
+def test_state_is_shared_between_the_two_processes_files():
+    """The script writer (llm) and the video agent (groqkeys) share the rate state through the file: a daily limit one learns, the other respects; paces are reserved, not doubled."""
+    _reset(); llm._GSTATE.clear(); groqkeys._STATE.clear()
+    llm.groq_keys = lambda: ["a", "b"]; groqkeys.keys = lambda: ["a", "b"]
+    llm.groq_cool("a", "m", "requests per day (RPD)")
+    assert groqkeys.pick("m") == ["b"]                              # the video agent knows a is dead for m without ever calling it
+    assert not open(os.environ["GROQ_STATE_FILE"]).read().count("\"a\"")      # keys are stored as a hash only
+    old = groqkeys.PACE; groqkeys.PACE = 0.4; llm.GROQ_PACE = 0.4
+    groqkeys.pace("b", "m"); t = time.time(); llm.groq_pace("b", "m")
+    groqkeys.PACE = old; llm.GROQ_PACE = 6.2
+    assert time.time() - t >= 0.3, "the second process must wait for the first one's slot"
 
 
 if __name__ == "__main__":

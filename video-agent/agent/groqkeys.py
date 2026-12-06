@@ -1,8 +1,12 @@
 """Groq keys from several organizations (limits are per organization). Set any of: GROQ_API_KEY, GROQ_API_KEY_2, GROQ_API_KEY_3 ... or GROQ_API_KEYS (comma list).
 Every call starts from a different key (random start) so the load spreads; a 429 moves on to the next key at once."""
+import fcntl
+import hashlib
+import json
 import os
 import random
 import re
+import tempfile
 import time
 
 
@@ -27,15 +31,81 @@ _DAY = re.compile(r"per day|\bRPD\b|\bTPD\b|\bASD\b", re.I)
 PACE = 6.2              # the free tier allows 10 requests a minute per key and model
 
 
+
+# ---- the rate state is shared by every process of the job (this one and the video agent): a small json file under a lock, keys stored only as a hash ----
+def _store():
+    return os.getenv("GROQ_STATE_FILE") or os.path.join(tempfile.gettempdir(), "groq_rate_state.json")
+
+
+def _sig(key, model):
+    return hashlib.sha1(str(key).encode()).hexdigest()[:12] + "|" + model
+
+
+class _Lock:
+    def __enter__(self):
+        self.f = None
+        try:
+            self.f = open(_store() + ".lock", "a")
+            fcntl.flock(self.f, fcntl.LOCK_EX)
+        except Exception:
+            pass
+        return self
+
+    def __exit__(self, *a):
+        try:
+            if self.f:
+                fcntl.flock(self.f, fcntl.LOCK_UN)
+                self.f.close()
+        except Exception:
+            pass
+
+
+def _read():
+    try:
+        with open(_store()) as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def _write(d):
+    try:
+        tmp = _store() + f".{os.getpid()}"
+        with open(tmp, "w") as f:
+            json.dump(d, f)
+        os.replace(tmp, _store())
+    except Exception:
+        pass
+
+
+def _merge(table, key, model, disk):
+    st, e = table.setdefault((key, model), {}), disk.get(_sig(key, model)) or {}
+    for f in ("until", "last"):
+        if e.get(f, 0) > st.get(f, 0):
+            st[f] = e[f]
+    return st
+
+
 def cool(key: str, model: str, message: str = "") -> None:
-    """A 429: a daily limit rests this key for this model for the rest of the run, a per-minute one for about a minute."""
-    _STATE.setdefault((key, model), {})["until"] = time.time() + (6 * 3600 if _DAY.search(str(message)) else 65)
+    """A 429: a daily limit rests this key for this model for the rest of the run, a per-minute one for about a minute. Shared with the other processes."""
+    until = time.time() + (6 * 3600 if _DAY.search(str(message)) else 65)
+    with _Lock():
+        disk = _read()
+        st = _merge(_STATE, key, model, disk)
+        st["until"] = max(st.get("until", 0), until)
+        disk[_sig(key, model)] = {"until": st["until"], "last": st.get("last", 0)}
+        _write(disk)
 
 
 def pick(model: str) -> list[str]:
     """Keys for this model, least recently used first, skipping resting ones. All resting: a short rest (up to ~70 s) is waited out and only the keys that really woke are used;
     a daily one returns [] (nothing is wasted)."""
     ks = keys()
+    with _Lock():
+        disk = _read()
+        for k in ks:
+            _merge(_STATE, k, model, disk)           # what the other processes learned
     until = lambda k: _STATE.get((k, model), {}).get("until", 0)
     ready = [k for k in ks if until(k) <= time.time()]
     if ks and not ready:
@@ -48,8 +118,14 @@ def pick(model: str) -> list[str]:
 
 
 def pace(key: str, model: str) -> None:
-    st = _STATE.setdefault((key, model), {})
-    wait = PACE - (time.time() - st.get("last", 0))
+    """Reserve the next slot for this key and model (10 requests a minute) across ALL processes, then wait for it."""
+    with _Lock():
+        disk = _read()
+        st = _merge(_STATE, key, model, disk)
+        slot = max(time.time(), st.get("last", 0) + PACE)
+        st["last"] = slot
+        disk[_sig(key, model)] = {"until": st.get("until", 0), "last": slot}
+        _write(disk)
+    wait = slot - time.time()
     if wait > 0:
         time.sleep(wait)
-    st["last"] = time.time()

@@ -68,3 +68,20 @@ def messages(plan: dict, master: dict | None, service: str = "") -> list[str]:
     note = "PART 2 of today's series: post it AFTER reel 1 (it answers what reel 1 left open)." if (master or {}).get("series") else ""
     first = "\n\n".join(x for x in (note, s) if x)
     return [x for x in (first, c) if x]
+
+
+def send_all(plan: dict, master: dict | None, service: str, send, log) -> int:
+    """Send the script message and the caption message, each in its own try so a failed script message never costs the caption. -> how many went out."""
+    try:
+        texts = messages(plan, master, service)
+    except Exception as e:
+        log(f"script/caption message skipped: {e}")
+        return 0
+    n = 0
+    for txt in texts:
+        try:
+            send(txt)
+            n += 1
+        except Exception as e:
+            log(f"script/caption message skipped: {e}")
+    return n

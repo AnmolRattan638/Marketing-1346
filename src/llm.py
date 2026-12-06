@@ -1,4 +1,4 @@
-import json, os, random, re, time
+import fcntl, hashlib, json, os, random, re, tempfile, time
 import requests
 from . import config
 
@@ -41,9 +41,71 @@ GROQ_PACE = 6.2         # seconds between two calls of one key on one model: the
 DAY_COOLDOWN, MIN_COOLDOWN = 6 * 3600, 65
 
 
+
+# ---- the rate state is shared by every process of the job (this one and the video agent): a small json file under a lock, keys stored only as a hash ----
+def _store():
+    return os.getenv("GROQ_STATE_FILE") or os.path.join(tempfile.gettempdir(), "groq_rate_state.json")
+
+
+def _sig(key, model):
+    return hashlib.sha1(str(key).encode()).hexdigest()[:12] + "|" + model
+
+
+class _Lock:
+    def __enter__(self):
+        self.f = None
+        try:
+            self.f = open(_store() + ".lock", "a")
+            fcntl.flock(self.f, fcntl.LOCK_EX)
+        except Exception:
+            pass
+        return self
+
+    def __exit__(self, *a):
+        try:
+            if self.f:
+                fcntl.flock(self.f, fcntl.LOCK_UN)
+                self.f.close()
+        except Exception:
+            pass
+
+
+def _read():
+    try:
+        with open(_store()) as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def _write(d):
+    try:
+        tmp = _store() + f".{os.getpid()}"
+        with open(tmp, "w") as f:
+            json.dump(d, f)
+        os.replace(tmp, _store())
+    except Exception:
+        pass
+
+
+def _merge(table, key, model, disk):
+    st, e = table.setdefault((key, model), {}), disk.get(_sig(key, model)) or {}
+    for f in ("until", "last"):
+        if e.get(f, 0) > st.get(f, 0):
+            st[f] = e[f]
+    return st
+
+
 def groq_cool(key, model, message=""):
-    """A 429 on this key for this model: a daily limit rests it for the rest of the run, a per-minute one for about a minute (the key stays usable on other models)."""
-    _GSTATE.setdefault((key, model), {})["until"] = time.time() + (DAY_COOLDOWN if DAY_RX.search(str(message)) else MIN_COOLDOWN)
+    """A 429 on this key for this model: a daily limit rests it for the rest of the run, a per-minute one for about a minute (the key stays usable on other models). Shared with the other processes."""
+    until = time.time() + (DAY_COOLDOWN if DAY_RX.search(str(message)) else MIN_COOLDOWN)
+    with _Lock():
+        disk = _read()
+        st = _merge(_GSTATE, key, model, disk)
+        st["until"] = max(st.get("until", 0), until)
+        disk[_sig(key, model)] = {"until": st["until"], "last": st.get("last", 0)}
+        _write(disk)
 
 
 def groq_pick(model):
@@ -53,6 +115,10 @@ def groq_pick(model):
     ks = groq_keys()
     if not ks:
         return []
+    with _Lock():
+        disk = _read()
+        for k in ks:
+            _merge(_GSTATE, k, model, disk)          # what the other processes learned
     until = lambda k: _GSTATE.get((k, model), {}).get("until", 0)
     ready = [k for k in ks if until(k) <= time.time()]
     if not ready:
@@ -68,13 +134,19 @@ def groq_pick(model):
 
 
 def groq_pace(key, model):
+    """Reserve the next slot for this key and model (10 requests a minute) across ALL processes, then wait for it."""
     if out_of_time():
         raise RateLimited("out of time")
-    st = _GSTATE.setdefault((key, model), {})
-    wait = GROQ_PACE - (time.time() - st.get("last", 0))
+    with _Lock():
+        disk = _read()
+        st = _merge(_GSTATE, key, model, disk)
+        slot = max(time.time(), st.get("last", 0) + GROQ_PACE)
+        st["last"] = slot
+        disk[_sig(key, model)] = {"until": st.get("until", 0), "last": slot}
+        _write(disk)
+    wait = slot - time.time()
     if wait > 0:
         time.sleep(wait)
-    st["last"] = time.time()
 
 
 def _retry_after(r):

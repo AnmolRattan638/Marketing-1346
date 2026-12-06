@@ -26,4 +26,11 @@ ms = reel_text.messages(plan, master)
 assert len(ms) == 2 and ms[0].startswith("REEL SCRIPT") and "CAPTION" not in ms[0] and ms[1] == c, ms
 assert reel_text.messages({"scenes": []}, None) == []
 assert reel_text.messages(plan, {**master, "series": {"part": 2}})[0].startswith("PART 2")
+# a failed script message never costs the caption
+got, logs = [], []
+def flaky(t):
+    if t.startswith("REEL SCRIPT"):
+        raise RuntimeError("telegram down")
+    got.append(t)
+assert reel_text.send_all(plan, master, "", flaky, logs.append) == 1 and got == [c] and logs, (got, logs)
 print("reel text test passed")

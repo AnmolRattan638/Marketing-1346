@@ -22,3 +22,10 @@ assert c.fill_gaps(heard, [(3.0, 4.0)]) == heard                       # nothing
 mid = [full[0], full[1], {"text": "abc", "start": 3.0, "end": 3.4}]
 assert sum(1 for w in c.fill_gaps(mid, [(0.1, 3.5)]) if w.get("ghost")) == 1
 print("video caption gap ok")
+
+# listen-back: the voice says "I will" for the written "I'll"; that is not a missing word
+from agent import captions as _cp
+_heard = [{"text": t} for t in "I will show you the three things".split()]
+assert _cp.listen_back("I'll show you the three things", _heard) == 1.0, _cp.listen_back("I'll show you the three things", _heard)
+assert _cp.listen_back("Today I’ll show you", [{"text": t} for t in "Today I will show you".split()]) == 1.0
+print("listen back ok")

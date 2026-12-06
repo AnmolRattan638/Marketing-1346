@@ -140,6 +140,7 @@ def listen_back(text: str, heard: list[dict]) -> float:
     Catches a voice that skips, garbles or cuts off words (a wrong number, a missing CTA) before you watch the video."""
     import difflib
     norm = lambda t: re.sub(r"[^\w]+", " ", str(t).lower()).split()
+    text = re.sub(r"\bI['\u2019\u2018`\u02bc\u2032\u00b4]ll\b", "I will", str(text), flags=re.I)        # the voice says "I will" for the written "I'll" (speech_text): do not count it as a missing word
     ours, said = norm(text), norm(" ".join(w.get("text", "") for w in heard))
     if not ours:
         return 1.0

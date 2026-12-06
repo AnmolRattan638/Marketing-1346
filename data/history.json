@@ -327,5 +327,12 @@
     "topic": "The Scaling Myth: Consistency requires a team",
     "hook_style": "question",
     "status": "published"
+  },
+  {
+    "date": "2026-12-06",
+    "service": "lead_gen",
+    "topic": "The 'Static Notebook' vs. The 'Filterable Excel' Sheet",
+    "hook_style": "comparison",
+    "status": "published"
   }
 ]

@@ -1,0 +1,722 @@
+{
+  "id": "2026-12-06-c6bdb1",
+  "date": "2026-12-06",
+  "created_at": "2026-12-06T11:12:29+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "The 'Static Notebook' vs. The 'Filterable Excel' Sheet",
+  "idea_id": null,
+  "problem_id": "lead-organization-chaos",
+  "angle_type": "comparison",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "lead-organization-chaos",
+    "angle_type": null,
+    "hook_style": "contrast"
+  },
+  "hooks": [
+    {
+      "style": "comparison",
+      "text": "Common mistake: Storing leads in a notebook"
+    },
+    {
+      "style": "question",
+      "text": "For busy founders: Want to stop re‑sorting leads every morning?"
+    },
+    {
+      "style": "myth",
+      "text": "For marketers: Myth: Notebooks keep you organized. Fact: They hide leads."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "comparison",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Excel can compute totals automatically, whereas a notebook cannot.",
+        "figure": null,
+        "source": "chamkomarketing.app",
+        "title": "Google Sheets Inventory for a Small Shop — Free Stock Register With Low-Stock Alerts (Template Inside) · Chamko AI",
+        "url": "https://chamkomarketing.app/guides/google-sheets-inventory-small-shop/",
+        "date": "2026-10-18",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Excel includes limited version history and undo capabilities, unlike notebooks which have none.",
+        "figure": null,
+        "source": "chamkomarketing.app",
+        "title": "Google Sheets Inventory for a Small Shop — Free Stock Register With Low-Stock Alerts (Template Inside) · Chamko AI",
+        "url": "https://chamkomarketing.app/guides/google-sheets-inventory-small-shop/",
+        "date": "2026-10-18",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Google Sheets can be accessed from anywhere, while a notebook cannot.",
+        "figure": null,
+        "source": "chamkomarketing.app",
+        "title": "Google Sheets Inventory for a Small Shop — Free Stock Register With Low-Stock Alerts (Template Inside) · Chamko AI",
+        "url": "https://chamkomarketing.app/guides/google-sheets-inventory-small-shop/",
+        "date": "2026-10-18",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "In a notebook, GST must be calculated manually, whereas Excel requires you to set up formulas to compute GST.",
+        "figure": null,
+        "source": "givni.in",
+        "title": "Billing Software vs Excel: Comparison & Migration",
+        "url": "https://givni.in/blog/billing-software-vs-excel",
+        "date": "2026-10-25",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Stock tracking in a notebook relies on a separate register and manual updates, whereas Excel can track stock using formulas, though it still requires manual updates.",
+        "figure": null,
+        "source": "givni.in",
+        "title": "Billing Software vs Excel: Comparison & Migration",
+        "url": "https://givni.in/blog/billing-software-vs-excel",
+        "date": "2026-10-25",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Data in a notebook can be physically lost, torn, or wet, while Excel stores data digitally in a file that risks overwrite or crash but avoids physical damage.",
+        "figure": null,
+        "source": "givni.in",
+        "title": "Billing Software vs Excel: Comparison & Migration",
+        "url": "https://givni.in/blog/billing-software-vs-excel",
+        "date": "2026-10-25",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "A notebook costs virtually nothing, whereas Excel incurs low cost only if already owned.",
+        "figure": null,
+        "source": "givni.in",
+        "title": "Billing Software vs Excel: Comparison & Migration",
+        "url": "https://givni.in/blog/billing-software-vs-excel",
+        "date": "2026-10-25",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Static reports slow down insight generation, while interactive, filterable analytics help uncover hidden patterns.",
+        "figure": null,
+        "source": "quirks.com",
+        "title": "Why static reports are slowing insights teams down Articles",
+        "url": "https://www.quirks.com/articles/why-static-reports-are-slowing-insights-teams-down",
+        "date": "2026-02-10",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "The 'Static Notebook' vs. The 'Filterable Excel' Sheet"
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "FREELANCERS AGENCIES NOTEBOOK MEIN CALL KAUN KAREGA?\n\n→ Google Places se milne wale local businesses ka daily 𝗦𝗛𝗘𝗘𝗧.\n→ Har row mein business ka naam, contact aur website se note.\n→ Custom 𝗙𝗜𝗟𝗧𝗘𝗥 se jaldi sort karein, jo bhi bechte hain unke liye.\n\nPay after approval. Comment 𝗟𝗘𝗔𝗗𝗦 aur main aapko DM mein checklist bhejunga: pehle 20 businesses kaise chunein aur kya likhein. 📱\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "I open a first message with a link to a sample page built for that business.\n\nLead Finder is a tool that finds local businesses, verifies each lead in several steps and writes a pitch angle for it. It generates personalized sample websites for leads.\n\nThe page uses the business's real Google rating and review count.\n\nThe template is chosen from the business's Google place type: cafe, restaurant, fitness, lodging or luxury hotel.\n\nEach page is published at its own public link, so the lead can open it on a phone straight away.\n\nIt means a lead can see something made for their business before we ever talk. How do you decide what to show a lead before asking for a meeting?",
+    "bluesky": "I see freelancers saving local business leads in notebooks and open tabs. A filterable sheet lets you sort any column, like contact or a note from its website, and start calling faster. Pay after approval. Comment LEADS and I’ll send a checklist for your first 20 calls. #LeadGeneration"
+  },
+  "replies": [
+    {
+      "if_they_say": "How much?",
+      "reply": "Hi, thanks for messaging. I send freelancers and agencies a daily sheet of local businesses from Google Places, with contact details and website notes, so they can pitch without cold-searching. Quick question: what do you want customers to do, call, WhatsApp, or fill a form? I can explain how the sheet works for your service in DM."
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for asking. It works for any freelancer or agency selling to local businesses, whatever the service, design, video, SEO, ads, web, photography, accounting, consulting or coaching. The sheet lists businesses from Google Places with contact details, review counts and website checks. What do you sell, and who are you trying to reach?"
+    },
+    {
+      "if_they_say": "how do I get it?",
+      "reply": "Hi, thanks for messaging. Just comment LEADS on my post and I’ll send you a one-page checklist in your DM: how to pick the first 20 local businesses worth contacting and what to say in your first message. We can talk more in DM after that."
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with a glowing screen showing a filtered Excel spreadsheet and a green filter highlight. the laptop fills the upper two‑thirds, angled slightly from eye level, leaving a walnut desk surface across the lower 40% for headline space. an amber desk lamp on the right casts a pool of light on the keyboard, while a rim light outlines the laptop’s edges, creating shadows. a leather notebook and a black ceramic mug with steam sit in front, a plant fades in the background, dust catches light. charcoal‑walnut palette with gold accent, focus. captured with an 85 mm lens at f/1.8, shallow depth of field keeps the brushed‑metal laptop crisp, highlighting wood grain and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-06.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "lead-organization-chaos",
+      "angle_type": "contrast",
+      "style": "bold",
+      "headline": "Static notebooks vs. Filterable sheets",
+      "highlight": [
+        "Filterable sheets"
+      ],
+      "sub": "Turning scattered lists into a workflow.",
+      "chat": [],
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "desk-glow"
+  },
+  "carousel": {
+    "flavor": "common-mistake",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-06.jpg",
+      "data/media/2026-12-06-s2.jpg",
+      "data/media/2026-12-06-s3.jpg",
+      "data/media/2026-12-06-s4.jpg",
+      "data/media/2026-12-06-s5.jpg",
+      "data/media/2026-12-06-s6.jpg"
+    ],
+    "alts": [
+      "Common mistake: Storing leads in a notebook",
+      "Slide 2 of 6: Leads stay static, hard to reorder. When you need to focus on a specific segment, you flip pages manually, wasting time and missing follow‑ups.",
+      "Slide 3 of 6: Static list hides priority leads. Because you cannot filter by rating or recent activity, high‑value prospects sit unnoticed until you stumble upon them.",
+      "Slide 4 of 6: Use a filterable Excel sheet for leads. Import the daily sheet, then apply column filters to view only the businesses that match your current outreach goal.",
+      "Slide 5 of 6: Three quick steps to start filtering. 1️⃣ Open the sheet. 2️⃣ Click the filter icon on the column you need (e.g., rating, category). 3️⃣ Select the values you want and work on that short list.",
+      "Slide 6 of 6: Comment LEADS. Comment LEADS below and I’ll DM you a one‑page checklist on picking the first 20 businesses and a short outreach script."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Common mistake: Storing leads in a notebook",
+        "body": "You write down every local business on paper and never change the view."
+      },
+      {
+        "role": "problem",
+        "headline": "Leads stay static, hard to reorder",
+        "body": "When you need to focus on a specific segment, you flip pages manually, wasting time and missing follow‑ups."
+      },
+      {
+        "role": "problem",
+        "headline": "Static list hides priority leads",
+        "body": "Because you cannot filter by rating or recent activity, high‑value prospects sit unnoticed until you stumble upon them."
+      },
+      {
+        "role": "solution",
+        "headline": "Use a filterable Excel sheet for leads",
+        "body": "Import the daily sheet, then apply column filters to view only the businesses that match your current outreach goal."
+      },
+      {
+        "role": "solution",
+        "headline": "Three quick steps to start filtering",
+        "body": "1️⃣ Open the sheet. 2️⃣ Click the filter icon on the column you need (e.g., rating, category). 3️⃣ Select the values you want and work on that short list."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment LEADS",
+        "body": "Comment LEADS below and I’ll DM you a one‑page checklist on picking the first 20 businesses and a short outreach script."
+      }
+    ],
+    "scene_prompts": {
+      "2": "Matte‑black laptop with a glowing dark screen rests on a matte charcoal desk, its frame edged in warm gold; a pair of hands lifts a thick stack of printed lead cards, edges curled, fingers nudging to reorder them as a few slip onto the surface; hands and cards fill the upper half, viewed from an eye level, while lower portion fades into a dark area for overlay; amber lamp on the right casts a gold wash that highlights gold rim and paper texture, casting shadows toward a blurred slate wall with haze; palette of charcoal, slate and warm gold conveys tension; captured with an 85mm lens at f/1.8, shallow depth of field keeps hands, cards, laptop sharp, with bokeh in lower area and dust catching lamp glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "Matte‑black laptop with a dim glow rests on a dark wooden desk beside a black ceramic mug, while a pair of focused hands pull a warm‑gold envelope from a chaotic stack of plain sheets and muted grey sticky notes; the hands and envelope occupy the upper 55% of the frame, leaving a calm dark lower 45% for overlay, captured from a slightly above eye‑level angle; an amber desk lamp on the right casts a warm pool that rim‑lights the hands and highlights the gold, while a cool left key light adds shadows; background is a blurred dark wall, palette of charcoal with a single warm‑gold accent, mood determined; shot with an 85mm lens at f/1.8, shallow depth of field shows brushed‑metal texture, glass reflections and fine dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": [
+      "slide_prompt: none",
+      "slide_prompt: none"
+    ]
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "build",
+  "linkedin_topic": "sample-pages",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram caption mentions 'review count' which is not part of the lead generation service capabilities.",
+      "Instagram caption mentions a 'LEADS' column name not described in capabilities.",
+      "Both Instagram and Bluesky captions lack the required 'pay after approval' offer.",
+      "Bluesky caption mentions 'review count', which is not part of the lead generation service capabilities.",
+      "Bluesky caption uses 'website check' phrasing; adjusted to match the capability of a note from the website."
+    ],
+    "revised": {
+      "instagram": "**FREELANCERS AGENCIES NOTEBOOK MEIN CALL KAUN KAREGA?\n\n→ Google Places se milne wale local businesses ka daily **SHEET**.\n→ Har row mein business ka naam, contact aur website se note.\n→ Custom **FILTER** se jaldi sort karein, jo bhi bechte hain unke liye.\n\nPay after approval. Comment **LEADS** aur main aapko DM mein checklist bhejunga: pehle 20 businesses kaise chunein aur kya likhein. 📱\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "I see freelancers saving local business leads in notebooks and open tabs. A filterable sheet lets you sort any column, like contact or a note from its website, and start calling faster. Pay after approval. Comment LEADS and I’ll send a checklist for your first 20 calls. #LeadGeneration"
+    }
+  },
+  "sources": [
+    {
+      "title": "Build an Org Chart from Excel Data Automatically",
+      "url": "https://theorgchart.com/resources/build-org-chart-from-excel-data",
+      "domain": "theorgchart.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Google Sheets Inventory for a Small Shop — Free Stock Register With Low-Stock Alerts (Template Inside) · Chamko AI",
+      "url": "https://chamkomarketing.app/guides/google-sheets-inventory-small-shop/",
+      "domain": "chamkomarketing.app",
+      "date": "2026-10-18",
+      "provider": "exa"
+    },
+    {
+      "title": "When does your business need its own system instead of ...",
+      "url": "https://noktasolution.com/en/blog/business-systems",
+      "domain": "noktasolution.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Billing Software vs Excel: Comparison & Migration",
+      "url": "https://givni.in/blog/billing-software-vs-excel",
+      "domain": "givni.in",
+      "date": "2026-10-25",
+      "provider": "exa"
+    },
+    {
+      "title": "Excel Alternative: 8 Options for Small Businesses (2026)",
+      "url": "https://www.shopify.com/in/blog/excel-alternative",
+      "domain": "shopify.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Excel or software? How to tell when a sheet has stopped being enough",
+      "url": "https://shilplabs.in/guides/excel-vs-software-when-a-sheet-stops-being-enough",
+      "domain": "shilplabs.in",
+      "date": "2026-10-01",
+      "provider": "exa"
+    },
+    {
+      "title": "What Data Analysis Tools Should Student Researchers Use — R, Python, or Excel? Future Forward Labs",
+      "url": "https://www.futureforward.app/blog/what-data-analysis-tools-should-student-researchers-use-r-python-or-excel",
+      "domain": "futureforward.app",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Why static reports are slowing insights teams down Articles",
+      "url": "https://www.quirks.com/articles/why-static-reports-are-slowing-insights-teams-down",
+      "domain": "quirks.com",
+      "date": "2026-02-10",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "kept",
+        "ai_before": 5.0,
+        "ai_after": 5.0,
+        "reason": "already reads human to the Critic"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 7,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 349.0,
+        "reach_p50": 691.0,
+        "reach_p90": 1449.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'culture', 'severity': 'medium', 'description': 'The content mixes Hindi and English (Hinglish). For an Eng",
+          "{'category': 'exclusion', 'severity': 'medium', 'description': 'The call‑to‑action relies on commenting \"LEADS\" and rece",
+          "{'category': 'class', 'severity': 'low', 'description': 'The messaging focuses on \"local businesses\" and \"small business"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 5.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 371,
+            "share": 2,
+            "like": 2
+          },
+          "engagement_rate": 0.0107,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.708,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 8,
+          "reach_fraction": 0.013,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.3
+          },
+          {
+            "title": "Add something actionable",
+            "lift_pct": 3.2
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.1
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 3.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 467.0,
+        "reach_p50": 920.0,
+        "reach_p90": 1965.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'low', 'description': 'The mention of \"luxury hotel\" as a template type may be perceiv",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The content only lists a limited set of business types (caf"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 5.0,
+          "educational": 6.0,
+          "novelty": 7.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 2.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 351,
+            "share": 3,
+            "like": 4,
+            "reply": 1
+          },
+          "engagement_rate": 0.0223,
+          "by_role": {
+            "public": {
+              "n": 8,
+              "avg_sentiment": 0.591,
+              "share_rate": 0.375
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 200.0,
+        "reach_p50": 413.0,
+        "reach_p90": 873.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'medium', 'description': 'The copy frames freelancers as low‑cost labor who must hustl",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'Suggesting \"Pay after approval\" and a quick checklist f",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The language assumes the audience has access to reliable in"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 3.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 381,
+            "share": 2,
+            "like": 1
+          },
+          "engagement_rate": 0.0078,
+          "by_role": {
+            "public": {
+              "n": 3,
+              "avg_sentiment": 0.703,
+              "share_rate": 0.667
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0135,
+          "r_effective": 0.4667,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "question",
+          "p_beats_chosen": 0.97,
+          "lift_pct": 5.3,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "myth",
+          "p_beats_chosen": 0.93,
+          "lift_pct": 2.6,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Change hook to a question; replace 'Excel' with 'filterable sheet'; add one line describing sheet contents (Google Places data, contacts, reviews, website check, newly opened).",
+      "linkedin: Full rewrite: add CAPITAL hook, -> lines, DM line with keyword, 5 national hashtags; remove all demo/sample claims; open with 'Freelancers'; describe sheet only in general terms.",
+      "bluesky: Add CAPITAL hook line; replace 'Excel' with 'filterable sheet'; add 4 national hashtags (#FreelanceIndia #Freelancers #LeadGeneration #GetClients)."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 5.4
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 3.0,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED google:gemini-3.8-flash (ProviderDown)",
+      "FAILED google:gemini-3.7-flash (ProviderDown)",
+      "FAILED gemini: all its models",
+      "google:gemma-4-31b-it"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 17.9,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8470, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8589, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8913, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7987, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7288, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5996, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7964, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4365, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9649, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9080, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.5,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8955, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "ProviderDown",
+        "seconds": 251.3,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "ProviderDown",
+        "seconds": 250.0,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9023, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 0.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8960, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.8,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7984, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3471, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6945, Req"
+      }
+    ]
+  }
+}

@@ -1,3 +1,4 @@
-- Hook style: rotate to **contrast** (1.44×) or **top3** (1.32×); stop defaulting to question hooks (overused last 7 days).
-- Avoid: repeating "Are you…?" / "Why does…?" openings; any niche-specific language (hotels, cafes, Himachal).
-- Reminder: every post must read like a developer showing real work — no ad copy, no guarantees, no demo offers.
+- Rotate hook styles: lead-gen posts show contrast (1.44x) and question (1.34x) work best; try contrast next.
+- Avoid repeating 'manual research' myth-bust and 'perfect client on Maps' phrasing — used recently.
+- Carousel formats (self-test-signs, myth-bust) outperform images; use carousel for lead-gen sheet explanation.
+- Every post must read like a developer sharing real work, never an ad. No demos, samples, or niche targeting.

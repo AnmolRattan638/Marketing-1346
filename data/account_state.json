@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "stage": "brand new under 100 followers",
   "followers": 8,
-  "summary": "Weakest area: Instagram reel hooks fail — 68% viewer loss in first 3 seconds across 14 reels. Bio violates rules: niche/region targeting, promised 24‑hr delivery, permanent free site check offer.",
-  "guidance": "- Hook style: rotate to **contrast** (1.44×) or **top3** (1.32×); stop defaulting to question hooks (overused last 7 days).\n- Avoid: repeating \"Are you…?\" / \"Why does…?\" openings; any niche-specific language (hotels, cafes, Himachal).\n- Reminder: every post must read like a developer showing real work — no ad copy, no guarantees, no demo offers.",
+  "summary": "Account has near-zero audience (8 IG, 76 LI, 1 BS) and zero engagement on recent posts. Reels lose 69% viewers in first 3 seconds. Bio violates brand rules: names niches (hotels, cafes, gyms, homestays), region (Himachal), timeframe (24 hrs), and free offer (site check) outside website posts.",
+  "guidance": "- Rotate hook styles: lead-gen posts show contrast (1.44x) and question (1.34x) work best; try contrast next.\n- Avoid repeating 'manual research' myth-bust and 'perfect client on Maps' phrasing — used recently.\n- Carousel formats (self-test-signs, myth-bust) outperform images; use carousel for lead-gen sheet explanation.\n- Every post must read like a developer sharing real work, never an ad. No demos, samples, or niche targeting.",
   "instructions": {
-    "research": "Find 2–3 common website pain points Indian small businesses mention in Google Maps reviews (e.g. missing prices, broken contact forms, no WhatsApp link).",
-    "analysis": "Compare the 3 recent website posts (question, top3, FAQ) — note which hook style got any saves/shares; use that pattern for today.",
-    "writer": "Write a carousel post: hook = contrast (\"Most sites show pretty photos but hide the one thing buyers need\"), 3 slides each naming one missing element (price, WhatsApp button, clear service list), end with \"Pay after approval — DM for a quick 3‑point check.\"",
-    "image": "Create a 3‑slide carousel: slide 1 split screen (pretty site vs. same site with price/WhatsApp highlighted), slides 2‑3 close‑ups of the missing elements. Clean, code‑editor aesthetic.",
-    "video": "Not needed for today’s website carousel post."
+    "research": "Find 3-5 real Google Places search examples showing varied Indian cities/industries (e.g., Jaipur gym, Kochi salon, Indore coaching centre) with visible contact gaps — no fabricated data.",
+    "analysis": "Compare last 2 lead-gen posts (Nov 23, Nov 27, Dec 1): both used question/comparison hooks, got zero engagement. Next post must use contrast hook + carousel format.",
+    "writer": "Write a contrast hook carousel: 'Manual lead hunting vs. LocalSignal sheet' — show the time sink of scrolling Maps vs. getting a ready CSV with name, phone, website, review count, 'newly opened' tag. End with 'Pay after approval' and DM CTA. No niche examples; mention 2-3 varied types in one line.",
+    "image": "Design a 5-slide carousel: 1) Contrast hook headline, 2) Screenshot-style mock of Maps search (blurred), 3) Sample sheet rows (generic columns only), 4) 'Newly opened' filter callout, 5) Pay-after-approval + DM prompt. Desk-glow or silhouette style.",
+    "video": "Skip video today — carousel format has 2.75x engagement multiplier for self-test-signs style; reels currently fail at hook."
   },
   "manual_tips": [
-    "Update Instagram bio to: \"Websites for small businesses across India. Pay after approval. DM for a free 3‑point site check.\" (removes niche, region, timeframe, permanent free offer).",
-    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition — no self‑promotion.",
-    "Reply to every story mention or tag within 2 hours to boost algorithm signals."
+    "Update Instagram bio to: 'Websites, AI chatbots, animated ads & lead gen for small businesses across India. Pay after approval. DM for honest advice.' (Removes niche, region, timeframe, unauthorized free offer.)",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition — add value, don't pitch.",
+    "Post one LinkedIn text post today: share a real observation about lead-gen struggles for service sellers, tag #FreelanceIndia #LeadGeneration #GetClients."
   ],
   "weak_signals": [
     {
       "id": "zero_engagement_streak",
       "platform": "instagram",
-      "detail": "the last 3 settled posts got zero likes, comments, shares and saves"
+      "detail": "the last 4 settled posts got zero likes, comments, shares and saves"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 68% of viewers in the first 3 seconds across 14 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 69% of viewers in the first 3 seconds across 15 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
@@ -50,7 +50,7 @@
     {
       "id": "follower_stall",
       "platform": "bluesky",
-      "detail": "5 posts in 7 days and followers changed by +0"
+      "detail": "4 posts in 7 days and followers changed by +0"
     }
   ]
 }

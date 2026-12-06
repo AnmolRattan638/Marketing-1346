@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 54,
-        "reach": 34,
-        "views": 54,
+        "impressions": 55,
+        "reach": 35,
+        "views": 55,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 83.7,
-        "avg_watch_s": 1.886,
+        "skip_rate": 82,
+        "avg_watch_s": 1.954,
         "duration_s": 46
       },
       "matched": null
@@ -43,7 +43,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 96.6,
-        "avg_watch_s": 2.056,
+        "avg_watch_s": 2.084,
         "duration_s": 38
       },
       "matched": null
@@ -207,7 +207,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 66.7,
-        "avg_watch_s": 5.497,
+        "avg_watch_s": 5.549,
         "duration_s": 47
       },
       "matched": null
@@ -2866,7 +2866,7 @@
       "username": "ar__designerx"
     },
     "linkedin": {
-      "followers": 73,
+      "followers": 76,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -3333,9 +3333,17 @@
         "linkedin": 73,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-06",
+      "followers": {
+        "instagram": 8,
+        "linkedin": 76,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-05T20:31:22+00:00"
+  "updated_at": "2026-12-06T07:36:51+00:00"
 }

@@ -19,7 +19,10 @@ STT_MODEL = "whisper-large-v3-turbo"        # used when config.json has no capti
 def _transcribe(mp3, lang: str, cfg: dict, prompt: str = "", model: str = "") -> list[dict]:
     r = None
     wmodel = model or (cfg.get("captions") or {}).get("model") or STT_MODEL
-    for key in (groqkeys.pick(wmodel) or groqkeys.rotated()):
+    ks = groqkeys.pick(wmodel)
+    if not ks and groqkeys.keys():
+        raise RuntimeError(f"every Groq key is out of its limit for {wmodel}")      # the caller falls back to estimated word times; no call is wasted on a resting key
+    for key in (ks or groqkeys.rotated()):
         groqkeys.pace(key, wmodel)
         with open(mp3, "rb") as fh:
             r = requests.post(

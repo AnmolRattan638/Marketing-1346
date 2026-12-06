@@ -370,7 +370,7 @@
           "check_me": true
         },
         {
-          "say": "For hotels and homestays I connect the site to a real booking engine (NoBeds), so the booking happens on their own website.",
+          "say": "A real booking engine such as NoBeds takes the booking on the hotel's own website, and I can connect a site to one.",
           "keys": [
             "nobeds",
             "booking engine",
@@ -404,7 +404,7 @@
     ],
     "tone": "Warm, calm and confident: friendly and curious, never self-critical."
   },
-  "offer": "I build websites for hotels, cafes and small businesses, with a real booking engine for stays, plus AI chatbots and lead generation tools, and I am open to freelance projects, collaborations and partnerships.",
+  "offer": "I build websites for hotels, cafes and small businesses, and can connect them to a real booking engine for stays, plus AI chatbots and lead generation tools, and I am open to freelance projects, collaborations and partnerships.",
   "topics": [
     {
       "id": "24x7",
@@ -664,7 +664,7 @@
       "I have made sample websites for a luxury resort, a cafe, a gym and a Himalayan homestay, so an owner can open one that looks like their own kind of business.",
       "My AI systems run in a chain (strategist, research, analysis, writer, fact-check) and nothing is published or sent without the owner's approval. They use public data only.",
       "Many hotel and homestay websites use an enquiry form and call it a booking system. A form only collects a request and someone has to confirm the booking by hand. A booking engine takes the booking itself, so the guest books at any hour without waiting for a reply.",
-      "For hotels and homestays I connect the site to a real booking engine (NoBeds), so the booking happens on their own website."
+      "A real booking engine such as NoBeds takes the booking on the hotel's own website, and I can connect a site to one."
     ]
   }
 }

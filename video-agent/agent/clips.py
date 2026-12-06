@@ -197,7 +197,7 @@ def plan(texts: list[str], layouts: list[str | None], frames: list[int], fps: in
             else:
                 frame = "none" if lay in ("hook", "logo", "hookproof") else ("compact" if lay in FULL or lay is None else "full")
             cuts.append({"f": f0, "n": f1 - f0, "src": c.name, "from": round(s, 3), "rate": round(rate, 3), "zoom": ((HOOK_ZOOMS if (lay == "hook" or i == 0) else CLOSE_ZOOMS) if (alpha and frame == "full") else ALPHA_ZOOMS if alpha else ZOOMS)[zi], "angle": c.angle, "type": typ,
-                         "frame": frame, **({"alpha": True} if alpha else {})})
+                         "frame": frame, **({"alpha": True, "push": 1.0 if (lay == "hook" or i == 0) else 1.12} if alpha else {})})      # the opening gets no slow push (the headline sits above his head)
             last_clip, last_angle = c.name, c.angle
         start += fr
     return cuts

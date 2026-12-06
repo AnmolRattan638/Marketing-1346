@@ -6,7 +6,7 @@ import { CaptionStyle, CaptionZone, DEFAULT_Y, MONO, Props, SANS, Box, norm, use
 import { REF_CAPTIONS, REF_FIXED } from "./RefCaptions";
 import { StageContext } from "../graphics/theme";
 import { PresenterLaneContext } from "./presenterLane";
-import { captionCentreAt } from "../graphics/presenterGeometry";
+import { laneAt, placedDrop } from "../graphics/presenterGeometry";
 export type { CaptionStyle, CaptionZone };
 export const CAPTION_STYLES: CaptionStyle[] = ["pill", "cinematic", "karaoke", "stack", "typewriter", ...(Object.keys(REF_CAPTIONS) as CaptionStyle[])];
 
@@ -152,18 +152,25 @@ const useZoneShift = (zones?: CaptionZone[]) => {
   return prev + (cur - prev) * ease - DEFAULT_Y;
 };
 
-const LOW_STYLES = new Set(["goldcta", "orbit"]);      // already low on the frame (below his chin) or circling him: never moved
+// where each placed caption style sits on its own (top of its box, about how tall it is) — RefCaptions.tsx; serifface moves around the frame, so over a big presenter it is shown as the base style
+const PLACED: Record<string, [number, number]> = {
+  glass: [600, 170], depth: [520, 170], smoke: [640, 170], wallink: [400, 220], orbit: [860, 320], bounce: [480, 170], neon: [560, 170], giant: [420, 270],
+  explode: [700, 250], retro: [640, 170], outline: [640, 200], hierarchy: [700, 230], goldcta: [1180, 220], quoted: [640, 170],
+};
 const ALPHA_LANE_SHIFT = -700;      // with the transparent presenter the captions sit in the lane just above his head (their usual place is over his hands)
 
 export const CaptionLayer: React.FC<Props> = (p) => {
   const stage = React.useContext(StageContext);
-  const lane = React.useContext(PresenterLaneContext);
+  const ctx = React.useContext(PresenterLaneContext);
   const frame = useCurrentFrame();
-  const centre = stage < 1 && lane ? captionCentreAt(lane.clips, frame + lane.start, lane.full, lane.compact) : null;      // follows his head: above it, or on his chest when he is zoomed in close
-  const dy = useZoneShift(p.zones) + (stage < 1 ? (centre === null ? ALPHA_LANE_SHIFT : centre - DEFAULT_Y) : 0);
+  const lane = stage < 1 && ctx ? laneAt(ctx.clips, frame + ctx.start, ctx.full, ctx.compact) : null;      // follows his head: above it, or on his chest when he is zoomed in close
+  const placed = p.style ? PLACED[p.style] : undefined;
+  const drop = lane && placed ? placedDrop(placed[0], placed[1], lane) : 0;
+  const asBase = !!lane && !!p.style && (p.style === "serifface" || (placed !== undefined && drop === null));      // cannot sit clear of his face: the base caption instead
+  const dy = useZoneShift(p.zones) + (stage < 1 ? (lane === null ? ALPHA_LANE_SHIFT : lane.centre - DEFAULT_Y) : 0);
+  if (asBase) return <AbsoluteFill style={{ zIndex: 30, transform: `translateY(${dy}px)` }}><CaptionStyleSwitch {...p} style={undefined} /></AbsoluteFill>;
   if (p.style && stage < 1 && !REF_FIXED.has(p.style)) return <AbsoluteFill style={{ zIndex: 30, transform: `translateY(${dy}px)` }}><CaptionStyleSwitch {...p} /></AbsoluteFill>;
-  if (p.style && REF_FIXED.has(p.style)) {      // these sit at their own place on the frame (about y 700); when he is zoomed in close that is his face, so they drop to his chest with the rest
-    const drop = stage < 1 && centre !== null && !LOW_STYLES.has(p.style) ? Math.max(0, centre - 690) : 0;
+  if (p.style && REF_FIXED.has(p.style)) {      // these sit at their own place on the frame; they drop only as far as needed to clear his face
     return <AbsoluteFill style={{ zIndex: 30, transform: drop ? `translateY(${drop}px)` : undefined }}><CaptionStyleSwitch {...p} /></AbsoluteFill>;
   }
   return (

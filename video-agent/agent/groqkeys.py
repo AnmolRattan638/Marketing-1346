@@ -33,15 +33,17 @@ def cool(key: str, model: str, message: str = "") -> None:
 
 
 def pick(model: str) -> list[str]:
-    """Keys for this model, least recently used first, skipping resting ones. All resting: a short rest is waited out, a daily one returns [] (nothing is wasted)."""
-    ks, now = keys(), time.time()
-    ready = [k for k in ks if _STATE.get((k, model), {}).get("until", 0) <= now]
+    """Keys for this model, least recently used first, skipping resting ones. All resting: a short rest (up to ~70 s) is waited out and only the keys that really woke are used;
+    a daily one returns [] (nothing is wasted)."""
+    ks = keys()
+    until = lambda k: _STATE.get((k, model), {}).get("until", 0)
+    ready = [k for k in ks if until(k) <= time.time()]
     if ks and not ready:
-        wake = min(_STATE[(k, model)]["until"] for k in ks)
-        if wake - now > 120:
+        wake = min(until(k) for k in ks)
+        if wake - time.time() > 70:
             return []
-        time.sleep(max(0, wake - now) + 0.5)
-        ready = ks
+        time.sleep(max(0, wake - time.time()) + 0.5)
+        ready = [k for k in ks if until(k) <= time.time()]
     return sorted(ready, key=lambda k: _STATE.get((k, model), {}).get("last", 0))
 
 

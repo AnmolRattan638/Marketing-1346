@@ -48,21 +48,28 @@ def groq_cool(key, model, message=""):
 
 def groq_pick(model):
     """Keys in the order to try for this model: least recently used first (so calls rotate evenly and each key stays under 10 a minute), skipping keys that are resting.
-    When every key is resting: a short rest is waited out, a daily one raises at once (no call is wasted; the caller falls through to the next provider)."""
-    ks, now = groq_keys(), time.time()
+    When every key is resting: a short rest is waited out only if nothing else can answer (with another provider configured, or the run out of time, it raises at once and the
+    fallback chain takes over); a daily rest raises at once. No call is wasted on a dead key."""
+    ks = groq_keys()
     if not ks:
         return []
-    ready = [k for k in ks if _GSTATE.get((k, model), {}).get("until", 0) <= now]
+    until = lambda k: _GSTATE.get((k, model), {}).get("until", 0)
+    ready = [k for k in ks if until(k) <= time.time()]
     if not ready:
-        wake = min(_GSTATE[(k, model)]["until"] for k in ks)
-        if wake - now > 120:
-            raise RateLimited(f"every Groq key is out of its daily limit for {model}")
-        time.sleep(max(0, wake - now) + 0.5)
-        ready = ks
+        wake = min(until(k) for k in ks)
+        other = any(os.getenv(v) for v in ("OPENROUTER_API_KEY", "GEMINI_API_KEY", "NVIDIA_API_KEY"))
+        if out_of_time() or wake - time.time() > (15 if other else 70):
+            raise RateLimited(f"every Groq key is resting for {model} (daily limit or a long wait)")
+        time.sleep(max(0, wake - time.time()) + 0.5)
+        ready = [k for k in ks if until(k) <= time.time()]      # only the keys that really woke: a daily-dead key stays out
+        if not ready:
+            raise RateLimited(f"every Groq key is resting for {model}")
     return sorted(ready, key=lambda k: _GSTATE.get((k, model), {}).get("last", 0))
 
 
 def groq_pace(key, model):
+    if out_of_time():
+        raise RateLimited("out of time")
     st = _GSTATE.setdefault((key, model), {})
     wait = GROQ_PACE - (time.time() - st.get("last", 0))
     if wait > 0:
@@ -370,7 +377,7 @@ def _groq(prompt, system="", model=None, temperature=0.6):
         groq_pace(key, model)
         try:
             return _chat("https://api.groq.com/openai/v1/chat/completions", key, prompt, system, model, temperature,
-                         tries=1 if n < len(ks) else 3)
+                         tries=1)        # one call per key: a 429 rests the key, the rotation and the fallback chain are the retry (a repeat on a daily cap only burns calls)
         except RateLimited as e:
             groq_cool(key, model, e)
             if n == len(ks):

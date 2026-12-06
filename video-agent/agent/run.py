@@ -249,10 +249,15 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
     notify.send_video(final, ((f"Reel {os.environ['REEL_SLOT']} of today (its own script and service). Post it yourself. Its script and its caption are in the next two messages.\n" if os.environ.get("REEL_SLOT") else "Reel for today's draft (same script as the carousel). Approving the draft posts the carousel; post this Reel yourself. Its script and its caption are in the next two messages.\n") if master else "") + f"{plan['title']}\nTopic: {topic}{summary}" + ("\n" + "\n".join(sorted(set(captions.LISTEN))) if captions.LISTEN else "") + f"{webresearch.caption_line(plan.get('sources') or [])}")
     if not offline:
         try:
-            for txt in reel_text.messages(plan, master, service):
-                notify.send_message(txt)                   # message 1: the spoken script. message 2: the caption alone, paste-ready, right after the reel
+            texts = reel_text.messages(plan, master, service)
         except Exception as e:
+            texts = []
             log(f"script/caption message skipped: {e}")
+        for txt in texts:                                  # message 1: the spoken script. message 2: the caption alone, paste-ready; each in its own try, so a failed script message never costs the caption
+            try:
+                notify.send_message(txt)
+            except Exception as e:
+                log(f"script/caption message skipped: {e}")
         try:
             covers = grade.cover(final)              # a cover still + the centre-cropped grid preview of the SHIPPED round, so none is picked by hand
             if covers:

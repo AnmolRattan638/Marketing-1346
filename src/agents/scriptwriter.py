@@ -208,6 +208,7 @@ def score_hook(text):
         return 0.0
 
 
+HI_EXTRA = re.compile(r"\b(apni|apna|apne|par|rakhte|rakhta|rakhti|jata|jaata|jate|jaate|raha|rahe|rahi|kare|karen|hoga|hogi|honge|koi|maan|lo|na|aaye|aaya|baje|raat|gyarah|wala|wali|wale|sirf|bhi|abhi|phir|kuch|sab|jab|tab|yahan|wahan|mera|meri|mere|hum|humein|dekho|suno|dhundh\w*|mushkil|wajah|shayad)\b", re.I)      # Hindi words the main list misses; no list is ever complete, so hook_fits also needs real English function words
 EN_WORDS = frozenset("a an the with without can your you is are of to in on at and or for no not only every each most still while when that this it its by from will would lose loses cost costs but than into out".split())
 
 
@@ -215,8 +216,18 @@ def hook_fits(text) -> bool:
     """A counted-list hook: one English statement (no Hindi words, no question), 8-22 words."""
     t = str(text or "").strip()
     n = len(t.split())
+    if HI_EXTRA.search(t):
+        return False
     english = sum(1 for w in re.findall(r"[a-z']+", t.lower()) if w in EN_WORDS)       # the Hindi word list is never complete ("maan lo ... kare ... aaye"): real English carries function words
     return bool(t) and english >= 3 and "?" not in t and not HINGLISH.findall(t) and 8 <= n <= HOOK_SENT_MAX and not re.match(r"(?i)\s*(kya|kaise|kyun|what|why|how|do you|are you|is your|does your|can you)\b", t)
+
+
+def choose_hook(scored, own):
+    """Counted-list hook choice. The beats were written around the model's own opening: keep it when it already fits; swap only when it does not (the best fitting candidate);
+    never swap in a failing one (then the own line stays and the repair rounds fix it)."""
+    if hook_fits(own):
+        return [x for x in scored if x["text"] == own] or [{"text": own, "score": 0, "formula": ""}]
+    return [x for x in scored if hook_fits(x["text"])] or [x for x in scored if x["text"] == own]
 
 
 def budget_problems(beats) -> list[str]:
@@ -678,7 +689,7 @@ Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken",
             hooks.append(str(beats[0]["line"]))       # the pain line is itself a candidate
         scored = sorted(({"text": h, "score": score_hook(h) + (hooks_mod.BONUS if hooks_mod.formula_of(h) else 0), "formula": hooks_mod.formula_of(h)} for h in dict.fromkeys(hooks) if not BAD_OPEN.search(h)), key=lambda x: -x["score"])
         if style["id"] == "counted-list":              # the counted-list hook is a plain English statement: the viewer-attention score alone ranked a Hindi question first and replaced the hook the beats were written for
-            scored = [x for x in scored if hook_fits(x["text"])] or [x for x in scored if x["text"] == (beats[0].get("line") if beats else "")]
+            scored = choose_hook(scored, str(beats[0].get("line") or "") if beats else "")
         if scored and beats:
             beats[0]["line"] = scored[0]["text"]       # best hook wins; it must still pass the checks below
         script = {"style": style["id"], "hook": scored[0]["text"] if scored else "", "hooks": scored[:6], "hook_formula": (scored[0].get("formula") if scored else "") or "", "beats": beats,

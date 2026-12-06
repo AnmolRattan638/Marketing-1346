@@ -16,4 +16,13 @@ sw.llm.ask_json = lambda ask, prompt, system: (seen.append(prompt), {"issues": [
 sw.sense_check({"beats": [{"beat": "pain", "line": "x"}]}, None)
 assert "HOOK THREAD" in seen[0] and "already knows" in seen[0]
 assert "HOOK TEST" in sw.COUNTED and "never questions, never Hindi" in sw.COUNTED
+# the choice: the model's own opening stays when it fits; a failing opening is swapped for the best FITTING candidate; a failing candidate is never swapped in
+own_ok = "Hotel owners: your website's enquiry form is not a booking engine, and every enquiry still waits on you."
+hi = "Kya aapki website raat gyarah baje kaam karti hai?"
+en = "A cafe owner with no booking button can lose guests every night."
+sc = lambda *t: [{"text": x, "score": 20 - i, "formula": ""} for i, x in enumerate(t)]
+assert sw.choose_hook(sc(hi, own_ok, en), own_ok)[0]["text"] == own_ok                 # own fits: the higher-scored Hindi question must NOT win
+assert sw.choose_hook(sc(hi, en), hi)[0]["text"] == en                                 # own is Hindi: the fitting English one
+assert sw.choose_hook(sc(hi), hi)[0]["text"] == hi                                     # nothing fits: own stays (the repair rounds fix it), nothing worse is swapped in
+assert not sw.hook_fits("Cafe owners apni website par booking button rakhte, and a guest goes to the next site with one tap.")
 print("hook pick ok")

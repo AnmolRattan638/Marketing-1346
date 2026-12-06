@@ -1,0 +1,211 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Maine 5 businesses ko message kiya. 4 ne 23 November tak reply nahi diya. Kya aapka bhi hua hai?",
+    "hooks": [
+      {
+        "text": "A cafe owner sees no replies to WhatsApp enquiries and loses sales.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maine 5 businesses ko message kiya. 4 ne 23 November tak reply nahi diya. Kya aapka bhi hua hai?",
+        "screen": "5 businesses, 4 no reply",
+        "visual": "Developer typing on phone, WhatsApp chat open",
+        "emotion": "warm",
+        "steps": [
+          "Maine 5 businesses ko message kiya",
+          "4 ne 23 November tak reply nahi",
+          "Kya aapka bhi hua hai"
+        ],
+        "facts": [],
+        "proof": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine cafe ko WhatsApp message kiya. 23 November tak koi reply nahi aaya...",
+        "screen": "Cafe, 23 November, no reply",
+        "visual": "Cafe exterior, message bubble with date",
+        "emotion": "warm",
+        "steps": [
+          "Maine cafe ko WhatsApp message kiya",
+          "23 November tak koi reply nahi aaya"
+        ],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein ad kaam karwati hain. Teesra sabse zyada miss hota hai...",
+        "screen": "Three things, third missed",
+        "visual": "Three numbered points on screen",
+        "emotion": "warm",
+        "steps": [
+          "Teen cheezein ad kaam karwati hain",
+          "Teesra sabse zyada miss hota hai"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "5-15 sec mein motion ad banaye. Movement 1-2 sec mein dhyan pakadti hai.",
+        "screen": "5-15 sec motion ad",
+        "visual": "Short animated ad playing on phone",
+        "emotion": "warm",
+        "steps": [
+          "5-15 sec mein motion ad banaye",
+          "Movement 1-2 sec mein dhyan pakadti hai"
+        ],
+        "facts": [
+          "f1",
+          "f2"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Motion graphics static se behtar hain. Ad nazar aayega.",
+        "screen": "Motion beats static images",
+        "visual": "Scrolling feed, animated ad stops thumb",
+        "emotion": "warm",
+        "steps": [
+          "Motion graphics static se behtar hain",
+          "Ad nazar aayega"
+        ],
+        "facts": [
+          "f3"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "WhatsApp reply nahi aata. Ad se customers aate hain.",
+        "screen": "No WhatsApp reply, ad works",
+        "visual": "Phone screen showing ad and customers",
+        "emotion": "warm",
+        "steps": [
+          "WhatsApp reply nahi aata",
+          "Ad se customers aate hain"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS. Main DM mein animated ad checklist bhejunga. The full breakdown is in today's carousel.",
+        "screen": "Comment ADS for checklist",
+        "visual": "Comment box with word ADS highlighted",
+        "emotion": "warm",
+        "steps": [
+          "Comment ADS",
+          "Main DM mein animated ad checklist bhejunga"
+        ],
+        "facts": []
+      }
+    ],
+    "cta": "Comment ADS. Main DM mein animated ad checklist bhejunga. The full breakdown is in today's carousel.",
+    "linkedin_english": "Many cafe owners miss sales because they don’t reply to WhatsApp messages. Animated short ads can capture attention in the first seconds of the feed. Comment ADS to receive a checklist for creating a 20‑second vertical ad.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Movement draws attention within the first 1-2 seconds on Instagram and Facebook feeds.",
+        "figure": "1-2 seconds",
+        "source": "arcnic.org",
+        "title": "Motion Graphics vs Static Ads: Which Converts Better?",
+        "url": "https://arcnic.org/blog/motion-graphics-vs-static-ads-instagram-facebook.html",
+        "date": "2026-05-02",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Short motion graphics lasting 5-15 seconds achieve higher watch-through and click-through rates for top-of-funnel awareness campaigns.",
+        "figure": "5-15 seconds",
+        "source": "arcnic.org",
+        "title": "Motion Graphics vs Static Ads: Which Converts Better?",
+        "url": "https://arcnic.org/blog/motion-graphics-vs-static-ads-instagram-facebook.html",
+        "date": "2026-05-02",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Motion graphics are more effective than static images at stopping scroll on social media feeds.",
+        "figure": null,
+        "source": "arcnic.org",
+        "title": "Motion Graphics vs Static Ads: Which Converts Better?",
+        "url": "https://arcnic.org/blog/motion-graphics-vs-static-ads-instagram-facebook.html",
+        "date": "2026-05-02",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Reels get 6.2x more reach than static image posts.",
+        "figure": "6.2x",
+        "source": "adlabs.co.in",
+        "title": "Reels vs Image Posts: Which Gets More Reach for Local Businesses in India? — AdLabs India Blog",
+        "url": "https://adlabs.co.in/blog/reels-vs-image-posts-local-businesses-india",
+        "date": "2026-02-22",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Reels get 9x more non-follower reach for accounts with under 1,000 followers compared to static image posts.",
+        "figure": "9x",
+        "source": "adlabs.co.in",
+        "title": "Reels vs Image Posts: Which Gets More Reach for Local Businesses in India? — AdLabs India Blog",
+        "url": "https://adlabs.co.in/blog/reels-vs-image-posts-local-businesses-india",
+        "date": "2026-02-22",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Instagram is aggressively pushing Reels to users who don’t follow you, while static image posts mainly reach existing followers.",
+        "figure": null,
+        "source": "adlabs.co.in",
+        "title": "Reels vs Image Posts: Which Gets More Reach for Local Businesses in India? — AdLabs India Blog",
+        "url": "https://adlabs.co.in/blog/reels-vs-image-posts-local-businesses-india",
+        "date": "2026-02-22",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Dynamic creative (motion ads) does not automatically guarantee better results; performance depends on many contextual factors.",
+        "figure": null,
+        "source": "realize.com",
+        "title": "Static Images vs. Motion Ads: Performance & CVR Impact - Realize -",
+        "url": "https://realize.com/marketing-hub/static-images-vs-motion-ads/",
+        "date": "2025-12-30",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Parallax scrolling makes background images move slower than foreground content, creating a subtle sense of motion and depth that can engage viewers.",
+        "figure": null,
+        "source": "creativebloq.com",
+        "title": "14 parallax scrolling websites designed impeccably Creative Bloq",
+        "url": "https://www.creativebloq.com/web-design/parallax-scrolling-1131762",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "The 'Static Image' Scroll vs. The 'Motion' Stop",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; ne"
+    ]
+  },
+  "service": "animated_ads",
+  "slot": "2"
+}

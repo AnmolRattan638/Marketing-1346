@@ -36,4 +36,12 @@ r = sw.finish(mk(), {"facts": []}, {"name": "x"}, ask=object())
 assert r["beats"][0]["line"] == hi and any(n.startswith("hook:") for n in r["notes"]), r
 r = sw.finish({**mk(), "style": "other"}, {"facts": []}, {"name": "x"}, ask=object())     # other styles are untouched
 assert r["beats"][0]["line"] == hi and not any(n.startswith("hook:") for n in r["notes"])
+# the rewrite may not invent a number; it cannot leave the old hook_formula behind
+sw.llm.ask_json = lambda ask, prompt, system: {"hook": "Cafe owners lose 14 guests every night because their website has only an enquiry form."}
+r = sw.finish(mk(), {"facts": []}, {"name": "x"}, ask=object())
+assert r["beats"][0]["line"] == hi and any(n.startswith("hook:") for n in r["notes"]), r
+sw.llm.ask_json = lambda ask, prompt, system: {"hook": good}
+r = sw.finish({**mk(), "hook_formula": "old"}, {"facts": []}, {"name": "x"}, ask=object())
+assert r["hook_formula"] != "old" and r["hooks"][0]["text"] == good
+assert sw.hook_fits("Close the tab on your old website and a guest still has nowhere to book tonight.")      # English words that look Hindi ("tab") are not rejected
 print("hook pick ok")

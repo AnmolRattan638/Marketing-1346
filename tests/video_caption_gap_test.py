@@ -28,4 +28,5 @@ from agent import captions as _cp
 _heard = [{"text": t} for t in "I will show you the three things".split()]
 assert _cp.listen_back("I'll show you the three things", _heard) == 1.0, _cp.listen_back("I'll show you the three things", _heard)
 assert _cp.listen_back("Today I’ll show you", [{"text": t} for t in "Today I will show you".split()]) == 1.0
+assert _cp.listen_back("I'll show you the fix", [{"text": t} for t in "I'll show you the fix".split()]) == 1.0      # Whisper may write the contraction itself
 print("listen back ok")

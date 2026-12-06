@@ -1,4 +1,8 @@
-import fcntl, hashlib, json, os, random, re, tempfile, time
+import hashlib, json, os, random, re, tempfile, time
+try:
+    import fcntl
+except ImportError:       # Windows: no file lock; the state file still works for one process at a time
+    fcntl = None
 import requests
 from . import config
 
@@ -36,7 +40,7 @@ def groq_keys():
 
 
 _GSTATE: dict = {}      # (key, model) -> {"until": time it may be used again, "last": time of its last call}; Groq limits are per organization AND per model
-DAY_RX = re.compile(r"per day|\bRPD\b|\bTPD\b|\bASD\b", re.I)
+DAY_RX = re.compile(r"per day|\bRPD\b|\bTPD\b|\bASD\b|per hour|\bASH\b", re.I)      # daily and hourly caps: a long rest (an hourly one is rested for the same few hours: cheap and safe)
 GROQ_PACE = 6.2         # seconds between two calls of one key on one model: the free tier allows 10 requests a minute
 DAY_COOLDOWN, MIN_COOLDOWN = 6 * 3600, 65
 
@@ -44,7 +48,7 @@ DAY_COOLDOWN, MIN_COOLDOWN = 6 * 3600, 65
 
 # ---- the rate state is shared by every process of the job (this one and the video agent): a small json file under a lock, keys stored only as a hash ----
 def _store():
-    return os.getenv("GROQ_STATE_FILE") or os.path.join(tempfile.gettempdir(), "groq_rate_state.json")
+    return os.getenv("GROQ_STATE_FILE") or os.path.join(tempfile.gettempdir(), f"groq_rate_state_{time.strftime('%Y%m%d', time.gmtime())}.json")      # one file per UTC day: a daily rest never outlives the day on a machine that keeps its temp dir
 
 
 def _sig(key, model):
@@ -56,7 +60,8 @@ class _Lock:
         self.f = None
         try:
             self.f = open(_store() + ".lock", "a")
-            fcntl.flock(self.f, fcntl.LOCK_EX)
+            if fcntl:
+                fcntl.flock(self.f, fcntl.LOCK_EX)
         except Exception:
             pass
         return self
@@ -64,7 +69,8 @@ class _Lock:
     def __exit__(self, *a):
         try:
             if self.f:
-                fcntl.flock(self.f, fcntl.LOCK_UN)
+                if fcntl:
+                    fcntl.flock(self.f, fcntl.LOCK_UN)
                 self.f.close()
         except Exception:
             pass
@@ -90,10 +96,15 @@ def _write(d):
 
 
 def _merge(table, key, model, disk):
-    st, e = table.setdefault((key, model), {}), disk.get(_sig(key, model)) or {}
-    for f in ("until", "last"):
-        if e.get(f, 0) > st.get(f, 0):
-            st[f] = e[f]
+    st, e = table.setdefault((key, model), {}), disk.get(_sig(key, model))
+    if isinstance(e, dict):
+        for f in ("until", "last"):
+            try:
+                v = float(e.get(f) or 0)
+            except (TypeError, ValueError):
+                continue                      # a foreign or hand-edited file never crashes a call
+            if v > st.get(f, 0):
+                st[f] = v
     return st
 
 
@@ -246,8 +257,12 @@ def _chat(url, key, prompt, system, model, temperature, tries=3):
                 if not (think and "HTTP 413" in str(e) and budget != 2000):
                     raise
                 print(f"[llm] {model} says the request is too large with a {budget} token allowance; retrying with less")
+                if "api.groq.com" in url:
+                    groq_pace(key, model)          # a re-post is a request too: it takes its slot
         if think and body["reasoning_effort"] != "low" and not (d["choices"][0]["message"].get("content") or "").strip():
             print(f"[llm] {model} thought without answering; asking again at low reasoning effort")
+            if "api.groq.com" in url:
+                groq_pace(key, model)
             d = _post(url, {"Authorization": f"Bearer {key}"}, {**body, "reasoning_effort": "low"}, tries=tries, timeout=240)
     except Exception as e:
         _fail(provider, model, e, t0)

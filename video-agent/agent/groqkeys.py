@@ -1,6 +1,9 @@
 """Groq keys from several organizations (limits are per organization). Set any of: GROQ_API_KEY, GROQ_API_KEY_2, GROQ_API_KEY_3 ... or GROQ_API_KEYS (comma list).
 Every call starts from a different key (random start) so the load spreads; a 429 moves on to the next key at once."""
-import fcntl
+try:
+    import fcntl
+except ImportError:       # Windows: no file lock
+    fcntl = None
 import hashlib
 import json
 import os
@@ -27,14 +30,14 @@ def rotated() -> list[str]:
 
 
 _STATE: dict = {}       # (key, model) -> {"until", "last"}: Groq limits are per organization AND per model
-_DAY = re.compile(r"per day|\bRPD\b|\bTPD\b|\bASD\b", re.I)
+_DAY = re.compile(r"per day|\bRPD\b|\bTPD\b|\bASD\b|per hour|\bASH\b", re.I)
 PACE = 6.2              # the free tier allows 10 requests a minute per key and model
 
 
 
 # ---- the rate state is shared by every process of the job (this one and the video agent): a small json file under a lock, keys stored only as a hash ----
 def _store():
-    return os.getenv("GROQ_STATE_FILE") or os.path.join(tempfile.gettempdir(), "groq_rate_state.json")
+    return os.getenv("GROQ_STATE_FILE") or os.path.join(tempfile.gettempdir(), f"groq_rate_state_{time.strftime('%Y%m%d', time.gmtime())}.json")
 
 
 def _sig(key, model):
@@ -46,7 +49,8 @@ class _Lock:
         self.f = None
         try:
             self.f = open(_store() + ".lock", "a")
-            fcntl.flock(self.f, fcntl.LOCK_EX)
+            if fcntl:
+                fcntl.flock(self.f, fcntl.LOCK_EX)
         except Exception:
             pass
         return self
@@ -54,7 +58,8 @@ class _Lock:
     def __exit__(self, *a):
         try:
             if self.f:
-                fcntl.flock(self.f, fcntl.LOCK_UN)
+                if fcntl:
+                    fcntl.flock(self.f, fcntl.LOCK_UN)
                 self.f.close()
         except Exception:
             pass
@@ -80,10 +85,15 @@ def _write(d):
 
 
 def _merge(table, key, model, disk):
-    st, e = table.setdefault((key, model), {}), disk.get(_sig(key, model)) or {}
-    for f in ("until", "last"):
-        if e.get(f, 0) > st.get(f, 0):
-            st[f] = e[f]
+    st, e = table.setdefault((key, model), {}), disk.get(_sig(key, model))
+    if isinstance(e, dict):
+        for f in ("until", "last"):
+            try:
+                v = float(e.get(f) or 0)
+            except (TypeError, ValueError):
+                continue                      # a foreign or hand-edited file never crashes a call
+            if v > st.get(f, 0):
+                st[f] = v
     return st
 
 

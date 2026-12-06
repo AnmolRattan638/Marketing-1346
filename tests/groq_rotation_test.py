@@ -118,6 +118,15 @@ def test_state_is_shared_between_the_two_processes_files():
     assert time.time() - t >= 0.3, "the second process must wait for the first one's slot"
 
 
+def test_foreign_state_file_and_hourly_cap():
+    _reset(); llm._GSTATE.clear(); groqkeys._STATE.clear(); llm.groq_keys = lambda: ["a"]; groqkeys.keys = lambda: ["a"]
+    for bad in ('{"x|m": "str"}', '{"%s|m": {"until": "x", "last": null}}' % llm._sig("a", "m")[:12], "[1,2]", "", "not json"):
+        open(os.environ["GROQ_STATE_FILE"], "w").write(bad)
+        assert llm.groq_pick("m") == ["a"] and groqkeys.pick("m") == ["a"]       # a hand-edited or foreign file never crashes a call
+    llm.groq_cool("a", "m", "Limit 7200, audio seconds per hour (ASH)")
+    assert llm._GSTATE[("a", "m")]["until"] - time.time() > 3600                  # an hourly cap rests the key long, not 65 s
+
+
 if __name__ == "__main__":
     keep = llm.groq_keys, groqkeys.keys
     try:

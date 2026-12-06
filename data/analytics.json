@@ -2,6 +2,88 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18080768702774964",
+      "url": "https://www.instagram.com/reel/Dgmyc-7zFXg/",
+      "published_at": "2026-12-06T11:55:04.000Z",
+      "text": "MAINE 5 BUSINESSES KO MESSAGE KIYA. 4 NE 23 NOVEMBER TAK REPLY NAHI DIYA. KYA AAPKA BHI HUA HAI?\n\n→ Maine cafe ko WhatsApp message kiya. 23 November tak koi rep",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 7,
+        "reach": 3,
+        "views": 7,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 100,
+        "avg_watch_s": 2.4,
+        "duration_s": 41
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18002040432118450",
+      "url": "https://www.instagram.com/p/DgmvGyqinm5/",
+      "published_at": "2026-12-06T11:22:15.000Z",
+      "text": "FREELANCERS AGENCIES NOTEBOOK MEIN CALL KAUN KAREGA?\n\n→ Google Places se milne wale local businesses ka daily 𝗦𝗛𝗘𝗘𝗧.\n→ Har row mein business ka naam, contact au",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 3,
+        "reach": 2,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-06",
+        "service": "lead_gen",
+        "hook_style": "comparison",
+        "topic": "The 'Static Notebook' vs. The 'Filterable Excel' Sheet"
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n3ypd6lbkg2i",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3ypd6lbkg2i",
+      "published_at": "2026-12-06T11:22:11.902625+00:00",
+      "text": "I see freelancers saving local business leads in notebooks and open tabs. A filterable sheet lets you sort any column, like contact or a note from its website, ",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-06",
+        "service": "lead_gen",
+        "hook_style": "comparison",
+        "topic": "The 'Static Notebook' vs. The 'Filterable Excel' Sheet"
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18122511359039740",
       "url": "https://www.instagram.com/reel/DgjZOYrzOUw/",
       "published_at": "2026-12-05T04:18:46.000Z",
@@ -2872,7 +2954,7 @@
     "bluesky": {
       "followers": 1,
       "following": 2,
-      "posts": 47
+      "posts": 48
     }
   },
   "coverage": {
@@ -3345,5 +3427,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-06T07:36:51+00:00"
+  "updated_at": "2026-12-06T20:33:18+00:00"
 }

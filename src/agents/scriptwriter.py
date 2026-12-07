@@ -62,7 +62,7 @@ DEFAULT_EMOTION = {"pain": "empathetic", "poke": "urgent", "fix": "calm", "payof
 # lines that could be said by any brand about anything; the script is rejected until they are replaced by something concrete
 GENERIC = re.compile(r"\b(the myth|myth:|basic but powerful|game.?changer(?!.{0,30}\b(sakta|sakti|sakte|can|might)\b)|unlock (your|the)|revolution|in today'?s (digital )?world|take your .{0,20} to the next level(?!.{0,30}\b(sakta|sakti|sakte|can|might)\b)|"
                      r"comment learn|learn more|like and subscribe|stay tuned|let me know in the comments|dm me for more|follow for more)\b", re.I)
-HINDI = re.compile(r"\b(hai|hain|ka|ki|ke|ko|se|mein|me|par|pe|nahi|nahin|aap|aapka|aapki|aapke|kya|kyun|kaise|jab|to|toh|bhi|hi|raha|rahi|rahe|wala|wali|phir|fir|pehle|lekin|aur|koi|sab|karo|karna|kar|ho|hota|hoga|tha|thi|dena|lena|milta|milte|jaata|jaate|bas|sirf|ek)\b", re.I)
+HINDI = re.compile(r"\b(hai|hain|ka|ki|ke|ko|se|mein|me|pe|nahi|nahin|aap|aapka|aapki|aapke|kya|kyun|kaise|jab|to|toh|bhi|raha|rahi|rahe|wala|wali|phir|fir|pehle|lekin|aur|koi|sab|karo|karna|kar|ho|hota|hoga|tha|thi|lena|milta|milte|jaata|jaate|sirf|ek)\b", re.I)
 SCENE = re.compile(r"\b(raat|baje|subah|shaam|din|hafte|mahine|pm|am|customer|enquiry|enquiries|inquiry|whatsapp|message|messages|order|booking|call|lead|leads|ad|ads|site|website|page|reply|jawab|dukaan|shop|menu|google|instagram|insta|form|number|phone|mobile)\b", re.I)
 DELIVERABLE = re.compile(r"\b(setup|set-up|checklist|template|steps|guide|demo|sample|list|script|plan|example|audit|review|file|pdf|link|video|reply|jawab)\b", re.I)
 
@@ -75,7 +75,7 @@ BARE_STEM = {"chhod", "de", "le", "ban", "mil", "dikh", "jaa", "bhej", "laga", "
 DANGLING = {"ki", "ke", "ka", "ko", "se", "mein", "pe", "par", "aur", "ya", "kyunki", "kyuki", "jab", "agar", "lekin", "jo", "taaki", "isliye", "jaise"}
 AUX = re.compile(r"\b(hai|hain|ho|hota|hoti|hote|hoga|hogi|honge|tha|thi|the|raha|rahi|rahe|sakta|sakti|sakte|chahiye|padta|padti|padte)\b", re.I)
 NEG = re.compile(r"\b(nahi|nahin|na|kabhi|mat)\b", re.I)
-VERBISH = re.compile(rf"\b(?:{VSTEM.split('|browse')[0]})(?:e|en|ein|o|ao|iye|na|ana|ega|egi|enge|aye|ayen)?\b|\b(hai|hain|ho|hota|hoti|hote|hoga|hogi|honge|tha|thi|the|raha|rahi|rahe|sakta|sakti|sakte|chahiye|padta|padti|padte|kijiye|karo|lo|do)\b|\b\w{3,}(?:ta|te|ti|o|iye|ao|ein|aya|ayi|aye|iya|liya|diya|kiya)\b", re.I)
+VERBISH = re.compile(rf"\b(?:{VSTEM.split('|browse')[0]})(?:e|en|ein|o|ao|iye|na|ana|ega|egi|enge|aye|ayen)?\b|\b(hai|hain|ho|hota|hoti|hote|hoga|hogi|honge|tha|thi|the|raha|rahi|rahe|sakta|sakti|sakte|chahiye|padta|padti|padte|kijiye|karo|do)\b|\b\w{3,}(?:ta|te|ti|o|iye|ao|ein|aya|ayi|aye|iya|liya|diya|kiya)\b", re.I)
 CONNECT_HEAD = re.compile(r"\b(kyunki|kyuki|isliye|taaki|jisse)\b", re.I)
 UNIT = re.compile(r"\b\d+\s*(?:second|seconds|sec|minute|minutes|min|ghante|din|hafte|mahine)\s+(?!mein\b|me\b|se\b|tak\b|ke\b|ka\b|ki\b|baad\b|pehle\b|ya\b|aur\b|hai\b|hain\b|ho\b|bhi\b|zyada\b|jyada\b|kam\b|lagta\b|lagte\b|lagti\b|lagega\b|ko\b|tak\b|bahut\b|ek\b)[a-z]", re.I)
 
@@ -208,8 +208,8 @@ def score_hook(text):
         return 0.0
 
 
-HI_EXTRA = re.compile(r"\b(apni|apna|apne|par|rakhte|rakhta|rakhti|jata|jaata|jate|jaate|raha|rahe|rahi|kare|karen|hoga|hogi|honge|koi|maan|lo|na|aaye|aaya|baje|raat|gyarah|wala|wali|wale|sirf|bhi|abhi|phir|kuch|sab|jab|tab|yahan|wahan|mera|meri|mere|hum|humein|dekho|suno|dhundh\w*|mushkil|wajah|shayad)\b", re.I)      # Hindi words the main list misses; no list is ever complete, so hook_fits also needs real English function words
-EN_WORDS = frozenset("a an the with without can your you is are of to in on at and or for no not only every each most still while when that this it its by from will would lose loses cost costs but than into out".split())
+HI_EXTRA = re.compile(r"\b(apni|apna|apne|rakhte|rakhta|rakhti|jata|jaata|jate|jaate|raha|rahe|rahi|kare|karen|hoga|hogi|honge|koi|maan|na|aaye|aaya|baje|raat|gyarah|wala|wali|wale|sirf|bhi|abhi|phir|kuch|sab|jab|yahan|wahan|mera|meri|mere|hum|humein|dekho|suno|dhundh\w*|mushkil|wajah|shayad|aapka|aapki|aapke|aapko|aap|tum|tumhara|tumhari|yeh|woh|iss|uss|isse|usse|kyun|kaise|kaun|kitna|kitne|kitni|kahan|kab|magar|lekin|toh|hi|bas|zaroor|zaroorat|chahiye|chahte|karna|karni|karne|karte|karti|karta|karo|kiya|kiye|hota|hoti|hote|hua|hui|hue|raha|gaya|gayi|gaye|milta|milti|milte|milega|milegi|dete|deta|lena|lete|leta|jaana|jao|aao|aana|aata|aati|aate|batao|bataiye|dekhna|dekhte|sochna|sochte|samajh\w*|pata|logon|ghar|dukaan|dukan|paisa|paise|rupaye|rupay|zyada|jyada|bahut|thoda|thodi|sabse|sabhi|saari|saare|poora|poori|pehle|pehla|phir|baad|saath|liye|wala|waala|waali|ek|chaar|paanch|nahi|nahin|haan|accha|achha|theek|sahi|galat|asli|naya|nayi|purana|purani|bada|badi|chhota|chhoti)\b", re.I)      # Hindi words the main list misses; no list is ever complete, so hook_fits also needs real English function words
+EN_WORDS = frozenset("who after because as many if before more than has have a an the with without can your you is are of to in on at and or for no not only every each most still while when that this it its by from will would lose loses cost costs but than into out".split())
 
 
 def hook_fits(text) -> bool:
@@ -616,10 +616,17 @@ def is_soft(problem: str) -> bool:
     return bool(m and int(m.group(1)) <= int(m.group(2)) + OVER_BEAT_SLACK)
 
 
-def finish(script, sheet, focus, extra=None):
+def finish(script, sheet, focus, extra=None, ask=None):
     """Attach notes for the owner: an invented number in the hook, or advisory meaning-check remarks that did not block the script."""
     notes = list(extra or [])
     beats = script.get("beats") or []
+    if beats and script.get("style") == "counted-list" and not hook_fits(beats[0].get("line")):
+        fixed = rewrite_hook(script, ask, focus) if ask else ""          # the last gate: a hook that is not a plain English statement gets ONE dedicated rewrite against the finished beats
+        if fixed:
+            beats[0]["line"] = script["hook"] = fixed
+            script["hooks"], script["hook_formula"] = [{"text": fixed, "score": 0, "formula": "rewritten to fit the beats"}], "rewritten to fit the beats"
+        else:
+            notes.append("hook: not a plain English statement (the rewrite did not fix it); read the first line before posting")
     for b in beats:                                          # a proof citation becomes a `proof` marker, so the video can show the matching screenshot
         pid = [x for x in (b.get("facts") or []) if re.fullmatch(r"p\d+", str(x))]
         if pid:
@@ -633,6 +640,24 @@ def finish(script, sheet, focus, extra=None):
             notes.append(f"hook uses an invented number {sorted(stray)} (allowed for hooks, not a verified fact)")
     script["notes"] = notes
     return script
+
+
+def rewrite_hook(script, ask, focus) -> str:
+    """One dedicated call: a hook that is a plain English statement (who it is for + a stake, 12-18 words, no question) which the FINISHED beats actually answer. '' when the model cannot do it."""
+    beats = script.get("beats") or []
+    rows = [{"beat": b.get("beat"), "line": b.get("line")} for b in beats[1:]]
+    prompt = (f"These are the spoken beats (after the hook) of a short video for {focus.get('name')}: {json.dumps(rows, ensure_ascii=False)}\n"
+              f"The current hook is: {beats[0].get('line')!r} - it is not allowed (it must be ONE plain English statement of 12-18 words, never a question, no Hindi words).\n"
+              "Write the hook: it names who it is for (cafe owner, hotel owner, gym owner...) and a stake or a number, and it makes the claim that the beats above actually answer. "
+              "It must tell an owner who already has a website something new, and must not state the obvious. Use only numbers that appear in the beats. "
+              'Return JSON {"hook": "..."}.')
+    try:
+        res = llm.ask_json(ask, prompt, "You write one plain English hook. JSON only.")
+        h = str((res or {}).get("hook") or "").strip() if isinstance(res, dict) else ""
+    except Exception:
+        return ""
+    stray = _nums(COUNT.sub(" ", h)) - _nums(" ".join(str(b.get("line") or "") for b in beats[1:]))
+    return h if hook_fits(h) and not BAD_OPEN.search(h) and not stray else ""      # no invented number: only figures the finished beats already carry
 
 
 def series_block(series) -> str:
@@ -699,7 +724,7 @@ Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken",
         bad = check_all(script, sheet, style, focus, ask)
         for _round in range(repair_rounds):                  # concrete feedback: rewrite ONLY the failing beats, keep the rest word for word
             if not bad:
-                return finish(script, sheet, focus)
+                return finish(script, sheet, focus, ask=ask)
             scriptlessons.record(bad)
             per, glob = by_beat(bad, script.get("beats") or [])
             if glob or not per:
@@ -715,9 +740,9 @@ Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken",
                 if changed:
                     bad = check_all(script, sheet, style, focus, ask)
         if not bad:
-            return finish(script, sheet, focus)
+            return finish(script, sheet, focus, ask=ask)
         if all(is_soft(x) for x in bad):                     # style remarks and the model meaning check are advisory: they never block a script by themselves
-            return finish(script, sheet, focus, [f"style remark (not blocking): {x}"[:200] for x in bad[:3]])
+            return finish(script, sheet, focus, [f"style remark (not blocking): {x}"[:200] for x in bad[:3]], ask=ask)
         scriptlessons.record(bad)
         fixes = "Your last script was rejected: " + "; ".join(bad[:6]) + ". Fix exactly these and keep everything else."
     raise ValueError("no valid script after targeted repairs - " + fixes[:300])

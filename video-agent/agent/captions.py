@@ -41,6 +41,8 @@ def _transcribe(mp3, lang: str, cfg: dict, prompt: str = "", model: str = "") ->
         if r.status_code != 429:
             break
         groqkeys.cool(key, wmodel, r.text[:300])
+    if r is None:
+        raise RuntimeError("no Groq key for Whisper")
     r.raise_for_status()
     return [
         {"text": w["word"].strip(), "start": float(w["start"]), "end": float(w["end"])}
@@ -140,7 +142,8 @@ def listen_back(text: str, heard: list[dict]) -> float:
     Catches a voice that skips, garbles or cuts off words (a wrong number, a missing CTA) before you watch the video."""
     import difflib
     norm = lambda t: re.sub(r"[^\w]+", " ", str(t).lower()).split()
-    ours, said = norm(text), norm(" ".join(w.get("text", "") for w in heard))
+    text = re.sub(r"\bI['\u2019\u2018`\u02bc\u2032\u00b4]ll\b", "I will", str(text), flags=re.I)        # the voice says "I will" for the written "I'll" (speech_text): do not count it as a missing word
+    ours, said = norm(text), norm(re.sub(r"\bI['\u2019\u2018`\u02bc\u2032\u00b4]ll\b", "I will", " ".join(w.get("text", "") for w in heard), flags=re.I))      # Whisper may write either form
     if not ours:
         return 1.0
     got = sum(b.size for b in difflib.SequenceMatcher(None, ours, said, autojunk=False).get_matching_blocks())

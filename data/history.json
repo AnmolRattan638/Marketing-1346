@@ -334,5 +334,12 @@
     "topic": "The 'Static Notebook' vs. The 'Filterable Excel' Sheet",
     "hook_style": "comparison",
     "status": "published"
+  },
+  {
+    "date": "2026-12-07",
+    "service": "animated_ads",
+    "topic": "A static 'Sale' flyer vs. an AI animated offer: Why one blends in and the other breaks the scroll.",
+    "hook_style": "comparison",
+    "status": "rejected"
   }
 ]

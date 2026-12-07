@@ -25,24 +25,10 @@ assert sw.choose_hook(sc(hi, own_ok, en), own_ok)[0]["text"] == own_ok          
 assert sw.choose_hook(sc(hi, en), hi)[0]["text"] == en                                 # own is Hindi: the fitting English one
 assert sw.choose_hook(sc(hi), hi)[0]["text"] == hi                                     # nothing fits: own stays (the repair rounds fix it), nothing worse is swapped in
 assert not sw.hook_fits("Cafe owners apni website par booking button rakhte, and a guest goes to the next site with one tap.")
-# the last gate (finish): a counted-list script whose hook is still not a plain English statement gets ONE dedicated rewrite; if that fails too it ships with a note
-good = "Cafe owners lose guests every night because their website has only an enquiry form."
-def mk(): return {"style": "counted-list", "hook": hi, "beats": [{"beat": "pain", "line": hi, "screen": "", "facts": []}, {"beat": "poke", "line": "Maine ek cafe ko message kiya.", "facts": []}]}
-sw.llm.ask_json = lambda ask, prompt, system: {"hook": good}
-r = sw.finish(mk(), {"facts": []}, {"name": "x"}, ask=object())
-assert r["beats"][0]["line"] == good and r["hook"] == good and not any("hook:" in n for n in r["notes"]), r
-sw.llm.ask_json = lambda ask, prompt, system: {"hook": hi}                          # the model cannot fix it: shipped with a note, never a worse hook
-r = sw.finish(mk(), {"facts": []}, {"name": "x"}, ask=object())
-assert r["beats"][0]["line"] == hi and any(n.startswith("hook:") for n in r["notes"]), r
-r = sw.finish({**mk(), "style": "other"}, {"facts": []}, {"name": "x"}, ask=object())     # other styles are untouched
-assert r["beats"][0]["line"] == hi and not any(n.startswith("hook:") for n in r["notes"])
-# the rewrite may not invent a number; it cannot leave the old hook_formula behind
-sw.llm.ask_json = lambda ask, prompt, system: {"hook": "Cafe owners lose 14 guests every night because their website has only an enquiry form."}
-r = sw.finish(mk(), {"facts": []}, {"name": "x"}, ask=object())
-assert r["beats"][0]["line"] == hi and any(n.startswith("hook:") for n in r["notes"]), r
-sw.llm.ask_json = lambda ask, prompt, system: {"hook": good}
-r = sw.finish({**mk(), "hook_formula": "old"}, {"facts": []}, {"name": "x"}, ask=object())
-assert r["hook_formula"] != "old" and r["hooks"][0]["text"] == good
-assert sw.hook_fits("Close the tab on your old website and a guest still has nowhere to book tonight.")      # English words that look Hindi ("tab") are not rejected
+# the hook is the one place the writer may invent words, ideas and numbers: finish() never rewrites or rejects it
+hi_beats = {"style": "counted-list", "hook": hi, "beats": [{"beat": "pain", "line": "Cafe owners lose 14 guests every night.", "screen": "", "facts": []}]}
+r = sw.finish(hi_beats, {"facts": []}, {"name": "x"})
+assert r["beats"][0]["line"] == "Cafe owners lose 14 guests every night." and not any(n.startswith("hook: not") for n in r["notes"]), r      # an invented number is only a note, as before
+assert not hasattr(sw, "rewrite_hook")
 assert sw.hook_fits("Cafe owners lose 40% of enquiries after 9 pm because nobody replies fast.") and sw.hook_fits("Gym owners who reply on WhatsApp in 5 minutes win twice as many trial sign ups.")
 print("hook pick ok")

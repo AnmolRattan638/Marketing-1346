@@ -616,17 +616,10 @@ def is_soft(problem: str) -> bool:
     return bool(m and int(m.group(1)) <= int(m.group(2)) + OVER_BEAT_SLACK)
 
 
-def finish(script, sheet, focus, extra=None, ask=None):
+def finish(script, sheet, focus, extra=None):
     """Attach notes for the owner: an invented number in the hook, or advisory meaning-check remarks that did not block the script."""
     notes = list(extra or [])
     beats = script.get("beats") or []
-    if beats and script.get("style") == "counted-list" and not hook_fits(beats[0].get("line")):
-        fixed = rewrite_hook(script, ask, focus) if ask else ""          # the last gate: a hook that is not a plain English statement gets ONE dedicated rewrite against the finished beats
-        if fixed:
-            beats[0]["line"] = script["hook"] = fixed
-            script["hooks"], script["hook_formula"] = [{"text": fixed, "score": 0, "formula": "rewritten to fit the beats"}], "rewritten to fit the beats"
-        else:
-            notes.append("hook: not a plain English statement (the rewrite did not fix it); read the first line before posting")
     for b in beats:                                          # a proof citation becomes a `proof` marker, so the video can show the matching screenshot
         pid = [x for x in (b.get("facts") or []) if re.fullmatch(r"p\d+", str(x))]
         if pid:
@@ -640,24 +633,6 @@ def finish(script, sheet, focus, extra=None, ask=None):
             notes.append(f"hook uses an invented number {sorted(stray)} (allowed for hooks, not a verified fact)")
     script["notes"] = notes
     return script
-
-
-def rewrite_hook(script, ask, focus) -> str:
-    """One dedicated call: a hook that is a plain English statement (who it is for + a stake, 12-18 words, no question) which the FINISHED beats actually answer. '' when the model cannot do it."""
-    beats = script.get("beats") or []
-    rows = [{"beat": b.get("beat"), "line": b.get("line")} for b in beats[1:]]
-    prompt = (f"These are the spoken beats (after the hook) of a short video for {focus.get('name')}: {json.dumps(rows, ensure_ascii=False)}\n"
-              f"The current hook is: {beats[0].get('line')!r} - it is not allowed (it must be ONE plain English statement of 12-18 words, never a question, no Hindi words).\n"
-              "Write the hook: it names who it is for (cafe owner, hotel owner, gym owner...) and a stake or a number, and it makes the claim that the beats above actually answer. "
-              "It must tell an owner who already has a website something new, and must not state the obvious. Use only numbers that appear in the beats. "
-              'Return JSON {"hook": "..."}.')
-    try:
-        res = llm.ask_json(ask, prompt, "You write one plain English hook. JSON only.")
-        h = str((res or {}).get("hook") or "").strip() if isinstance(res, dict) else ""
-    except Exception:
-        return ""
-    stray = _nums(COUNT.sub(" ", h)) - _nums(" ".join(str(b.get("line") or "") for b in beats[1:]))
-    return h if hook_fits(h) and not BAD_OPEN.search(h) and not stray else ""      # no invented number: only figures the finished beats already carry
 
 
 def series_block(series) -> str:
@@ -724,7 +699,7 @@ Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken",
         bad = check_all(script, sheet, style, focus, ask)
         for _round in range(repair_rounds):                  # concrete feedback: rewrite ONLY the failing beats, keep the rest word for word
             if not bad:
-                return finish(script, sheet, focus, ask=ask)
+                return finish(script, sheet, focus)
             scriptlessons.record(bad)
             per, glob = by_beat(bad, script.get("beats") or [])
             if glob or not per:
@@ -740,9 +715,9 @@ Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken",
                 if changed:
                     bad = check_all(script, sheet, style, focus, ask)
         if not bad:
-            return finish(script, sheet, focus, ask=ask)
+            return finish(script, sheet, focus)
         if all(is_soft(x) for x in bad):                     # style remarks and the model meaning check are advisory: they never block a script by themselves
-            return finish(script, sheet, focus, [f"style remark (not blocking): {x}"[:200] for x in bad[:3]], ask=ask)
+            return finish(script, sheet, focus, [f"style remark (not blocking): {x}"[:200] for x in bad[:3]])
         scriptlessons.record(bad)
         fixes = "Your last script was rejected: " + "; ".join(bad[:6]) + ". Fix exactly these and keep everything else."
     raise ValueError("no valid script after targeted repairs - " + fixes[:300])

@@ -92,7 +92,7 @@ def _merge(table, key, model, disk):
                 v = float(e.get(f) or 0)
             except (TypeError, ValueError):
                 continue                      # a foreign or hand-edited file never crashes a call
-            if v > st.get(f, 0):
+            if v > st.get(f, 0) and v < time.time() + 7 * 86400 and v == v:      # finite and sane: a huge or NaN value in a foreign file never reaches time.sleep
                 st[f] = v
     return st
 

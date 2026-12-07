@@ -209,7 +209,7 @@ def score_hook(text):
 
 
 HI_EXTRA = re.compile(r"\b(apni|apna|apne|rakhte|rakhta|rakhti|jata|jaata|jate|jaate|raha|rahe|rahi|kare|karen|hoga|hogi|honge|koi|maan|na|aaye|aaya|baje|raat|gyarah|wala|wali|wale|sirf|bhi|abhi|phir|kuch|sab|jab|yahan|wahan|mera|meri|mere|hum|humein|dekho|suno|dhundh\w*|mushkil|wajah|shayad|aapka|aapki|aapke|aapko|aap|tum|tumhara|tumhari|yeh|woh|iss|uss|isse|usse|kyun|kaise|kaun|kitna|kitne|kitni|kahan|kab|magar|lekin|toh|hi|bas|zaroor|zaroorat|chahiye|chahte|karna|karni|karne|karte|karti|karta|karo|kiya|kiye|hota|hoti|hote|hua|hui|hue|raha|gaya|gayi|gaye|milta|milti|milte|milega|milegi|dete|deta|lena|lete|leta|jaana|jao|aao|aana|aata|aati|aate|batao|bataiye|dekhna|dekhte|sochna|sochte|samajh\w*|pata|logon|ghar|dukaan|dukan|paisa|paise|rupaye|rupay|zyada|jyada|bahut|thoda|thodi|sabse|sabhi|saari|saare|poora|poori|pehle|pehla|phir|baad|saath|liye|wala|waala|waali|ek|chaar|paanch|nahi|nahin|haan|accha|achha|theek|sahi|galat|asli|naya|nayi|purana|purani|bada|badi|chhota|chhoti)\b", re.I)      # Hindi words the main list misses; no list is ever complete, so hook_fits also needs real English function words
-EN_WORDS = frozenset("a an the with without can your you is are of to in on at and or for no not only every each most still while when that this it its by from will would lose loses cost costs but than into out".split())
+EN_WORDS = frozenset("who after because as many if before more than has have a an the with without can your you is are of to in on at and or for no not only every each most still while when that this it its by from will would lose loses cost costs but than into out".split())
 
 
 def hook_fits(text) -> bool:

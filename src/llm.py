@@ -103,7 +103,7 @@ def _merge(table, key, model, disk):
                 v = float(e.get(f) or 0)
             except (TypeError, ValueError):
                 continue                      # a foreign or hand-edited file never crashes a call
-            if v > st.get(f, 0):
+            if v > st.get(f, 0) and v < time.time() + 7 * 86400 and v == v:      # finite and sane: a huge or NaN value in a foreign file never reaches time.sleep
                 st[f] = v
     return st
 
@@ -466,7 +466,8 @@ def _groq(prompt, system="", model=None, temperature=0.6):
             return _chat("https://api.groq.com/openai/v1/chat/completions", key, prompt, system, model, temperature,
                          tries=1)        # one call per key: a 429 rests the key, the rotation and the fallback chain are the retry (a repeat on a daily cap only burns calls)
         except RateLimited as e:
-            groq_cool(key, model, e)
+            if "out of time" not in str(e):          # running out of time says nothing about the key: do not rest a healthy key
+                groq_cool(key, model, e)
             if n == len(ks):
                 raise
     raise RuntimeError("GROQ_API_KEY is not set")

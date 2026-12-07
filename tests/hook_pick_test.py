@@ -44,4 +44,5 @@ sw.llm.ask_json = lambda ask, prompt, system: {"hook": good}
 r = sw.finish({**mk(), "hook_formula": "old"}, {"facts": []}, {"name": "x"}, ask=object())
 assert r["hook_formula"] != "old" and r["hooks"][0]["text"] == good
 assert sw.hook_fits("Close the tab on your old website and a guest still has nowhere to book tonight.")      # English words that look Hindi ("tab") are not rejected
+assert sw.hook_fits("Cafe owners lose 40% of enquiries after 9 pm because nobody replies fast.") and sw.hook_fits("Gym owners who reply on WhatsApp in 5 minutes win twice as many trial sign ups.")
 print("hook pick ok")

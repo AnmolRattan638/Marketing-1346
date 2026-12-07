@@ -123,6 +123,10 @@ def test_foreign_state_file_and_hourly_cap():
     for bad in ('{"x|m": "str"}', '{"%s|m": {"until": "x", "last": null}}' % llm._sig("a", "m")[:12], "[1,2]", "", "not json"):
         open(os.environ["GROQ_STATE_FILE"], "w").write(bad)
         assert llm.groq_pick("m") == ["a"] and groqkeys.pick("m") == ["a"]       # a hand-edited or foreign file never crashes a call
+    open(os.environ["GROQ_STATE_FILE"], "w").write('{"%s": {"until": 0, "last": Infinity}}' % llm._sig("a", "m"))
+    llm.GROQ_PACE = 0; groqkeys.PACE = 0
+    llm.groq_pace("a", "m"); groqkeys.pace("a", "m")                              # an Infinity in a foreign file never reaches time.sleep
+    llm.GROQ_PACE = 6.2; groqkeys.PACE = 6.2; _reset(); llm._GSTATE.clear()
     llm.groq_cool("a", "m", "Limit 7200, audio seconds per hour (ASH)")
     assert llm._GSTATE[("a", "m")]["until"] - time.time() > 3600                  # an hourly cap rests the key long, not 65 s
 

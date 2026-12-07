@@ -1,0 +1,202 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Salon owner ko WhatsApp reply mein roz thirty minute lagte hain, kya aap bhi aise time lose kar rahe hain?",
+    "hooks": [
+      {
+        "text": "A salon owner who misses thirty minutes daily on WhatsApp replies loses clients.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Salon owner ko WhatsApp reply mein roz thirty minute lagte hain, kya aap bhi aise time lose kar rahe hain?",
+        "screen": "Roz thirty minute WhatsApp reply?",
+        "visual": "Salon owner waiting, clock ticking",
+        "emotion": "warm",
+        "steps": [
+          "Salon owner waits for WhatsApp reply",
+          "Loses thirty minutes daily",
+          "Kya aap bhi lose kar rahe hain?"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek local cafe ko WhatsApp par 21 October ko message kiya, lekin 23 November tak koi reply nahi aaya?",
+        "screen": "Cafe ko 21 Oct message, reply?",
+        "visual": "WhatsApp chat to cafe, sent message, no reply, calendar dates",
+        "emotion": "warm",
+        "steps": [
+          "Message sent to local cafe",
+          "No reply till 23 November",
+          "Kyun reply nahi aaya?"
+        ],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein hoti hain, teesri sabse zyada log miss kar dete hain...",
+        "screen": "Three things decide loss",
+        "visual": "Animated list of three items appearing",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle chatbot install karo, kyunki har message instantly reply ho jayega.",
+        "screen": "Install AI chatbot",
+        "visual": "Phone showing chatbot setup screen",
+        "emotion": "excited",
+        "steps": [
+          "Pehle chatbot install karo",
+          "kyunki har message instantly reply ho jayega"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Har din aap same answer 40 baar type karte hain. Har baar aap kuch minute waste karte hain.",
+        "screen": "40 baar type, minutes waste",
+        "visual": "Person typing same reply repeatedly, timer counting minutes",
+        "emotion": "warm",
+        "steps": [
+          "Type same answer 40 times daily",
+          "Waste minutes each time"
+        ],
+        "facts": [
+          "f1"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Aapke messages manually reply hote hain. Isse leads slip ho jate hain.",
+        "screen": "Manual replies cause leads slip",
+        "visual": "Manual chat reply, lead icon fading away",
+        "emotion": "warm",
+        "steps": [
+          "Messages replied manually",
+          "Leads slip away"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment BOT to get a one-page checklist of essential WhatsApp bot questions. The full breakdown is in today's carousel.",
+        "screen": "Comment BOT for checklist",
+        "visual": "Text bubble with 'Comment BOT'",
+        "emotion": "calm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment BOT to get a one-page checklist of essential WhatsApp bot questions. The full breakdown is in today's carousel.",
+    "linkedin_english": "Salon owners often waste minutes typing the same replies and miss leads. An AI WhatsApp chatbot can answer instantly, 24/7, so no enquiry goes unanswered. Comment BOT to receive a one‑page checklist of essential bot questions for your business.",
+    "marketing": {
+      "keyword": "BOT",
+      "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Typing the same answer forty times a day costs minutes on each one.",
+        "figure": "40",
+        "source": "chatmitra.com",
+        "title": "WhatsApp Business Quick Replies: 60 Templates and Setup Guide",
+        "url": "https://chatmitra.com/blog/whatsapp-business-quick-replies/",
+        "date": "2026-10-31",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "85% of office workers resend the same messages or information at least once a week.",
+        "figure": "85%",
+        "source": "vengreso.com",
+        "title": "How to Use Text Expander Tools: Setup, Tips and Fixes",
+        "url": "https://vengreso.com/blog/how-to-use-text-expander",
+        "date": "2026-10-23",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "69% of office workers resend the same messages or information daily.",
+        "figure": "69%",
+        "source": "vengreso.com",
+        "title": "How to Use Text Expander Tools: Setup, Tips and Fixes",
+        "url": "https://vengreso.com/blog/how-to-use-text-expander",
+        "date": "2026-10-23",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Answers to repeated questions can be stored on a single page with two or three lines per answer.",
+        "figure": "2-3",
+        "source": "baseworks.in",
+        "title": "You answer the same question ten times",
+        "url": "https://www.baseworks.in/insights/you-answer-the-same-question-ten-times",
+        "date": "2026-11-01",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Typing the same price list for the twentieth time slows down replies.",
+        "figure": "20",
+        "source": "zapext.com",
+        "title": "Quick replies on WhatsApp Web: Business shortcuts, saved replies and 15 templates Zapext Blog",
+        "url": "https://www.zapext.com/en/blog/whatsapp-web-quick-replies",
+        "date": "2026-10-25",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A saved quick reply provides the same correct answer every time, typed once.",
+        "figure": null,
+        "source": "whatchimp.com",
+        "title": "Quick reply messages for business: 40+ WhatsApp templates",
+        "url": "https://whatchimp.com/whatsapp-templates/quick-reply-messages-for-business/",
+        "date": "2026-11-08",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Each time you retype the same answer, it may differ slightly.",
+        "figure": null,
+        "source": "chatmitra.com",
+        "title": "WhatsApp Business Quick Replies: 60 Templates and Setup Guide",
+        "url": "https://chatmitra.com/blog/whatsapp-business-quick-replies/",
+        "date": "2026-10-31",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Using quick replies reduces typos, especially when you’re tired at the end of the day.",
+        "figure": null,
+        "source": "whatchimp.com",
+        "title": "Quick reply messages for business: 40+ WhatsApp templates",
+        "url": "https://whatchimp.com/whatsapp-templates/quick-reply-messages-for-business/",
+        "date": "2026-11-08",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "Typing the same answer twenty times a week vs. typing it once",
+    "service": "chatbot",
+    "keyword": "BOT",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (aap, bhi, hain, ko); the body stays Hinglish",
+      "style remark (not blocking): poke: sentences: 'Maine ek local cafe ko WhatsApp...' has 20 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cu"
+    ]
+  },
+  "service": "chatbot",
+  "slot": "2"
+}

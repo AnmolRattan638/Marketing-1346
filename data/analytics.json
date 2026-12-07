@@ -3423,9 +3423,17 @@
         "linkedin": 76,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-07",
+      "followers": {
+        "instagram": 8,
+        "linkedin": 76,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-06T20:33:18+00:00"
+  "updated_at": "2026-12-07T08:16:28+00:00"
 }

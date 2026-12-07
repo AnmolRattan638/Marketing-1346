@@ -1,4 +1,5 @@
-- Rotate hook styles: lead-gen posts show contrast (1.44x) and question (1.34x) work best; try contrast next.
-- Avoid repeating 'manual research' myth-bust and 'perfect client on Maps' phrasing — used recently.
-- Carousel formats (self-test-signs, myth-bust) outperform images; use carousel for lead-gen sheet explanation.
-- Every post must read like a developer sharing real work, never an ad. No demos, samples, or niche targeting.
+- Hook style to try next: **contrast** (top3 earns 0% of contrast per reach). Rotate away from question/top3 used in last three animated_ads posts.
+- Avoid repeating "phone photo" or "looks like every other ad" angles; they’ve run twice in two weeks.
+- Use carousel format over single image (image earns 0% of carousel per reach).
+- Keep tone as a developer showing real work: describe how an AI animated ad is built, not a sales pitch.
+- No demos, free samples, or guaranteed results. Only offer: pay after approval or a short DM conversation.

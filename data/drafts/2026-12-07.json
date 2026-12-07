@@ -1,0 +1,658 @@
+{
+  "id": "2026-12-07-58542d",
+  "date": "2026-12-07",
+  "created_at": "2026-12-07T12:16:26+00:00",
+  "status": "pending",
+  "service": "animated_ads",
+  "topic": "A static 'Sale' flyer vs. an AI animated offer: Why one blends in and the other breaks the scroll.",
+  "idea_id": null,
+  "problem_id": "low-engagement-on-discount-announcements",
+  "angle_type": "comparison",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "low-engagement-on-discount-announcements",
+    "angle_type": null,
+    "hook_style": "contrast"
+  },
+  "hooks": [
+    {
+      "style": "comparison",
+      "text": "Imagine you post a plain ‘Sale’ flyer on Instagram"
+    },
+    {
+      "style": "myth",
+      "text": "Shop owners: Myth—static ads work. Fact—AI motion creates urgency."
+    },
+    {
+      "style": "value",
+      "text": "Shop owners: Value—Add timed text pops, get more inquiries fast."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "comparison",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Animated ads generate up to 41% more engagement than static ads.",
+        "figure": "41%",
+        "source": "eilandigital.com",
+        "title": "Why Animated Ads Are Replacing Static Ads in 2026 Eilan Digital",
+        "url": "https://eilandigital.com/newsletter/why-businesses-are-switching/",
+        "date": "2026-01-08",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "In Meta’s Create to Convert tests, adding light motion to still ads produced a positive result for 69% of brands across 49 studies.",
+        "figure": "69%",
+        "source": "knowlify.com",
+        "title": "Do Animated Ads Work on Facebook and Instagram? Knowlify",
+        "url": "https://knowlify.com/articles/do-animated-ads-work-on-meta",
+        "date": "2026-10-26",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Vertical video with audio cost 34.5% less per result than image ads in Reels, according to Meta’s split‑test analysis.",
+        "figure": "34.5%",
+        "source": "knowlify.com",
+        "title": "Do Animated Ads Work on Facebook and Instagram? Knowlify",
+        "url": "https://knowlify.com/articles/do-animated-ads-work-on-meta",
+        "date": "2026-10-26",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Animated display ads achieve a 42% higher engagement rate than static creatives in the same placements on the Google Display Network.",
+        "figure": "42%",
+        "source": "cybertizemedia.com",
+        "title": "Animation Ads Deliver 42% Higher Engagement Than Static Creatives : Cybertize Media Productions",
+        "url": "https://cybertizemedia.com/insight/animation-ads-deliver-42-higher-engagement-than-static-creatives/",
+        "date": "2026-07-08",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Platforms such as Instagram, Facebook and TikTok give higher visibility to animated posts than to static ones.",
+        "figure": null,
+        "source": "eilandigital.com",
+        "title": "Why Animated Ads Are Replacing Static Ads in 2026 Eilan Digital",
+        "url": "https://eilandigital.com/newsletter/why-businesses-are-switching/",
+        "date": "2026-01-08",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "The global motion‑graphics market was worth about USD 71.68 billion in 2023 and is forecast to reach USD 177.50 billion by 2033, growing at a 12% annual rate.",
+        "figure": "USD 71.68 billion",
+        "source": "eilandigital.com",
+        "title": "Why Animated Ads Are Replacing Static Ads in 2026 Eilan Digital",
+        "url": "https://eilandigital.com/newsletter/why-businesses-are-switching/",
+        "date": "2026-01-08",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Static ads tend to blend into social‑media feeds, making them less likely to capture user attention compared with animated ads.",
+        "figure": null,
+        "source": "eilandigital.com",
+        "title": "Why Animated Ads Are Replacing Static Ads in 2026 Eilan Digital",
+        "url": "https://eilandigital.com/newsletter/why-businesses-are-switching/",
+        "date": "2026-01-08",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "dropped": 1,
+    "topic": "A static 'Sale' flyer vs. an AI animated offer: Why one blends in and the other breaks the scroll."
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗦𝗧𝗔𝗧𝗜𝗖 𝗣𝗛𝗢𝗧𝗢 𝗩𝗦 𝗔𝗜 𝗠𝗢𝗧𝗜𝗢𝗡 𝗔𝗗: 𝗪𝗛𝗔𝗧 𝗖𝗛𝗔𝗡𝗚𝗘𝗦 𝗜𝗡 𝟯 𝗦𝗘𝗖𝗢𝗡𝗗𝗦?\n→ Static image ruk jata hai, motion ad nazar aa jata hai 📱\n→ Offer ek second mein samajh aane mein madad milti hai, overload kam hota hai\n→ Text pop timing aur motion path se CTA par dhyan jata hai\n𝗠𝗢𝗧𝗜𝗢𝗡 𝗔𝗗 𝗖𝗧𝗔\nComment 𝗔𝗗𝗦 aur main aapke DM mein service fit hone ke baare mein baat karunga 🙂 Pay after approval.\n\n#SmallBusinessIndia #AIAds #MotionAds #InstagramAds #SmallBizIndia",
+    "linkedin": "I wait for a client to say yes before I name them in public.\n\nI do not put a client's name on my profile or in a post until they agree. It is a small thing, but it changes how people trust me. I learned that permission matters more than visibility.\n\nAsking is part of the job. I try to ask in a way that feels natural to the client, not like a form they have to sign.\n\nSome clients want to review the words I will use. Others are happy with a short message. I let them choose how the conversation goes.\n\nA public name should come from the client, not from my excitement to share the work.\n\nHow do you ask for permission before sharing a client's name?",
+    "bluesky": "A static sale flyer blends into the feed. An AI motion ad uses timed text pops to help catch the eye within a few seconds. I build short animated ads for Instagram and Facebook. DM ADS if you want to talk about whether it fits your business. Pay after approval. #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build short animated ads for Instagram and Facebook. What do you want customers to do after seeing it, call, WhatsApp, or visit your page? Pricing is INR 999, 1,499 or 2,199 depending on scope, and payment is only after you approve the work. Want to share more about your offer?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for asking. I make motion ads for any small business that uses Instagram or Facebook to talk to customers. What do you sell, and what is the main offer you want to show?"
+    },
+    {
+      "if_they_say": "can I see a demo or sample?",
+      "reply": "Hi, I don't share demos or samples. I can explain how it works: your offer is broken into one-idea-per-second beats with timed text and motion, then rendered for a phone screen. What does your business sell, and do you want customers to call or WhatsApp you?"
+    }
+  ],
+  "image": {
+    "prompt": "A matte‑white smartphone with a brushed‑aluminum frame and glass front displays an animated sale banner pulsing blue, resting on a light oak desk. The phone fills the upper two‑thirds of the frame, shot from an eye‑level angle, leaving a lower 40 % for headline overlay. Daylight streams from a left‑side window, casting shadows, while a blue rim light outlines the device. A potted succulent and a white ceramic mug sit in the foreground; oak grain forms midground, and the background blurs a window glow. Warm neutrals of oak and ivory are accented by the blue screen glow, creating a focused, tech‑savvy mood. Shot with a 50 mm prime at f/1.8, shallow depth of field highlights the brushed aluminum texture, glass reflections, and dust motes catching the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-07.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "low-engagement-on-discount-announcements",
+      "angle_type": "contrast",
+      "style": "bold",
+      "headline": "Static sale posts blend in. Motion breaks the scroll.",
+      "highlight": [
+        "breaks the scroll"
+      ],
+      "sub": "Building depth into flat images using AI animation.",
+      "cta": "Comment \"ADS\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "bright-desk"
+  },
+  "carousel": {
+    "flavor": "scenario-story",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-07.jpg",
+      "data/media/2026-12-07-s2.jpg",
+      "data/media/2026-12-07-s3.jpg",
+      "data/media/2026-12-07-s4.jpg",
+      "data/media/2026-12-07-s5.jpg",
+      "data/media/2026-12-07-s6.jpg",
+      "data/media/2026-12-07-s7.jpg"
+    ],
+    "alts": [
+      "Imagine you post a plain ‘Sale’ flyer on Instagram",
+      "Slide 2 of 7: Static flyer gets lost in the scroll. Because the image doesn’t move, eyes keep scrolling. The offer stays invisible, so clicks stay low.",
+      "Slide 3 of 7: Bold text still misses fast scrollers. The feed moves quickly; static text appears for a split second, often before the eye lands, so the offer never registers.",
+      "Slide 4 of 7: AI timed text pops as the user scrolls. We program the animation to show one idea per second, matching how fast most users swipe, so the message appears just as it comes into view.",
+      "Slide 5 of 7: Motion points to the CTA. The animated arrow or highlight moves toward the ‘Shop Now’ button, giving a visual cue that stops scrolling and encourages a tap.",
+      "Slide 6 of 7: How we build the ad. Choose a motion path, set pop timings, render the 20‑second clip, send for your approval, then you can post it directly.",
+      "Slide 7 of 7: Comment ADS. Leave a comment with the word ADS and I’ll DM you a checklist that shows what a 20‑second animated ad should include for your business."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Imagine you post a plain ‘Sale’ flyer on Instagram",
+        "body": "Aap likes ka intezar kar rahe ho, par feed tezi se scroll hota hai."
+      },
+      {
+        "role": "problem",
+        "headline": "Static flyer gets lost in the scroll",
+        "body": "Because the image doesn’t move, eyes keep scrolling. The offer stays invisible, so clicks stay low."
+      },
+      {
+        "role": "problem",
+        "headline": "Bold text still misses fast scrollers",
+        "body": "The feed moves quickly; static text appears for a split second, often before the eye lands, so the offer never registers."
+      },
+      {
+        "role": "solution",
+        "headline": "AI timed text pops as the user scrolls",
+        "body": "We program the animation to show one idea per second, matching how fast most users swipe, so the message appears just as it comes into view."
+      },
+      {
+        "role": "solution",
+        "headline": "Motion points to the CTA",
+        "body": "The animated arrow or highlight moves toward the ‘Shop Now’ button, giving a visual cue that stops scrolling and encourages a tap."
+      },
+      {
+        "role": "solution",
+        "headline": "How we build the ad",
+        "body": "Choose a motion path, set pop timings, render the 20‑second clip, send for your approval, then you can post it directly."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment ADS",
+        "body": "Leave a comment with the word ADS and I’ll DM you a checklist that shows what a 20‑second animated ad should include for your business."
+      }
+    ],
+    "scene_prompts": {
+      "2": "Two hands gently hold the bottom edge of a matte‑white flyer trimmed with a soft‑blue stripe, the paper crumpled and glossy, placed in the upper 55% of the frame and viewed from above; the lower 45% recedes into a dark area for text. Daylight pours from a left window, while a blue rim light outlines the flyer. The scene rests on a light wooden desk with grain and a ceramic mug. A translucent pastel‑blue wave drifts across the flyer, hinting at a scroll. A high‑contrast muted neutral palette of warm wood, soft gray and white with a single soft‑blue accent conveys quiet frustration. Captured with an 85 mm lens at f/1.8, shallow depth of field keeps the flyer and hands crisp, showing brushed wood grain and dust in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a pair of hands, thumb flicking on a matte‑black laptop’s glass trackpad. hands occupy the upper 55% from a slight high angle, leaving the lower 45% dark for overlay. natural daylight streams from a left window, casting soft shadows, with a cool soft‑blue rim on the thumb and a soft‑blue bold ribbon streaking across, signifying missed fast‑scroll text. a light wooden desk anchors the foreground, the laptop’s dark glowing interface sits midground, and a blurred window glow recedes behind. muted warm neutrals with a soft‑blue accent, conveying fleeting kinetic urgency. 85mm lens at f/1.8, shallow depth of field, crisp focus on hand, brushed metal laptop edges, wood grain, dust motes lit. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "A matte‑black laptop with metal hinges and a dark screen is surrounded by soft‑blue text bubbles that pop as if timed to a scroll, while user’s hands, seen from behind, rest on trackpad; laptop and hands fill upper 55% of the frame, captured at eye level, leaving a calm, darkened lower 45% for text; a diffused key light from front‑left at 45° casts gentle shadows, and a thin rim of soft‑blue light highlights the bubbles; a white ceramic mug on a metal slab, and a dark matte wall fades into a subtle gradient; charcoal, warm walnut and cool slate palette with a soft‑blue accent evokes calm efficiency; shot with an 85mm lens at f/1.8, shallow depth isolates laptop and hands, rendering metal and glass detail while background blurs into bokeh. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A matte‑black laptop with a glowing screen rests on a light wooden desk, its metal body reflecting light; hands rest on the keyboard, seen from behind in the upper 55% of the frame, while a blue holographic arrow arcs from the display down to a faint glowing circle in lower dark area, suggesting a CTA. View is above eye level, illuminated by daylight from a left window that adds tones and a cool blue rim on arrow. A white ceramic mug and a small green plant sit nearby, and a blurred window backdrop adds depth. Palette blends neutral wood, muted gray and daylight with soft‑blue accent, evoking calm, organized progress. Shot with an 85 mm lens at f/1.8, shallow depth of field renders laptop surface crisp, with dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "relaxed hands, one on a matte‑black laptop keyboard, the other shaping a soft‑blue holographic motion path arcing above the screen; hands and floating path fill the upper half, seen from an overhead view, leaving the lower area blurred for text; warm daylight from a left window as key light, while the hologram emits a blue glow outlining the hands and casting shadows on the desk; a light wooden desk supports the laptop, a window behind supplies natural light, and a neutral wall recedes; warm wood and muted gray with a soft‑blue accent, evoking calm, organized progress; 85mm lens at f/1.8, shallow depth of field keeps hands and hologram sharp, laptop chassis shows brushed metal, dust motes glint in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "question",
+  "linkedin_topic": "feature-a-client",
+  "video": {},
+  "factcheck": {
+    "ok": true,
+    "issues": [
+      "Instagram post offered a free one-page checklist, which is not allowed; Instagram post lacked the required \"pay after approval\" phrase; Instagram post contained absolute outcome claims (\"overload nahi hota\" and \"Offer ek second mein samajh aati hai\"); Instagram heading implied a checklist; Bluesky post lacked the required \"pay after approval\" phrase; Bluesky post contained an absolute outcome claim (\"catch the eye in three seconds\")"
+    ],
+    "revised": {
+      "instagram": "**STATIC PHOTO VS AI MOTION AD: WHAT CHANGES IN 3 SECONDS?**\n→ Static image ruk jata hai, motion ad nazar aa jata hai 📱\n→ Offer ek second mein samajh aane mein madad milti hai, overload kam hota hai\n→ Text pop timing aur motion path se CTA par dhyan jata hai\n**MOTION AD CTA**\nComment **ADS** aur main aapke DM mein service fit hone ke baare mein baat karunga 🙂 Pay after approval.\n\n#SmallBusinessIndia #AIAds #MotionAds #InstagramAds #SmallBizIndia",
+      "bluesky": "A static sale flyer blends into the feed. An AI motion ad uses timed text pops to help catch the eye within a few seconds. I build short animated ads for Instagram and Facebook. DM ADS if you want to talk about whether it fits your business. Pay after approval. #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "SVG Animation in 2026: Capabilities & Best Practices AdSights",
+      "url": "https://www.adsights.ai/blog/topics/creative-strategy/svg-animation-capabilities-and-best-practices",
+      "domain": "adsights.ai",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Shopify Video Ad Examples for Small Brands That Convert · FrameNotion",
+      "url": "https://framenotion.com/blog/shopify-video-ad-examples-for-small-brands",
+      "domain": "framenotion.com",
+      "date": "2026-10-23",
+      "provider": "exa"
+    },
+    {
+      "title": "Animation Draw: Flip Maker - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.animationlab.draw.animte.art",
+      "domain": "play.google.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Why Animated Ads Are Replacing Static Ads in 2026 Eilan Digital",
+      "url": "https://eilandigital.com/newsletter/why-businesses-are-switching/",
+      "domain": "eilandigital.com",
+      "date": "2026-01-08",
+      "provider": "exa"
+    },
+    {
+      "title": "Do Animated Ads Work on Facebook and Instagram? Knowlify",
+      "url": "https://knowlify.com/articles/do-animated-ads-work-on-meta",
+      "domain": "knowlify.com",
+      "date": "2026-10-26",
+      "provider": "exa"
+    },
+    {
+      "title": "Product Image to Video AI Ads: India Workflow Guide IndianUGC",
+      "url": "https://indianugc.com/blog/product-image-to-video-ai-ads-india",
+      "domain": "indianugc.com",
+      "date": "2026-06-13",
+      "provider": "exa"
+    },
+    {
+      "title": "Linux Foundation Newsletter: June 2026",
+      "url": "https://www.linuxfoundation.org/blog/linux-foundation-newsletter-june-2026",
+      "domain": "linuxfoundation.org",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Animation Ads Deliver 42% Higher Engagement Than Static Creatives : Cybertize Media Productions",
+      "url": "https://cybertizemedia.com/insight/animation-ads-deliver-42-higher-engagement-than-static-creatives/",
+      "domain": "cybertizemedia.com",
+      "date": "2026-07-08",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 9,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 351.0,
+        "reach_p50": 723.0,
+        "reach_p90": 1579.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'language_exclusion', 'severity': 'medium', 'description': 'The copy is primarily in Hindi with only a few ",
+          "{'category': 'gendered_language', 'severity': 'low', 'description': 'The sentence \"main aapke DM mein service fit hone k"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 5.0,
+          "educational": 6.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 5.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 348,
+            "share": 3,
+            "like": 4,
+            "reply": 1
+          },
+          "engagement_rate": 0.0225,
+          "by_role": {
+            "public": {
+              "n": 8,
+              "avg_sentiment": 0.569,
+              "share_rate": 0.375
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 5.1
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 4.9
+          },
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 4.4
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 12.4,
+        "breakout_probability": 0.0,
+        "reach_p10": 448.0,
+        "reach_p50": 864.0,
+        "reach_p90": 1828.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 7.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 6.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 349,
+            "share": 3,
+            "like": 2
+          },
+          "engagement_rate": 0.0141,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.776,
+              "share_rate": 0.6
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 209.0,
+        "reach_p50": 431.0,
+        "reach_p90": 955.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 5.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 357,
+            "share": 3,
+            "like": 4,
+            "reply": 1
+          },
+          "engagement_rate": 0.0219,
+          "by_role": {
+            "public": {
+              "n": 8,
+              "avg_sentiment": 0.624,
+              "share_rate": 0.375
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.99,
+          "lift_pct": 18.6,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.08,
+          "lift_pct": -2.3,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Remove the free checklist offer; change DM line to only offer a short conversation (e.g., 'Comment ADS for a quick chat on whether a motion ad fits your business'). Sharpen the hook to a concrete pain point or myth.",
+      "linkedin: Rewrite to market AI motion ads (or another service) in plain sentences; add a DM call with keyword (e.g., 'DM ADS for honest advice') and national hashtags.",
+      "bluesky: Remove the free checklist offer; change DM line to only offer a short conversation (e.g., 'DM ADS for a quick chat on whether a motion ad fits your business'). Sharpen the first line."
+    ],
+    "before": {
+      "instagram": 1.8,
+      "linkedin": 12.4,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 12.4,
+      "bluesky": 10.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED google:gemini-3.7-flash (HTTP 503)",
+      "FAILED gemini: all its models",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9034, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8312, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8614, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9428, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 5.7,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "503",
+        "seconds": 8.1,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8954, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3649, Req"
+      }
+    ]
+  }
+}

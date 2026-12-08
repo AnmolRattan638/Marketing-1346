@@ -28,7 +28,24 @@ else: raise AssertionError("calendar never chosen")
 d, g = run(gp(heading="Teen kaam", items=["Pehla", "Doosra", "Teesra"]), seed="a", )
 spec = O.spec_for("steps", gp(items=["Pehla", "Doosra", "Teesra"]), 7.0)
 assert [s["title"] for s in spec["props"]["steps"]] == ["Pehla", "Doosra", "Teesra"] and all(s["text"] == "" for s in spec["props"]["steps"])
-assert 14 <= spec["props"]["stagger"] <= 36
+assert spec["props"]["stagger"] == O.STEP_PER
+# timing: the motion's key moments are warped onto the spoken times of the items (gp.times.items), whatever the scene length
+def at(w, mf):                                                                           # scene second at which the motion reaches frame mf
+    return next(sf for sf, m in w if m == mf) / 30
+g2 = gp(heading="Teen kaam", items=["Pehla", "Doosra", "Teesra"]); g2["times"]["items"] = [1.2, 2.9, 4.1]
+w = O.spec_for("steps", g2, 8.0)["warp"]
+assert [at(w, O.STEP_T0 + O.STEP_PER * i) for i in range(3)] == [1.2, 2.9, 4.1]
+g2["times"]["items"] = [2.0, 5.0, 7.0]; w = O.spec_for("steps", g2, 12.0)["warp"]
+assert [at(w, O.STEP_T0 + O.STEP_PER * i) for i in range(3)] == [2.0, 5.0, 7.0]
+gm = gp(heading="Sach kya hai", items=["Claim", "Correction"]); gm["times"]["items"] = [1.5, 4.0]
+w = O.spec_for("myth", gm, 7.0)["warp"]; assert at(w, O.MYTH_FLIP) == 4.0 and at(w, O.MYTH_SETTLED) == 1.5 and 1.5 < at(w, O.MYTH_STAMP) < 4.0
+gc = gp(heading="Seedhi booking", items=["Direct", "Date", "Room"], chips=["Book"]); gc["times"]["items"] = [1.2, 3.0, 4.6]
+w = O.spec_for("calendar", gc, 7.0)["warp"]; assert (at(w, O.CAL_DAY), at(w, O.CAL_SLOT), at(w, O.CAL_CONFIRM)) == (1.2, 3.0, 4.6)
+for w in (O.spec_for("calendar", gc, 7.0)["warp"], O.spec_for("myth", gm, 7.0)["warp"]):  # scene frames and motion frames both strictly increase
+    assert all(b[0] > a[0] and b[1] > a[1] for a, b in zip(w, w[1:])) and w[0][0] >= 3
+# an item spoken too late for its moment to finish: not an Opus scene
+gl = gp(heading="Teen kaam", items=["Pehla", "Doosra", "Teesra"]); gl["times"]["items"] = [5.0, 5.8, 6.6]
+assert O.spec_for("steps", gl, 7.0) is None or O.spec_for("steps", gl, 7.0)["warp"][-1][0] / 30 <= 6.5
 # a figure is the counter's job, one item is not enough, a short scene is skipped
 assert not run(gp(heading="850+ leads", items=["a", "b", "c"]))[0]
 assert O.spec_for("steps", gp(items=["only"]), 7.0) is None

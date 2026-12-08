@@ -1,6 +1,7 @@
 import React from "react";
 import { OPUS } from "./registry";
 import { THEME } from "../graphics/theme";
+import { WarpContext, makeWarp } from "../warp/remotion-warp";
 
 // Renders one imported Opus motion full-frame. `props` overrides the motion's defaults (text, data) and the colour props the motion declares are painted from the reel's
 // palette (THEME) unless the caller sets them. Defaults carry demo words, so callers must pass every text prop they use (agent/opus.py does).
@@ -18,9 +19,10 @@ export const themeColors = (colorProps: string[]): Record<string, string> => {
   return out;
 };
 
-export const OpusScene: React.FC<{ id: string; props?: Record<string, unknown>; colorProps?: string[] }> = ({ id, props = {}, colorProps = [] }) => {
+export const OpusScene: React.FC<{ id: string; props?: Record<string, unknown>; colorProps?: string[]; warp?: number[][] }> = ({ id, props = {}, colorProps = [], warp }) => {
   const def = OPUS[id];
   if (!def) return null;
   const C = def.component as React.FC<any>;
-  return <C {...def.defaultProps} {...themeColors(colorProps)} {...props} />;
+  const scene = <C {...def.defaultProps} {...themeColors(colorProps)} {...props} />;
+  return warp && warp.length ? <WarpContext.Provider value={makeWarp(warp)}>{scene}</WarpContext.Provider> : scene;
 };

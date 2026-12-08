@@ -159,6 +159,7 @@ def resolve_graphic(scene: dict, words: list[dict], seconds: float) -> dict | No
         "kicker": str(g.get("kicker") or "")[:40],
         "heading": (f"{g.get('heading') or ''} {g.get('heading2') or ''}".strip()[:60] if layout == "inverse" else str(g.get("heading") or "")[:30]),
         "heading2": str(g.get("heading2") or "")[:30],
+        "illustrative": bool(g.get("illustrative")),      # an EXAMPLE scene: its figures are a spoken hypothetical, drawn with an EXAMPLE tag
         "ghost": str(g.get("ghost") or g.get("heading") or "")[:12],
         "chips": chips,
         "items": items if layout in ("strike", "tiles") else [],

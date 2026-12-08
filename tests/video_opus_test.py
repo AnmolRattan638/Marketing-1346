@@ -63,3 +63,18 @@ lst = [gp(heading=f"Kaam {i}", items=["Ek", "Do", "Teen"]) for i in range(8)]
 voiced = [(f"s{i}", {}, 7.0, None, []) for i in range(8)]
 assert len(O.apply({f"s{i}": lst[i] for i in range(8)}, voiced, cfg, "x")) <= cfg["opus"]["max_per_video"]
 print("video_opus_test OK")
+
+# EXAMPLE scenes: spoken hypothetical figures become a funnel, only when the scene is flagged illustrative
+import random as _r
+ge = gp(heading="Maan lo 100 guests", items=["100 search", "30 click", "8 enquiry", "2 booking"], kicker="Ek hotel ka din"); ge["times"]["items"] = [1.4, 2.6, 3.8, 5.0]
+assert O.stages_of(["100 search", "30 click", "8 enquiry", "2 booking"])[3] == {"label": "booking", "value": 2}
+assert O.stages_of(["100 search", "300 click", "8 enquiry"]) is None and O.stages_of(["100 search", "30 click"]) is None and O.stages_of(["search", "click", "book"]) is None
+assert O.choose(ge, "", 7.5, _r.Random(1)) != "funnel"                                    # figures on a scene that is not an EXAMPLE are never drawn as a funnel
+ge["illustrative"] = True
+assert O.choose(ge, "", 7.5, _r.Random(1)) == "funnel"
+sp = O.spec_for("funnel", ge, 7.5)
+assert [s["value"] for s in sp["props"]["stages"]] == [100, 30, 8, 2] and sp["id"] == "funnel-conversion"
+assert [next(sf for sf, m in sp["warp"] if m == O.FUN_T0 + O.FUN_PER * i) / 30 for i in range(4)] == [1.4, 2.6, 3.8, 5.0]
+ge2 = dict(ge); ge2["illustrative"] = False
+assert O.spec_for("funnel", ge2, 7.5) is None
+print("video_opus funnel OK")

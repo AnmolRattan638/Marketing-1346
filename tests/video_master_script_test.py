@@ -57,3 +57,18 @@ assert ms.problems(_mk("pain", "poke", "fix", "fix", "payoff", "recap", "cta"), 
 assert ms.problems(_mk("pain", "poke", "payoff", "cta"), _m)
 from agent import schema as _sc
 assert _sc.PLAN_SCHEMA["properties"]["scenes"]["items"]["properties"]["narration"]["maxLength"] >= 900
+
+# EXAMPLE beats: a flagged beat whose line is worded as a hypothetical keeps its figures and its scene is tagged illustrative; anything else loses them
+mx = {"style": "x", "topic": "t", "facts": [], "beats": [{"beat": "pain", "line": "Hook line here", "screen": "Hook"},
+      {"beat": "fix", "line": "Maan lo 100 guests search karte hain aur 3 book karte hain", "screen": "x", "example": True},
+      {"beat": "payoff", "line": "100 guests search karte hain aur 3 book karte hain", "screen": "y", "example": True},
+      {"beat": "cta", "line": "DM me BOT", "screen": "DM"}]}
+assert ms.is_example(mx["beats"][1]) and not ms.is_example(mx["beats"][2]) and not ms.is_example({**mx["beats"][3], "example": True})
+pl = {"scenes": [{"beat": "pain", "narration": "x", "graphic": {"layout": "title", "heading": "Hook"}},
+                 {"beat": "fix", "narration": "x", "graphic": {"layout": "strike", "heading": "Funnel", "items": ["100 search", "3 book"], "chips": ["100", "55"]}},
+                 {"beat": "payoff", "narration": "x", "graphic": {"layout": "title", "heading": "Pay", "chips": ["100", "55"]}},
+                 {"beat": "cta", "narration": "x", "graphic": {"layout": "title", "heading": "BOT"}}]}
+sc2 = ms.enforce_words(pl, mx)["scenes"]
+assert sc2[1]["graphic"].get("illustrative") is True and sc2[1]["graphic"]["chips"] == ["100"]       # the example's own figure stays, an unbacked one goes
+assert not sc2[2]["graphic"].get("illustrative")
+print("master example OK")

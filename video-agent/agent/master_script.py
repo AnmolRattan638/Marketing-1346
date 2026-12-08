@@ -13,6 +13,12 @@ ROOT = Path(__file__).resolve().parent.parent
 DRAFTS = ROOT.parent / "data" / "drafts"
 EARLY = ROOT.parent / "data" / "master"       # the script handed over the moment it is ready, so the reel renders while the rest of the draft is still being written
 _W = re.compile(r"\W+")
+EXAMPLE_CUE = re.compile(r"\b(maan\s?lo|maano|man\s?lo|example|for example|jaise|suppose|imagine|socho|farz\s?karo)\b", re.I)      # same cue the scriptwriter demands (src/agents/scriptwriter.py)
+
+
+def is_example(b: dict) -> bool:
+    """An EXAMPLE beat: the scriptwriter flagged it and the line itself is worded as a hypothetical. Its figures explain a situation (never our results) and are tagged EXAMPLE on screen."""
+    return bool(b.get("example")) and b.get("beat") not in ("poke", "cta") and bool(EXAMPLE_CUE.search(str(b.get("line") or "")))
 
 
 def load(path: str | None = None, today: str | None = None) -> dict | None:
@@ -152,12 +158,15 @@ def enforce_words(plan: dict, master: dict) -> dict:
         seen.add(b)
         scenes.append({**s, "narration": lines[b]})
     # nothing the planner adds may carry a claim: a stat/quote overlay or chip only survives when its number is in a verified fact
-    ok = _digits(" ".join(f"{f.get('claim', '')} {f.get('figure') or ''}" for f in master.get("facts", [])))
+    examples = {b["beat"] for b in master["beats"] if is_example(b)}
+    ok = _digits(" ".join(f"{f.get('claim', '')} {f.get('figure') or ''}" for f in master.get("facts", [])) + " " + " ".join(b["line"] for b in master["beats"] if b["beat"] in examples))
     emo = {b["beat"]: b.get("emotion") for b in master["beats"]}
     for s in scenes:
         s["emotion"] = emo.get(s.get("beat")) or "calm"
         s["fx"] = [f for f in (s.get("fx") or []) if f.get("type") != "quote" and (f.get("type") != "stat" or (f.get("value") is not None and _digits(str(f.get("value"))) <= ok and ok))]
         g = s.get("graphic")
+        if isinstance(g, dict) and s.get("beat") in examples:
+            g["illustrative"] = True                              # drawn with an EXAMPLE tag (GraphicScene); its figures are the spoken ones
         if isinstance(g, dict) and g.get("chips"):
             g["chips"] = [c for c in g["chips"] if not _digits(c) or _digits(c) <= ok]
     # content skills: the hook's 3-5 word headline is on the first frame (works on mute); never invented, it is the script's own `screen`
@@ -184,6 +193,7 @@ def _marketing_line(master: dict) -> str:
 
 def prompt_block(master: dict) -> str:
     beats = "\n".join(f"- {b['beat']}: \"{b['line']}\"  on screen: {b.get('screen', '')}  picture idea: {b.get('visual', '')}" + (f"  REAL PROOF: this scene MUST use layout \"step\" with graphic mock type proof, items {b['proof']} (it overrides the layout suggested for this beat below; a proof on any other layout is not drawn)" if b.get("proof") else "")
+                      + ("  EXAMPLE BEAT: its figures are a hypothetical, spoken in the line: draw ONLY those figures, copied exactly, as items of ONE or TWO short words each (they are truncated at 12 letters) such as '100 search' / '30 click' / '3 book' on a strike or tiles graphic (it is tagged EXAMPLE automatically)" if is_example(b) else "")
                       + (f"  STEPS to show as a step/checklist graphic, one per item: {' | '.join(b['steps'])}" if b.get("steps") else "") for b in master["beats"])
     return ("\nMASTER SCRIPT (fixed, fact-checked; you are the DIRECTOR). One scene per beat, in exactly this order, each with its `beat` field. Do NOT write or change any words: "
             "the scene's narration is the beat's line, copied. Your job is the picture: choose graphic layout, fx, camera, footage_query for each beat "

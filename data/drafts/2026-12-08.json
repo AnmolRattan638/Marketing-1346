@@ -1,0 +1,673 @@
+{
+  "id": "2026-12-08-442442",
+  "date": "2026-12-08",
+  "created_at": "2026-12-08T03:54:27+00:00",
+  "status": "pending",
+  "service": "chatbot",
+  "topic": "Top 3 risks of relying on memory for your business pricing and timings.",
+  "idea_id": null,
+  "problem_id": "inconsistent-information-given-to-custom",
+  "angle_type": "mistake",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "hook_style",
+    "problem_id": "inconsistent-information-given-to-custom",
+    "angle_type": null,
+    "hook_style": "top3"
+  },
+  "hooks": [
+    {
+      "style": "top3",
+      "text": "Ever given a wrong price or timing during rush hour?"
+    },
+    {
+      "style": "contrast",
+      "text": "Business owners: Manual replies vs AI bot—who safeguards your brand?"
+    },
+    {
+      "style": "myth",
+      "text": "Business owners: Myth—You need a sales team for accurate pricing. Fact—AI handles."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "top3",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Manual pricing that relies on memory leads to errors in about 15% of quotes.",
+        "figure": "15%",
+        "source": "blog.quoteerp.com",
+        "title": "Pricing Rules vs Manual Pricing QuoteERP",
+        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
+        "date": "2026-04-29",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "A pricing mistake caused a price that was ₹38,000 lower than it should have been on a ₹4.2 lakh order.",
+        "figure": "₹38,000",
+        "source": "blog.quoteerp.com",
+        "title": "Pricing Rules vs Manual Pricing QuoteERP",
+        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
+        "date": "2026-04-29",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Because of the error, the profit margin fell to 9% instead of the expected 18%.",
+        "figure": "9%",
+        "source": "blog.quoteerp.com",
+        "title": "Pricing Rules vs Manual Pricing QuoteERP",
+        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
+        "date": "2026-04-29",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The 90‑day payment terms added a hidden cost of 3% in working capital that was not accounted for.",
+        "figure": "3%",
+        "source": "blog.quoteerp.com",
+        "title": "Pricing Rules vs Manual Pricing QuoteERP",
+        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
+        "date": "2026-04-29",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The quantity discount applied was based on a policy that had been revised two months earlier.",
+        "figure": "two months",
+        "source": "blog.quoteerp.com",
+        "title": "Pricing Rules vs Manual Pricing QuoteERP",
+        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
+        "date": "2026-04-29",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A 2025 survey of 2,011 US consumers found that 71% would switch retailers after repeated pricing errors.",
+        "figure": "71%",
+        "source": "baseworks.in",
+        "title": "You quoted three prices to the same client",
+        "url": "https://www.baseworks.in/insights/you-quoted-three-prices-to-the-same-client",
+        "date": "2026-10-28",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "If a promotional price is not updated promptly, the old price can stay active for another two weeks, eroding margins.",
+        "figure": "two weeks",
+        "source": "taskmateerp.com",
+        "title": "Pricing Strategy: Why Most Small Businesses Undercharge (And How to Fix It) Taskmate ERP Blog Taskmate ERP Blog",
+        "url": "https://www.taskmateerp.com/blog/pricing-strategy-why-most-small-businesses-undercharge",
+        "date": "2026-06-06",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Relying on memory for pricing means price data is only refreshed when someone remembers, so it is often outdated at the moment of quoting.",
+        "figure": null,
+        "source": "setell.ai",
+        "title": "Pricing Memory at Scale: How to Stop Forgetting What You Charged Last Time Setell Blog",
+        "url": "https://setell.ai/blog/pricing-memory-stop-forgetting-what-you-charged",
+        "date": "2026-06-11",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "Top 3 risks of relying on memory for your business pricing and timings."
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗘𝗞 𝗚𝗔𝗟𝗔𝗧 𝗣𝗥𝗜𝗖𝗘 𝗥𝗨𝗦𝗛 𝗠𝗘𝗜𝗡 𝗕𝗛𝗔𝗥𝗢𝗦𝗔 𝗧𝗢𝗗 𝗦𝗔𝗞𝗧𝗔 𝗛𝗔𝗜\n\n→ Rush hour mein galti ho toh customer chala jata hai\n→ Ek hi baat ka alag alag 𝗣𝗥𝗜𝗖𝗘 ya 𝗧𝗜𝗠𝗜𝗡𝗚 bata dete hain\n→ 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 har waqt ek hi sahi detail dene mein madad karta hai 🙂\n\nComment 𝗕𝗢𝗧 karo, main bataunga fit hai ya nahi. Pay after approval.\n\n#SmallBusinessIndia #WhatsAppBot #AIChatbot #IndiaBusiness #LocalShop",
+    "linkedin": "I stop after my last follow-up message, even when the owner seems interested.\n\nI use a lead finder to reach local business owners. It finds businesses, verifies each lead in several steps and writes a pitch angle for it.\n\nRecently an owner replied after my follow-up. They said they needed time to decide. I waited, sent one last note after three days, and then stopped.\n\nThat silence taught me something. Following up faster adds pressure when the owner needs space. Every message after the last one costs more trust than it can win.\n\nNow I hold to the rule: one follow-up after a day or two, one last one after three days, then stop. What do you do when a lead goes quiet?",
+    "bluesky": "A wrong price during rush hour can hurt trust quickly. An AI chatbot can help keep rates and timings consistent on WhatsApp, website and DMs, which may reduce mistaken conversations. It can be useful for shops, cafes or clinics. DM BOT for honest advice on fit. #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build AI chatbots that answer customer questions and take enquiries on WhatsApp, your website and DMs. What do you want customers to do when they message you — call, WhatsApp, book, or fill a form? My chatbot builds start at INR 2,999 or INR 4,999 plus INR 299/month maintenance, and you pay only after you approve the work. Prefer WhatsApp or here?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for asking. I build chatbots for any small business that talks to customers — shops, cafes, clinics, salons, coaching centres. It answers common questions like timings, rates and location, and saves every enquiry in one place. What does your business do, and what do customers ask most?"
+    },
+    {
+      "if_they_say": "can you explain how it works?",
+      "reply": "Hi, thanks for messaging. You tell me what your business sells and what customers keep asking. I build the bot, you review it and ask for changes, and you pay only after approving the work. It works 24x7 on WhatsApp, your website and DMs. Want to share what your customers ask most?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black smartphone with brushed‑metal frame, its glass screen glowing with a chatbot reply; the phone rests on the upper two‑thirds of an oak desk, seen from an angle, leaving lower 40% empty for headline; cool key light from the left casts shadows, while a cyan rim light outlines the device and three icons—a price tag, a clock, and an exclamation mark—above the screen; the desk foreground shows grain and a ceramic mug, the background a deep‑navy wall with haze and a reflective floor; deep navy, warm wood, cyan accent create a focused tech vibe; 85mm lens at f/1.8, shallow DOF keeps the phone and icons sharp, highlighting brushed metal, glass reflections and dust particles. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-08.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "inconsistent-information-given-to-custom",
+      "angle_type": "top3",
+      "style": "bold",
+      "headline": "3 risks of quoting from memory",
+      "highlight": [
+        "quoting from memory"
+      ],
+      "sub": "Standardized info prevents customer confusion.",
+      "chat": [],
+      "cta": "Comment \"BOT\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "glass-ui"
+  },
+  "carousel": {
+    "flavor": "question-hook",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-08.jpg",
+      "data/media/2026-12-08-s2.jpg",
+      "data/media/2026-12-08-s3.jpg",
+      "data/media/2026-12-08-s4.jpg",
+      "data/media/2026-12-08-s5.jpg",
+      "data/media/2026-12-08-s6.jpg"
+    ],
+    "alts": [
+      "Ever given a wrong price or timing during rush hour?",
+      "Slide 2 of 6: A slip in memory can change the price you quote.. That single galti costs you a sale and makes the customer doubt your reliability.",
+      "Slide 3 of 6: One error can make customers think you’re unorganized.. They may switch to a competitor before you even get a chance to fix it.",
+      "Slide 4 of 6: Let an AI chatbot store your prices and slots.. Step 1: Give the bot your service list, prices, and timing. Step 2: Bot pulls the exact answer whenever a customer asks.",
+      "Slide 5 of 6: Consistent replies mean fewer apologies and a steadier image.. Connect the bot to your chat channels, let it answer routine queries, and you focus on serving customers. It can reduce the need to say ‘sorry, my mistake’.",
+      "Slide 6 of 6: Comment BOT. Write ‘BOT’ below and I’ll DM you a short checklist of key questions every reply bot should answer for your business."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Ever given a wrong price or timing during rush hour?",
+        "body": "When the shop is busy, does your memory keep up?"
+      },
+      {
+        "role": "problem",
+        "headline": "A slip in memory can change the price you quote.",
+        "body": "That single galti costs you a sale and makes the customer doubt your reliability."
+      },
+      {
+        "role": "problem",
+        "headline": "One error can make customers think you’re unorganized.",
+        "body": "They may switch to a competitor before you even get a chance to fix it."
+      },
+      {
+        "role": "solution",
+        "headline": "Let an AI chatbot store your prices and slots.",
+        "body": "Step 1: Give the bot your service list, prices, and timing. Step 2: Bot pulls the exact answer whenever a customer asks."
+      },
+      {
+        "role": "solution",
+        "headline": "Consistent replies mean fewer apologies and a steadier image.",
+        "body": "Connect the bot to your chat channels, let it answer routine queries, and you focus on serving customers. It can reduce the need to say ‘sorry, my mistake’."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment BOT",
+        "body": "Write ‘BOT’ below and I’ll DM you a short checklist of key questions every reply bot should answer for your business."
+      }
+    ],
+    "scene_prompts": {
+      "2": "An matte‑black keyboard fills upper half, hands reaching to catch a floating glass price slip above, its edge pulsing electric cyan. The subject occupies top 55% while the lower 45% fades to dark area. Cool key light from upper left casts soft shadows; a cyan rim light outlines the hands and slip, glowing. In front, a brushed‑metal desk reflects dust; midground, a single floating glass card with blank bars and a line chart drifts in perspective; background, a deep navy wall recedes behind haze and glossy floor reflection. Palette: charcoal, deep navy, brushed steel with electric cyan accent, conveying tension. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps hands and slip sharp against a bokeh backdrop, highlighting brushed metal texture and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "A matte-black desk holds hands, fingertips hovering over a floating glass card that glows cyan, showing a line chart; a neighboring card flickers with a jagged glitch, its chart broken and chat bubble misaligned, symbolizing an error that implies disarray. The hands and cards fill the upper 55% of the frame, captured from angle, while lower 45% fades into an area for overlay. Front‑left key light casts a cyan rim on hands, with fill creating shadows. Foreground shows metal reflections catching dust lit by cyan; midground adds a translucent card with blank bars; background recedes into navy haze. Palette of navy, charcoal, and electric cyan conveys tense focus. Shot with an 85mm lens at f/1.8, depth of field keeps hands, glitch sharp, highlighting glass sheen and metal texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "Two hands hover above a floating glass‑like interface card, a translucent matte‑white slab the size of a tablet, pulsing with electric cyan glow as fingertips gently tap; the hands fill the upper 55% of the frame, shot from an elevated eye level, while the lower 45% stays a dark space for overlay. An electric cyan key light from front left bathes card and hands, with an amber rim light tracing hands and casting subtle shadows. In front, a brushed‑metal desk edge reflects light; midground shows two floating glass cards with blank bars and simple icons; navy wall recedes behind. Palette: navy and brushed metal with electric cyan accent, mood calm. Captured with an 85mm lens at f/1.8, shallow depth of field keeps hands and card razor‑sharp, and dust catches glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "Hands hold a matte‑black tablet with a glowing electric‑cyan screen that implies a steady reply; the tablet occupies the upper 55% of the frame, seen from an angle, leaving lower area calm and dark. A cool front key light from the left bathes the scene in white, while a thin electric‑cyan rim light outlines the tablet and hands, casting shadows. A charcoal desk reflects light; behind, three translucent glass cards float in perspective, each showing blank bars and a cyan line chart against a deep navy wall. The palette of deep navy, charcoal and electric cyan conveys calm confidence and steady progress. Shot with an 85mm lens at f/1.8, shallow depth of field keeps hands and tablet crisp, glass glossy, brushed‑metal texture visible, and dust motes catch cyan rim. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "story",
+  "linkedin_topic": "follow-up-rule",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram: absolute outcome claim 'CHATBOT har waqt ek hi sahi detail deta hai' - softened needed.",
+      "Bluesky: absolute outcome claims 'keeps rates and timings the same' and 'so fewer sorry-my-mistake conversations' - softened needed."
+    ],
+    "revised": {
+      "instagram": "**EK GALAT PRICE RUSH MEIN BHAROSA TOD SAKTA HAI**\n\n→ Rush hour mein galti ho toh customer chala jata hai\n→ Ek hi baat ka alag alag **PRICE** ya **TIMING** bata dete hain\n→ **CHATBOT** har waqt ek hi sahi detail dene mein madad karta hai 🙂\n\nComment **BOT** karo, main bataunga fit hai ya nahi. Pay after approval.\n\n#SmallBusinessIndia #WhatsAppBot #AIChatbot #IndiaBusiness #LocalShop",
+      "bluesky": "A wrong price during rush hour can hurt trust quickly. An AI chatbot can help keep rates and timings consistent on WhatsApp, website and DMs, which may reduce mistaken conversations. It can be useful for shops, cafes or clinics. DM BOT for honest advice on fit. #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "IDC - Global Memory Shortage Crisis: Market Analysis and the Potential Impact on the Smartphone and PC Markets in 2026",
+      "url": "https://www.idc.com/resource-center/blog/global-memory-shortage-crisis-market-analysis-and-the-potential-impact-on-the-smartphone-and-pc-markets-in-2026",
+      "domain": "idc.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Pricing Rules vs Manual Pricing QuoteERP",
+      "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
+      "domain": "blog.quoteerp.com",
+      "date": "2026-04-29",
+      "provider": "exa"
+    },
+    {
+      "title": "How Did RAM Get So Expensive? And How it’s Going to Get Worse…",
+      "url": "https://www.youtube.com/watch?v=iRvyRo5Fk0o",
+      "domain": "youtube.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "You quoted three prices to the same client",
+      "url": "https://www.baseworks.in/insights/you-quoted-three-prices-to-the-same-client",
+      "domain": "baseworks.in",
+      "date": "2026-10-28",
+      "provider": "exa"
+    },
+    {
+      "title": "AI Memory Is the New Data Risk",
+      "url": "https://medium.com/@centizennationwide/ai-memory-is-the-new-data-risk-27c85fa11902",
+      "domain": "medium.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Pricing Strategy: Why Most Small Businesses Undercharge (And How to Fix It) Taskmate ERP Blog Taskmate ERP Blog",
+      "url": "https://www.taskmateerp.com/blog/pricing-strategy-why-most-small-businesses-undercharge",
+      "domain": "taskmateerp.com",
+      "date": "2026-06-06",
+      "provider": "exa"
+    },
+    {
+      "title": "Pricing Memory at Scale: How to Stop Forgetting What You Charged Last Time Setell Blog",
+      "url": "https://setell.ai/blog/pricing-memory-stop-forgetting-what-you-charged",
+      "domain": "setell.ai",
+      "date": "2026-06-11",
+      "provider": "exa"
+    },
+    {
+      "title": "Memory chip crunch greater than expected Deloitte Insights",
+      "url": "https://www.deloitte.com/us/en/insights/industry/technology/why-memory-chip-crunch-is-greater-than-expected.html",
+      "domain": "deloitte.com",
+      "date": "",
+      "provider": "tavily"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 347.0,
+        "reach_p50": 681.0,
+        "reach_p90": 1442.0,
+        "risk": "high",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'high', 'description': 'The entire copy is written in Hindi, which excludes non‑Hi",
+          "{'category': 'gender', 'severity': 'low', 'description': 'The phrase \"main bataunga\" uses the masculine verb form, imply",
+          "{'category': 'culture', 'severity': 'medium', 'description': 'References to \"Rush hour\" and \"Local Shop\" are presented w"
+        ],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 5.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 376,
+            "share": 2,
+            "like": 1,
+            "reply": 1
+          },
+          "engagement_rate": 0.0105,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.58,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.7
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.7
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.4
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 13.5,
+        "breakout_probability": 0.0,
+        "reach_p10": 470.0,
+        "reach_p50": 922.0,
+        "reach_p90": 1940.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 5.0,
+          "educational": 6.0,
+          "novelty": 3.0,
+          "controversy": 1.0,
+          "emotional_intensity": 2.0,
+          "relatability": 6.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 361,
+            "share": 3,
+            "reply": 3,
+            "like": 3
+          },
+          "engagement_rate": 0.0243,
+          "by_role": {
+            "public": {
+              "n": 8,
+              "avg_sentiment": 0.588,
+              "share_rate": 0.375
+            },
+            "competitor": {
+              "n": 1,
+              "avg_sentiment": 0.42,
+              "share_rate": 0.0
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 201.0,
+        "reach_p50": 412.0,
+        "reach_p90": 877.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'body', 'severity': 'medium', 'description': 'The phrase \"honest advice on fit\" is ambiguous and can be int",
+          "{'category': 'disability', 'severity': 'medium', 'description': 'Suggesting that an AI chatbot can provide \"honest advic",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'Promoting an AI chatbot for price consistency during \"r"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 2.0,
+          "educational": 6.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 4.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 358,
+            "share": 1,
+            "like": 2,
+            "reply": 1
+          },
+          "engagement_rate": 0.011,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.885,
+              "share_rate": 0.25
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "contrast",
+          "p_beats_chosen": 0.94,
+          "lift_pct": 4.6,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "myth",
+          "p_beats_chosen": 0.9,
+          "lift_pct": 2.7,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace 'CHECKLIST' DM offer with 'honest advice on fit' to comply with no-free-samples rule",
+      "instagram: Sharpen hook to myth-style: 'EK GALAT PRICE RUSH MEIN BHAROSA TOD SAKTA HAI'",
+      "linkedin: Open with 'Freelancers, agencies, anyone selling a service' and describe lead finder generally (Google Places, contacts, reviews, website check, new openings)",
+      "linkedin: Add DM line 'DM LEADS for the sheet' and hashtags #FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky: Rewrite in house style: CAPITAL hook, 2-> lines, DM BOT line, hashtags; soften 'apologise' to 'reduce apologies'; add example business types line"
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 13.5,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 13.5,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED google:gemini-3.8-flash (HTTP 429)",
+      "FAILED google:gemini-3.7-flash (HTTP 429)",
+      "FAILED gemini: all its models",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9438, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8545, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9431, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "429",
+        "seconds": 0.3,
+        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9744, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2616, Req"
+      }
+    ]
+  }
+}

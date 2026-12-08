@@ -1,5 +1,3 @@
-- Hook style to try next: **contrast** (top3 earns 0% of contrast per reach). Rotate away from question/top3 used in last three animated_ads posts.
-- Avoid repeating "phone photo" or "looks like every other ad" angles; they’ve run twice in two weeks.
-- Use carousel format over single image (image earns 0% of carousel per reach).
-- Keep tone as a developer showing real work: describe how an AI animated ad is built, not a sales pitch.
-- No demos, free samples, or guaranteed results. Only offer: pay after approval or a short DM conversation.
+- Rotate hook style: use **contrast** (1.44x) or **top3** (1.32x) next; pause **question** hooks (overused in last 5 posts).
+- Avoid repeating "WhatsApp enquiries" or "same questions" phrasing for chatbot — used in 3 of last 4 chatbot posts.
+- Posts must read like a developer showing real work, never an ad. No demos, samples, or niche-specific claims.

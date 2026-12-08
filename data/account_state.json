@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "stage": "brand new under 100 followers",
   "followers": 8,
-  "summary": "Weakest area: Reel hooks lose 69% viewers in first 3 seconds; animated ads posts earn near-zero engagement. Bio violates rules (niche, region, timeframe, free offer).",
-  "guidance": "- Hook style to try next: **contrast** (top3 earns 0% of contrast per reach). Rotate away from question/top3 used in last three animated_ads posts.\n- Avoid repeating \"phone photo\" or \"looks like every other ad\" angles; they’ve run twice in two weeks.\n- Use carousel format over single image (image earns 0% of carousel per reach).\n- Keep tone as a developer showing real work: describe how an AI animated ad is built, not a sales pitch.\n- No demos, free samples, or guaranteed results. Only offer: pay after approval or a short DM conversation.",
+  "summary": "Weakest area: hooks fail to stop the scroll — reels lose 70% viewers in first 3 seconds, last 6 Instagram posts and 9 Bluesky posts got zero engagement. Bio violates rules: niche/region targeting, 24hr claim, free offer outside website posts.",
+  "guidance": "- Rotate hook style: use **contrast** (1.44x) or **top3** (1.32x) next; pause **question** hooks (overused in last 5 posts).\n- Avoid repeating \"WhatsApp enquiries\" or \"same questions\" phrasing for chatbot — used in 3 of last 4 chatbot posts.\n- Posts must read like a developer showing real work, never an ad. No demos, samples, or niche-specific claims.",
   "instructions": {
-    "research": "Find 2-3 Indian small-business Instagram ads (any industry) that use motion vs static; note visual hooks that stop scroll in first 3 seconds.",
-    "analysis": "Compare the three recent animated_ads posts (question, question, top3) – identify which hook phrasing got any saves/shares; flag phrasing that yielded zero engagement.",
-    "writer": "Write a contrast-style carousel hook: \"Static photo vs AI-motion ad: what changes in the first 3 seconds?\" Follow with 3 slides showing a generic before/after concept (no specific business). End with pay-after-approval offer.",
-    "image": "Design a 3-slide carousel: slide1 static product photo, slide2 same photo with subtle motion overlay, slide3 split-screen comparison. Use desk-glow style (1.44x). No logos, no client names.",
-    "video": "Do not produce a reel today. If testing a 5-second loop later, lead with motion in frame 1, zero text overlay."
+    "research": "Find 2-3 real Indian small-business pain points about inconsistent customer replies (not niche-specific) from public forums or Reddit India threads; note exact phrasing.",
+    "analysis": "Compare the last 4 chatbot posts: all used 'question' hooks and similar WhatsApp pain points. Confirm contrast or top3 hook would be a pattern break.",
+    "writer": "Write today's chatbot post with a **contrast** hook: juxtapose manual reply chaos vs. a chatbot's consistent flow. Use 2-3 varied business examples in one line. End with 'pay after approval' + DM for honest fit check. No demo, no niche.",
+    "image": "Create a simple split-screen graphic: left side 'Manual replies' (cluttered chat bubbles), right side 'Chatbot flow' (clean card). Text overlay: 'Same answer, every time'. No logos, no brand names.",
+    "video": "Skip video today; static image performs better for chatbot topic per weak signals (image 0% of reel per reach, but reels have 70% drop-off)."
   },
   "manual_tips": [
-    "Update Instagram bio: remove niches (hotels, cafes, gyms, homestays), region (Himachal), timeframe (24 hrs), and free site check. Keep only: \"Websites, AI chatbots, AI animated ads, lead gen for Indian small businesses. Pay after approval. DM to chat.\"",
-    "Comment thoughtfully on 5 posts from Indian small-business pages (cafes, gyms, clinics, D2C brands) about their ad creative – ask what they struggle with in video ads.",
-    "Reply to any story mentions or tags from followers; if none, share a peer’s post about AI tools for small biz with a brief insight."
+    "Update Instagram bio to: 'AI chatbots, animated ads, lead sheets & websites for small businesses across India. Pay after approval. DM for honest advice.'",
+    "Comment thoughtfully on 3 posts by Indian freelancers/agencies discussing client communication struggles — add value, don't pitch.",
+    "Reply to any story mentions or tags from the last week with a genuine, non-sales response."
   ],
   "weak_signals": [
     {
       "id": "zero_engagement_streak",
       "platform": "instagram",
-      "detail": "the last 5 settled posts got zero likes, comments, shares and saves"
+      "detail": "the last 6 settled posts got zero likes, comments, shares and saves"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 69% of viewers in the first 3 seconds across 15 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 70% of viewers in the first 3 seconds across 16 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'animated_ads' earns 0% of what 'website' earns per person reached"
+      "detail": "by service, 'animated_ads' earns 0% of what 'chatbot' earns per person reached"
     },
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'top3' earns 0% of what 'contrast' earns per person reached"
+      "detail": "by hook style, 'top3' earns 0% of what 'question' earns per person reached"
     },
     {
       "id": "weak_format",
       "platform": "instagram",
-      "detail": "by format, 'image' earns 0% of what 'carousel' earns per person reached"
+      "detail": "by format, 'image' earns 0% of what 'reel' earns per person reached"
     },
     {
       "id": "zero_engagement_streak",

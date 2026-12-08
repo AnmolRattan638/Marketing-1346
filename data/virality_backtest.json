@@ -2,12 +2,12 @@
   "platforms": {
     "instagram": {
       "n": 37,
-      "spearman": 0.61,
+      "spearman": 0.62,
       "p_value": 0.0,
-      "score_spread": 13.5,
+      "score_spread": 13.4,
       "llm_scored": 24,
       "median_actual_reach": 4.0,
-      "median_predicted_reach": 699.0,
+      "median_predicted_reach": 692.0,
       "reach_ratio": 0.006,
       "verdict": "some signal"
     },

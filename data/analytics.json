@@ -2,15 +2,15 @@
   "posts": [
     {
       "platform": "instagram",
-      "id": "18080768702774964",
-      "url": "https://www.instagram.com/reel/Dgmyc-7zFXg/",
-      "published_at": "2026-12-06T11:55:04.000Z",
-      "text": "MAINE 5 BUSINESSES KO MESSAGE KIYA. 4 NE 23 NOVEMBER TAK REPLY NAHI DIYA. KYA AAPKA BHI HUA HAI?\n\n→ Maine cafe ko WhatsApp message kiya. 23 November tak koi rep",
+      "id": "18422283397080348",
+      "url": "https://www.instagram.com/reel/DgpdDhUpOcW/",
+      "published_at": "2026-12-07T12:47:05.000Z",
+      "text": "SALON OWNER KO WHATSAPP REPLY MEIN ROZ THIRTY MINUTE LAGTE HAIN, KYA AAP BHI AISE TIME LOSE KAR RAHE HAIN?\n\n→ Maine ek local cafe ko WhatsApp par 21 October ko ",
       "format": "reel",
       "source": "zernio",
       "metrics": {
         "impressions": 7,
-        "reach": 3,
+        "reach": 5,
         "views": 7,
         "likes": 0,
         "comments": 0,
@@ -18,8 +18,32 @@
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 100,
-        "avg_watch_s": 2.4,
+        "skip_rate": 50,
+        "avg_watch_s": 9.747,
+        "duration_s": 42
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18080768702774964",
+      "url": "https://www.instagram.com/reel/Dgmyc-7zFXg/",
+      "published_at": "2026-12-06T11:55:04.000Z",
+      "text": "MAINE 5 BUSINESSES KO MESSAGE KIYA. 4 NE 23 NOVEMBER TAK REPLY NAHI DIYA. KYA AAPKA BHI HUA HAI?\n\n→ Maine cafe ko WhatsApp message kiya. 23 November tak koi rep",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 146,
+        "reach": 145,
+        "views": 146,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 92.1,
+        "avg_watch_s": 1.836,
         "duration_s": 41
       },
       "matched": null
@@ -101,7 +125,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 82,
-        "avg_watch_s": 1.954,
+        "avg_watch_s": 1.943,
         "duration_s": 46
       },
       "matched": null
@@ -125,7 +149,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 96.6,
-        "avg_watch_s": 2.084,
+        "avg_watch_s": 2.086,
         "duration_s": 38
       },
       "matched": null
@@ -1046,17 +1070,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 230,
+        "impressions": 231,
         "reach": 193,
-        "views": 230,
+        "views": 231,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saves": 2,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 72.4,
-        "avg_watch_s": 4.264,
+        "skip_rate": 72.6,
+        "avg_watch_s": 4.25,
         "duration_s": 32
       },
       "matched": null
@@ -3431,9 +3455,17 @@
         "linkedin": 76,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-08",
+      "followers": {
+        "instagram": 8,
+        "linkedin": 76,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-07T08:16:28+00:00"
+  "updated_at": "2026-12-08T02:01:55+00:00"
 }

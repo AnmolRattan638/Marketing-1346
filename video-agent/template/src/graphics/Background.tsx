@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { FX, LOOK, THEME } from "./theme";
+import { Depth3D } from "./Depth3D";
 
 // Themed backdrop: gradient, soft glow, a few slowly drifting specks (seeded, so every render is identical), vignette.
 // `punch` swaps to the full-colour slide; `ghost` is the giant faint word behind a punch line.
@@ -64,6 +65,7 @@ export const Background: React.FC<{ punch?: boolean; ghost?: string }> = ({ punc
 // One backdrop pattern per art direction (agent/looks.py picks it): every one is built from the theme colours only.
 const Pattern: React.FC<{ kind: string; t: number; width: number; height: number }> = ({ kind, t, width, height }) => {
   const line = THEME.text;
+  if (kind === "depth3d") return <Depth3D />;
   if (kind === "grid") {
     const o = (t * 14) % 90;
     return <AbsoluteFill style={{ opacity: 0.14, backgroundImage: `linear-gradient(${line} 2px, transparent 2px), linear-gradient(90deg, ${line} 2px, transparent 2px)`, backgroundSize: "90px 90px", backgroundPosition: `${o}px ${o}px` }} />;

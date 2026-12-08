@@ -17,3 +17,4 @@ Config.overrideWebpackConfig((c) => {
   const toWarp = new webpack.NormalModuleReplacementPlugin(/^remotion$/, (r: any) => { if (/[\\/]src[\\/]opus[\\/]/.test(r.context || "")) r.request = warp; });
   return { ...c, plugins: [...(c.plugins || []), new webpack.NormalModuleReplacementPlugin(/^@remotion\/google-fonts\/.*/, stub), toWarp] };
 });
+Config.setChromiumOpenGlRenderer("angle");      // the 3D backdrop (src/graphics/Depth3D.tsx) needs WebGL: software ANGLE (swiftshader) works on GPU-less CI runners

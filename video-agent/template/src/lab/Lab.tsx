@@ -4,6 +4,9 @@ import GraphicScene from "../sequences/GraphicScene";
 import { applyTheme } from "../graphics/themes";
 import { LOCOMOTION } from "../locomotion/registry";
 import { KitSpec } from "../elements/KitScene";
+import { OPUS } from "../opus/registry";
+import { OpusScene } from "../opus/OpusScene";
+import opusKnow from "../../../opus_data/opus_motions.json";
 
 // Preview of every imported template exactly as the reel shows it:  npx remotion still src/lab/index.ts <id> out.png --frame=60 --props='{"variant":"glass","props":{"text":"Hi"},"anchors":[[0,0]]}'
 applyTheme();
@@ -22,8 +25,12 @@ export const KIT_DEMOS: Record<string, KitSpec> = {
   "kit-guest": { recipe: "guest", heading: "Guest ne search kiya", items: ["best hotel near me", "Rooms nahi dikhe", "Rate nahi mila", "Booking gayi"], times: T },
   "kit-focus": { recipe: "focus", heading: "Mera hotel", kicker: "Sochiye", chips: ["Rooms", "Rates"], times: T },
 };
+const opusComp: React.FC<{ id: string; palette?: Record<string, string> }> = ({ id, palette }) => { applyTheme(palette as any, { bg: "none", signature: false, vignette: 0.2 }); const k = (opusKnow as any[]).find((m) => m.id === id); return <OpusScene id={id} colorProps={k?.colorProps || []} />; };
 export const LabRoot: React.FC = () => (
   <>
+    {Object.entries(OPUS).map(([id, def]) => (
+      <Composition key={"opus-" + id} id={"opus-" + id} component={opusComp as any} durationInFrames={def.durationInFrames} fps={30} width={1080} height={1920} defaultProps={{ id }} />
+    ))}
     {Object.entries(KIT_DEMOS).map(([id, spec]) => (
       <Composition key={id} id={id} component={kitComp as any} durationInFrames={150} fps={30} width={1080} height={1920} defaultProps={{ spec }} />
     ))}

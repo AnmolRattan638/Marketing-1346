@@ -2,6 +2,88 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18140385773503257",
+      "url": "https://www.instagram.com/reel/DgsKR6izGZi/",
+      "published_at": "2026-12-08T14:00:29.000Z",
+      "text": "EK CAFE OWNER NE 5 WHATSAPP BHEJE, 4 23 NOVEMBER TAK REPLY NAHI MILA, AAPKA KYA HOTA?\n\n→ Maine cafe ko WhatsApp bheja 21 October, lekin 23 November tak reply na",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 2,
+        "reach": 1,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 100,
+        "avg_watch_s": 2.399,
+        "duration_s": 49
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18153058966569743",
+      "url": "https://www.instagram.com/p/DgsKGhSDGkJ/",
+      "published_at": "2026-12-08T13:54:19.000Z",
+      "text": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦 𝗠𝗬𝗧𝗛: 𝗚𝗢𝗢𝗚𝗟𝗘 𝗠𝗔𝗣𝗦 𝗜𝗦 𝗙𝗥𝗘𝗘 𝗟𝗘𝗔𝗗 𝗚𝗘𝗡\n→ 𝗚𝗢𝗢𝗚𝗟𝗘 𝗣𝗟𝗔𝗖𝗘𝗦 se contacts nikalna subah ka kaam ban jata hai\n→ Woh ghante 𝗕𝗜𝗟𝗟𝗔𝗕𝗟𝗘 client work mein lagaye ja s",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 2,
+        "reach": null,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-08",
+        "service": "lead_gen",
+        "hook_style": "comparison",
+        "topic": "A morning of scrolling Google Maps vs. a morning of billable hours."
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n45yquiwwu2i",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n45yquiwwu2i",
+      "published_at": "2026-12-08T13:54:17.161Z",
+      "text": "Freelancers lose mornings scrolling Google Maps for leads instead of billable work. A daily Excel sheet of local businesses with contacts and website notes turn",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-08",
+        "service": "lead_gen",
+        "hook_style": "comparison",
+        "topic": "A morning of scrolling Google Maps vs. a morning of billable hours."
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18422283397080348",
       "url": "https://www.instagram.com/reel/DgpdDhUpOcW/",
       "published_at": "2026-12-07T12:47:05.000Z",
@@ -9,17 +91,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 7,
-        "reach": 5,
-        "views": 7,
+        "impressions": 11,
+        "reach": 8,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 50,
-        "avg_watch_s": 9.747,
+        "skip_rate": 55.6,
+        "avg_watch_s": 8.18,
         "duration_s": 42
       },
       "matched": null
@@ -33,9 +115,9 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 146,
-        "reach": 145,
-        "views": 146,
+        "impressions": 147,
+        "reach": 146,
+        "views": 147,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -43,7 +125,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 92.1,
-        "avg_watch_s": 1.836,
+        "avg_watch_s": 1.826,
         "duration_s": 41
       },
       "matched": null
@@ -115,17 +197,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 55,
-        "reach": 35,
-        "views": 55,
+        "impressions": 56,
+        "reach": 36,
+        "views": 56,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 82,
-        "avg_watch_s": 1.943,
+        "skip_rate": 82.4,
+        "avg_watch_s": 1.921,
         "duration_s": 46
       },
       "matched": null
@@ -139,17 +221,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 124,
-        "reach": 112,
-        "views": 124,
+        "impressions": 125,
+        "reach": 113,
+        "views": 125,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 96.6,
-        "avg_watch_s": 2.086,
+        "skip_rate": 95.7,
+        "avg_watch_s": 2.375,
         "duration_s": 38
       },
       "matched": null
@@ -221,9 +303,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
+        "impressions": 5,
         "reach": 1,
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -279,17 +361,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 18,
-        "reach": 16,
-        "views": 18,
+        "impressions": 19,
+        "reach": 17,
+        "views": 19,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 83.3,
-        "avg_watch_s": 2.618,
+        "skip_rate": 84.2,
+        "avg_watch_s": 2.564,
         "duration_s": 39
       },
       "matched": null
@@ -303,17 +385,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 46,
-        "reach": 33,
-        "views": 46,
+        "impressions": 47,
+        "reach": 34,
+        "views": 47,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 66.7,
-        "avg_watch_s": 5.549,
+        "skip_rate": 67.4,
+        "avg_watch_s": 5.452,
         "duration_s": 47
       },
       "matched": null
@@ -327,17 +409,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 65,
-        "reach": 57,
-        "views": 65,
+        "impressions": 66,
+        "reach": 58,
+        "views": 66,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 69.4,
-        "avg_watch_s": 4.873,
+        "skip_rate": 68.3,
+        "avg_watch_s": 4.851,
         "duration_s": 49
       },
       "matched": null
@@ -2968,17 +3050,17 @@
   ],
   "accounts": {
     "instagram": {
-      "followers": 8,
-      "username": "ar__designerx"
+      "followers": 6,
+      "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 76,
+      "followers": 79,
       "username": "Anmol Rattan"
     },
     "bluesky": {
       "followers": 1,
       "following": 2,
-      "posts": 48
+      "posts": 49
     }
   },
   "coverage": {
@@ -3459,13 +3541,13 @@
     {
       "date": "2026-12-08",
       "followers": {
-        "instagram": 8,
-        "linkedin": 76,
+        "instagram": 6,
+        "linkedin": 79,
         "bluesky": 1
       }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-08T02:01:55+00:00"
+  "updated_at": "2026-12-08T18:29:59+00:00"
 }

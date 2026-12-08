@@ -3621,9 +3621,9 @@
         }
       },
       "latest": {
-        "impressions": 4,
+        "impressions": 5,
         "reach": 1,
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3742,7 +3742,85 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-12-06|instagram": {
+      "date": "2026-12-06",
+      "platform": "instagram",
+      "service": "lead_gen",
+      "problem_id": "lead-organization-chaos",
+      "angle_type": "comparison",
+      "hook_style": "comparison",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "desk-glow",
+      "carousel_flavor": "common-mistake",
+      "slides": 6,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-06T11:22:15.000Z",
+      "url": "https://www.instagram.com/p/DgmvGyqinm5/",
+      "snap": {
+        "48h": {
+          "age_h": 55.1,
+          "source": "zernio",
+          "impressions": 3,
+          "reach": 2,
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 3,
+        "reach": 2,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-06|bluesky": {
+      "date": "2026-12-06",
+      "platform": "bluesky",
+      "service": "lead_gen",
+      "problem_id": "lead-organization-chaos",
+      "angle_type": "comparison",
+      "hook_style": "comparison",
+      "format": "text",
+      "cta": "none",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "desk-glow",
+      "carousel_flavor": "common-mistake",
+      "slides": 6,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-06T11:22:11.902625+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n3ypd6lbkg2i",
+      "snap": {
+        "48h": {
+          "age_h": 55.1,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-12-06T20:33:20+00:00"
+  "updated_at": "2026-12-08T18:30:02+00:00"
 }

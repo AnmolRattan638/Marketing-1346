@@ -8,7 +8,7 @@ export const themeColors = (colorProps: string[]): Record<string, string> => {
   const out: Record<string, string> = {};
   for (const k of colorProps) {
     const n = k.toLowerCase();
-    if (/(^|[^a-z])(bg|background|backdrop|paper|base|sky)([^a-z]|$)|^bg|background/.test(n)) out[k] = THEME.bgTop;
+    if (/(^|[^a-z])(bg|background|backdrop|paper|base|sky)([^a-z]|$)|^bg|background/.test(n)) out[k] = "transparent";      // the reel's own gradient (Background) shows through, so the shrunken motion has no box edge
     else if (/accent|highlight|hot|glow|brand|primary|main|key/.test(n)) out[k] = THEME.accent;
     else if (/(text|ink|fg|label|title|type|font)/.test(n)) out[k] = THEME.text;
     else if (/(card|panel|surface|box|plate|bubble)/.test(n)) out[k] = THEME.card;

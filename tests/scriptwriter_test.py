@@ -227,3 +227,19 @@ assert _pr.problems({"beats": [{"beat": "fix", "line": "Ye SERP dekho"}]}) == []
 _pr._SPEECH, _pr._mod = _saved
 assert _pr.problems({"beats": [{"beat": "fix", "line": "Ye SERP dekho"}]}), "and it checks again once the file is back"
 print("pronunciation gate fails open ok")
+
+# EXAMPLE beats: invented figures that only explain a situation are allowed, nothing else
+EXL = "Maan lo 100 guests Google pe search karte hain, 30 website kholte hain aur sirf 3 book karte hain, kyunki enquiry form par wait karna padta hai."
+ex = copy.deepcopy(good); ex["beats"][2].update(line=EXL, example=True)
+assert not any("not backed" in p or "example" in p for p in sw.problems({"beats": ex["beats"]}, sheet, style)), sw.problems({"beats": ex["beats"]}, sheet, style)
+nf = copy.deepcopy(ex); nf["beats"][2].pop("example")
+assert any("not backed" in p for p in sw.problems({"beats": nf["beats"]}, sheet, style))                     # same figures, not flagged: still rejected
+own = copy.deepcopy(ex); own["beats"][2]["line"] = "Maan lo hamari website se 100 guests mein se 30 book karte hain, kyunki enquiry form par wait karna padta hai."
+assert any("example" in p for p in sw.problems({"beats": own["beats"]}, sheet, style))                        # a result of OUR service is never an example
+nocue = copy.deepcopy(ex); nocue["beats"][2]["line"] = "100 guests Google pe search karte hain, 30 website kholte hain aur sirf 3 book karte hain, kyunki enquiry form par wait karna padta hai."
+assert any("example" in p for p in sw.problems({"beats": nocue["beats"]}, sheet, style))                      # needs the hypothetical cue
+pk = copy.deepcopy(ex); pk["beats"][1].update(line=EXL, example=True)
+assert any("example" in p for p in sw.problems({"beats": pk["beats"]}, sheet, style))                         # the poke is our first-hand proof: cited facts only
+three = copy.deepcopy(ex); [three["beats"][i].update(example=True) for i in (0, 1, 3)]
+assert any("at most two" in p for p in sw.problems({"beats": three["beats"]}, sheet, style))
+print("example beats OK")

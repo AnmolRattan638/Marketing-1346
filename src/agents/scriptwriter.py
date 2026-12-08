@@ -169,6 +169,26 @@ def autofix_endings(line: str) -> str:
     return "".join(out)
 
 
+
+# EXAMPLE BEATS: figures that only EXPLAIN an idea ("maan lo 100 guests search, 30 click, 3 book") may be invented, because they are about a situation, never about our service or a result.
+# The beat is flagged "example": true; code requires an explicit hypothetical cue, forbids first-person/our-service numbers, and the reel tags the scene EXAMPLE on screen.
+EXAMPLE_CUE = re.compile(r"\b(maan\s?lo|maano|man\s?lo|example|for example|jaise|suppose|imagine|socho|farz\s?karo)\b", re.I)
+OWN_NUMBER = re.compile(r"\b(hamar[ie]|humar[ie]|hamare|humare|mer[ie]|mere|our|my|we|maine|humne|hamne)\b", re.I)
+EXAMPLE_BEATS = ("pain", "fix", "payoff", "recap", "rehook")      # never poke (our first-hand proof stays cited) and never cta
+
+
+def example_ok(b) -> bool:
+    """True when this beat is a legitimate EXAMPLE beat: flagged, hypothetical wording, no 'our/my' claim, and not a proof or cta beat."""
+    line = str(b.get("line") or "")
+    return bool(b.get("example")) and b.get("beat") in EXAMPLE_BEATS and bool(EXAMPLE_CUE.search(line)) and not OWN_NUMBER.search(line)
+
+
+EXAMPLE_RULE = '''
+EXAMPLE BEATS (optional, at most two per script): to explain a situation or idea you MAY use invented, round, plausible figures ("maan lo 100 guests Google pe search karte hain, 30 website kholte hain, sirf 3 book karte hain"). Set "example": true on that beat.
+The line MUST contain a hypothetical cue (maan lo / socho / jaise / example / suppose) and MUST NOT say "hamari", "humari", "mera", "our", "we" or claim any result of our service; the figures describe a situation, never what we achieved or will achieve. Never on the poke (our first-hand proof) or the cta.
+Never invent a named person, hotel, brand, quote or review. Keep the figures small and round so the scene can draw them (3 to 4 figures at most).
+'''
+
 COUNTED = '''
 COUNTED LIST (this overrides every beat meaning above and the "hook ends on a question" rule; it is the structure 14 reels that went viral share; the reel runs 30-45 seconds):
 - pain = the HOOK: ONE complete English sentence of 12-18 words, never a question. It names who it is for (cafe owner, hotel owner, gym owner) AND holds a number or a stake. Good: "A hotel website with only an enquiry form can lose guests to MakeMyTrip while you sleep." Bad: "Kya aapke hotel website par booking button hai?"
@@ -284,8 +304,12 @@ def problems(script, sheet, style, focus=None):
         allowed |= _nums(capabilities(focus))                  # '24x7' / '24 hours' is a listed capability of the service, so it is backed
         stray = _nums(COUNT.sub(" ", line + " " + str(b.get("screen") or ""))) - allowed
         # the hook may use an invented number: its only job is to stop the scroll (it is noted in `notes`); every other beat needs a cited fact
-        if stray and b is not (beats[0] if beats else None):
-            out.append(f"{b.get('beat')}: number(s) {sorted(stray)} not backed by a cited fact")
+        if b.get("example") and not example_ok(b):
+            out.append(f"{b.get('beat')}: an \"example\" beat needs a hypothetical cue (maan lo / socho / jaise), no 'hamari/our/my' claim, and cannot be the poke or cta")
+        if stray and b is not (beats[0] if beats else None) and not example_ok(b):
+            out.append(f"{b.get('beat')}: number(s) {sorted(stray)} not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)")
+    if sum(1 for b in beats if b.get("example")) > 2:
+        out.append("at most two example beats")
     out += budget_problems(beats)
     out += pronounce.problems(script, sheet.get("keyword"), (focus or {}).get("dm_keyword"))      # words the voice would say wrong: rejected here, so the writer fixes them before the voice ever sees them
     if beats and BAD_OPEN.search(str(beats[0].get("line") or "")):
@@ -430,10 +454,11 @@ def fidelity(script, sheet, ask, focus=None):
     """One more model pass that only checks MEANING against the WHOLE fact sheet. Flags only: a number or cause that contradicts or changes a fact, an outcome promised that no fact claims,
     a source or brand named that no fact names, or a line that is unintelligible. Plain-language explanation of WHY (common sense, no new figure) is allowed. -> list of issues."""
     facts = {f["id"]: f"{f['claim']} (source: {f.get('source')})" for f in sheet.get("facts", [])}
-    rows = [{"beat": b.get("beat"), "line": b.get("line"), "cites": b.get("facts") or []} for b in script.get("beats", [])]
+    rows = [{"beat": b.get("beat"), "line": b.get("line"), "cites": b.get("facts") or [], **({"example": True} if example_ok(b) else {})} for b in script.get("beats", [])]
     prompt = ("You are an editor checking spoken lines against ALL verified facts. Flag a line ONLY if: (1) it changes or contradicts a number or cause stated in a fact; (2) it promises an outcome "
               "no fact claims AND is not a capability of the service in focus (e.g. 'calls will stop'; but 'the customer does not have to wait' is a true capability of an instant-reply chatbot and is FINE); (3) it names a company, person or study that no fact names; (4) it is unintelligible when heard once. "
               "The HOOK (first line) may use an invented, relatable number or hedged exaggeration: never flag it. Hedged hype ('game changer ban sakta hai', 'can help') and short example scenarios ('maan lo ek cafe owner...') are FINE; flag only a promise stated as certain. "
+              "A beat marked example:true is a hypothetical ('maan lo...'): its invented figures explain a situation and are FINE, flag it only if it states a result of the service or names a person, brand or review. "
               "Do NOT flag plain-language explanations, examples or reasons that add no figure or name, and do NOT flag plain statements of what the service does (see SERVICE CAPABILITIES): "
               "those are true even when no fact repeats them. Flag only invented figures, guaranteed sales/revenue results, named clients or testimonials, and contradictions of a fact. Each issue must say exactly how to fix it.\n"
               "SERVICE CAPABILITIES (true, may be stated): " + capabilities(focus) + "\n"
@@ -677,9 +702,9 @@ CURIOSITY: the viewer must learn something they did not know and would tell a fr
 Give each beat an `emotion` for the voice-over, one of: curious, empathetic, urgent, calm, excited, warm. plain Hinglish; every number must come from a cited fact and the
 source is named in words when a figure is spoken; no invented clients, results or testimonials; replace any vague line with a concrete detail from the facts or delete it; read each line aloud
 and cut filler. Also give 5 alternative first lines using 5 different hook formulas (question, number, myth, scene, bold claim).
-Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken", "screen": "<=8 words on screen", "visual": "what is shown", "emotion": "empathetic", "steps": ["only for the fix beat"], "facts": ["f1"]}}], "cta": "the one ask", "linkedin_english": "2-3 plain English sentences of the same idea"}}
+Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken", "screen": "<=8 words on screen", "visual": "what is shown", "emotion": "empathetic", "steps": ["only for the fix beat"], "facts": ["f1"], "example": "true only for an EXAMPLE beat"}}], "cta": "the one ask", "linkedin_english": "2-3 plain English sentences of the same idea"}}
 {hooks_mod.block(str(focus.get('id') or focus.get('name') or ''), datetime.date.fromisoformat(str(today)[:10]), int(os.getenv('REEL_SLOT') or 1) - 1)}
-{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{COUNTED if style['id'] == 'counted-list' else ''}{fixes}"""
+{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{COUNTED if style['id'] == 'counted-list' else ''}{EXAMPLE_RULE}{fixes}"""
         data = llm.ask_json(ask, prompt, SYS)
         if not isinstance(data, dict):
             continue

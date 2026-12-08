@@ -1,9 +1,10 @@
 """Opus motions as full-frame scenes, filled from the SCRIPT's own words (template/src/opus, catalog in opus_data/opus_motions.json).
 
-Only motions whose every visible text can come from the planner's graphic (heading, kicker, items, chips) are mapped; anything that would need an invented price,
+Only motions whose every visible text can come from the planner's graphic (heading, kicker, items, chips) are mapped; a figure is drawn only from an EXAMPLE scene (illustrative: the script says "maan lo ..."); anything that would need an invented price,
 rating or figure (hotel-rating-card, checkout-steps, funnel-conversion ...) is not wired in. Recipes:
   myth      2 items + a myth/fact cue     myth-vs-fact       the claim, stamped GALAT, then the correction, stamped SACH
   calendar  2+ items about booking        appointment-booking-calendar   a month, a day and a time get picked, a confirm button is pressed
+  funnel    3-5 "<number> <label>" items of an EXAMPLE scene (gp.illustrative, a spoken "maan lo" hypothetical)   funnel-conversion   shrinking stages, each landing on its spoken word
   steps     2-4 items in order            step-process-numbered          numbered steps joined by a curve
 Timing: every motion runs on its own frame clock; the renderer warps that clock (spec.warp = [[scene frame, motion frame], ...]) so the moments that matter (a step appears, the stamp lands,
 the day is picked, the confirm is pressed) fall on the spoken word of the matching item, whatever the length of the scene.
@@ -22,8 +23,8 @@ from .common import ROOT, log
 from .kit import BOOKING, _number, _times
 
 CATALOG = ROOT / "opus_data" / "opus_motions.json"
-IDS = {"myth": "myth-vs-fact", "calendar": "appointment-booking-calendar", "steps": "step-process-numbered"}
-MIN_SECONDS = {"myth": 4.5, "calendar": 5.0, "steps": 4.5}
+IDS = {"funnel": "funnel-conversion", "myth": "myth-vs-fact", "calendar": "appointment-booking-calendar", "steps": "step-process-numbered"}
+MIN_SECONDS = {"funnel": 5.0, "myth": 4.5, "calendar": 5.0, "steps": 4.5}
 ELIGIBLE = ("title", "strike", "tiles", "step")
 MYTH = re.compile(r"\b(myth|myths|galat\w*|jhooth\w*|jhuth\w*|sach\w*|asli|reality|fact)\b", re.I)
 ICONS = ("user", "target", "gear", "chart", "check")
@@ -41,9 +42,28 @@ def _items(gp: dict) -> list[str]:
     return [str(x).strip() for x in (gp.get("items") or (gp.get("mock") or {}).get("items") or []) if str(x).strip()]
 
 
+NUM = re.compile(r"\d[\d,]*")
+
+
+def stages_of(items: list[str]) -> list[dict] | None:
+    """'100 guests search' / 'search 100' -> {label, value}: 3-5 stages, a real funnel (each value no bigger than the one before, the last smaller than the first)."""
+    out = []
+    for it in items[:5]:
+        m = NUM.search(it)
+        label = " ".join(NUM.sub(" ", it).replace("%", " ").split())[:12]
+        if not m or not label:
+            return None
+        out.append({"label": label, "value": int(m.group(0).replace(",", ""))})
+    if len(out) < 3 or any(b["value"] > a["value"] for a, b in zip(out, out[1:])) or out[-1]["value"] >= out[0]["value"] or out[0]["value"] <= 0:
+        return None
+    return out
+
+
 def choose(gp: dict, narration: str, seconds: float, rng: random.Random) -> str | None:
     items = _items(gp)
     head = f"{gp.get('heading') or ''} {gp.get('heading2') or ''}"
+    if gp.get("illustrative") and stages_of(items) and seconds >= MIN_SECONDS["funnel"]:
+        return "funnel"                                       # a spoken hypothetical ("maan lo 100 ... 30 ... 3"): its figures are the picture
     if _number([gp.get("heading") or ""] + items):
         return None                                           # a figure is the counter's job
     pool = []
@@ -68,6 +88,7 @@ FPS = 30
 MYTH_SETTLED, MYTH_STAMP, MYTH_FLIP = 24, 64, 100
 CAL_DAY, CAL_SLOT, CAL_CONFIRM = 62, 120, 164
 STEP_T0, STEP_PER = 22, 36
+FUN_T0, FUN_PER = 10, 15      # funnel-conversion: stage i starts at startAt + 15 i
 TAIL = 1.3        # seconds the last moment needs to finish before the scene ends
 
 
@@ -92,7 +113,14 @@ def spec_for(recipe: str, gp: dict, seconds: float, today: date | None = None) -
     t = gp.get("times") or {}
     head_at = float(t.get("heading", 0.3))
     chips = [str(c).strip() for c in (gp.get("chips") or []) if str(c).strip()]
-    if recipe == "myth":
+    if recipe == "funnel":
+        stages = stages_of(items)
+        if not stages or not gp.get("illustrative"):
+            return None
+        it = _times(gp, len(stages), seconds - 0.4)
+        anchors = [(it[i], FUN_T0 + FUN_PER * i) for i in range(len(stages))]
+        props = {"title": head[:28], "subtitle": str(gp.get("kicker") or "")[:40], "stages": stages, "summaryLabel": "Overall", "startAt": FUN_T0, "speed": 1}
+    elif recipe == "myth":
         it = _times(gp, 2, seconds - 0.4)
         stamp_t = max(it[0] + 0.3, it[1] - (MYTH_FLIP - MYTH_STAMP) / FPS)
         anchors = [(it[0], MYTH_SETTLED), (stamp_t, MYTH_STAMP), (it[1], MYTH_FLIP)]

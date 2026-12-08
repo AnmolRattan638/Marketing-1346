@@ -14,7 +14,7 @@ import { LogoOutro } from "../graphics/LogoOutro";
 import { CircleWipe } from "../graphics/CircleWipe";
 import { ArrivalOverlay, HookTiles, InverseCard, NumeralCard } from "../graphics/RefScenes";
 import { ProgressBar } from "../graphics/ProgressBar";
-import { THEME, GraphicTimes, MockSpec, LOGO_SAFE_TOP, StageContext, STAGE_ORIGIN_Y } from "../graphics/theme";
+import { THEME, FONT_HEAD, GraphicTimes, MockSpec, LOGO_SAFE_TOP, StageContext, STAGE_ORIGIN_Y } from "../graphics/theme";
 import { TemplateStage, TemplateSpec } from "../locomotion/TemplateStage";
 import { KitScene, KitSpec } from "../elements/KitScene";
 import { OpusScene } from "../opus/OpusScene";
@@ -38,6 +38,7 @@ export interface GraphicSceneProps {
   kicker?: string;
   heading?: string;
   heading2?: string;
+  illustrative?: boolean; // the figures are a spoken hypothetical ("maan lo ..."): the scene carries an EXAMPLE tag, so no viewer reads them as a real statistic
   ghost?: string;
   chips?: string[];
   items?: string[];
@@ -59,7 +60,7 @@ export interface GraphicSceneProps {
 // A motion-graphic scene: no footage, the layout draws the picture and every element lands on its spoken word (times come from agent/graphics.py).
 // Own palette and own captions; the layouts are inspired by explainer reels (step badge + heading + mock-up card, struck-through list, punch slide).
 const GraphicScene: React.FC<GraphicSceneProps> = ({
-  layout, tpl, kit, opus, ba, chat, site, hook, avatar, words, step, kicker, heading = "", heading2, ghost, chips = [], items = [], mock, times, logo, cta,
+  layout, tpl, kit, opus, illustrative, ba, chat, site, hook, avatar, words, step, kicker, heading = "", heading2, ghost, chips = [], items = [], mock, times, logo, cta,
   emphasis = [], pulses = [], fx = [], transitionIn = "settle", captionStyle, grain = 0, progress, showProgress = true, fadeOutFrames = 0,
 }) => {
   const stage = React.useContext(StageContext);
@@ -166,12 +167,23 @@ const GraphicScene: React.FC<GraphicSceneProps> = ({
         {stage < 1 && !isLogo ? <AbsoluteFill style={{ transform: `scale(${stage})`, transformOrigin: `50% ${STAGE_ORIGIN_Y}px` }}>{body}</AbsoluteFill> : body}
       </AbsoluteFill>
       <FxLayer items={fx} />
+      {illustrative && !isLogo ? <ExampleBadge /> : null}
       {isLogo || layout === "hook" || layout === "inverse" ? null : <div style={{ position: "absolute", inset: 0, ...(captionStyle === "explode" && stage >= 1 ? { transform: "translateY(480px)" } : {}) }}><CaptionLayer words={words} emphasis={emphasis} upper style={captionStyle && REF_FIXED.has(captionStyle) && captionStyle !== "explode" ? undefined : captionStyle} /></div>}   {/* the placed reference styles are for footage scenes: a card with its own heading keeps the bottom pill; the inverse card already carries the words */}
       {grain > 0 ? <FilmGrain opacity={grain} /> : null}
       {showProgress && progress && !isLogo ? <ProgressBar progress={progress} light={isPunch} /> : null}
       {circle ? <CircleWipe /> : null}
       {transitionIn === "sweep" || transitionIn === "leak" ? <ArrivalOverlay kind={transitionIn} /> : null}
     </AbsoluteFill>
+  );
+};
+
+const ExampleBadge: React.FC = () => {
+  const frame = useCurrentFrame();
+  const o = Math.min(1, Math.max(0, (frame - 6) / 10));
+  return (
+    <div style={{ position: "absolute", top: 176, right: 48, padding: "10px 22px", borderRadius: 999, border: `3px solid ${THEME.accent}`, background: `${THEME.bgTop}cc`, color: THEME.accent, fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 30, letterSpacing: 4, opacity: o, transform: `translateY(${(1 - o) * -12}px)` }}>
+      EXAMPLE · MAAN LO
+    </div>
   );
 };
 

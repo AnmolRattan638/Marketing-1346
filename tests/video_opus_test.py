@@ -1,5 +1,5 @@
 """Offline test: Opus scenes use only the script's words, never invent a figure, never touch proofs/devices, time themselves to the scene."""
-import json, pathlib, random, sys
+import json, pathlib, sys
 from datetime import date
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "video-agent"))
 from agent import opus as O, clips

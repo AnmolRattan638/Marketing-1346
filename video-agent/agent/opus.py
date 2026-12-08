@@ -5,6 +5,8 @@ rating or figure (hotel-rating-card, checkout-steps, funnel-conversion ...) is n
   myth      2 items + a myth/fact cue     myth-vs-fact       the claim, stamped GALAT, then the correction, stamped SACH
   calendar  2+ items about booking        appointment-booking-calendar   a month, a day and a time get picked, a confirm button is pressed
   steps     2-4 items in order            step-process-numbered          numbered steps joined by a curve
+Timing: every motion runs on its own frame clock; the renderer warps that clock (spec.warp = [[scene frame, motion frame], ...]) so the moments that matter (a step appears, the stamp lands,
+the day is picked, the confirm is pressed) fall on the spoken word of the matching item, whatever the length of the scene.
 Colours are painted from the reel's palette by the renderer (OpusScene), fonts are the template's own. Runs before kit.py, which takes the scenes left over.
 """
 from __future__ import annotations
@@ -17,11 +19,10 @@ import re
 from datetime import date
 
 from .common import ROOT, log
-from .kit import BOOKING, NUMBER, _number, _times
+from .kit import BOOKING, _number, _times
 
 CATALOG = ROOT / "opus_data" / "opus_motions.json"
 IDS = {"myth": "myth-vs-fact", "calendar": "appointment-booking-calendar", "steps": "step-process-numbered"}
-FRAMES = {"myth": 180, "calendar": 240, "steps": 270}
 MIN_SECONDS = {"myth": 4.5, "calendar": 5.0, "steps": 4.5}
 ELIGIBLE = ("title", "strike", "tiles", "step")
 MYTH = re.compile(r"\b(myth|myths|galat\w*|jhooth\w*|jhuth\w*|sach\w*|asli|reality|fact)\b", re.I)
@@ -62,8 +63,25 @@ def _pick_day(year: int, month: int) -> int:
     return 17
 
 
-def _speed(frames: int, seconds: float, start: float) -> float:
-    return round(max(1.0, frames / max(30.0, (seconds - start - 0.3) * 30)), 3)
+FPS = 30
+# motion-internal frames (speed 1, startAt 0), read from the motions: myth-vs-fact card settled 24, stamp 64 (24 + hold 40), flip 100; calendar day 62, slot 120, confirm 164; steps node i at 22 + 36 i
+MYTH_SETTLED, MYTH_STAMP, MYTH_FLIP = 24, 64, 100
+CAL_DAY, CAL_SLOT, CAL_CONFIRM = 62, 120, 164
+STEP_T0, STEP_PER = 22, 36
+TAIL = 1.3        # seconds the last moment needs to finish before the scene ends
+
+
+def warp_for(anchors: list[tuple[float, float]], head_at: float, min_gap: float = 0.2) -> list[list[float]]:
+    """[(spoken second, motion frame)] -> [[scene frame, motion frame]]: strictly increasing, with the motion's first frame (0) placed just before its first moment."""
+    first_t, first_f = anchors[0]
+    start = max(0.1, min(head_at, first_t - (first_f / FPS) * 0.5))
+    pts = [(start, 0.0)] + list(anchors)
+    out: list[tuple[float, float]] = []
+    for t, f in pts:
+        if out and t < out[-1][0] + min_gap:
+            t = out[-1][0] + min_gap
+        out.append((t, f))
+    return [[round(t * FPS, 2), round(f, 2)] for t, f in out]
 
 
 def spec_for(recipe: str, gp: dict, seconds: float, today: date | None = None) -> dict | None:
@@ -72,24 +90,32 @@ def spec_for(recipe: str, gp: dict, seconds: float, today: date | None = None) -
     if not head or len(items) < 2:
         return None
     t = gp.get("times") or {}
-    start = max(0.0, float(t.get("heading", 0.3)) - 0.1)
-    start_f = round(start * 30)
+    head_at = float(t.get("heading", 0.3))
     chips = [str(c).strip() for c in (gp.get("chips") or []) if str(c).strip()]
     if recipe == "myth":
-        props = {"myth": items[0][:70], "fact": items[1][:110], "mythLabel": "MYTH", "factLabel": "FACT", "stampText": "GALAT", "factStamp": "SACH",
-                 "startAt": start_f, "speed": _speed(FRAMES["myth"], seconds, start)}
+        it = _times(gp, 2, seconds - 0.4)
+        stamp_t = max(it[0] + 0.3, it[1] - (MYTH_FLIP - MYTH_STAMP) / FPS)
+        anchors = [(it[0], MYTH_SETTLED), (stamp_t, MYTH_STAMP), (it[1], MYTH_FLIP)]
+        props = {"myth": items[0][:70], "fact": items[1][:110], "mythLabel": "MYTH", "factLabel": "FACT", "stampText": "GALAT", "factStamp": "SACH", "startAt": 0, "speed": 1}
     elif recipe == "calendar":
         d = today or date.today()
+        n = min(len(items), 3)
+        it = _times(gp, n, seconds - 0.4)
+        anchors = [(it[0], CAL_DAY), (it[1], CAL_SLOT if n >= 3 else CAL_CONFIRM)] + ([(it[2], CAL_CONFIRM)] if n >= 3 else [])
         props = {"title": head[:30], "subtitle": str(gp.get("kicker") or "")[:40], "year": d.year, "month": d.month, "selectedDay": _pick_day(d.year, d.month),
                  "serviceTitle": items[0][:30], "confirmLabel": (chips[0] if chips else "OK")[:16], "confirmedTitle": (items[-1] if len(items) >= 3 else head)[:26],
-                 "confirmedNote": "", "startAt": start_f, "speed": _speed(FRAMES["calendar"], seconds, start)}
+                 "confirmedNote": "", "startAt": 0, "speed": 1}
     elif recipe == "steps":
         items = items[:4]
-        stag = max(14, min(36, int(((seconds - start - 1.6) * 30) / max(1, len(items)))))
-        props = {"title": head[:28], "steps": [{"title": s[:26], "text": "", "icon": ICONS[i % len(ICONS)]} for i, s in enumerate(items)], "startAt": start_f, "stagger": stag}
+        it = _times(gp, len(items), seconds - 0.4)
+        anchors = [(it[i], STEP_T0 + STEP_PER * i) for i in range(len(items))]
+        props = {"title": head[:28], "steps": [{"title": x[:26], "text": "", "icon": ICONS[i % len(ICONS)]} for i, x in enumerate(items)], "startAt": 0, "stagger": STEP_PER}
     else:
         return None
-    return {"id": IDS[recipe], "recipe": recipe, "props": props, "colorProps": _colors(IDS[recipe])}
+    warp = warp_for(anchors, head_at)
+    if warp[-1][0] / FPS > seconds - 0.5:
+        return None                                              # the last moment would be cut off: leave the scene to the kit
+    return {"id": IDS[recipe], "recipe": recipe, "props": props, "warp": warp, "colorProps": _colors(IDS[recipe])}
 
 
 def apply(graphics: dict, voiced: list, cfg: dict, seed: str) -> list[dict]:
@@ -112,8 +138,8 @@ def apply(graphics: dict, voiced: list, cfg: dict, seed: str) -> list[dict]:
         spec = spec_for(recipe, gp, seconds) if recipe else None
         if not spec:
             continue
-        head_at = float((gp.get("times") or {}).get("heading", 0.3))
-        cues = [{"type": "pop", "atSecond": round(head_at + 0.05, 3), "volume": 0.5}]
+        marks = [w[0] / FPS for w in spec["warp"][1:]]                # the spoken moments: a pop on the first, a click on the rest
+        cues = [{"type": "pop", "atSecond": round(marks[0] + 0.05, 3), "volume": 0.5}] + [{"type": "click", "atSecond": round(m + 0.02, 3), "volume": 0.28} for m in marks[1:4]]
         gp.update({"layout": "opus", "opus": spec, "mock": None, "items": [], "chips": [], "sfx": [c for c in cues if 0 <= c["atSecond"] < seconds - 0.1]})
         done.append({"scene": sid, "recipe": recipe})
     if done:

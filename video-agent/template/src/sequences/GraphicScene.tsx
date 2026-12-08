@@ -30,7 +30,7 @@ export interface GraphicSceneProps {
   chat?: ChatSpec; // layout "chat": a phone with a customer / chatbot conversation (agent/scenarios.py)
   site?: SiteSpec; // layout "site": a browser with a website, a cursor click and an enquiry notification
   ba?: BeforeAfterSpec; // layout "ba": before (no website / no marketing) vs after (website + chatbot), agent/scenarios.py
-  opus?: { id: string; props: Record<string, unknown>; colorProps: string[] }; // layout "opus": an imported Opus motion filled from the script (agent/opus.py)
+  opus?: { id: string; props: Record<string, unknown>; colorProps: string[]; warp?: number[][] }; // layout "opus": an imported Opus motion filled from the script (agent/opus.py)
   kit?: KitSpec; // layout "kit": a scene built from the element kit (agent/kit.py)
   tpl?: TemplateSpec; // layout "tpl": one of the imported animation templates (agent/templates.py picks it)
   words: CaptionWord[];
@@ -145,7 +145,7 @@ const GraphicScene: React.FC<GraphicSceneProps> = ({
   } else if (layout === "kit" && kit) {
     body = <KitScene spec={kit} />;
   } else if (layout === "opus" && opus) {
-    body = <div style={{ position: "absolute", inset: 0, transform: `translateY(${LOGO_SAFE_TOP - 90}px) scale(0.74)`, transformOrigin: "50% 0" }}><OpusScene id={opus.id} props={opus.props} colorProps={opus.colorProps} /></div>;      // the motion is 1080x1920 with its own margins: shrunk into the zone between the logo and the captions
+    body = <div style={{ position: "absolute", inset: 0, transform: `translateY(${LOGO_SAFE_TOP - 90}px) scale(0.74)`, transformOrigin: "50% 0" }}><OpusScene id={opus.id} props={opus.props} colorProps={opus.colorProps} warp={opus.warp} /></div>;      // the motion is 1080x1920 with its own margins: shrunk into the zone between the logo and the captions
   } else if (layout === "tpl" && tpl) {
     body = <TemplateStage {...tpl} />;
   } else if (isLogo) {

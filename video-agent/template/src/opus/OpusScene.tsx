@@ -1,0 +1,26 @@
+import React from "react";
+import { OPUS } from "./registry";
+import { THEME } from "../graphics/theme";
+
+// Renders one imported Opus motion full-frame. `props` overrides the motion's defaults (text, data) and the colour props the motion declares are painted from the reel's
+// palette (THEME) unless the caller sets them. Defaults carry demo words, so callers must pass every text prop they use (agent/opus.py does).
+export const themeColors = (colorProps: string[]): Record<string, string> => {
+  const out: Record<string, string> = {};
+  for (const k of colorProps) {
+    const n = k.toLowerCase();
+    if (/(^|[^a-z])(bg|background|backdrop|paper|base|sky)([^a-z]|$)|^bg|background/.test(n)) out[k] = THEME.bgTop;
+    else if (/accent|highlight|hot|glow|brand|primary|main|key/.test(n)) out[k] = THEME.accent;
+    else if (/(text|ink|fg|label|title|type|font)/.test(n)) out[k] = THEME.text;
+    else if (/(card|panel|surface|box|plate|bubble)/.test(n)) out[k] = THEME.card;
+    else if (/(border|edge|line|stroke|rule|grid|muted|dim|sub)/.test(n)) out[k] = THEME.cardEdge;
+    else if (/(second|alt|secondary|accent2)/.test(n)) out[k] = THEME.accent2;
+  }
+  return out;
+};
+
+export const OpusScene: React.FC<{ id: string; props?: Record<string, unknown>; colorProps?: string[] }> = ({ id, props = {}, colorProps = [] }) => {
+  const def = OPUS[id];
+  if (!def) return null;
+  const C = def.component as React.FC<any>;
+  return <C {...def.defaultProps} {...themeColors(colorProps)} {...props} />;
+};

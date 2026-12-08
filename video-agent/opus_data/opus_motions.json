@@ -1,0 +1,6472 @@
+[
+ {
+  "id": "hotel-rating-card",
+  "title": "Hotel rating card",
+  "category": "ui",
+  "description": "A stay listing card: the photo wipes in and slowly pushes in, name and location slide up, stars fill one by one, the review score counts up, amenity icons pop in, the nightly price counts up and a Book button pulses.",
+  "useFor": "Hotel, rental and resort promos, travel-booking app demos, \"top-rated stay\" reels, property / venue / restaurant rating cards — set the photo, name, stars, score, price and amenities.",
+  "tags": [
+   "hotel",
+   "travel",
+   "booking",
+   "rating",
+   "stars",
+   "review",
+   "price",
+   "amenities",
+   "resort",
+   "stay",
+   "accommodation",
+   "listing",
+   "card",
+   "ui"
+  ],
+  "durationInFrames": 210,
+  "bestLength": 210,
+  "takesText": true,
+  "textProps": [
+   "badge"
+  ],
+  "colorProps": [
+   "background",
+   "card",
+   "ink",
+   "accent"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "src"
+  ],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "name": {
+    "default": "Harbor View Hotel",
+    "doc": "property name"
+   },
+   "location": {
+    "default": "Old Town · 4 min walk to the beach",
+    "doc": "location line"
+   },
+   "src": {
+    "default": "",
+    "doc": "photo (public/ path or https URL); '' draws a procedural hotel scene"
+   },
+   "badge": {
+    "default": "Top rated",
+    "doc": "small tag on the photo ('' for none)"
+   },
+   "stars": {
+    "default": 4,
+    "doc": "star class 0-5 (halves allowed, e.g. 4.5)"
+   },
+   "score": {
+    "default": 9.2,
+    "doc": "review score that counts up (e.g. 9.2)"
+   },
+   "scoreLabel": {
+    "default": "Exceptional",
+    "doc": "word next to the score"
+   },
+   "reviews": {
+    "default": "1,284 reviews",
+    "doc": "review count text"
+   },
+   "price": {
+    "default": 189,
+    "doc": "nightly price (counts up)"
+   },
+   "currency": {
+    "default": "$",
+    "doc": "currency symbol in front of the price"
+   },
+   "priceLabel": {
+    "default": "per night",
+    "doc": "small caps line under the price"
+   },
+   "amenities": {
+    "default": [
+     {
+      "icon": "wifi",
+      "label": "Free Wi-Fi"
+     },
+     {
+      "icon": "pool",
+      "label": "Pool"
+     },
+     {
+      "icon": "breakfast",
+      "label": "Breakfast"
+     },
+     {
+      "icon": "parking",
+      "label": "Parking"
+     },
+     {
+      "icon": "gym",
+      "label": "Gym"
+     }
+    ],
+    "doc": "up to 6: {icon, label} — icon: wifi | pool | breakfast | parking | gym | spa | ac | bar | pets | beach | desk | kitchen | shuttle | coffee"
+   },
+   "cta": {
+    "default": "Book now",
+    "doc": "button text"
+   },
+   "background": {
+    "default": "#E3EAF2",
+    "doc": "page colour or 'transparent'"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "card colour"
+   },
+   "ink": {
+    "default": "#14233B",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#E8553D",
+    "doc": "icons, badge and button colour"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the scene starts"
+   }
+  }
+ },
+ {
+  "id": "appointment-booking-calendar",
+  "title": "Appointment booking calendar",
+  "category": "ui",
+  "description": "A booking widget plays itself: a month calendar fades in, a cursor picks a date (ripple, filled circle), time-slot chips appear for that day, the cursor picks a slot and presses a Confirm button, and a confirmation card with an animated check and the chosen date, time and service pops over the panel.",
+  "useFor": "Booking, scheduling and reservation products: clinics, salons, restaurants, consultants, tutors, coworking and event tools; \"book in 3 clicks\" promos and onboarding. Set the month / year, the day and slot to pick, the slot list, unavailable days and your own wording.",
+  "tags": [
+   "booking",
+   "appointment",
+   "calendar",
+   "scheduling",
+   "reservation",
+   "time slots",
+   "date picker",
+   "confirmation",
+   "clinic",
+   "salon",
+   "saas",
+   "app demo",
+   "cursor",
+   "overlay"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle"
+  ],
+  "colorProps": [
+   "background",
+   "panel",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Book in three clicks",
+    "doc": "headline (empty = none)"
+   },
+   "subtitle": {
+    "default": "Pick a day, choose a time, done",
+    "doc": "line under the headline (empty = none)"
+   },
+   "year": {
+    "default": 2026,
+    "doc": "calendar year (leap years handled)"
+   },
+   "month": {
+    "default": 6,
+    "doc": "calendar month 1-12"
+   },
+   "weekStartsOn": {
+    "default": 0,
+    "doc": "first weekday column: 0 = Sunday, 1 = Monday"
+   },
+   "selectedDay": {
+    "default": 17,
+    "doc": "day of the month the cursor picks"
+   },
+   "unavailableDays": {
+    "default": [
+     1,
+     2,
+     8,
+     9
+    ],
+    "doc": "days of the month that are greyed out"
+   },
+   "disableWeekends": {
+    "default": true,
+    "doc": "grey out Saturdays and Sundays too"
+   },
+   "slots": {
+    "default": [
+     "09:00",
+     "09:30",
+     "10:30",
+     "11:00",
+     "13:30",
+     "14:00",
+     "15:30",
+     "16:00"
+    ],
+    "doc": "time-slot labels (up to 12)"
+   },
+   "selectedSlot": {
+    "default": 2,
+    "doc": "index of the slot the cursor picks"
+   },
+   "bookedSlots": {
+    "default": [
+     1,
+     5
+    ],
+    "doc": "indices of slots shown as already taken"
+   },
+   "serviceTitle": {
+    "default": "Consultation - 30 min",
+    "doc": "service / appointment name on the confirmation card"
+   },
+   "slotsTitle": {
+    "default": "Available times",
+    "doc": "caption over the slot grid"
+   },
+   "confirmLabel": {
+    "default": "Confirm booking",
+    "doc": "text on the confirm button"
+   },
+   "confirmedTitle": {
+    "default": "You're booked!",
+    "doc": "headline on the confirmation card"
+   },
+   "confirmedNote": {
+    "default": "A confirmation was sent to your inbox",
+    "doc": "small line under the confirmation details (empty = none)"
+   },
+   "showCursor": {
+    "default": true,
+    "doc": "draw the mouse cursor that drives the demo"
+   },
+   "background": {
+    "default": "#EAF0F6",
+    "doc": "page colour, or \"transparent\""
+   },
+   "panel": {
+    "default": "#FFFFFF",
+    "doc": "widget card colour"
+   },
+   "ink": {
+    "default": "#15202B",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#2F6FED",
+    "doc": "selection, button and check colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "CSS font family (empty = Space Grotesk)"
+   },
+   "startAt": {
+    "default": 4,
+    "doc": "frame the widget starts entering"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "animation speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "checkout-steps",
+  "title": "Checkout steps (cart → shipping → payment → done)",
+  "category": "ui",
+  "description": "A four-step checkout flow: the stepper line fills, the cart lines slide in, shipping fields type themselves, payment shows masked placeholder values, and the last step is a confirmation with a check burst.",
+  "useFor": "E-commerce / SaaS checkout explainers, \"buy in 4 steps\" videos, store onboarding — set the step names, items, fields, currency and brand colours.",
+  "tags": [
+   "checkout",
+   "ecommerce",
+   "stepper",
+   "payment",
+   "shipping",
+   "cart",
+   "form",
+   "ui",
+   "steps",
+   "store",
+   "retail",
+   "order"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "items"
+  ],
+  "colorProps": [
+   "background",
+   "card",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "steps": {
+    "default": [
+     "Cart",
+     "Shipping",
+     "Payment",
+     "Done"
+    ],
+    "doc": "step names (2+). First = cart review, last = confirmation, the ones between are forms"
+   },
+   "items": {
+    "default": [
+     {
+      "name": "Canvas Tote Bag",
+      "price": 24,
+      "qty": 1,
+      "kind": 0
+     },
+     {
+      "name": "Ceramic Mug",
+      "price": 16,
+      "qty": 2,
+      "kind": 1
+     },
+     {
+      "name": "Desk Lamp",
+      "price": 48,
+      "qty": 1,
+      "kind": 6
+     }
+    ],
+    "doc": "cart lines [{name, price, qty?, src?, color?, kind?}] (first 5 shown; kind = procedural drawing 0-7 when no src)"
+   },
+   "shippingFields": {
+    "default": [
+     {
+      "label": "Full name",
+      "value": "Alex Morgan"
+     },
+     {
+      "label": "Street address",
+      "value": "12 Sample Street"
+     },
+     {
+      "label": "City / postcode",
+      "value": "Springfield 00000"
+     }
+    ],
+    "doc": "form fields for the shipping step [{label, value}]"
+   },
+   "paymentFields": {
+    "default": [
+     {
+      "label": "Card number",
+      "value": "•••• •••• •••• ••••"
+     },
+     {
+      "label": "Expiry",
+      "value": "••/••"
+     },
+     {
+      "label": "Security code",
+      "value": "•••"
+     }
+    ],
+    "doc": "form fields for the payment step — keep these masked, never real card data"
+   },
+   "buttonLabels": {
+    "default": [
+     "Continue to shipping",
+     "Continue to payment",
+     "Place order"
+    ],
+    "doc": "primary button text per step"
+   },
+   "currency": {
+    "default": "$",
+    "doc": "currency prefix"
+   },
+   "cartTitle": {
+    "default": "Your cart",
+    "doc": "heading of the cart step"
+   },
+   "totalLabel": {
+    "default": "Total",
+    "doc": "label before the cart total"
+   },
+   "doneTitle": {
+    "default": "Order placed",
+    "doc": "headline on the last step"
+   },
+   "doneText": {
+    "default": "A confirmation is on its way to your inbox.",
+    "doc": "sub-line on the last step"
+   },
+   "hold": {
+    "default": 54,
+    "doc": "frames each step stays on screen"
+   },
+   "background": {
+    "default": "#EEF0F6",
+    "doc": "page colour or 'transparent'"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "panel colour"
+   },
+   "ink": {
+    "default": "#1B2233",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#2F6BFF",
+    "doc": "stepper, button and check colour"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the flow starts"
+   }
+  }
+ },
+ {
+  "id": "chat-bubbles",
+  "title": "Chat bubbles, chips & thought bubble",
+  "category": "ui",
+  "description": "Chat bubbles and comment / prompt chips pop in one by one around a box-bot, a speech balloon snaps on, then a thought bubble rises (dots -> cloud -> icons -> caption) and a green verdict chip drops in.",
+  "useFor": "Conversations, user feedback / comments, \"what people are asking\", a character thinking back over its day, verdict reveals.",
+  "tags": [
+   "chat",
+   "bubbles",
+   "comments",
+   "speech",
+   "thought",
+   "ui",
+   "conversation"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "messages",
+   "thoughtCaption",
+   "verdict"
+  ],
+  "colorProps": [
+   "verdictColor",
+   "background"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "emote-pop",
+   "starfield-night",
+   "box-bot"
+  ],
+  "props": {
+   "messages": {
+    "default": [
+     {
+      "text": "hi Claude!",
+      "kind": "user"
+     },
+     {
+      "text": "Hi! How can I help?",
+      "kind": "reply"
+     },
+     {
+      "text": "rename all the variables",
+      "kind": "chip"
+     },
+     {
+      "text": "did it get faster?",
+      "kind": "comment"
+     },
+     {
+      "text": "why is prod down??",
+      "kind": "chip"
+     },
+     {
+      "text": "it forgot what it just did",
+      "kind": "comment"
+     },
+     {
+      "text": "help me quit vim",
+      "kind": "chip"
+     },
+     {
+      "text": "Morning, little guy!",
+      "kind": "speech"
+     }
+    ],
+    "doc": "[{text, kind, at?}] kind = user (dark bubble) | reply (orange, flies from the bot) | chip (orange prompt chip) | comment (white ink chip) | speech (comic balloon); at = start frame"
+   },
+   "stagger": {
+    "default": 10,
+    "doc": "frames between messages when `at` is not given"
+   },
+   "thoughtIcons": {
+    "default": [
+     "alarm",
+     "train",
+     "toast",
+     "flask",
+     "button",
+     "moon"
+    ],
+    "doc": "icons that pop into the thought cloud (alarm|train|toast|flask|button|moon|sun|coffee|bolt|heart|star|gear|chat|leaf|check|flame|shield|sword)"
+   },
+   "thoughtCaption": {
+    "default": "…and again tomorrow",
+    "doc": "caption typed under the thought cloud"
+   },
+   "verdict": {
+    "default": "POSTMORTEM: 3 changes, all reverted",
+    "doc": "text of the green chip that drops in at the end (\"\" = none)"
+   },
+   "verdictColor": {
+    "default": "#7DFDB0",
+    "doc": "verdict chip colour"
+   },
+   "showBot": {
+    "default": true,
+    "doc": "draw the orange box-bot speaker"
+   },
+   "background": {
+    "default": "#12031f",
+    "doc": ""
+   }
+  }
+ },
+ {
+  "id": "sms-thread",
+  "title": "SMS thread on a phone",
+  "category": "ui",
+  "description": "A phone rises in beside a headline; a missed-call alert, typing dots and SMS bubbles pop in one by one and the thread scrolls like a real chat, with day notes and a verdict badge springing in under the headline.",
+  "useFor": "Product explainers that show an automated text conversation, follow-up sequences (\"Day 2 / Day 5\"), booking confirmations.",
+  "tags": [
+   "sms",
+   "chat",
+   "phone",
+   "messages",
+   "ui",
+   "product",
+   "explainer"
+  ],
+  "durationInFrames": 210,
+  "bestLength": 210,
+  "takesText": true,
+  "textProps": [
+   "messages",
+   "contact",
+   "contactSub",
+   "kicker",
+   "title",
+   "subtitle",
+   "badge"
+  ],
+  "colorProps": [
+   "background",
+   "paper",
+   "screen",
+   "ink",
+   "accent",
+   "mint"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "src"
+  ],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "film-look",
+   "number-counter",
+   "confetti-burst"
+  ],
+  "props": {
+   "messages": {
+    "default": [
+     {
+      "text": "Missed call · 2:14 pm",
+      "from": "alert"
+     },
+     {
+      "text": "Sorry we missed you! What do you need help with?",
+      "from": "us",
+      "tag": "Sent automatically"
+     },
+     {
+      "text": "Boiler's leaking, can you come Thursday?",
+      "from": "them"
+     },
+     {
+      "text": "Booked: Thu 9am. See you then!",
+      "from": "us"
+     }
+    ],
+    "doc": "[{text, from, at?, tag?}] from = us (right, ink bubble) | them (left, white bubble) | note (small centred \"DAY 2\" divider) | alert (orange missed-call pill); tag = small mint line under a bubble"
+   },
+   "start": {
+    "default": 14,
+    "doc": "frame of the first message"
+   },
+   "stagger": {
+    "default": 34,
+    "doc": "frames between messages when `at` is not given"
+   },
+   "typing": {
+    "default": 14,
+    "doc": "frames of typing dots before each us/them bubble (0 = none)"
+   },
+   "contact": {
+    "default": "New enquiry",
+    "doc": "name in the thread header (its first letter fills the avatar)"
+   },
+   "contactSub": {
+    "default": "Mobile · just now",
+    "doc": "small line under the contact name"
+   },
+   "kicker": {
+    "default": "MISSED CALL TEXT-BACK",
+    "doc": "small tracked mono line above the headline (\"\" = none)"
+   },
+   "title": {
+    "default": "Texts back\nin seconds",
+    "doc": "headline beside / above the phone; \\n splits lines"
+   },
+   "subtitle": {
+    "default": "",
+    "doc": "body line under the headline (\"\" = none)"
+   },
+   "badge": {
+    "default": "Booked: Thu 9am",
+    "doc": "mint verdict pill that springs in under the headline (\"\" = none)"
+   },
+   "badgeAt": {
+    "default": -1,
+    "doc": "frame of the badge (-1 = 24 frames after the last message)"
+   },
+   "background": {
+    "default": "#0E2621",
+    "doc": "scene colour"
+   },
+   "paper": {
+    "default": "#F5F1E8",
+    "doc": "headline colour and text colour in \"us\" bubbles"
+   },
+   "screen": {
+    "default": "#F5F1E8",
+    "doc": "phone screen colour"
+   },
+   "ink": {
+    "default": "#0E2621",
+    "doc": "\"us\" bubble colour and dark text"
+   },
+   "accent": {
+    "default": "#FF5A1F",
+    "doc": "kicker, avatar and alert colour"
+   },
+   "mint": {
+    "default": "#22B573",
+    "doc": "badge and tag colour"
+   },
+   "src": {
+    "default": "",
+    "doc": "optional public/ image shown blurred and dimmed behind"
+   },
+   "dim": {
+    "default": 0.78,
+    "doc": "how strongly the background colour covers `src` (0..1)"
+   },
+   "phoneHeight": {
+    "default": 0.72,
+    "doc": "landscape phone height as a fraction of frame height"
+   },
+   "grain": {
+    "default": 0.05,
+    "doc": "film grain opacity"
+   }
+  }
+ },
+ {
+  "id": "notification-stack",
+  "title": "Notification stack (iOS / macOS / Android / toast)",
+  "category": "ui",
+  "description": "System notifications slide in on a 10-frame spring and stack — newest on top, older ones compress behind (7 px offset, 0.96 scale per level, max 4 visible) or list in full — with a red counter badge that pops on each arrival. iOS lock-screen banners with a clock, macOS corner cards, Android heads-up cards or a plain toast pill; light or dark, or transparent as an overlay.",
+  "useFor": "Social proof (\"new order!\"), app demos, urgency hooks in ads, \"your inbox in 10 seconds\" gags; pass your own items.",
+  "tags": [
+   "notification",
+   "notifications",
+   "toast",
+   "banner",
+   "alert",
+   "ios",
+   "macos",
+   "android",
+   "lock screen",
+   "stack",
+   "badge",
+   "social proof",
+   "new order",
+   "ui",
+   "phone",
+   "app demo",
+   "overlay",
+   "urgency"
+  ],
+  "durationInFrames": 200,
+  "bestLength": 200,
+  "takesText": true,
+  "textProps": [
+   "items"
+  ],
+  "colorProps": [
+   "background"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "items": {
+    "default": [
+     {
+      "app": "Northwind Shop",
+      "icon": "cart",
+      "color": "#FF7A45",
+      "title": "New order #1042",
+      "body": "2 items · $48.00 — packed and ready to ship",
+      "at": 14
+     },
+     {
+      "app": "Messages",
+      "icon": "chat",
+      "color": "#34C759",
+      "title": "Maya",
+      "body": "Are we still on for Thursday?",
+      "at": 46
+     },
+     {
+      "app": "Payments",
+      "icon": "card",
+      "color": "#4D6BFF",
+      "title": "Payment received",
+      "body": "$1,200.00 from Acme Studio",
+      "at": 78
+     },
+     {
+      "app": "Calendar",
+      "icon": "calendar",
+      "color": "#FF4D5E",
+      "title": "Design review in 10 min",
+      "body": "Room 4B · bring the prototype",
+      "at": 110
+     },
+     {
+      "app": "Mail",
+      "icon": "mail",
+      "color": "#2FA8FF",
+      "title": "Your weekly report",
+      "body": "Revenue is up 18% on last week.",
+      "at": 142
+     }
+    ],
+    "doc": "notifications [{app, icon (bell|chat|mail|cart|heart|check|calendar|card|bolt|user), color, title, body, at (frame), time}]"
+   },
+   "platform": {
+    "default": "ios",
+    "doc": "'ios' | 'macos' | 'android' | 'toast'"
+   },
+   "layout": {
+    "default": "stack",
+    "doc": "'stack' (older cards compress behind) | 'list' (full cards pushed down / up)"
+   },
+   "position": {
+    "default": "auto",
+    "doc": "'auto' | 'top' | 'bottom'"
+   },
+   "theme": {
+    "default": "light",
+    "doc": "'light' | 'dark' card surfaces"
+   },
+   "maxVisible": {
+    "default": 4,
+    "doc": "cards kept visible before the oldest drops out"
+   },
+   "badge": {
+    "default": true,
+    "doc": "counter badge on the stack (hidden for toast)"
+   },
+   "clock": {
+    "default": "9:41",
+    "doc": "ios lock-screen time (\"\" = hide the clock)"
+   },
+   "date": {
+    "default": "Tuesday, 14 October",
+    "doc": "ios lock-screen date line"
+   },
+   "background": {
+    "default": "#1B2A5E",
+    "doc": "wallpaper base colour, or 'transparent' to use as an overlay"
+   }
+  }
+ },
+ {
+  "id": "toast-stack-loop",
+  "title": "Toast stack loop",
+  "category": "ui",
+  "description": "App toast notifications slide in one by one, stack with success / error / warning / info icons, count down their dismiss bar and slide out again — a seamless loop over a faint app wireframe.",
+  "useFor": "Product demos of feedback and notifications, a UX-patterns explainer, loading/err states for websites, or an overlay that makes a screenshot feel alive.",
+  "tags": [
+   "toast",
+   "notification",
+   "snackbar",
+   "alert",
+   "ui",
+   "app",
+   "website",
+   "stack",
+   "feedback",
+   "loop",
+   "overlay",
+   "success",
+   "error",
+   "popup"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "toasts"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "errorColor",
+   "warningColor",
+   "infoColor"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": true,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "browser-mockup",
+   "device-mockup",
+   "success-check-burst"
+  ],
+  "props": {
+   "toasts": {
+    "default": [
+     {
+      "type": "success",
+      "title": "Changes saved",
+      "message": "Your profile was updated."
+     },
+     {
+      "type": "info",
+      "title": "New version available",
+      "message": "Refresh to get the latest features."
+     },
+     {
+      "type": "warning",
+      "title": "Storage almost full",
+      "message": "92% of your plan is used."
+     },
+     {
+      "type": "error",
+      "title": "Payment failed",
+      "message": "Check your card details and try again."
+     }
+    ],
+    "doc": "array of {type: success|error|warning|info, title, message?} (up to 6)"
+   },
+   "position": {
+    "default": "bottom-right",
+    "doc": "bottom-right | top-right | bottom-center | top-center"
+   },
+   "theme": {
+    "default": "light",
+    "doc": "light | dark toast cards"
+   },
+   "life": {
+    "default": 84,
+    "doc": "frames each toast stays before auto-dismiss (shrinks automatically to fit the loop)"
+   },
+   "stagger": {
+    "default": 34,
+    "doc": "frames between toast arrivals"
+   },
+   "showPage": {
+    "default": true,
+    "doc": "draw a faint app wireframe behind the toasts"
+   },
+   "background": {
+    "default": "#EEF1F7",
+    "doc": "frame colour, or \"transparent\" to overlay content"
+   },
+   "surfaceColor": {
+    "default": "auto",
+    "doc": "toast card colour, or \"auto\""
+   },
+   "ink": {
+    "default": "#1B2233",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#18B26B",
+    "doc": "success colour"
+   },
+   "errorColor": {
+    "default": "#F0506E",
+    "doc": "error colour"
+   },
+   "warningColor": {
+    "default": "#F5A524",
+    "doc": "warning colour"
+   },
+   "infoColor": {
+    "default": "#4F6BFF",
+    "doc": "info colour"
+   },
+   "fontFamily": {
+    "default": "auto",
+    "doc": "CSS font family, or \"auto\""
+   }
+  }
+ },
+ {
+  "id": "review-stars-rating",
+  "title": "Review stars rating",
+  "category": "ui",
+  "description": "Stars fill one after another up to a rating (the last one partially) while a big score counts up and the review count ticks; an optional 5-to-1 star breakdown bars fill beside it, with a glint over the stars at the end.",
+  "useFor": "App-store / product ratings, \"rated 4.8 by customers\" proof, review summaries, satisfaction scores, restaurant / course / service rating reveals and landing-page trust badges.",
+  "tags": [
+   "social",
+   "reviews",
+   "rating",
+   "stars",
+   "score",
+   "trust",
+   "marketing",
+   "counter",
+   "feedback",
+   "overlay",
+   "proof"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "label"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "starColor"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "rating": {
+    "default": 4.8,
+    "doc": "the score, 0..maxStars (decimals fill the last star partially)"
+   },
+   "maxStars": {
+    "default": 5,
+    "doc": "number of stars (1-10)"
+   },
+   "reviewCount": {
+    "default": 12480,
+    "doc": "review count shown under the stars (counts up)"
+   },
+   "label": {
+    "default": "Customer rating",
+    "doc": "small caption above the score"
+   },
+   "reviewsLabel": {
+    "default": "reviews",
+    "doc": "word after the review count"
+   },
+   "note": {
+    "default": "Based on verified purchases",
+    "doc": "smaller line under the review count"
+   },
+   "distribution": {
+    "default": [
+     78,
+     14,
+     5,
+     2,
+     1
+    ],
+    "doc": "share per star level, 5 stars first (up to 5 numbers, any scale)"
+   },
+   "showBreakdown": {
+    "default": true,
+    "doc": "show the distribution bars"
+   },
+   "background": {
+    "default": "#FBF6EC",
+    "doc": "frame colour, or \"transparent\" to overlay content"
+   },
+   "ink": {
+    "default": "#2A2118",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#E9983A",
+    "doc": "top breakdown bar colour"
+   },
+   "starColor": {
+    "default": "#F5B223",
+    "doc": "filled star colour"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the sequence begins"
+   }
+  }
+ },
+ {
+  "id": "split-compare",
+  "title": "Split-screen compare",
+  "category": "ui",
+  "description": "Presentation layout: headline, two perfectly synced panels (line-art vs colour by default) with colour-coded labels, stat lines and a footnote.",
+  "useFor": "Before/after, A vs B, two tools / two styles / two renderers of the same thing.",
+  "tags": [
+   "compare",
+   "split-screen",
+   "before-after",
+   "layout",
+   "presentation",
+   "ledger",
+   "counter",
+   "versus",
+   "stamp",
+   "claim vs reality"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "headline",
+   "subheadline",
+   "footnote",
+   "left",
+   "right"
+  ],
+  "colorProps": [
+   "background",
+   "headlineColor",
+   "textColor",
+   "dividerColor",
+   "stampColor",
+   "badTint"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "image"
+  ],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "mask-rise-title",
+   "film-look",
+   "callout-labels"
+  ],
+  "props": {
+   "background": {
+    "default": "#0b0907",
+    "doc": ""
+   },
+   "headline": {
+    "default": "Same blueprint, two ways to draw it",
+    "doc": "headline above the panels"
+   },
+   "subheadline": {
+    "default": "Same scene, same camera, same timing. Only the renderer changes.",
+    "doc": "one-line subheading"
+   },
+   "footnote": {
+    "default": "※ Export time = time to turn the finished 8-second animation into an MP4.",
+    "doc": "small grey footnote at the bottom"
+   },
+   "left": {
+    "default": {
+     "label": "Line pass",
+     "color": "#e8af78",
+     "desc": "Every edge traced, nothing shaded",
+     "stat": "Export ≈ 45 s",
+     "src": "",
+     "style": "lines"
+    },
+    "doc": "{label, color, desc, stat, src, style} for the left (top in portrait) panel; style lines|color|mono|sepia|warm"
+   },
+   "right": {
+    "default": {
+     "label": "Full render",
+     "color": "#76c8fb",
+     "desc": "Light, colour and atmosphere",
+     "stat": "Export ≈ 12 min",
+     "src": "",
+     "style": "color"
+    },
+    "doc": "same for the right (bottom) panel"
+   },
+   "image": {
+    "default": "demo/lighthouse.jpg",
+    "doc": "public/ image shown in both panels when a side has no own src (empty = procedural plate)"
+   },
+   "seed": {
+    "default": 4,
+    "doc": "procedural plate seed"
+   },
+   "layout": {
+    "default": "panels",
+    "doc": "'panels' = two side-by-side (stacked in portrait) panels, 'wipe' = one frame with a moving divider, 'ledger' = full-bleed halves: divider drops, the bad half desaturates with a red tint, two counters race, a stamp lands on the divider"
+   },
+   "introWipe": {
+    "default": true,
+    "doc": "divider draws on and the panels open outward from it"
+   },
+   "push": {
+    "default": 0.14,
+    "doc": "shared camera push amount over the whole motion (0.14 = +14 %)"
+   },
+   "fadeOut": {
+    "default": false,
+    "doc": "panels fade to black over the last 0.5 s (chrome stays)"
+   },
+   "build": {
+    "default": true,
+    "doc": "both panels are revealed in sync by a rising scan line after the intro"
+   },
+   "headlineColor": {
+    "default": "#f8e2c0",
+    "doc": ""
+   },
+   "textColor": {
+    "default": "#e8e4df",
+    "doc": ""
+   },
+   "dividerColor": {
+    "default": "#35342d",
+    "doc": ""
+   },
+   "counters": {
+    "default": [
+     {
+      "label": "Before",
+      "value": 1240,
+      "unit": "ms",
+      "bad": true
+     },
+     {
+      "label": "After",
+      "value": 86,
+      "unit": "ms"
+     }
+    ],
+    "doc": "ledger: [{label, value, unit?, prefix?, bad?, decimals?}] for the two halves; bad = desaturated + red tint"
+   },
+   "stamp": {
+    "default": "FIXED",
+    "doc": "ledger: stamp text on the divider after both counters settle"
+   },
+   "dividerDrop": {
+    "default": 10,
+    "doc": "ledger: frames the divider takes to drop in"
+   },
+   "stampColor": {
+    "default": "#E5484D",
+    "doc": "ledger: stamp colour"
+   },
+   "badTint": {
+    "default": "#B8281E",
+    "doc": "ledger: red tint multiplied over the bad half"
+   }
+  }
+ },
+ {
+  "id": "success-check-burst",
+  "title": "Success / error check burst",
+  "category": "ui",
+  "description": "A badge pops, its ring and a checkmark draw on, a shock ring and particles burst out and a message rises; `error` swaps in a shaking cross, `warning` an exclamation mark. Fades back to empty so it loops.",
+  "useFor": "Payment done, form submitted, upload finished, task failed — a confirmation state for apps, checkout flows, onboarding and product demos.",
+  "tags": [
+   "success",
+   "check",
+   "checkmark",
+   "error",
+   "cross",
+   "warning",
+   "confirmation",
+   "done",
+   "ui",
+   "celebrate",
+   "burst",
+   "particles",
+   "status",
+   "loop",
+   "overlay",
+   "app",
+   "website"
+  ],
+  "durationInFrames": 120,
+  "bestLength": 120,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "message"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "errorColor",
+   "warningColor",
+   "accent2"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": true,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "confetti-burst",
+   "number-counter",
+   "toast-stack-loop"
+  ],
+  "props": {
+   "variant": {
+    "default": "success",
+    "doc": "success | error | warning"
+   },
+   "title": {
+    "default": "Payment successful",
+    "doc": "headline under the badge"
+   },
+   "message": {
+    "default": "Your receipt is on its way to your inbox.",
+    "doc": "one supporting line"
+   },
+   "showText": {
+    "default": true,
+    "doc": "show the title and message"
+   },
+   "particles": {
+    "default": 22,
+    "doc": "particles in the burst (0-60; success and warning only)"
+   },
+   "size": {
+    "default": 1,
+    "doc": "scale of the badge"
+   },
+   "background": {
+    "default": "#F7F8FB",
+    "doc": "frame colour, or \"transparent\" to overlay content"
+   },
+   "ink": {
+    "default": "#1B2233",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#18B26B",
+    "doc": "success colour"
+   },
+   "errorColor": {
+    "default": "#F0506E",
+    "doc": "error colour"
+   },
+   "warningColor": {
+    "default": "#F5A524",
+    "doc": "warning colour"
+   },
+   "accent2": {
+    "default": "#FFC93C",
+    "doc": "second particle colour"
+   },
+   "fontFamily": {
+    "default": "auto",
+    "doc": "CSS font family, or \"auto\""
+   }
+  }
+ },
+ {
+  "id": "property-listing-card",
+  "title": "Property listing card",
+  "category": "ui",
+  "description": "A real-estate listing card rises in: the photo (or a drawn house) wipes in with a slow push-in and light sweep under a status badge and a favourite heart, then the price counts up, the title and a location pin appear, bed / bath / area icon stats pop in one by one and feature tags pop below.",
+  "useFor": "Real-estate, rental and hospitality listings, property-site hero animations, agent promo reels, marketplace item cards. Pass a photo src, the price, beds / baths / area, the location and feature tags; horizontal card in 16:9, vertical in 1:1 and 9:16.",
+  "tags": [
+   "real estate",
+   "property",
+   "listing",
+   "house",
+   "home",
+   "rental",
+   "for sale",
+   "price",
+   "beds",
+   "baths",
+   "location pin",
+   "card",
+   "agent",
+   "overlay"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "title"
+  ],
+  "colorProps": [
+   "background",
+   "cardColor",
+   "ink",
+   "accent"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "src"
+  ],
+  "loopable": false,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "src": {
+    "default": "",
+    "doc": "photo path in public/ or URL (empty = a drawn house in the accent colour)"
+   },
+   "price": {
+    "default": 485000,
+    "doc": "price number (counts up)"
+   },
+   "pricePrefix": {
+    "default": "$",
+    "doc": "text before the price (currency symbol)"
+   },
+   "priceSuffix": {
+    "default": "",
+    "doc": "text after the price, e.g. \"/mo\""
+   },
+   "status": {
+    "default": "FOR SALE",
+    "doc": "badge over the photo (empty = none)"
+   },
+   "title": {
+    "default": "Modern family home",
+    "doc": "listing title"
+   },
+   "location": {
+    "default": "24 Garden Lane, Greenfield",
+    "doc": "address / area line next to the pin"
+   },
+   "beds": {
+    "default": 4,
+    "doc": "number of bedrooms"
+   },
+   "baths": {
+    "default": 3,
+    "doc": "number of bathrooms"
+   },
+   "area": {
+    "default": 2150,
+    "doc": "floor area number"
+   },
+   "areaUnit": {
+    "default": "sq ft",
+    "doc": "unit label under the area number"
+   },
+   "bedsLabel": {
+    "default": "Beds",
+    "doc": "label under the bedroom count"
+   },
+   "bathsLabel": {
+    "default": "Baths",
+    "doc": "label under the bathroom count"
+   },
+   "tags": {
+    "default": [
+     "Garden",
+     "Garage",
+     "Pool",
+     "Pet friendly"
+    ],
+    "doc": "feature chips (up to 6)"
+   },
+   "favorite": {
+    "default": true,
+    "doc": "the heart button gets tapped and fills"
+   },
+   "background": {
+    "default": "#E7EDF3",
+    "doc": "page colour, or \"transparent\""
+   },
+   "cardColor": {
+    "default": "#FFFFFF",
+    "doc": "card background colour"
+   },
+   "ink": {
+    "default": "#16202B",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#2F6FED",
+    "doc": "price, badge, icon and drawn-house colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "CSS font family (empty = Space Grotesk)"
+   },
+   "startAt": {
+    "default": 6,
+    "doc": "frame the card starts entering"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "animation speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "itinerary-route-stops",
+  "title": "Itinerary route with photo stops",
+  "category": "ui",
+  "description": "A dotted route draws across the frame while a marker travels it; each stop pops into a photo circle with a day badge, place name and note — day-by-day trip plans.",
+  "useFor": "Trip itineraries, tour and holiday packages, road-trip recaps, day-by-day plans, customer-journey stops — set stops (label, day, note, photo src).",
+  "tags": [
+   "itinerary",
+   "travel",
+   "trip",
+   "route",
+   "stops",
+   "journey",
+   "tour",
+   "holiday",
+   "vacation",
+   "map",
+   "days",
+   "plan",
+   "photos",
+   "ui"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "routeColor"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Five days, five stops",
+    "doc": "headline"
+   },
+   "subtitle": {
+    "default": "Your trip at a glance",
+    "doc": "small caps line under the headline"
+   },
+   "stops": {
+    "default": [
+     {
+      "label": "Harbour Town",
+      "day": "Day 1",
+      "note": "Arrive, sunset walk on the pier"
+     },
+     {
+      "label": "Old Quarter",
+      "day": "Day 2",
+      "note": "Markets and street food tour"
+     },
+     {
+      "label": "Mountain Pass",
+      "day": "Day 3",
+      "note": "Scenic drive and a long hike"
+     },
+     {
+      "label": "Lakeside",
+      "day": "Day 4",
+      "note": "Boat ride and a slow lunch"
+     },
+     {
+      "label": "Capital City",
+      "day": "Day 5",
+      "note": "Museums, then the night train"
+     }
+    ],
+    "doc": "stops in order, 2-8: {label, day, note, src?} — src is a public/ path or https URL for the photo (procedural scene if omitted)"
+   },
+   "travelFrames": {
+    "default": 150,
+    "doc": "frames the marker takes to ride the whole route"
+   },
+   "background": {
+    "default": "#F4EFE6",
+    "doc": "page colour or 'transparent'"
+   },
+   "ink": {
+    "default": "#1D2B36",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#E2552D",
+    "doc": "marker and day-badge colour"
+   },
+   "routeColor": {
+    "default": "#1D2B36",
+    "doc": "colour of the dotted route"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the scene starts"
+   }
+  }
+ },
+ {
+  "id": "ai-chat-streaming",
+  "title": "AI chat streaming",
+  "category": "ui",
+  "description": "A generic AI assistant chat: the prompt types into the input bar and sends as a bubble, a thinking indicator bounces, then the answer streams in token by token with a block cursor, **bold** and `code` styling, a stop pill and a token / time readout.",
+  "useFor": "AI assistant / copilot / chatbot promos, \"how LLMs generate text\" explainers, prompt-and-response demos, support-bot and agent product videos. Swap prompt, answer and names for any product.",
+  "tags": [
+   "ai",
+   "chat",
+   "chatbot",
+   "assistant",
+   "llm",
+   "streaming",
+   "tokens",
+   "prompt",
+   "gpt",
+   "copilot",
+   "conversation",
+   "typing",
+   "generative",
+   "agent",
+   "ui"
+  ],
+  "durationInFrames": 330,
+  "bestLength": 330,
+  "takesText": false,
+  "textProps": [],
+  "colorProps": [
+   "background",
+   "panel",
+   "ink",
+   "accent",
+   "accent2"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "userName": {
+    "default": "You",
+    "doc": "name of the person (reserved label)"
+   },
+   "assistantName": {
+    "default": "Assistant",
+    "doc": "assistant name shown in the header and over the answer"
+   },
+   "prompt": {
+    "default": "Explain how a hash table works in two sentences.",
+    "doc": "the user message (typed into the input bar, then sent)"
+   },
+   "answer": {
+    "default": "A hash table stores **key–value pairs** in an array of buckets. A hash function turns each key into an index, so the value can be found again in `O(1)` time on average.\n\nWhen two keys land in the same bucket, it resolves the collision by chaining or probing.",
+    "doc": "the assistant reply; use **bold**, `code` and \\n for line breaks"
+   },
+   "placeholder": {
+    "default": "Message the assistant…",
+    "doc": "input bar placeholder text"
+   },
+   "tokensPerSecond": {
+    "default": 24,
+    "doc": "average streaming speed"
+   },
+   "showStats": {
+    "default": true,
+    "doc": "show the token / time readout when the answer ends"
+   },
+   "thinkingFrames": {
+    "default": 26,
+    "doc": "frames of the thinking indicator before the first token"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "timing multiplier"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the chat starts"
+   },
+   "background": {
+    "default": "#0C0F16",
+    "doc": "page colour or 'transparent'"
+   },
+   "panel": {
+    "default": "#151A25",
+    "doc": "chat window colour"
+   },
+   "ink": {
+    "default": "#EAEFF8",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#4C8DFF",
+    "doc": "user bubble / cursor colour"
+   },
+   "accent2": {
+    "default": "#B07CFF",
+    "doc": "assistant avatar colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "text font override (empty = Inter)"
+   }
+  }
+ },
+ {
+  "id": "browser-mockup",
+  "title": "Browser mockup with living hero",
+  "category": "ui",
+  "description": "Rounded, shadowed browser window on a blue-grey backdrop showing a landing page whose hero illustration is a living cinemagraph; cursor clicks the CTA, page scrolls.",
+  "useFor": "Product / website showcases, \"here is the site\" beats, SaaS launch videos, portfolio pieces.",
+  "tags": [
+   "browser",
+   "website",
+   "mockup",
+   "landing-page",
+   "cinemagraph",
+   "ui",
+   "laptop",
+   "device",
+   "lid open",
+   "cursor",
+   "click",
+   "screen",
+   "product promo"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "brand",
+   "url",
+   "nav",
+   "headline",
+   "subtitle",
+   "ctas",
+   "logos",
+   "features"
+  ],
+  "colorProps": [
+   "ink",
+   "paper",
+   "gradFrom",
+   "gradTo",
+   "backdrop",
+   "deviceColor"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "heroSrc"
+  ],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "star-glint",
+   "confetti-burst",
+   "mask-rise-title"
+  ],
+  "props": {
+   "brand": {
+    "default": "Lumen",
+    "doc": "brand name in the nav"
+   },
+   "url": {
+    "default": "lumen.studio",
+    "doc": "address-bar text (chrome: true)"
+   },
+   "nav": {
+    "default": [
+     "Product",
+     "Resources",
+     "Pricing",
+     "Blog"
+    ],
+    "doc": ""
+   },
+   "headline": {
+    "default": [
+     "A Thousand Lights",
+     "One Living Website"
+    ],
+    "doc": "two-line headline (gradient filled)"
+   },
+   "subtitle": {
+    "default": "Turn still artwork into pages that breathe, so every visit feels like the first time.",
+    "doc": ""
+   },
+   "ctas": {
+    "default": [
+     "Get started",
+     "Book a demo"
+    ],
+    "doc": "button labels; the first is the filled primary the cursor clicks"
+   },
+   "logos": {
+    "default": [
+     "Vertex",
+     "Northwind",
+     "Orbit",
+     "Halcyon",
+     "Kitebase",
+     "Stackly"
+    ],
+    "doc": "logo strip names"
+   },
+   "features": {
+    "default": [
+     "Living heroes",
+     "Pixel-perfect UI",
+     "Ships anywhere"
+    ],
+    "doc": "feature card titles shown after the scroll"
+   },
+   "featuresTitle": {
+    "default": "Everything moves together",
+    "doc": "section heading above the feature cards (scroll > 0)"
+   },
+   "featureBody": {
+    "default": "Ship faster with a workflow that keeps every frame, file and teammate in sync.",
+    "doc": "body text repeated on every feature card (scroll > 0)"
+   },
+   "heroSrc": {
+    "default": "",
+    "doc": "public/ image for the hero (empty = procedural etched lighthouse scene)"
+   },
+   "heroTint": {
+    "default": true,
+    "doc": "gradient-map the hero image to ink/paper so it matches the page"
+   },
+   "glint": {
+    "default": [
+     0.27,
+     0.12
+    ],
+    "doc": "[x, y] fraction of the hero where the star glint sits (image hero only)"
+   },
+   "ink": {
+    "default": "#14235B",
+    "doc": ""
+   },
+   "paper": {
+    "default": "#EDEFF7",
+    "doc": ""
+   },
+   "gradFrom": {
+    "default": "#14235B",
+    "doc": ""
+   },
+   "gradTo": {
+    "default": "#63678F",
+    "doc": ""
+   },
+   "backdrop": {
+    "default": [
+     "#e2e7ee",
+     "#aeb6c2",
+     "#9da6b4",
+     "#76808f"
+    ],
+    "doc": "[highlight, top, mid, bottom] studio backdrop colours"
+   },
+   "chrome": {
+    "default": true,
+    "doc": "show the browser top bar (traffic lights + URL)"
+   },
+   "cursor": {
+    "default": true,
+    "doc": ""
+   },
+   "scroll": {
+    "default": 0.5,
+    "doc": "how far the page scrolls (fraction of the viewport, 0 = no scroll)"
+   },
+   "device": {
+    "default": "browser",
+    "doc": "browser (default floating window) | laptop (aluminium laptop on the desk whose lid opens toward the camera, screen fading up to the page)"
+   },
+   "lidFrames": {
+    "default": 14,
+    "doc": "laptop: frames the lid takes to open"
+   },
+   "lidAt": {
+    "default": 4,
+    "doc": "laptop: frame the lid starts opening"
+   },
+   "deviceColor": {
+    "default": "#CBAE93",
+    "doc": "laptop: aluminium colour"
+   },
+   "cursorPath": {
+    "default": [],
+    "doc": "[{t0, t1, to:[x,y] fractions of the viewport, arc px}] scripted cursor glide on arcs between waypoints (overrides the default CTA click path)"
+   },
+   "clicks": {
+    "default": [],
+    "doc": "frames at which the cursor clicks (dip + tiny camera push); used with cursorPath"
+   },
+   "clickPush": {
+    "default": 0.012,
+    "doc": "camera push amount on a click (0.012 = 1.2 %)"
+   }
+  }
+ },
+ {
+  "id": "step-process-numbered",
+  "title": "Numbered step process",
+  "category": "data",
+  "description": "A winding path draws through numbered icon nodes; each node pops as the path reaches it, with a number badge and a title + description that fade in beside it.",
+  "useFor": "How-it-works, onboarding, recipes, tutorials and \"3 steps to…\" explainers — pass `steps` as {title, text, icon} (icons: check, bulb, gear, target, chart, user, doc, bolt, star, flag, search, clock, heart, globe, lock, book, rocket).",
+  "tags": [
+   "steps",
+   "process",
+   "how-it-works",
+   "numbered",
+   "workflow",
+   "roadmap",
+   "tutorial",
+   "onboarding",
+   "path",
+   "icons",
+   "timeline",
+   "explainer",
+   "education"
+  ],
+  "durationInFrames": 270,
+  "bestLength": 270,
+  "takesText": true,
+  "textProps": [
+   "title"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "accent2",
+   "card"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "How it works",
+    "doc": "heading (empty = none)"
+   },
+   "steps": {
+    "default": [
+     {
+      "title": "Sign up",
+      "text": "Create a free account in under a minute.",
+      "icon": "user"
+     },
+     {
+      "title": "Set your goal",
+      "text": "Pick what you want to achieve.",
+      "icon": "target"
+     },
+     {
+      "title": "Build the plan",
+      "text": "We turn it into small daily steps.",
+      "icon": "gear"
+     },
+     {
+      "title": "See results",
+      "text": "Track progress and celebrate wins.",
+      "icon": "chart"
+     }
+    ],
+    "doc": "array of {title, text, icon} (3-6). icon is a name from the built-in set"
+   },
+   "background": {
+    "default": "#111A2B",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "ink": {
+    "default": "#F1F4FB",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#4DD0B1",
+    "doc": "first-step colour"
+   },
+   "accent2": {
+    "default": "#FFB347",
+    "doc": "last-step colour (colours blend along the path)"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "number badge fill"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "optional CSS font-family for step titles (empty = grotesk)"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the title starts"
+   },
+   "stagger": {
+    "default": 36,
+    "doc": "frames between steps"
+   }
+  }
+ },
+ {
+  "id": "pros-cons-columns",
+  "title": "Pros and cons columns",
+  "category": "data",
+  "description": "Two cards (PROS in green, CONS in red) with coloured headers; items slide in alternately, each marked by a drawn tick or cross, and a verdict pill pops at the end.",
+  "useFor": "Decision videos, review / comparison summaries, \"should you…?\" explainers, tech / money / lifestyle trade-offs — pass `pros`, `cons` and an optional `verdict`.",
+  "tags": [
+   "pros",
+   "cons",
+   "compare",
+   "comparison",
+   "tick",
+   "cross",
+   "checklist",
+   "advantages",
+   "disadvantages",
+   "decision",
+   "review",
+   "columns",
+   "explainer",
+   "education"
+  ],
+  "durationInFrames": 270,
+  "bestLength": 270,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "verdict"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "accent2",
+   "card"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Working from home",
+    "doc": "heading above the columns (empty = none)"
+   },
+   "prosLabel": {
+    "default": "PROS",
+    "doc": "header of the positive card"
+   },
+   "consLabel": {
+    "default": "CONS",
+    "doc": "header of the negative card"
+   },
+   "pros": {
+    "default": [
+     "No commute",
+     "Flexible hours",
+     "Quiet focus time",
+     "Lower daily costs"
+    ],
+    "doc": "positive items (up to 6)"
+   },
+   "cons": {
+    "default": [
+     "Harder to switch off",
+     "Less face time",
+     "Feels isolating",
+     "Home distractions"
+    ],
+    "doc": "negative items (up to 6)"
+   },
+   "verdict": {
+    "default": "Great if you plan for the downsides",
+    "doc": "optional closing pill (empty = none)"
+   },
+   "background": {
+    "default": "#F1EEE7",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "ink": {
+    "default": "#1B1D22",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#1E9E6A",
+    "doc": "pros colour"
+   },
+   "accent2": {
+    "default": "#DB4437",
+    "doc": "cons colour"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "card fill"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "optional CSS font-family (empty = grotesk)"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the title starts"
+   },
+   "stagger": {
+    "default": 22,
+    "doc": "frames between items"
+   }
+  }
+ },
+ {
+  "id": "funnel-conversion",
+  "title": "Funnel conversion",
+  "category": "data",
+  "description": "A conversion funnel: stage bars narrow in proportion to their value and grow in one after another from the top, labels with colour keys on the left, count-up values on the right, step-to-step \"↓ 40%\" conversion pills between stages and an overall conversion figure at the bottom.",
+  "useFor": "Sales and signup funnels, hiring pipelines, checkout drop-off, content-to-lead stories, any \"how many survive each step\" breakdown. Replace stages, colours, prefix / suffix.",
+  "tags": [
+   "funnel",
+   "conversion",
+   "pipeline",
+   "sales",
+   "chart",
+   "data",
+   "drop-off",
+   "stages",
+   "infographic",
+   "count-up",
+   "marketing",
+   "overlay"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "stages",
+   "title",
+   "subtitle",
+   "prefix"
+  ],
+  "colorProps": [
+   "colors",
+   "background",
+   "ink"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "stages": {
+    "default": [
+     {
+      "label": "Visitors",
+      "value": 48000
+     },
+     {
+      "label": "Sign-ups",
+      "value": 19200
+     },
+     {
+      "label": "Trials",
+      "value": 8600
+     },
+     {
+      "label": "Paying",
+      "value": 3100
+     },
+     {
+      "label": "Renewed",
+      "value": 1900
+     }
+    ],
+    "doc": "stages top to bottom [{label, value, color?}]; widths are proportional to value"
+   },
+   "title": {
+    "default": "From visit to renewal",
+    "doc": "headline (empty = none)"
+   },
+   "subtitle": {
+    "default": "Users at each stage of the journey",
+    "doc": "small line under the headline (empty = none)"
+   },
+   "prefix": {
+    "default": "",
+    "doc": "text before values"
+   },
+   "suffix": {
+    "default": "",
+    "doc": "text after values, e.g. \"K\""
+   },
+   "decimals": {
+    "default": 0,
+    "doc": "decimals on stage values"
+   },
+   "conversionDecimals": {
+    "default": 0,
+    "doc": "decimals on the conversion percentages"
+   },
+   "showConversion": {
+    "default": true,
+    "doc": "show the \"↓ n%\" pill between stages"
+   },
+   "showPercentInside": {
+    "default": true,
+    "doc": "print each stage share of the top inside its bar when wide enough"
+   },
+   "summaryLabel": {
+    "default": "Overall conversion",
+    "doc": "label of the final overall-conversion line (empty = hide it)"
+   },
+   "colors": {
+    "default": [
+     "#2F6FED",
+     "#3D83F0",
+     "#3F9AE6",
+     "#2DB3C6",
+     "#16B39A",
+     "#3CC48A"
+    ],
+    "doc": "palette for stages without their own colour"
+   },
+   "background": {
+    "default": "#F5F3EE",
+    "doc": "page colour, or \"transparent\""
+   },
+   "ink": {
+    "default": "#18212B",
+    "doc": "text colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "CSS font family (empty = Space Grotesk)"
+   },
+   "startAt": {
+    "default": 10,
+    "doc": "frame the first stage appears"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "animation speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "comparison-dumbbell",
+  "title": "Comparison dumbbell",
+  "category": "data",
+  "description": "A dumbbell (before / after) chart: for each category a \"before\" dot appears on a shared axis, then the \"after\" dot slides away from it, stretching a connector coloured green for improvement and red for decline, with value labels and a change pill at the right.",
+  "useFor": "Change between two states per item: before vs after, last year vs this year, plan vs actual, men vs women, A vs B, scores pre- and post-launch. Pass data as [{label, before, after}], set the two series names, colours, prefix / suffix and which direction is good.",
+  "tags": [
+   "dumbbell",
+   "before after",
+   "comparison",
+   "change",
+   "chart",
+   "dot plot",
+   "slope",
+   "delta",
+   "infographic",
+   "data",
+   "overlay",
+   "statistics",
+   "progress"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle",
+   "prefix"
+  ],
+  "colorProps": [
+   "beforeColor",
+   "afterColor",
+   "goodColor",
+   "badColor",
+   "background",
+   "ink"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "data": {
+    "default": [
+     {
+      "label": "Onboarding",
+      "before": 42,
+      "after": 78
+     },
+     {
+      "label": "Checkout",
+      "before": 55,
+      "after": 71
+     },
+     {
+      "label": "Search",
+      "before": 38,
+      "after": 64
+     },
+     {
+      "label": "Support",
+      "before": 61,
+      "after": 66
+     },
+     {
+      "label": "Mobile app",
+      "before": 47,
+      "after": 52
+     },
+     {
+      "label": "Reporting",
+      "before": 70,
+      "after": 58
+     }
+    ],
+    "doc": "rows [{label, before, after}]; any count"
+   },
+   "title": {
+    "default": "Satisfaction by area",
+    "doc": "headline (empty = none)"
+   },
+   "subtitle": {
+    "default": "Score out of 100, before and after the redesign",
+    "doc": "small line under the headline (empty = none)"
+   },
+   "beforeLabel": {
+    "default": "Before",
+    "doc": "legend name of the first dot"
+   },
+   "afterLabel": {
+    "default": "After",
+    "doc": "legend name of the second dot"
+   },
+   "prefix": {
+    "default": "",
+    "doc": "text before every number, e.g. \"$\""
+   },
+   "suffix": {
+    "default": "",
+    "doc": "text after every number, e.g. \"%\", \" pts\""
+   },
+   "decimals": {
+    "default": 0,
+    "doc": "decimal places on the numbers"
+   },
+   "sort": {
+    "default": "none",
+    "doc": "\"none\", \"delta\" (biggest change first), \"after\" or \"before\" (largest first)"
+   },
+   "showValues": {
+    "default": true,
+    "doc": "print the before and after values beside the dots"
+   },
+   "showDelta": {
+    "default": true,
+    "doc": "show the change pill at the right"
+   },
+   "deltaMode": {
+    "default": "absolute",
+    "doc": "\"absolute\" (after minus before) or \"percent\""
+   },
+   "goodDirection": {
+    "default": "up",
+    "doc": "\"up\" (increase is green) or \"down\" (decrease is green, e.g. cost, time)"
+   },
+   "zeroBased": {
+    "default": false,
+    "doc": "start the axis at zero (otherwise it zooms to the data range)"
+   },
+   "beforeColor": {
+    "default": "#9AA3AD",
+    "doc": "colour of the before dot"
+   },
+   "afterColor": {
+    "default": "#2F6FED",
+    "doc": "colour of the after dot"
+   },
+   "goodColor": {
+    "default": "#12A150",
+    "doc": "connector and pill colour for a good change"
+   },
+   "badColor": {
+    "default": "#E5484D",
+    "doc": "connector and pill colour for a bad change"
+   },
+   "background": {
+    "default": "#F5F3EE",
+    "doc": "page colour, or \"transparent\" to sit over other content"
+   },
+   "ink": {
+    "default": "#18212B",
+    "doc": "text and grid colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "CSS font family (empty = Space Grotesk)"
+   },
+   "startAt": {
+    "default": 10,
+    "doc": "frame the first row starts"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "animation speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "donut-breakdown",
+  "title": "Donut breakdown",
+  "category": "data",
+  "description": "A donut chart that sweeps round clockwise segment by segment with percentage labels, a count-up total in the centre and a legend whose values count up as each segment lands; an optional highlighted slice pops out while the rest dim.",
+  "useFor": "Share-of-total stories on any brand: revenue by channel, budget split, traffic sources, survey answers, market share. Replace data, colours, prefix / suffix; works on a transparent background over footage.",
+  "tags": [
+   "donut",
+   "pie",
+   "chart",
+   "breakdown",
+   "share",
+   "percentage",
+   "infographic",
+   "data",
+   "legend",
+   "overlay",
+   "count-up",
+   "statistics"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle",
+   "centerLabel",
+   "prefix"
+  ],
+  "colorProps": [
+   "colors",
+   "background",
+   "ink"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "data": {
+    "default": [
+     {
+      "label": "Direct",
+      "value": 420
+     },
+     {
+      "label": "Search",
+      "value": 310
+     },
+     {
+      "label": "Social",
+      "value": 180
+     },
+     {
+      "label": "Referral",
+      "value": 120
+     },
+     {
+      "label": "Other",
+      "value": 70
+     }
+    ],
+    "doc": "slices [{label, value, color?}]; any count, values are relative"
+   },
+   "title": {
+    "default": "Traffic by source",
+    "doc": "headline (empty = none)"
+   },
+   "subtitle": {
+    "default": "Share of total sessions, thousands",
+    "doc": "small line under the headline (empty = none)"
+   },
+   "centerLabel": {
+    "default": "TOTAL",
+    "doc": "small caption under the centre total (empty = none)"
+   },
+   "prefix": {
+    "default": "",
+    "doc": "text before every number, e.g. \"$\""
+   },
+   "suffix": {
+    "default": "K",
+    "doc": "text after every number, e.g. \"K\", \"%\", \" users\""
+   },
+   "decimals": {
+    "default": 0,
+    "doc": "decimal places on the numbers"
+   },
+   "showPercent": {
+    "default": true,
+    "doc": "print each slice share on the ring"
+   },
+   "showLegend": {
+    "default": true,
+    "doc": "legend beside (16:9, 1:1) or below (9:16) the donut"
+   },
+   "legendValues": {
+    "default": true,
+    "doc": "show the count-up value next to each legend label"
+   },
+   "sort": {
+    "default": false,
+    "doc": "sort slices largest first"
+   },
+   "highlight": {
+    "default": -1,
+    "doc": "index of a slice to pop out once the sweep ends (-1 = none)"
+   },
+   "ringWidth": {
+    "default": 0.34,
+    "doc": "ring thickness as a fraction of the radius (0.1-0.8)"
+   },
+   "gap": {
+    "default": 2,
+    "doc": "gap between slices in degrees"
+   },
+   "colors": {
+    "default": [
+     "#2F6FED",
+     "#FF7A45",
+     "#16B39A",
+     "#F2B134",
+     "#8E5CF0",
+     "#E5487F",
+     "#5BC0EB",
+     "#7A8794"
+    ],
+    "doc": "palette used for slices without their own colour"
+   },
+   "background": {
+    "default": "#F5F3EE",
+    "doc": "page colour, or \"transparent\" to sit over other content"
+   },
+   "ink": {
+    "default": "#18212B",
+    "doc": "text and track colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "CSS font family (empty = Space Grotesk)"
+   },
+   "startAt": {
+    "default": 10,
+    "doc": "frame the sweep starts"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "animation speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "progress-rings-stats",
+  "title": "Progress rings stats",
+  "category": "data",
+  "description": "Activity-style progress rings with round caps that sweep clockwise to their value one after another while the numbers count up; either a row / grid of separate rings with the number inside and a label below, or concentric rings with a live legend and an overall percentage in the middle.",
+  "useFor": "Goal progress and KPI sets: completion rates, daily targets, quota attainment, fitness-style stats, survey scores. Each ring has its own value, max, colour, prefix and suffix.",
+  "tags": [
+   "progress ring",
+   "rings",
+   "activity rings",
+   "goal",
+   "kpi",
+   "stats",
+   "chart",
+   "data",
+   "completion",
+   "infographic",
+   "count-up",
+   "legend",
+   "overlay"
+  ],
+  "durationInFrames": 150,
+  "bestLength": 150,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle",
+   "prefix",
+   "centerLabel"
+  ],
+  "colorProps": [
+   "colors",
+   "background",
+   "ink"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "accent",
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "rings": {
+    "default": [
+     {
+      "label": "Move",
+      "value": 480,
+      "max": 600,
+      "suffix": " kcal"
+     },
+     {
+      "label": "Exercise",
+      "value": 42,
+      "max": 60,
+      "suffix": " min"
+     },
+     {
+      "label": "Stand",
+      "value": 10,
+      "max": 12,
+      "suffix": " hrs"
+     },
+     {
+      "label": "Sleep",
+      "value": 7.2,
+      "max": 8,
+      "suffix": " h"
+     }
+    ],
+    "doc": "rings [{label, value, max?(default 100), color?, prefix?, suffix?, decimals?}]; the fill is value / max"
+   },
+   "layout": {
+    "default": "row",
+    "doc": "\"row\" = separate rings in a row / grid, \"concentric\" = nested rings with a legend"
+   },
+   "title": {
+    "default": "Today at a glance",
+    "doc": "headline (empty = none)"
+   },
+   "subtitle": {
+    "default": "Progress against daily goals",
+    "doc": "small line under the headline (empty = none)"
+   },
+   "prefix": {
+    "default": "",
+    "doc": "default text before numbers"
+   },
+   "suffix": {
+    "default": "",
+    "doc": "default text after numbers (a ring can override)"
+   },
+   "decimals": {
+    "default": 0,
+    "doc": "decimal places on numbers"
+   },
+   "showPercent": {
+    "default": true,
+    "doc": "row layout: print the percentage under the number inside each ring"
+   },
+   "showLegend": {
+    "default": true,
+    "doc": "concentric layout: legend with count-up values"
+   },
+   "centerLabel": {
+    "default": "OVERALL",
+    "doc": "concentric layout: caption under the overall percentage"
+   },
+   "thickness": {
+    "default": 0.12,
+    "doc": "ring thickness as a fraction of the ring diameter (row) or slot (concentric) 0.05-0.4"
+   },
+   "colors": {
+    "default": [
+     "#FF4D6D",
+     "#7ED957",
+     "#35C2FF",
+     "#B07CFF",
+     "#F2B134",
+     "#16B39A"
+    ],
+    "doc": "palette for rings without their own colour"
+   },
+   "background": {
+    "default": "#0F1722",
+    "doc": "page colour, or \"transparent\""
+   },
+   "ink": {
+    "default": "#EEF2F7",
+    "doc": "text colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "CSS font family (empty = Space Grotesk)"
+   },
+   "startAt": {
+    "default": 10,
+    "doc": "frame the first ring starts"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "animation speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "cause-effect-chain",
+  "title": "Cause and effect chain",
+  "category": "data",
+  "description": "Step boxes linked by dashed arrows; each arrow fills with a travelling pulse and the next box lights up, the colour sliding from the cause colour to the effect colour, ending with a pulse ring on the last box.",
+  "useFor": "Domino-effect explainers, \"how X leads to Y\" chains, root-cause stories, economics / science / news cause chains — pass `steps` (2-7 short strings).",
+  "tags": [
+   "cause",
+   "effect",
+   "chain",
+   "flow",
+   "steps",
+   "domino",
+   "sequence",
+   "arrows",
+   "process",
+   "because",
+   "consequence",
+   "explainer",
+   "education"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "title"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "accent2",
+   "card"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "How one decision ripples out",
+    "doc": "heading above the chain (empty = none)"
+   },
+   "steps": {
+    "default": [
+     "Interest rates rise",
+     "Loans cost more",
+     "People spend less",
+     "Businesses sell less",
+     "Prices stop rising"
+    ],
+    "doc": "chain step texts, in order (up to 7)"
+   },
+   "causeLabel": {
+    "default": "CAUSE",
+    "doc": "tag on the first box"
+   },
+   "effectLabel": {
+    "default": "EFFECT",
+    "doc": "tag on the last box"
+   },
+   "background": {
+    "default": "#0F1B2D",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "ink": {
+    "default": "#EAF0FA",
+    "doc": "title and idle text colour"
+   },
+   "accent": {
+    "default": "#F4B63D",
+    "doc": "cause end colour"
+   },
+   "accent2": {
+    "default": "#E5543F",
+    "doc": "effect end colour"
+   },
+   "card": {
+    "default": "#1B2D48",
+    "doc": "idle box fill"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "optional CSS font-family (empty = grotesk)"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the chain starts"
+   },
+   "stagger": {
+    "default": 30,
+    "doc": "frames between steps lighting up"
+   }
+  }
+ },
+ {
+  "id": "gauge-kpi-dial",
+  "title": "Gauge KPI dial",
+  "category": "data",
+  "description": "A 240-degree dial gauge: coloured zone bands sweep on, tick labels appear, the needle swings to the value with a small overshoot and wobble while a big KPI number counts up in the colour of the zone it is in, with a target marker and zone legend.",
+  "useFor": "One headline KPI with a good / ok / bad reading: NPS, uptime, conversion rate, utilisation, health score, goal progress. Set value, min, max, zones, prefix / suffix.",
+  "tags": [
+   "gauge",
+   "dial",
+   "kpi",
+   "speedometer",
+   "needle",
+   "score",
+   "nps",
+   "meter",
+   "chart",
+   "data",
+   "infographic",
+   "count-up",
+   "dashboard"
+  ],
+  "durationInFrames": 150,
+  "bestLength": 150,
+  "takesText": true,
+  "textProps": [
+   "label",
+   "title",
+   "subtitle",
+   "prefix"
+  ],
+  "colorProps": [
+   "accent",
+   "background",
+   "ink"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "value": {
+    "default": 78,
+    "doc": "the reading the needle lands on"
+   },
+   "min": {
+    "default": 0,
+    "doc": "dial minimum"
+   },
+   "max": {
+    "default": 100,
+    "doc": "dial maximum"
+   },
+   "target": {
+    "default": 85,
+    "doc": "target marker position (outside min..max = no marker)"
+   },
+   "label": {
+    "default": "Customer satisfaction",
+    "doc": "caption under the big number"
+   },
+   "title": {
+    "default": "Satisfaction score",
+    "doc": "headline (empty = none)"
+   },
+   "subtitle": {
+    "default": "Current quarter against target",
+    "doc": "small line under the headline (empty = none)"
+   },
+   "prefix": {
+    "default": "",
+    "doc": "text before numbers"
+   },
+   "suffix": {
+    "default": "%",
+    "doc": "text after numbers, e.g. \"%\""
+   },
+   "decimals": {
+    "default": 0,
+    "doc": "decimal places on the big number"
+   },
+   "zones": {
+    "default": [
+     {
+      "to": 40,
+      "color": "#E5484D",
+      "label": "Needs work"
+     },
+     {
+      "to": 70,
+      "color": "#F5A524",
+      "label": "On track"
+     },
+     {
+      "to": 100,
+      "color": "#12A594",
+      "label": "Strong"
+     }
+    ],
+    "doc": "colour bands [{to, color, label?}] ascending by \"to\"; empty = one accent arc that fills to the value"
+   },
+   "accent": {
+    "default": "#2F6FED",
+    "doc": "colour used when there are no zones"
+   },
+   "ticks": {
+    "default": 5,
+    "doc": "number of tick intervals around the dial"
+   },
+   "tickDecimals": {
+    "default": 0,
+    "doc": "decimals on tick labels"
+   },
+   "showLegend": {
+    "default": true,
+    "doc": "legend of the labelled zones"
+   },
+   "targetLabel": {
+    "default": "Target",
+    "doc": "word before the target number"
+   },
+   "background": {
+    "default": "#0F1722",
+    "doc": "page colour, or \"transparent\""
+   },
+   "ink": {
+    "default": "#EEF2F7",
+    "doc": "text, needle and track colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "CSS font family (empty = Space Grotesk)"
+   },
+   "startAt": {
+    "default": 8,
+    "doc": "frame the dial starts drawing"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "animation speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "flow-diagram",
+  "title": "Flow diagram (packets on edges)",
+  "category": "data",
+  "description": "Rounded boxes with icons joined by arrows that draw on in sequence (14 f each, 5 f stagger); glowing packets or labelled chips travel the edges, each receiving node pulses 1 -> 1.08 -> 1 and a highlight ring follows the active step. Auto-lays out left-to-right (top-to-bottom on portrait) from the edge graph; blueprint / paper / dark themes.",
+  "useFor": "How-it-works explainers (APIs, AI agents, networks, payments), onboarding and architecture videos: pass `nodes` + `edges`; optionally `steps` to script which edge fires when.",
+  "tags": [
+   "diagram",
+   "flow",
+   "flowchart",
+   "architecture",
+   "pipeline",
+   "api",
+   "workflow",
+   "nodes",
+   "edges",
+   "arrows",
+   "packets",
+   "how it works",
+   "explainer",
+   "agents",
+   "network",
+   "payments",
+   "blueprint"
+  ],
+  "durationInFrames": 270,
+  "bestLength": 270,
+  "takesText": true,
+  "textProps": [
+   "title"
+  ],
+  "colorProps": [],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "nodes": {
+    "default": [
+     {
+      "id": "app",
+      "label": "Your app",
+      "icon": "user"
+     },
+     {
+      "id": "gw",
+      "label": "Gateway",
+      "icon": "shield"
+     },
+     {
+      "id": "auth",
+      "label": "Auth",
+      "icon": "lock"
+     },
+     {
+      "id": "queue",
+      "label": "Queue",
+      "icon": "queue"
+     },
+     {
+      "id": "worker",
+      "label": "Worker",
+      "icon": "cog"
+     },
+     {
+      "id": "store",
+      "label": "Storage",
+      "icon": "db"
+     }
+    ],
+    "doc": "[{id, label, icon?: bolt|shield|chart|chat|globe|spark|lock|cog|user|db|cloud|star|queue|server|mail, x?, y? in % of frame}] (3-7 nodes)"
+   },
+   "edges": {
+    "default": [
+     {
+      "from": "app",
+      "to": "gw",
+      "label": "request"
+     },
+     {
+      "from": "gw",
+      "to": "auth",
+      "label": "token"
+     },
+     {
+      "from": "gw",
+      "to": "queue",
+      "label": "job"
+     },
+     {
+      "from": "queue",
+      "to": "worker"
+     },
+     {
+      "from": "worker",
+      "to": "store",
+      "label": "result"
+     }
+    ],
+    "doc": "[{from, to, label?}] — a label turns the packet into a chip"
+   },
+   "steps": {
+    "default": [],
+    "doc": "[{at: frame, edge?: 'a>b' | index, node?: id}] — empty = auto: packets fire layer by layer and loop"
+   },
+   "direction": {
+    "default": "auto",
+    "doc": "'auto' (vertical on portrait) | 'horizontal' | 'vertical'"
+   },
+   "theme": {
+    "default": "blueprint",
+    "doc": "'blueprint' | 'paper' | 'dark'"
+   },
+   "accent": {
+    "default": "",
+    "doc": "highlight colour (empty = theme default)"
+   },
+   "packetColor": {
+    "default": "",
+    "doc": "packet colour (empty = accent)"
+   },
+   "drawFrames": {
+    "default": 14,
+    "doc": "frames to draw one edge"
+   },
+   "stagger": {
+    "default": 5,
+    "doc": "frames between edge starts"
+   },
+   "stepFrames": {
+    "default": 28,
+    "doc": "frames per step / packet travel"
+   },
+   "loop": {
+    "default": true,
+    "doc": "repeat the steps"
+   },
+   "title": {
+    "default": "",
+    "doc": "optional heading"
+   }
+  }
+ },
+ {
+  "id": "stamp-slam",
+  "title": "Stamp slam + keyword pop",
+  "category": "text",
+  "description": "A rotated vermilion label slams down from 1.3x like a rubber stamp over the scene (the serif title blurs away), then a huge keyword punches in.",
+  "useFor": "Hard facts, place/date stamps, verdicts and single-word emphasis beats.",
+  "tags": [
+   "stamp",
+   "label",
+   "impact",
+   "keyword",
+   "emphasis",
+   "seal",
+   "chop",
+   "verdict",
+   "approved",
+   "rubber-stamp",
+   "rough-ink",
+   "vermilion-seal",
+   "signature"
+  ],
+  "durationInFrames": 150,
+  "bestLength": 150,
+  "takesText": true,
+  "textProps": [
+   "lines",
+   "preTitle",
+   "keyword"
+  ],
+  "colorProps": [
+   "color",
+   "textColor",
+   "keywordColor"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "src"
+  ],
+  "loopable": false,
+  "roles": [
+   "type"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "glitch-image",
+   "duotone",
+   "lightning-flash"
+  ],
+  "props": {
+   "lines": {
+    "default": [
+     "LONDON",
+     "1736"
+    ],
+    "doc": "stamp lines; the 2nd+ lines render 1.25x (years / numbers)"
+   },
+   "preTitle": {
+    "default": "The hard way",
+    "doc": "serif title shown first that blurs out as the stamp lands (\"\" = none)"
+   },
+   "keyword": {
+    "default": "GIN",
+    "doc": "big word that pops later (\"\" = none)"
+   },
+   "keywordStyle": {
+    "default": "plain",
+    "doc": "plain | box (outlined plate) | indicator (video19 3-node slider under the word)"
+   },
+   "slamAt": {
+    "default": 36,
+    "doc": "frame the stamp hits (5-frame slam)"
+   },
+   "keywordAt": {
+    "default": 84,
+    "doc": "frame the keyword pops"
+   },
+   "rotation": {
+    "default": -4,
+    "doc": "final stamp rotation in degrees (−4…−6)"
+   },
+   "x": {
+    "default": 0.5,
+    "doc": "stamp centre x as a fraction of width"
+   },
+   "y": {
+    "default": 0.22,
+    "doc": "stamp centre y as a fraction of height (video10 ≈ 0.18–0.22)"
+   },
+   "keywordY": {
+    "default": 0.64,
+    "doc": "keyword centre y fraction (video10 ≈ 0.64)"
+   },
+   "color": {
+    "default": "#c14d3c",
+    "doc": "stamp fill (multiply-blended)"
+   },
+   "textColor": {
+    "default": "#f3ead8",
+    "doc": ""
+   },
+   "keywordColor": {
+    "default": "#cb4e3d",
+    "doc": ""
+   },
+   "font": {
+    "default": "serif",
+    "doc": "stamp font role"
+   },
+   "keywordFont": {
+    "default": "sans",
+    "doc": "keyword font role (sans = Inter heavy, display = Archivo Black)"
+   },
+   "size": {
+    "default": 64,
+    "doc": "stamp text size in px at 1080p"
+   },
+   "shake": {
+    "default": true,
+    "doc": "camera jolt on impacts"
+   },
+   "push": {
+    "default": 0.06,
+    "doc": "slow scene push-in amount over the clip"
+   },
+   "backdrop": {
+    "default": "dusk",
+    "doc": "dusk | peaks | warm | comic | … procedural scene behind"
+   },
+   "src": {
+    "default": "",
+    "doc": "optional public/ image as the scene"
+   },
+   "variant": {
+    "default": "stamp",
+    "doc": "stamp (slam) | seal (small square seal, glyph lines knocked out in the text colour, wet -> dry fade; try color '#B02E22', textColor '#f3ead8', size 40, lines ['朱','印'] or 2-4 letters)"
+   },
+   "ink": {
+    "default": "clean",
+    "doc": "clean (default multiply print) | rough (displaced edge + mottled ink, use with doubleBorder, slamScale 2.6, flash 0.4, shakeAmp 2)"
+   },
+   "doubleBorder": {
+    "default": false,
+    "doc": "second inner rule inside the cream border (rough-ink verdict stamps)"
+   },
+   "flash": {
+    "default": 0,
+    "doc": "white flash 0..0.5 on the slam frame"
+   },
+   "slamScale": {
+    "default": 1.3,
+    "doc": "scale the stamp slams in from (1.3 default; 2.6 = heavy slam)"
+   },
+   "shakeAmp": {
+    "default": 1,
+    "doc": "multiplier for the camera jolt on the slam"
+   }
+  }
+ },
+ {
+  "id": "big-stat-slide",
+  "title": "Big stat slide",
+  "category": "text",
+  "description": "Keynote one-number slide: an eyebrow tag, a huge number counting up with accent prefix/suffix, an accent rule drawing under it, a one-line label and a source footnote.",
+  "useFor": "The \"one number\" beat of a pitch or keynote deck, KPI reveals, annual-report highlights, data-led social posts and explainer videos that need a headline statistic with its source.",
+  "tags": [
+   "slide",
+   "keynote",
+   "presentation",
+   "stat",
+   "number",
+   "kpi",
+   "metric",
+   "counter",
+   "pitch",
+   "deck",
+   "big-number",
+   "overlay"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "prefix",
+   "label"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "type",
+   "accent"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "value": {
+    "default": 87,
+    "doc": "the number to count up to"
+   },
+   "decimals": {
+    "default": 0,
+    "doc": "decimal places shown"
+   },
+   "prefix": {
+    "default": "",
+    "doc": "small accent text before the number (e.g. \"$\", \"+\")"
+   },
+   "suffix": {
+    "default": "%",
+    "doc": "small accent text after the number (e.g. \"%\", \"x\", \"M\")"
+   },
+   "thousands": {
+    "default": true,
+    "doc": "use thousands separators"
+   },
+   "label": {
+    "default": "of customers say onboarding is faster than the tools they used before",
+    "doc": "sentence under the number (wraps, shrinks to fit)"
+   },
+   "eyebrow": {
+    "default": "Key result",
+    "doc": "small tag above the number (empty to hide)"
+   },
+   "source": {
+    "default": "Source: sample customer survey, n = 1,200 (2025)",
+    "doc": "footnote at the bottom (empty to hide)"
+   },
+   "background": {
+    "default": "#10141C",
+    "doc": "frame colour, or \"transparent\" to overlay content"
+   },
+   "ink": {
+    "default": "#F4F1EA",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#FF6A3D",
+    "doc": "rule, tag, prefix/suffix and ring colour"
+   },
+   "fontFamily": {
+    "default": "grotesk",
+    "doc": "number font: sans | serif | display | grotesk | rounded | instrument | mono"
+   },
+   "ring": {
+    "default": true,
+    "doc": "faint decorative rings behind the number"
+   },
+   "countFrames": {
+    "default": 70,
+    "doc": "frames the count-up takes"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the slide begins"
+   }
+  }
+ },
+ {
+  "id": "number-counter",
+  "title": "Number counter",
+  "category": "text",
+  "description": "Huge thin-mono counter that ticks or odometer-rolls through dwell keyframes, with unit, label and derived readouts (pressure, light, temperature, percent).",
+  "useFor": "Depth/altitude/speed meters, growing stats, countdowns, progress percentages and scoreboards.",
+  "tags": [
+   "counter",
+   "number",
+   "hud",
+   "odometer",
+   "stats",
+   "scramble",
+   "lock",
+   "digit lock",
+   "split flap",
+   "departure board",
+   "clock",
+   "time-lapse",
+   "hook",
+   "kpi",
+   "glyph"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "keyframes",
+   "label",
+   "unit",
+   "prefix",
+   "readoutLabels",
+   "kicker"
+  ],
+  "colorProps": [
+   "labelColor",
+   "numberColor",
+   "accent",
+   "tileColor",
+   "blockColor"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "src"
+  ],
+  "loopable": false,
+  "roles": [
+   "type"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "star-glint",
+   "flow-lines",
+   "confetti-burst",
+   "iso-bar-chart"
+  ],
+  "props": {
+   "keyframes": {
+    "default": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      62,
+      760
+     ],
+     [
+      96,
+      868
+     ],
+     [
+      168,
+      10935
+     ],
+     [
+      180,
+      10935
+     ]
+    ],
+    "doc": "[[frame, value], …] monotone-cubic; put two close keys to dwell (slow down) near a landmark"
+   },
+   "mode": {
+    "default": "roll",
+    "doc": "roll (odometer digit strips with motion blur) | tick (re-typeset each frame) | lock (digits spin, lock one by one) | scramble (glyph noise + trail + drop) | flap (split-flap tiles) | clock (time-lapse clock)"
+   },
+   "label": {
+    "default": "DEPTH",
+    "doc": "small tracked label above the number"
+   },
+   "unit": {
+    "default": "m",
+    "doc": "unit after the number (\"\" = none)"
+   },
+   "prefix": {
+    "default": "",
+    "doc": "text before the number (e.g. \"$\", \"×\")"
+   },
+   "decimals": {
+    "default": 0,
+    "doc": "decimal places (tick mode; roll mode uses integers)"
+   },
+   "separator": {
+    "default": " ",
+    "doc": "thousands separator (\" \" thin space, \",\", \"\")"
+   },
+   "readouts": {
+    "default": [
+     "pressure",
+     "light",
+     "temp"
+    ],
+    "doc": "derived stats under the number: pressure | light | temp | percent | rate"
+   },
+   "readoutLabels": {
+    "default": [],
+    "doc": "override the readout labels (same order)"
+   },
+   "layout": {
+    "default": "center",
+    "doc": "center (big, standalone) | hud (top-left overlay block like video23)"
+   },
+   "gauge": {
+    "default": false,
+    "doc": "semicircle gauge above the number (video17 anticipation meter); centre layout only"
+   },
+   "size": {
+    "default": 300,
+    "doc": "number size in px at 1080p (auto-shrinks to fit)"
+   },
+   "labelSize": {
+    "default": 28,
+    "doc": "label size in px at 1080p (centre layout)"
+   },
+   "labelColor": {
+    "default": "#6c95ac",
+    "doc": ""
+   },
+   "numberColor": {
+    "default": "#a9d8ee",
+    "doc": ""
+   },
+   "accent": {
+    "default": "#ED3821",
+    "doc": ""
+   },
+   "backdrop": {
+    "default": "ocean",
+    "doc": "ocean | ink | dunes | … scene behind"
+   },
+   "linkBackdrop": {
+    "default": true,
+    "doc": "ocean backdrop darkens with the value (log scale) like a dive"
+   },
+   "src": {
+    "default": "",
+    "doc": "optional public/ image behind"
+   },
+   "lockStart": {
+    "default": 14,
+    "doc": "lock / scramble / flap modes: frame the first character locks (or flips)"
+   },
+   "lockStep": {
+    "default": 5,
+    "doc": "lock mode: frames between one character locking and the next (a sixteenth note at your tempo)"
+   },
+   "lockOrder": {
+    "default": "ltr",
+    "doc": "lock / scramble: ltr | rtl character lock order"
+   },
+   "glyphs": {
+    "default": "",
+    "doc": "scramble: glyph set the unlocked digits flicker through (empty = digits)"
+   },
+   "accentOnLock": {
+    "default": false,
+    "doc": "locked characters flash in the accent colour for 6 frames"
+   },
+   "flashFrame": {
+    "default": false,
+    "doc": "one-frame brightness flash when a character locks"
+   },
+   "progressBar": {
+    "default": false,
+    "doc": "thin accent progress bar under the number while it locks"
+   },
+   "flapFrom": {
+    "default": null,
+    "doc": "flap mode: starting value (default = first keyframe value); ends on the max keyframe"
+   },
+   "flapStagger": {
+    "default": 3,
+    "doc": "flap mode: frames between tiles starting to flip"
+   },
+   "flipFrames": {
+    "default": 8,
+    "doc": "flap mode: frames one tile flip takes (0.26 s = 8)"
+   },
+   "tileColor": {
+    "default": "#2B3038",
+    "doc": "flap mode: tile colour"
+   },
+   "callout": {
+    "default": "",
+    "doc": "flap mode: text that pops under the number after the last flip (e.g. \"×2\")"
+   },
+   "clockStart": {
+    "default": 25200,
+    "doc": "clock mode: start time in seconds since midnight (25200 = 07:00)"
+   },
+   "clockRate": {
+    "default": [
+     [
+      0,
+      24
+     ],
+     [
+      90,
+      24
+     ],
+     [
+      120,
+      1
+     ]
+    ],
+    "doc": "clock mode: [[frame, rate]] time-lapse speed; the clock integrates it"
+   },
+   "speedTag": {
+    "default": true,
+    "doc": "clock mode: show ×N TIME-LAPSE / ×1 REAL TIME tag"
+   },
+   "block": {
+    "default": "",
+    "doc": "block background colour behind the number (hook look, e.g. #FFD60A); \"\" = none"
+   },
+   "blockColor": {
+    "default": "#111111",
+    "doc": "number colour on the block"
+   },
+   "kicker": {
+    "default": "",
+    "doc": "hook line slamming in above the number"
+   },
+   "rollDuration": {
+    "default": 0.45,
+    "doc": "block hook: seconds of the scale slam"
+   }
+  }
+ },
+ {
+  "id": "myth-vs-fact",
+  "title": "Myth vs fact",
+  "category": "text",
+  "description": "A MYTH card drops in, a red FALSE stamp slams across it and shakes the card, then the card flips in 3D to a FACT card with a green tick.",
+  "useFor": "Myth-busting beats, misconception explainers, health / science / finance \"common belief vs reality\" shorts, quiz answers — pass your own myth and fact.",
+  "tags": [
+   "myth",
+   "fact",
+   "misconception",
+   "false",
+   "true",
+   "stamp",
+   "flip",
+   "card",
+   "debunk",
+   "education",
+   "explainer",
+   "vs"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": false,
+  "textProps": [],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "accent2",
+   "card"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "type"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "myth": {
+    "default": "We only use 10% of our brains.",
+    "doc": "the false claim (shown in quotes on the front card)"
+   },
+   "fact": {
+    "default": "Brain scans show that nearly every region is active over the course of a day.",
+    "doc": "the correct statement (back of the card)"
+   },
+   "mythLabel": {
+    "default": "MYTH",
+    "doc": "pill on the myth card"
+   },
+   "factLabel": {
+    "default": "FACT",
+    "doc": "pill on the fact card"
+   },
+   "stampText": {
+    "default": "FALSE",
+    "doc": "word stamped across the myth (FALSE, BUSTED, WRONG...)"
+   },
+   "factStamp": {
+    "default": "VERIFIED",
+    "doc": "small caption at the bottom of the fact card"
+   },
+   "background": {
+    "default": "#16181F",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "ink": {
+    "default": "#1A1A22",
+    "doc": "statement text colour"
+   },
+   "accent": {
+    "default": "#1FA971",
+    "doc": "fact colour (tick, border, pill)"
+   },
+   "accent2": {
+    "default": "#E5412D",
+    "doc": "myth colour (stamp, pill)"
+   },
+   "card": {
+    "default": "#FBF7EE",
+    "doc": "card face colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "optional CSS font-family for the statements (empty = grotesk)"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the card starts dropping in"
+   },
+   "hold": {
+    "default": 40,
+    "doc": "frames the myth is read before the stamp lands"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "playback speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "agenda-list-slide",
+  "title": "Agenda list slide",
+  "category": "text",
+  "description": "Keynote agenda slide: big title column and a numbered list; a highlight pill glides item to item so the current topic is bright and the rest dim.",
+  "useFor": "Meeting and webinar agendas, chapter lists, course outlines, table-of-contents beats and \"what we will cover\" slides in decks and videos.",
+  "tags": [
+   "slide",
+   "keynote",
+   "presentation",
+   "agenda",
+   "list",
+   "outline",
+   "table-of-contents",
+   "steps",
+   "numbered",
+   "highlight",
+   "deck",
+   "overlay"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "items"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "type",
+   "accent"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Agenda",
+    "doc": "slide title (left column / top)"
+   },
+   "eyebrow": {
+    "default": "Today",
+    "doc": "small tag above the title (empty to hide)"
+   },
+   "items": {
+    "default": [
+     {
+      "title": "Where we are today",
+      "note": "Context and goals"
+     },
+     {
+      "title": "What we learned",
+      "note": "Findings from the pilot"
+     },
+     {
+      "title": "The plan",
+      "note": "Scope, owners, timing"
+     },
+     {
+      "title": "Budget and resources",
+      "note": "What it takes"
+     },
+     {
+      "title": "Decisions and next steps",
+      "note": "What we need from you"
+     }
+    ],
+    "doc": "array of strings or {title, note?} — up to 9"
+   },
+   "activeIndex": {
+    "default": -1,
+    "doc": "-1 = highlight steps through every item; 0..n-1 = hold the highlight on that item"
+   },
+   "holdFrames": {
+    "default": 36,
+    "doc": "frames each item stays highlighted"
+   },
+   "background": {
+    "default": "#101A2B",
+    "doc": "frame colour, or \"transparent\" to overlay content"
+   },
+   "ink": {
+    "default": "#F2F5FA",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#4FD1C5",
+    "doc": "numbers, pill and rule colour"
+   },
+   "fontFamily": {
+    "default": "grotesk",
+    "doc": "title font: sans | serif | display | grotesk | rounded | instrument | mono"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the slide begins"
+   }
+  }
+ },
+ {
+  "id": "counting-objects",
+  "title": "Counting objects",
+  "category": "text",
+  "description": "Kid-friendly counting: cute faced shapes (stars, hearts, apples, balloons, fish ...) pop into a ten-frame grid one by one while a big number and its word count up in step, then the set waves and the total is announced with confetti.",
+  "useFor": "Early-years maths and number-recognition videos, kids' app promos, preschool lessons and \"how many?\" social posts — pass the count, the shape, the unit word and your colours.",
+  "tags": [
+   "counting",
+   "numbers",
+   "kids",
+   "children",
+   "preschool",
+   "maths",
+   "math",
+   "early years",
+   "shapes",
+   "education",
+   "school",
+   "learning",
+   "count",
+   "ten frame",
+   "cute"
+  ],
+  "durationInFrames": 360,
+  "bestLength": 360,
+  "takesText": true,
+  "textProps": [
+   "title"
+  ],
+  "colorProps": [
+   "colors",
+   "background",
+   "ink",
+   "accent",
+   "card"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "type",
+   "accent"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "count": {
+    "default": 7,
+    "doc": "how many objects to count (1-40)"
+   },
+   "shape": {
+    "default": "star",
+    "doc": "star | circle | heart | apple | balloon | square | triangle | flower | fish"
+   },
+   "colors": {
+    "default": [
+     "#FF6B6B",
+     "#FFB020",
+     "#2EC4B6",
+     "#4D96FF",
+     "#9B5DE5"
+    ],
+    "doc": "colours cycled across the objects (also tints the number box)"
+   },
+   "title": {
+    "default": "Let's count!",
+    "doc": "heading shown while counting"
+   },
+   "unitLabel": {
+    "default": "stars",
+    "doc": "what is being counted, plural (used in doneText)"
+   },
+   "doneText": {
+    "default": "{n} {unit}!",
+    "doc": "heading after the last object; {n} = the count, {unit} = unitLabel"
+   },
+   "numberWords": {
+    "default": [
+     "one",
+     "two",
+     "three",
+     "four",
+     "five",
+     "six",
+     "seven",
+     "eight",
+     "nine",
+     "ten",
+     "eleven",
+     "twelve",
+     "thirteen",
+     "fourteen",
+     "fifteen",
+     "sixteen",
+     "seventeen",
+     "eighteen",
+     "nineteen",
+     "twenty"
+    ],
+    "doc": "number words for 1, 2, 3 ... (translate for other languages)"
+   },
+   "showWords": {
+    "default": true,
+    "doc": "show the number word under the number"
+   },
+   "faces": {
+    "default": true,
+    "doc": "give each object a smiling face"
+   },
+   "perRow": {
+    "default": 5,
+    "doc": "objects per row in the grid (5 = ten-frame style)"
+   },
+   "interval": {
+    "default": 0,
+    "doc": "frames between pops (0 = auto-fit to the clip)"
+   },
+   "background": {
+    "default": "#FFF6E5",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "ink": {
+    "default": "#2B2A4C",
+    "doc": "text, face and outline colour"
+   },
+   "accent": {
+    "default": "#FF6B6B",
+    "doc": "completion heading colour"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "number box colour before counting starts"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "optional CSS font-family for the number and headings (empty = display)"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the lesson starts"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "playback speed multiplier"
+   }
+  }
+ },
+ {
+  "id": "price-tag-drop",
+  "title": "Price tag drop",
+  "category": "product",
+  "description": "A price tag hangs on a string, drops in and swings to rest; the old price is struck through, the new price pops in and a discount badge stamps on (auto percentage unless set).",
+  "useFor": "Sales, launch pricing, \"now only\" beats, subscription price reveals — set currency, old and new price.",
+  "tags": [
+   "price",
+   "sale",
+   "discount",
+   "offer",
+   "tag",
+   "product",
+   "pricing",
+   "strikethrough",
+   "ecommerce",
+   "overlay"
+  ],
+  "durationInFrames": 150,
+  "bestLength": 150,
+  "takesText": true,
+  "textProps": [
+   "label",
+   "badge",
+   "tagline"
+  ],
+  "colorProps": [
+   "background",
+   "card",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "accent"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "label": {
+    "default": "SPECIAL OFFER",
+    "doc": "small heading on the tag"
+   },
+   "oldPrice": {
+    "default": "129.00",
+    "doc": "original price text (struck through)"
+   },
+   "newPrice": {
+    "default": "79.00",
+    "doc": "new price text"
+   },
+   "currency": {
+    "default": "$",
+    "doc": "currency symbol / prefix (e.g. $, €, £, Rs.)"
+   },
+   "badge": {
+    "default": "",
+    "doc": "badge text; empty = automatic -NN% from the two prices (hidden if not computable)"
+   },
+   "tagline": {
+    "default": "Today only",
+    "doc": "small line under the new price"
+   },
+   "background": {
+    "default": "#F4EFE6",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "card": {
+    "default": "#FFFDF8",
+    "doc": "tag colour"
+   },
+   "ink": {
+    "default": "#1D1B24",
+    "doc": "text and string colour"
+   },
+   "accent": {
+    "default": "#E8412A",
+    "doc": "label, strike, badge colour"
+   },
+   "swing": {
+    "default": 16,
+    "doc": "initial swing angle in degrees"
+   },
+   "startAt": {
+    "default": 6,
+    "doc": "frame the tag starts dropping"
+   }
+  }
+ },
+ {
+  "id": "order-confirmation",
+  "title": "Order confirmation receipt",
+  "category": "product",
+  "description": "A check burst and headline beside a receipt card with a zig-zag edge: item lines slide in, subtotal / shipping / tax appear, the total counts up, then a barcode and a delivery-note chip.",
+  "useFor": "Checkout success beats, \"thanks for your order\" emails turned into video, e-commerce app explainers, receipt / invoice reveals — set the items, currency, labels and colours.",
+  "tags": [
+   "order",
+   "confirmation",
+   "receipt",
+   "checkout",
+   "ecommerce",
+   "success",
+   "thank you",
+   "invoice",
+   "retail",
+   "store",
+   "check"
+  ],
+  "durationInFrames": 170,
+  "bestLength": 170,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle",
+   "items"
+  ],
+  "colorProps": [
+   "orderNumber",
+   "background",
+   "card",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Order confirmed",
+    "doc": "headline"
+   },
+   "subtitle": {
+    "default": "Thanks for shopping with us. A receipt is on its way to your inbox.",
+    "doc": "sentence under the headline"
+   },
+   "orderLabel": {
+    "default": "Order",
+    "doc": "small caps label before the order number"
+   },
+   "orderNumber": {
+    "default": "#100428",
+    "doc": "order number text"
+   },
+   "items": {
+    "default": [
+     {
+      "name": "Canvas Tote Bag",
+      "price": 24,
+      "qty": 1
+     },
+     {
+      "name": "Ceramic Mug",
+      "price": 16,
+      "qty": 2
+     },
+     {
+      "name": "Desk Lamp",
+      "price": 48,
+      "qty": 1
+     }
+    ],
+    "doc": "receipt lines [{name, price, qty?}] (first 5 shown)"
+   },
+   "currency": {
+    "default": "$",
+    "doc": "currency prefix"
+   },
+   "shipping": {
+    "default": 0,
+    "doc": "shipping cost (0 shows the free label)"
+   },
+   "tax": {
+    "default": 8.32,
+    "doc": "tax amount"
+   },
+   "subtotalLabel": {
+    "default": "Subtotal",
+    "doc": "label of the subtotal line"
+   },
+   "shippingLabel": {
+    "default": "Shipping",
+    "doc": "label of the shipping line"
+   },
+   "taxLabel": {
+    "default": "Tax",
+    "doc": "label of the tax line"
+   },
+   "totalLabel": {
+    "default": "Total",
+    "doc": "label of the total line"
+   },
+   "freeLabel": {
+    "default": "Free",
+    "doc": "text shown when shipping is 0"
+   },
+   "deliveryNote": {
+    "default": "Estimated delivery: 3-5 days",
+    "doc": "text in the delivery chip"
+   },
+   "textColor": {
+    "default": "",
+    "doc": "colour of the headline / sub-line / chip on the page background; empty = automatic light or dark from the background"
+   },
+   "background": {
+    "default": "#EEF1F6",
+    "doc": "page colour or 'transparent'"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "receipt colour"
+   },
+   "ink": {
+    "default": "#18202E",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#18B26B",
+    "doc": "check burst and total colour"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the scene starts"
+   }
+  }
+ },
+ {
+  "id": "spec-compare-table",
+  "title": "Spec comparison table",
+  "category": "product",
+  "description": "A comparison card: product names across the top, spec rows ticking in one after another with a check on each row winner, then the winning column is lit with an accent band and a badge.",
+  "useFor": "Versus / comparison videos, plan and pricing tiers, \"why ours\" slides, product roundups — pass your products and rows.",
+  "tags": [
+   "compare",
+   "comparison",
+   "table",
+   "specs",
+   "versus",
+   "pricing",
+   "plans",
+   "product",
+   "features",
+   "winner",
+   "checklist"
+  ],
+  "durationInFrames": 210,
+  "bestLength": 210,
+  "takesText": true,
+  "textProps": [
+   "title"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "card"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Which one is for you?",
+    "doc": "heading above the table"
+   },
+   "products": {
+    "default": [
+     "Lite",
+     "Pro",
+     "Max"
+    ],
+    "doc": "column headings (2-4)"
+   },
+   "rows": {
+    "default": [
+     {
+      "label": "Battery",
+      "values": [
+       "20 h",
+       "36 h",
+       "48 h"
+      ],
+      "win": 2
+     },
+     {
+      "label": "Weight",
+      "values": [
+       "240 g",
+       "255 g",
+       "310 g"
+      ],
+      "win": 0
+     },
+     {
+      "label": "Noise cancelling",
+      "values": [
+       "Basic",
+       "Adaptive",
+       "Adaptive"
+      ],
+      "win": 1
+     },
+     {
+      "label": "Water rating",
+      "values": [
+       "None",
+       "IPX4",
+       "IPX5"
+      ],
+      "win": 2
+     },
+     {
+      "label": "Price",
+      "values": [
+       "$129",
+       "$199",
+       "$299"
+      ],
+      "win": 0
+     }
+    ],
+    "doc": "array of {label, values[] (one per product), win? (column index that gets the check)}"
+   },
+   "winner": {
+    "default": 1,
+    "doc": "index of the highlighted column (-1 for none)"
+   },
+   "winnerLabel": {
+    "default": "BEST VALUE",
+    "doc": "badge text above the winning column"
+   },
+   "background": {
+    "default": "#EFEBE3",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "ink": {
+    "default": "#1A1A22",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#F0502C",
+    "doc": "check, winner band and badge colour"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "table card colour"
+   },
+   "fontFamily": {
+    "default": "",
+    "doc": "optional CSS font-family for names and values (empty = grotesk)"
+   },
+   "startAt": {
+    "default": 10,
+    "doc": "frame the first row starts"
+   },
+   "stagger": {
+    "default": 18,
+    "doc": "frames between rows"
+   }
+  }
+ },
+ {
+  "id": "add-to-cart-fly",
+  "title": "Add to cart (thumbnail flies into cart)",
+  "category": "product",
+  "description": "A store header with a cart icon and a product card: the button is pressed, a copy of the product picture flies in an arc into the cart, the cart wiggles and its badge count bumps with a +1.",
+  "useFor": "E-commerce explainers, store promos, app-store videos, \"add to cart\" UX demos — set the product picture, name, price, currency and labels.",
+  "tags": [
+   "ecommerce",
+   "cart",
+   "add to cart",
+   "shop",
+   "store",
+   "retail",
+   "product",
+   "checkout",
+   "ui",
+   "badge",
+   "flight"
+  ],
+  "durationInFrames": 150,
+  "bestLength": 150,
+  "takesText": false,
+  "textProps": [],
+  "colorProps": [
+   "productColor",
+   "background",
+   "card",
+   "ink",
+   "accent"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "src"
+  ],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "storeName": {
+    "default": "SHOPLY",
+    "doc": "wordmark in the header"
+   },
+   "productName": {
+    "default": "Canvas Tote Bag",
+    "doc": "product title on the card"
+   },
+   "price": {
+    "default": 24,
+    "doc": "price number (no currency)"
+   },
+   "currency": {
+    "default": "$",
+    "doc": "currency prefix, e.g. $, €, £, Rs."
+   },
+   "buttonLabel": {
+    "default": "Add to cart",
+    "doc": "button text before the press"
+   },
+   "addedLabel": {
+    "default": "Added",
+    "doc": "button text after the press"
+   },
+   "cartLabel": {
+    "default": "Cart",
+    "doc": "small label next to the cart icon"
+   },
+   "startCount": {
+    "default": 0,
+    "doc": "items already in the cart (badge starts here)"
+   },
+   "adds": {
+    "default": 2,
+    "doc": "how many times the button is pressed (0-4)"
+   },
+   "gap": {
+    "default": 40,
+    "doc": "frames between presses"
+   },
+   "src": {
+    "default": "",
+    "doc": "product image (public/ path or https URL); empty = procedural drawing"
+   },
+   "productKind": {
+    "default": 0,
+    "doc": "procedural drawing when no src: 0 bag, 1 mug, 2 headphones, 3 box, 4 bottle, 5 watch, 6 lamp, 7 t-shirt"
+   },
+   "productColor": {
+    "default": "#E07A5F",
+    "doc": "procedural product colour"
+   },
+   "background": {
+    "default": "#F3EFE8",
+    "doc": "page colour or 'transparent'"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "card colour"
+   },
+   "ink": {
+    "default": "#1D1B24",
+    "doc": "text and icon colour"
+   },
+   "accent": {
+    "default": "#E8553A",
+    "doc": "price, button and badge colour"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the card starts entering"
+   }
+  }
+ },
+ {
+  "id": "delivery-tracker",
+  "title": "Delivery tracker (timeline + van on a route)",
+  "category": "product",
+  "description": "A map with a street grid and a route from shop to home, a delivery van driving along it with a growing trail, a status timeline that ticks through the stages and an ETA countdown that ends in a Delivered check.",
+  "useFor": "Delivery / logistics / food-delivery explainers, order-tracking UI demos, shipping-notification beats — set the stages, times, ETA and colours.",
+  "tags": [
+   "delivery",
+   "tracking",
+   "order",
+   "shipping",
+   "logistics",
+   "van",
+   "map",
+   "route",
+   "timeline",
+   "eta",
+   "ecommerce",
+   "ui",
+   "food delivery"
+  ],
+  "durationInFrames": 210,
+  "bestLength": 210,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "stages"
+  ],
+  "colorProps": [
+   "background",
+   "card",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Your order is on the way",
+    "doc": "headline while the van is driving"
+   },
+   "doneTitle": {
+    "default": "Your order has arrived",
+    "doc": "headline after arrival"
+   },
+   "orderLabel": {
+    "default": "Order tracking",
+    "doc": "small caps line above the headline (e.g. an order number)"
+   },
+   "stages": {
+    "default": [
+     "Order placed",
+     "Packed",
+     "Out for delivery",
+     "Delivered"
+    ],
+    "doc": "timeline stage names (2-6); the van drives between the second-to-last and last"
+   },
+   "times": {
+    "default": [
+     "10:02",
+     "10:20",
+     "11:05",
+     "11:40"
+    ],
+    "doc": "clock times per stage (same order, optional)"
+   },
+   "etaLabel": {
+    "default": "Arriving in",
+    "doc": "text next to the countdown"
+   },
+   "etaMinutes": {
+    "default": 18,
+    "doc": "countdown start (minutes); reaches 0 when the van arrives"
+   },
+   "etaUnit": {
+    "default": "minutes",
+    "doc": "unit line under the ETA label"
+   },
+   "doneLabel": {
+    "default": "Delivered",
+    "doc": "text in the ETA box once delivered"
+   },
+   "travelFrames": {
+    "default": 96,
+    "doc": "frames the van takes to drive the route"
+   },
+   "background": {
+    "default": "#EEF1F5",
+    "doc": "page colour or 'transparent'"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "map / panel colour"
+   },
+   "ink": {
+    "default": "#18202E",
+    "doc": "text and street colour"
+   },
+   "accent": {
+    "default": "#FF6B2C",
+    "doc": "route trail, van and highlight colour"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the scene starts"
+   }
+  }
+ },
+ {
+  "id": "numbered-step-badges",
+  "title": "Numbered step badges",
+  "category": "hud",
+  "description": "Tutorial overlay on a transparent background: numbered badges (1, 2, 3 ...) pop onto points of the footage one after another with a pulse ring and a caption chip, linked by a dotted path that draws on between them. Circle, map-pin or rounded-square badges.",
+  "useFor": "Number the steps of a how-to on top of a screen recording or screenshot (\"1 pick a file, 2 choose a format, 3 export\"): pass `steps` with x/y points and your own captions.",
+  "tags": [
+   "steps",
+   "numbered",
+   "badges",
+   "step by step",
+   "how-to",
+   "annotation",
+   "tutorial",
+   "screen recording",
+   "overlay",
+   "markers",
+   "sequence"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "steps"
+  ],
+  "colorProps": [
+   "accent",
+   "badgeInk",
+   "labelBg",
+   "labelInk"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "frame",
+   "accent"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "cursor-driver",
+   "tooltip-pointer",
+   "spotlight-dim-focus"
+  ],
+  "props": {
+   "steps": {
+    "default": [
+     {
+      "x": 0.14,
+      "y": 0.044,
+      "label": "Search for a file"
+     },
+     {
+      "x": 0.55,
+      "y": 0.3,
+      "label": "Pick a chart",
+      "side": "left"
+     },
+     {
+      "x": 0.43,
+      "y": 0.64,
+      "label": "Check the totals"
+     },
+     {
+      "x": 0.855,
+      "y": 0.904,
+      "label": "Save it"
+     }
+    ],
+    "doc": "array of {x, y (0-1 point), label?, n? (badge text), side?: auto|left|right|top|bottom, at?}"
+   },
+   "badgeStyle": {
+    "default": "circle",
+    "doc": "circle | pin | square"
+   },
+   "size": {
+    "default": 64,
+    "doc": "badge diameter in u"
+   },
+   "connect": {
+    "default": true,
+    "doc": "draw a dotted path between consecutive badges"
+   },
+   "accent": {
+    "default": "#2F6BFF",
+    "doc": "badge fill and path colour"
+   },
+   "badgeInk": {
+    "default": "#FFFFFF",
+    "doc": "number colour"
+   },
+   "labelBg": {
+    "default": "#12151C",
+    "doc": "caption chip fill"
+   },
+   "labelInk": {
+    "default": "#FFFFFF",
+    "doc": "caption chip text colour"
+   },
+   "fontFamily": {
+    "default": "stub",
+    "doc": "CSS font-family for numbers and captions"
+   },
+   "firstNumber": {
+    "default": 1,
+    "doc": "number of the first badge"
+   },
+   "startAt": {
+    "default": 8,
+    "doc": "frame of the first badge"
+   },
+   "stagger": {
+    "default": 36,
+    "doc": "frames between badges"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "animation speed multiplier"
+   },
+   "exitAt": {
+    "default": 0,
+    "doc": "frame everything fades at (0 = just before the end)"
+   },
+   "demoBackground": {
+    "default": false,
+    "doc": "true paints a neutral mock screen behind (previews); false = transparent overlay"
+   },
+   "demoTone": {
+    "default": "light",
+    "doc": "light | dark mock screen"
+   }
+  }
+ },
+ {
+  "id": "callout-labels",
+  "title": "Callout labels",
+  "category": "hud",
+  "description": "Staggered annotation callouts — dot, leader line and typed mono label — over a procedural subject; variants: room callout with crosshair and T-rules, translucent tags riding scrolling objects, and circular medallions popping on a blueprint plan.",
+  "useFor": "Label the parts of a product, diagram, room or scene; attach facts to moving objects; link vignettes to a central diagram.",
+  "tags": [
+   "callout",
+   "label",
+   "annotation",
+   "leader line",
+   "hud",
+   "tag",
+   "dimension",
+   "dimension lines",
+   "measure",
+   "spec",
+   "magnifier",
+   "zoom inset",
+   "manual",
+   "how-to",
+   "detail callout"
+  ],
+  "durationInFrames": 150,
+  "bestLength": 150,
+  "takesText": true,
+  "textProps": [
+   "items"
+  ],
+  "colorProps": [
+   "accent",
+   "ink"
+  ],
+  "takesImage": true,
+  "imageProps": [
+   "src"
+  ],
+  "loopable": false,
+  "roles": [
+   "subject",
+   "frame"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [
+   "flat-to-3d-sphere",
+   "science-reticle",
+   "ken-burns"
+  ],
+  "props": {
+   "variant": {
+    "default": "leader",
+    "doc": "leader | room | tag | medallion | dimension (engineering dimension lines measuring a moving part) | magnifier (paper-ring magnifier disc showing a zoomed copy of the subject, dashed leader, star tag)"
+   },
+   "items": {
+    "default": [],
+    "doc": "callouts {x, y, label, sublabel?, ex?, ey?, icon?}: x,y anchor as frame fractions (0..1); ex,ey label offset in px@1080 (leader) or plan-anchor offset (medallion); room titles split lines with \"/\"; [] = built-in demo"
+   },
+   "src": {
+    "default": "",
+    "doc": "optional public/ image used as the subject instead of the procedural one"
+   },
+   "stagger": {
+    "default": 10.5,
+    "doc": "frames between callouts (0.35 s = 10.5)"
+   },
+   "medallionReveal": {
+    "default": "pop",
+    "doc": "pop (scale from a preview dot) or pie (clockwise wipe + tangent leaders)"
+   },
+   "accent": {
+    "default": "#E24D0F",
+    "doc": "accent colour (room label, medallion highlights)"
+   },
+   "ink": {
+    "default": "#0B0D0C",
+    "doc": "line / text colour for leader and room callouts"
+   },
+   "measure": {
+    "default": [],
+    "doc": "dimension variant: [{p1:[x,y], p2:[x,y], p2To?:[x,y] (part moves over the clip), offset?: px@1080, label?: 'text with {v} = measured value'}], [] = built-in demo"
+   },
+   "measureScale": {
+    "default": 0.25,
+    "doc": "dimension variant: value units per px@1080 for {v} (0.25 = mm)"
+   },
+   "zoom": {
+    "default": 1.9,
+    "doc": "magnifier variant: zoom of the disc content (items[].zoom overrides); items {x,y target, label, sublabel, ex,ey disc offset px, r}"
+   }
+  }
+ },
+ {
+  "id": "spec-chip-rail",
+  "title": "Spec chip rail",
+  "category": "hud",
+  "description": "Hologram spec sheet: each value rolls from garbage glyphs into the real number on a big card (locks right-to-left, turns amber with a 1-frame flash), then the card shrinks into a compact chip that slides into a side rail and stays; chips accumulate, then a weight/price block and CTA box lock up. A cyan drone wireframe turns on a projector pad behind.",
+  "useFor": "Spec sheets, feature checklists, pricing summaries — keeps every fact on screen long enough to read.",
+  "tags": [
+   "hud",
+   "spec",
+   "specs",
+   "chips",
+   "rail",
+   "price",
+   "kpi",
+   "rolling numbers",
+   "scramble",
+   "hologram",
+   "sci-fi",
+   "product",
+   "feature list",
+   "cta",
+   "cyan",
+   "amber"
+  ],
+  "durationInFrames": 330,
+  "bestLength": 330,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle",
+   "items"
+  ],
+  "colorProps": [
+   "background"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "LUMEN",
+    "doc": "product name (big light caps)"
+   },
+   "subtitle": {
+    "default": "D1 · COMPACT DRONE",
+    "doc": "mono line under the title"
+   },
+   "items": {
+    "default": [
+     {
+      "label": "Flight time",
+      "value": "42",
+      "unit": "min",
+      "detail": "5,200 mAh · swappable pack",
+      "part": "battery"
+     },
+     {
+      "label": "Gimbal camera",
+      "value": "4.8",
+      "unit": "K",
+      "detail": "3-axis · 60 fps HDR",
+      "part": "camera"
+     },
+     {
+      "label": "Top speed",
+      "value": "68",
+      "unit": "km/h",
+      "detail": "Ducted rotors · quiet mode",
+      "part": "rotorFR"
+     }
+    ],
+    "doc": "specs in order: {label, value, unit, detail, part?} — part highlights the holo drone part (battery|camera|body|rotorFL|rotorFR|rotorBL|rotorBR)"
+   },
+   "start": {
+    "default": 26,
+    "doc": "frame the first card appears"
+   },
+   "every": {
+    "default": 72,
+    "doc": "frames per spec (card in, roll, hold, dock)"
+   },
+   "lockup": {
+    "default": {
+     "label1": "Weight",
+     "value1": "0.89",
+     "unit1": "kg",
+     "label2": "From",
+     "value2": "1,290",
+     "unit2": "EUR",
+     "cta": "Pre-order · ships spring"
+    },
+    "doc": "final block: two label/value/unit pairs and a CTA line"
+   },
+   "showModel": {
+    "default": true,
+    "doc": "show the hologram drone wireframe behind"
+   },
+   "background": {
+    "default": "#020709",
+    "doc": "stage colour, or \"transparent\" for an overlay"
+   },
+   "hue": {
+    "default": 188,
+    "doc": "line hue (188 cyan)"
+   },
+   "accent": {
+    "default": 38,
+    "doc": "value hue (38 amber)"
+   }
+  }
+ },
+ {
+  "id": "receipt-print",
+  "title": "Receipt print",
+  "category": "document",
+  "description": "A thermal receipt printer feeds paper up out of its slot one line-feed at a time: store header, itemised lines, computed subtotal / tax / total (highlighted), footer and a barcode.",
+  "useFor": "Order confirmations, expense / cost breakdowns, \"the bill came to\" beats, pricing explainers, shopping and fintech promos.",
+  "tags": [
+   "receipt",
+   "invoice",
+   "bill",
+   "order",
+   "printer",
+   "ecommerce",
+   "checkout",
+   "expenses",
+   "total",
+   "document",
+   "thermal"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "items"
+  ],
+  "colorProps": [
+   "background",
+   "paper",
+   "ink",
+   "accent",
+   "printer"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "storeName": {
+    "default": "CORNER CAFE",
+    "doc": "header line (shop / company)"
+   },
+   "address": {
+    "default": "12 Main Street",
+    "doc": "line under the header"
+   },
+   "items": {
+    "default": [
+     {
+      "name": "Flat white",
+      "price": 4.5,
+      "qty": 2
+     },
+     {
+      "name": "Almond croissant",
+      "price": 3.8
+     },
+     {
+      "name": "Cold brew",
+      "price": 4.2
+     },
+     {
+      "name": "Avocado toast",
+      "price": 9.5
+     }
+    ],
+    "doc": "array of {name, price, qty?}; subtotal, tax and total are computed"
+   },
+   "currency": {
+    "default": "$",
+    "doc": "currency symbol / prefix"
+   },
+   "taxRate": {
+    "default": 0.08,
+    "doc": "tax fraction (0.08 = 8%, 0 for none)"
+   },
+   "taxLabel": {
+    "default": "TAX 8%",
+    "doc": "label of the tax line"
+   },
+   "totalLabel": {
+    "default": "TOTAL",
+    "doc": "label of the total line"
+   },
+   "footer": {
+    "default": "THANK YOU!",
+    "doc": "line under the total"
+   },
+   "background": {
+    "default": "#E7E2D8",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "paper": {
+    "default": "#FBFAF4",
+    "doc": "paper colour"
+   },
+   "ink": {
+    "default": "#24232B",
+    "doc": "print colour"
+   },
+   "accent": {
+    "default": "#E8412A",
+    "doc": "total amount / underline / status light colour"
+   },
+   "printer": {
+    "default": "#3A3D4A",
+    "doc": "printer body colour"
+   },
+   "lineFrames": {
+    "default": 8,
+    "doc": "frames per printed line (lower = faster)"
+   },
+   "startAt": {
+    "default": 18,
+    "doc": "frame printing starts"
+   },
+   "subtotalLabel": {
+    "default": "SUBTOTAL",
+    "doc": "label of the subtotal line"
+   },
+   "printingLabel": {
+    "default": "PRINTING",
+    "doc": "small status text on the printer body"
+   }
+  }
+ },
+ {
+  "id": "form-fill-submit",
+  "title": "Form fill and submit",
+  "category": "document",
+  "description": "A form card fills itself: fields take focus and type their values with a blinking caret, a checkbox ticks, a cursor glides to the button and clicks, the button spins and the card becomes a success state.",
+  "useFor": "Sign-up / contact / booking flow demos, \"it only takes seconds\" beats, SaaS onboarding and landing-page explainers.",
+  "tags": [
+   "form",
+   "signup",
+   "submit",
+   "typing",
+   "input",
+   "checkbox",
+   "cursor",
+   "success",
+   "onboarding",
+   "ui",
+   "booking",
+   "contact"
+  ],
+  "durationInFrames": 300,
+  "bestLength": 300,
+  "takesText": true,
+  "textProps": [
+   "title"
+  ],
+  "colorProps": [
+   "background",
+   "card",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Get in touch",
+    "doc": "form heading"
+   },
+   "fields": {
+    "default": [
+     {
+      "label": "FULL NAME",
+      "value": "Alex Morgan"
+     },
+     {
+      "label": "EMAIL",
+      "value": "alex@example.com"
+     },
+     {
+      "label": "MESSAGE",
+      "value": "I would love a quick demo."
+     }
+    ],
+    "doc": "array of {label, value}; each value is typed in (up to 6 fields)"
+   },
+   "checkboxLabel": {
+    "default": "I agree to the terms",
+    "doc": "checkbox text (empty removes the checkbox)"
+   },
+   "buttonLabel": {
+    "default": "SUBMIT",
+    "doc": "button text"
+   },
+   "successTitle": {
+    "default": "Thank you!",
+    "doc": "heading of the success state"
+   },
+   "successText": {
+    "default": "We will be in touch shortly.",
+    "doc": "line under the success heading"
+   },
+   "background": {
+    "default": "#EAE6DD",
+    "doc": "backdrop colour or 'transparent'"
+   },
+   "card": {
+    "default": "#FFFFFF",
+    "doc": "form card colour"
+   },
+   "ink": {
+    "default": "#1D1C25",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#3B5BFF",
+    "doc": "focus ring, checkbox, button and success colour"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "typing speed multiplier (long text speeds up automatically to stay in about 4 s)"
+   },
+   "startAt": {
+    "default": 6,
+    "doc": "frame the first field starts"
+   }
+  }
+ },
+ {
+  "id": "pin-drop-cluster",
+  "title": "Pin drop + clustering map",
+  "category": "map",
+  "description": "Map pins drop onto a map region, merge into numbered cluster bubbles, split into single pins as the camera zooms in, then merge again.",
+  "useFor": "Store/user/event locators, \"customers worldwide\", coverage and density stories, any list of lat/lon points that needs to read as a map with counts.",
+  "tags": [
+   "map",
+   "pins",
+   "cluster",
+   "locations",
+   "geo",
+   "lat-lon",
+   "markers",
+   "store locator",
+   "density",
+   "zoom"
+  ],
+  "durationInFrames": 270,
+  "bestLength": 270,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle",
+   "unit"
+  ],
+  "colorProps": [
+   "background",
+   "land",
+   "landStroke",
+   "ink",
+   "accent",
+   "accent2",
+   "onAccent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "points": {
+    "default": [
+     {
+      "lat": 45.96,
+      "lon": -1.14
+     },
+     {
+      "lat": 48.21,
+      "lon": 0.89
+     },
+     {
+      "lat": 46.76,
+      "lon": -1.21
+     },
+     {
+      "lat": 49.07,
+      "lon": -1.29
+     },
+     {
+      "lat": 49.72,
+      "lon": 3.67
+     },
+     {
+      "lat": 47.58,
+      "lon": 2.46
+     },
+     {
+      "lat": 46.39,
+      "lon": 1.25
+     },
+     {
+      "lat": 46.92,
+      "lon": -0.49
+     },
+     {
+      "lat": 49.28,
+      "lon": 0.09
+     },
+     {
+      "lat": 47.46,
+      "lon": 9.38
+     },
+     {
+      "lat": 44.54,
+      "lon": 11.79
+     },
+     {
+      "lat": 49.68,
+      "lon": 13.31
+     },
+     {
+      "lat": 47,
+      "lon": 10.25
+     },
+     {
+      "lat": 45.09,
+      "lon": 10.51
+     },
+     {
+      "lat": 45.54,
+      "lon": 8.38
+     },
+     {
+      "lat": 45.58,
+      "lon": 9.67
+     },
+     {
+      "lat": 44.28,
+      "lon": 11.61
+     },
+     {
+      "lat": 55.45,
+      "lon": 22.32
+     },
+     {
+      "lat": 52.29,
+      "lon": 16.6
+     },
+     {
+      "lat": 52.07,
+      "lon": 20
+     },
+     {
+      "lat": 50.45,
+      "lon": 23.11
+     },
+     {
+      "lat": 52.17,
+      "lon": 19.6
+     },
+     {
+      "lat": 50.19,
+      "lon": 19.47
+     },
+     {
+      "lat": 52.33,
+      "lon": 15.71
+     },
+     {
+      "lat": 37.01,
+      "lon": -3.75
+     },
+     {
+      "lat": 42.37,
+      "lon": 0.46
+     },
+     {
+      "lat": 41.81,
+      "lon": 0.06
+     },
+     {
+      "lat": 41.44,
+      "lon": -3.11
+     },
+     {
+      "lat": 37.26,
+      "lon": 29.02
+     },
+     {
+      "lat": 42.72,
+      "lon": 26.78
+     },
+     {
+      "lat": 41.9,
+      "lon": 30.33
+     },
+     {
+      "lat": 41.38,
+      "lon": 23.54
+     }
+    ],
+    "doc": "array of {lat, lon, label?}; the camera auto-fits them (labels show when a pin is single and zoomed in)"
+   },
+   "title": {
+    "default": "Locations",
+    "doc": "headline, top left"
+   },
+   "subtitle": {
+    "default": "Every point, grouped by density",
+    "doc": "line under the headline"
+   },
+   "unit": {
+    "default": "locations",
+    "doc": "noun for the big counter (locations, stores, users)"
+   },
+   "clusterSize": {
+    "default": 120,
+    "doc": "cluster radius in px (1080 scale): bigger merges more"
+   },
+   "zoom": {
+    "default": 2.2,
+    "doc": "camera zoom-in factor for the split beat"
+   },
+   "pinSize": {
+    "default": 58,
+    "doc": "pin height in px (1080 scale)"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "timeline speed multiplier"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame to start at"
+   },
+   "background": {
+    "default": "#0B1220",
+    "doc": "map ocean colour, or \"transparent\""
+   },
+   "land": {
+    "default": "#17243C",
+    "doc": "land fill"
+   },
+   "landStroke": {
+    "default": "#2F4468",
+    "doc": "coastline + graticule colour"
+   },
+   "ink": {
+    "default": "#E8EEF9",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#FF7A59",
+    "doc": "pin colour"
+   },
+   "accent2": {
+    "default": "#4CC9F0",
+    "doc": "cluster bubble colour"
+   },
+   "onAccent": {
+    "default": "#0B1220",
+    "doc": "text/dot colour drawn on accent shapes"
+   },
+   "fontFamily": {
+    "default": "stub",
+    "doc": "CSS font-family"
+   }
+  }
+ },
+ {
+  "id": "coverage-route",
+  "title": "Coverage route (floor plan)",
+  "category": "map",
+  "description": "Top-down mid-century floor plan: a robot route draws itself region by region — a wall-follow loop, then back-and-forth lanes that flow around furniture without crossing, curls at every U-turn, stars and dots popping between lanes, a dotted return to the dock — while the camera pulls back and counter-rotates to reveal a patterned whole.",
+  "useFor": "Robot vacuums / mowers, delivery rounds, sprinkler or cleaning coverage, \"how the algorithm covers the space\" payoffs.",
+  "tags": [
+   "route",
+   "coverage",
+   "floor plan",
+   "robot vacuum",
+   "boustrophedon",
+   "path",
+   "map",
+   "midcentury",
+   "toon",
+   "pull back",
+   "camera",
+   "pattern",
+   "process"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "items",
+   "caption"
+  ],
+  "colorProps": [
+   "routeColor",
+   "routeEdge",
+   "robotColor",
+   "floor",
+   "wall",
+   "ink",
+   "background"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "zones": {
+    "default": [
+     {
+      "x0": 0,
+      "x1": 0.38,
+      "color": "#F3D37F",
+      "label": "Living room"
+     },
+     {
+      "x0": 0.38,
+      "x1": 0.7,
+      "color": "#8ACFC6",
+      "label": "Kitchen"
+     },
+     {
+      "x0": 0.7,
+      "x1": 1,
+      "color": "#F0B4A8",
+      "label": "Hall"
+     }
+    ],
+    "doc": "regions drawn one per beat [{x0, x1 (0..1 of room width), color, label}]"
+   },
+   "items": {
+    "default": [
+     {
+      "shape": "sofa",
+      "x": 0.17,
+      "y": 0.28,
+      "rx": 0.1,
+      "ry": 0.07,
+      "color": "#E4613F"
+     },
+     {
+      "shape": "round",
+      "x": 0.22,
+      "y": 0.7,
+      "rx": 0.055,
+      "ry": 0.09,
+      "color": "#C9955D"
+     },
+     {
+      "shape": "round",
+      "x": 0.54,
+      "y": 0.48,
+      "rx": 0.07,
+      "ry": 0.13,
+      "color": "#7F9CC0"
+     },
+     {
+      "shape": "plant",
+      "x": 0.86,
+      "y": 0.26,
+      "rx": 0.035,
+      "ry": 0.06,
+      "color": "#A7AE5B"
+     },
+     {
+      "shape": "rect",
+      "x": 0.87,
+      "y": 0.72,
+      "rx": 0.05,
+      "ry": 0.08,
+      "color": "#E8B43A"
+     }
+    ],
+    "doc": "furniture obstacles [{shape: round|sofa|plant|rect, x, y (0..1), rx, ry (fraction of room), color}]"
+   },
+   "dock": {
+    "default": [
+     0.04,
+     0.9
+    ],
+    "doc": "dock position [x, y] 0..1 of the room"
+   },
+   "laneGap": {
+    "default": 82,
+    "doc": "lane spacing in u"
+   },
+   "curl": {
+    "default": 11,
+    "doc": "curl radius at U-turns in u (0 = none)"
+   },
+   "wallLoop": {
+    "default": true,
+    "doc": "start with one wall-follow loop"
+   },
+   "startFrame": {
+    "default": 6,
+    "doc": "delay before drawing"
+   },
+   "loopFrames": {
+    "default": 30,
+    "doc": "frames for the wall loop"
+   },
+   "zoneFrames": {
+    "default": 46,
+    "doc": "frames per zone"
+   },
+   "returnFrames": {
+    "default": 18,
+    "doc": "frames for the dotted return home"
+   },
+   "pullback": {
+    "default": 3.4,
+    "doc": "starting camera zoom (pulls back to 1)"
+   },
+   "roll": {
+    "default": -6,
+    "doc": "starting counter-rotation in degrees"
+   },
+   "routeColor": {
+    "default": "#3FA7A0",
+    "doc": "route (product) colour"
+   },
+   "routeEdge": {
+    "default": "#1B5753",
+    "doc": "darker off-register edge under the route"
+   },
+   "robotColor": {
+    "default": "#3FA7A0",
+    "doc": "robot body colour"
+   },
+   "decor": {
+    "default": true,
+    "doc": "stars and dots revealed between lanes"
+   },
+   "floor": {
+    "default": "#F4EAD5",
+    "doc": "floor colour"
+   },
+   "wall": {
+    "default": "#2B2420",
+    "doc": "wall outline colour"
+   },
+   "ink": {
+    "default": "#2B2420",
+    "doc": "ink colour"
+   },
+   "caption": {
+    "default": "One pass. Every corner.",
+    "doc": "caption card after the return (\"\" to hide)"
+   },
+   "showLabels": {
+    "default": true,
+    "doc": "zone labels"
+   },
+   "background": {
+    "default": "#E6D8BC",
+    "doc": "colour outside the room, or \"transparent\""
+   }
+  }
+ },
+ {
+  "id": "city-zoom-label",
+  "title": "City zoom + label card",
+  "category": "map",
+  "description": "A world map zooms (expo ease, graticule re-scaling) down to a lat/lon, a pin pings, and a label card with name, subtitle and coordinates slides in.",
+  "useFor": "\"We are here\" / location reveals, store or event locators, travel and news establishing shots, any beat that goes from the world to one place. Set `lat`, `lon`, `label`.",
+  "tags": [
+   "map",
+   "zoom",
+   "location",
+   "pin",
+   "label",
+   "coordinates",
+   "lat-lon",
+   "establishing",
+   "world",
+   "city"
+  ],
+  "durationInFrames": 180,
+  "bestLength": 180,
+  "takesText": true,
+  "textProps": [
+   "label",
+   "subtitle"
+  ],
+  "colorProps": [
+   "background",
+   "land",
+   "landStroke",
+   "ink",
+   "accent",
+   "onAccent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "lat": {
+    "default": 45,
+    "doc": "target latitude (degrees, N positive)"
+   },
+   "lon": {
+    "default": 9,
+    "doc": "target longitude (degrees, E positive)"
+   },
+   "label": {
+    "default": "Your City",
+    "doc": "place name on the card"
+   },
+   "subtitle": {
+    "default": "Add a one-line description here",
+    "doc": "line under the name"
+   },
+   "tag": {
+    "default": "Location",
+    "doc": "small caps line above the name"
+   },
+   "zoom": {
+    "default": 110,
+    "doc": "final zoom in px per degree at 1080 scale (world view is ~5; 110 = a region; the baked coastline is simplified, so above ~250 it looks faceted)"
+   },
+   "showCoords": {
+    "default": true,
+    "doc": "print the lat/lon on the card"
+   },
+   "speed": {
+    "default": 1,
+    "doc": "timeline speed multiplier"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame to start at"
+   },
+   "background": {
+    "default": "#0B1220",
+    "doc": "ocean colour or \"transparent\""
+   },
+   "land": {
+    "default": "#17243C",
+    "doc": "land fill"
+   },
+   "landStroke": {
+    "default": "#2F4468",
+    "doc": "coastline, grid and card border colour"
+   },
+   "ink": {
+    "default": "#E8EEF9",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#FF7A59",
+    "doc": "pin / leader colour"
+   },
+   "onAccent": {
+    "default": "#0B1220",
+    "doc": "dot colour inside the pin"
+   },
+   "fontFamily": {
+    "default": "stub",
+    "doc": "CSS font-family"
+   },
+   "monoFamily": {
+    "default": "stub",
+    "doc": "CSS font-family for the coordinates line"
+   }
+  }
+ },
+ {
+  "id": "vs-splash",
+  "title": "VS splash",
+  "category": "game",
+  "description": "A fighting-game versus card: blue and red striped panels slam shut along a steep diagonal with a white divider, a dark VS badge with a gold crescent springs in, a brush word pops above, judge mascots wobble below, and \"FIGHT!\" slams in over radial speed lines while the card dims.",
+  "useFor": "Any A-vs-B comparison (products, models, plans, teams), sports / esports promos and battle intros.",
+  "tags": [
+   "versus",
+   "vs",
+   "fight",
+   "splash",
+   "arcade",
+   "fighting game",
+   "comparison",
+   "stripes",
+   "badge",
+   "slam",
+   "speed lines",
+   "game",
+   "halftone",
+   "comic"
+  ],
+  "durationInFrames": 90,
+  "bestLength": 90,
+  "takesText": true,
+  "textProps": [
+   "left",
+   "right"
+  ],
+  "colorProps": [
+   "background",
+   "nameColor",
+   "dividerColor",
+   "badgeColor",
+   "badgeRim",
+   "crescentColor",
+   "badgeGradient",
+   "topColor",
+   "slamGradient",
+   "outline"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "left": {
+    "default": {
+     "name": "Ember",
+     "color": "#D21851",
+     "color2": "#AE1549"
+    },
+    "doc": "left fighter {name, color, color2 (stripe tones), src? (portrait image; default an original critter)}"
+   },
+   "right": {
+    "default": {
+     "name": "Splash",
+     "color": "#152FA2",
+     "color2": "#2349CC"
+    },
+    "doc": "right fighter (default an original slime orb)"
+   },
+   "badgeText": {
+    "default": "VS",
+    "doc": "text in the round centre badge"
+   },
+   "topText": {
+    "default": "SHOWDOWN",
+    "doc": "word above the badge (\"\" = none)"
+   },
+   "slamText": {
+    "default": "FIGHT!",
+    "doc": "word slammed over everything at slamAt (\"\" with slamAt 0 = never)"
+   },
+   "slamAt": {
+    "default": 52,
+    "doc": "frame of the slam (0 = none)"
+   },
+   "diagonalDeg": {
+    "default": 70,
+    "doc": "split angle from horizontal"
+   },
+   "grain": {
+    "default": true,
+    "doc": "spray-grain speckle over everything"
+   },
+   "seed": {
+    "default": 7,
+    "doc": "speckle seed"
+   },
+   "background": {
+    "default": "#03011B",
+    "doc": "colour behind the card (normally covered)"
+   },
+   "nameColor": {
+    "default": "#F0EBD3",
+    "doc": "fighter name fill colour"
+   },
+   "dividerColor": {
+    "default": "#ffffff",
+    "doc": "white divider line colour"
+   },
+   "badgeColor": {
+    "default": "#03011B",
+    "doc": "VS badge fill colour"
+   },
+   "badgeRim": {
+    "default": "#F3D88A",
+    "doc": "VS badge rim colour"
+   },
+   "crescentColor": {
+    "default": "#F3CE6E",
+    "doc": "gold crescent inside the badge"
+   },
+   "badgeGradient": {
+    "default": [
+     "#F9EBA0",
+     "#F8CF6B",
+     "#F1A64F"
+    ],
+    "doc": "VS text gradient, 3 hex colours top to bottom"
+   },
+   "topColor": {
+    "default": "#FCFAE3",
+    "doc": "word above the badge, fill colour"
+   },
+   "slamGradient": {
+    "default": [
+     "#FCFAE3",
+     "#F8CF6B",
+     "#F1A64F"
+    ],
+    "doc": "slam word gradient, 3 hex colours top to bottom"
+   },
+   "outline": {
+    "default": "#1A1430",
+    "doc": "VS text outline colour"
+   }
+  }
+ },
+ {
+  "id": "match-stats-compare",
+  "title": "Match stats comparison",
+  "category": "game",
+  "description": "Two team crests and names over a stack of comparison rows: each stat has a centred label, two values that count up and a bar that opens from the middle to the split (share or mirrored); the leading side lights up in its colour, the other dims; optional score in the middle.",
+  "useFor": "Post-match and half-time stats (possession, shots, corners), head-to-head previews, player-vs-player or product-vs-product comparisons. Give the two team names, colours (and logos) and the stats as {label, a, b}.",
+  "tags": [
+   "stats",
+   "comparison",
+   "versus",
+   "head to head",
+   "possession",
+   "shots",
+   "match",
+   "teams",
+   "football",
+   "soccer",
+   "basketball",
+   "sports",
+   "bars",
+   "compare",
+   "half time",
+   "full time"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "title",
+   "subtitle"
+  ],
+  "colorProps": [
+   "colorA",
+   "colorB",
+   "background",
+   "surface",
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "title": {
+    "default": "Match stats",
+    "doc": "label under the crests"
+   },
+   "subtitle": {
+    "default": "Full time",
+    "doc": "small line at the top (e.g. Full time, Half time)"
+   },
+   "teamA": {
+    "default": "Northgate",
+    "doc": "left team name"
+   },
+   "teamB": {
+    "default": "Harbor City",
+    "doc": "right team name"
+   },
+   "tagA": {
+    "default": "NGT",
+    "doc": "left short tag (logo fallback)"
+   },
+   "tagB": {
+    "default": "HBC",
+    "doc": "right short tag"
+   },
+   "logoA": {
+    "default": "",
+    "doc": "left logo image (public/ path or URL); empty = coloured tag badge"
+   },
+   "logoB": {
+    "default": "",
+    "doc": "right logo image; empty = coloured tag badge"
+   },
+   "colorA": {
+    "default": "#2F6BFF",
+    "doc": "left team colour"
+   },
+   "colorB": {
+    "default": "#FF4D5E",
+    "doc": "right team colour"
+   },
+   "scoreA": {
+    "default": 2,
+    "doc": "left score; set either score to \"\" to show VS instead"
+   },
+   "scoreB": {
+    "default": 1,
+    "doc": "right score"
+   },
+   "stats": {
+    "default": [
+     {
+      "label": "Possession",
+      "a": 58,
+      "b": 42,
+      "suffix": "%"
+     },
+     {
+      "label": "Shots",
+      "a": 14,
+      "b": 9
+     },
+     {
+      "label": "Shots on target",
+      "a": 6,
+      "b": 4
+     },
+     {
+      "label": "Corners",
+      "a": 7,
+      "b": 3
+     },
+     {
+      "label": "Passes",
+      "a": 512,
+      "b": 388
+     },
+     {
+      "label": "Fouls",
+      "a": 9,
+      "b": 12,
+      "lowerBetter": true
+     }
+    ],
+    "doc": "array of {label, a, b, suffix?, decimals?, lowerBetter?} (8 max); lowerBetter lights the side with the smaller value (e.g. fouls)"
+   },
+   "barMode": {
+    "default": "split",
+    "doc": "split = one bar split by share of the pair | mirror = both bars measured against the larger value"
+   },
+   "background": {
+    "default": "#0A0F1E",
+    "doc": "frame colour, or \"transparent\" to overlay footage"
+   },
+   "surface": {
+    "default": "#161E33",
+    "doc": "row panel colour"
+   },
+   "ink": {
+    "default": "#FFFFFF",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#FFC933",
+    "doc": "subtitle colour"
+   },
+   "fontFamily": {
+    "default": "auto",
+    "doc": "CSS font family, or \"auto\""
+   }
+  }
+ },
+ {
+  "id": "follower-milestone",
+  "title": "Follower milestone",
+  "category": "text",
+  "description": "A counter climbs to a milestone while a progress bar fills and little hearts float up; it lands with a shockwave, rays and a confetti burst, then a thank-you line pops in word by word.",
+  "useFor": "Follower / subscriber / download / sales milestones, community thank-you posts, anniversary and goal-reached celebrations, \"we hit 100K\" announcements.",
+  "tags": [
+   "social",
+   "milestone",
+   "followers",
+   "subscribers",
+   "counter",
+   "celebration",
+   "confetti",
+   "burst",
+   "thank-you",
+   "marketing",
+   "goal",
+   "overlay"
+  ],
+  "durationInFrames": 240,
+  "bestLength": 240,
+  "takesText": true,
+  "textProps": [
+   "label",
+   "caption",
+   "subtitle"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "accent2"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "type",
+   "accent"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "value": {
+    "default": 100000,
+    "doc": "the milestone the counter climbs to"
+   },
+   "fromValue": {
+    "default": 0,
+    "doc": "where the counter starts"
+   },
+   "label": {
+    "default": "followers",
+    "doc": "unit under the number (followers, subscribers, users…)"
+   },
+   "caption": {
+    "default": "New milestone",
+    "doc": "small line above the number"
+   },
+   "thankYou": {
+    "default": "Thank you!",
+    "doc": "big thank-you line that pops in after the burst"
+   },
+   "subtitle": {
+    "default": "We could not have done it without you",
+    "doc": "smaller line under the thank-you"
+   },
+   "format": {
+    "default": "full",
+    "doc": "\"full\" (100,000) or \"compact\" (100K)"
+   },
+   "climbFrames": {
+    "default": 90,
+    "doc": "frames the counter takes to climb"
+   },
+   "floaters": {
+    "default": true,
+    "doc": "floating hearts / plus marks during the climb"
+   },
+   "background": {
+    "default": "#0F1226",
+    "doc": "frame colour, or \"transparent\" to overlay content"
+   },
+   "ink": {
+    "default": "#FFFFFF",
+    "doc": "text colour"
+   },
+   "accent": {
+    "default": "#FFB63D",
+    "doc": "number glow, bar and burst colour"
+   },
+   "accent2": {
+    "default": "#FF5C8A",
+    "doc": "label, shockwave and underline colour"
+   },
+   "seed": {
+    "default": 3,
+    "doc": "seed for the burst pattern"
+   },
+   "startAt": {
+    "default": 0,
+    "doc": "frame the sequence begins"
+   }
+  }
+ },
+ {
+  "id": "typewriter-delete-retype",
+  "title": "Typewriter delete & retype",
+  "category": "text",
+  "description": "A lead-in line is typed once, then phrases are typed after it with an uneven keystroke rhythm, held, then deleted — backspacing with accelerating speed or select-all-and-delete — and replaced by the next phrase, with an optional typo that is noticed and corrected and a blinking bar, block or underscore caret.",
+  "useFor": "Hero taglines that cycle (\"Built to be fast / secure / simple\"), search-box and prompt demos, \"we help X do Y\" rotators, chat/AI typing intros, coding-themed titles; set prefix and phrases[].",
+  "tags": [
+   "text",
+   "typewriter",
+   "typing",
+   "delete",
+   "backspace",
+   "retype",
+   "cursor",
+   "caret",
+   "tagline",
+   "hero",
+   "rotator",
+   "prompt",
+   "ai",
+   "search",
+   "typography",
+   "kinetic",
+   "website",
+   "overlay"
+  ],
+  "durationInFrames": 290,
+  "bestLength": 290,
+  "takesText": true,
+  "textProps": [
+   "prefix"
+  ],
+  "colorProps": [
+   "background",
+   "ink",
+   "accent",
+   "cursorColor"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "type",
+   "accent"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "prefix": {
+    "default": "Built to be ",
+    "doc": "lead-in typed once and kept (include a trailing space if the phrase follows directly)"
+   },
+   "phrases": {
+    "default": [
+     "fast.",
+     "secure.",
+     "simple."
+    ],
+    "doc": "phrases typed, held and deleted one after another"
+   },
+   "typo": {
+    "default": true,
+    "doc": "every second phrase gets a mistyped letter that is noticed and corrected"
+   },
+   "deleteStyle": {
+    "default": "backspace",
+    "doc": "backspace (letter by letter, speeding up) | select (highlight the phrase, then delete at once)"
+   },
+   "loop": {
+    "default": true,
+    "doc": "delete the last phrase too (false = last phrase stays on screen)"
+   },
+   "typeCps": {
+    "default": 12,
+    "doc": "typing speed in characters per second"
+   },
+   "deleteCps": {
+    "default": 26,
+    "doc": "backspace speed in characters per second"
+   },
+   "hold": {
+    "default": 38,
+    "doc": "frames a finished phrase stays before deleting"
+   },
+   "startAt": {
+    "default": 10,
+    "doc": "frame typing starts"
+   },
+   "cursor": {
+    "default": "bar",
+    "doc": "bar | block | underscore"
+   },
+   "align": {
+    "default": "left",
+    "doc": "left (anchored, block centred on screen) | center"
+   },
+   "font": {
+    "default": "mono",
+    "doc": "font role (mono looks most typed)"
+   },
+   "size": {
+    "default": 120,
+    "doc": "max font size in u; shrinks so the longest line fits"
+   },
+   "weight": {
+    "default": 700,
+    "doc": "font weight"
+   },
+   "tracking": {
+    "default": 0,
+    "doc": "letter spacing in em"
+   },
+   "seed": {
+    "default": 5,
+    "doc": "keystroke-rhythm seed"
+   },
+   "background": {
+    "default": "#0F1217",
+    "doc": "background colour; \"transparent\" for an overlay"
+   },
+   "ink": {
+    "default": "#ECEFF4",
+    "doc": "lead-in colour"
+   },
+   "accent": {
+    "default": "#4FE3A6",
+    "doc": "phrase colour"
+   },
+   "cursorColor": {
+    "default": "#4FE3A6",
+    "doc": "caret colour"
+   },
+   "selectColor": {
+    "default": "rgba(79,227,166,0.28)",
+    "doc": "selection highlight colour (select delete style)"
+   }
+  }
+ }
+]

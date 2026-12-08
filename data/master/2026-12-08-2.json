@@ -1,0 +1,210 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Cafe owner ko roz 10–15 WhatsApp queries milte hain. Har minute mein ek customer chala jata hai? Har query manually 2–5 minute lagti hai.",
+    "hooks": [
+      {
+        "text": "A cafe owner who gets ten WhatsApp queries daily can lose customers by the minute.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Cafe owner ko roz 10–15 WhatsApp queries milte hain. Har minute mein ek customer chala jata hai? Har query manually 2–5 minute lagti hai.",
+        "screen": "10–15 Queries, Minute Loss",
+        "visual": "Cafe owner checking phone with many messages, clock ticking",
+        "emotion": "warm",
+        "steps": [
+          "10–15 queries daily",
+          "Customer lost each minute",
+          "2–5 min manual reply"
+        ],
+        "facts": [
+          "f1",
+          "f2"
+        ]
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek local gym ko WhatsApp par message kiya. Message deliver hua, lekin November tak reply nahi aaya.",
+        "screen": "Gym Message, No Reply",
+        "visual": "Phone screen showing sent message to gym, no reply icon",
+        "emotion": "warm",
+        "steps": [
+          "Gym ko message kiya",
+          "Reply November tak nahi"
+        ],
+        "facts": [],
+        "proof": [
+          "gym"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Har query ka jawab dene ke liye teen steps hain. Teesra step sabse zyada owners miss karte hain.",
+        "screen": "Teen Steps, Third Missed",
+        "visual": "Flowchart with three steps, third highlighted as missing",
+        "emotion": "warm",
+        "steps": [
+          "Three steps",
+          "Third step missed"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehla step: WhatsApp pe chatbot set karo. Chatbot har aane wala message turant read karta hai.",
+        "screen": "Set WhatsApp Chatbot",
+        "visual": "Phone showing chatbot setup screen on WhatsApp",
+        "emotion": "warm",
+        "steps": [
+          "Set WhatsApp chatbot",
+          "Chatbot reads messages"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "AI chatbot 60–80% queries resolve karta hai. First-response time 74% kam ho jata hai.",
+        "screen": "60–80% Queries, 74% Faster",
+        "visual": "Bar graph showing query resolution and response time reduction",
+        "emotion": "warm",
+        "steps": [
+          "60–80% queries resolved",
+          "74% faster response"
+        ],
+        "facts": [
+          "f3",
+          "f4"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Chatbot 24x7 kaam karta hai. After-hours support se conversion 32% badh sakta hai.",
+        "screen": "24x7 Support, 32% Boost",
+        "visual": "Nighttime clock with chat icon, upward arrow indicating boost",
+        "emotion": "warm",
+        "steps": [
+          "24x7 support",
+          "32% conversion boost"
+        ],
+        "facts": [
+          "f5"
+        ]
+      },
+      {
+        "beat": "cta",
+        "line": "Want this for your cafe? Comment BOT and I’ll DM you a one‑page WhatsApp chatbot checklist. The full breakdown is in today's carousel.",
+        "screen": "Comment BOT for checklist",
+        "visual": "Text overlay with the CTA and a finger pointing to comment box",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Want this for your cafe? Comment BOT and I’ll DM you a one‑page WhatsApp chatbot checklist. The full breakdown is in today's carousel.",
+    "linkedin_english": "Small cafes receive many WhatsApp queries that often go unanswered. An AI chatbot can automatically answer 60‑80% of them and cut response time by 74%, even after hours. Comment BOT to receive a one‑page checklist for your business.",
+    "marketing": {
+      "keyword": "BOT",
+      "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Small businesses receive 10–15 recurring questions each day via WhatsApp, email, and direct messages.",
+        "figure": "10–15",
+        "source": "risonaitech.com",
+        "title": "AI Automation for Small Business: 5 Proven Workflows (2026)",
+        "url": "https://risonaitech.com/blog/ai-automation-for-small-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Answering each of those questions manually takes about 2–5 minutes.",
+        "figure": "2–5",
+        "source": "risonaitech.com",
+        "title": "AI Automation for Small Business: 5 Proven Workflows (2026)",
+        "url": "https://risonaitech.com/blog/ai-automation-for-small-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "An AI chatbot can resolve 60–80% of all inbound queries for most small businesses.",
+        "figure": "60–80",
+        "source": "risonaitech.com",
+        "title": "AI Automation for Small Business: 5 Proven Workflows (2026)",
+        "url": "https://risonaitech.com/blog/ai-automation-for-small-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Deploying an AI chatbot reduces first‑response time by 74%.",
+        "figure": "74",
+        "source": "aifutureindia.com",
+        "title": "AiFutureIndia Next-Gen Enterprise Technology, Autonomous AI & Global Cloud Engineering",
+        "url": "https://aifutureindia.com/blogs/ai-automation-for-small-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "After‑hours AI chat support can lift sales conversion rates by 32%.",
+        "figure": "32",
+        "source": "aifutureindia.com",
+        "title": "AiFutureIndia Next-Gen Enterprise Technology, Autonomous AI & Global Cloud Engineering",
+        "url": "https://aifutureindia.com/blogs/ai-automation-for-small-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Most support queries fall into 8–12 repeating categories such as order status, delivery timelines, and payment issues.",
+        "figure": "8–12",
+        "source": "wabb.in",
+        "title": "WhatsApp Customer Support Automation for Indian Businesses: Cut Response Times & Handle More Queries (2026) WABB",
+        "url": "https://wabb.in/blogs/whatsapp-customer-support-automation-india",
+        "date": "2026-03-25",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "A well‑scoped WhatsApp bot for an e‑commerce SMB typically achieves a 55–70% containment rate (conversations fully resolved without human help).",
+        "figure": "55–70",
+        "source": "edarpan.com",
+        "title": "AI Chatbot for Small Business India: What to Automate eDarpan",
+        "url": "https://www.edarpan.com/blog/ai-chatbot-small-business-india-vs-human-support",
+        "date": "2026-07-21",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "78% of chatbot users end up escalating after just 1–2 repeats of their issue.",
+        "figure": "78",
+        "source": "botpress.com",
+        "title": "50+ Customer Support Chatbot Statistics in North America for 2026",
+        "url": "https://botpress.com/blog/customer-service-statistics",
+        "date": "2026-06-15",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "Manual FAQ Repetition vs. Automated First-Response",
+    "service": "chatbot",
+    "keyword": "BOT",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): poke: script is 126 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 18 to 13 words max by dropping a detail, an example or a repeat; ever",
+      "style remark (not blocking): fix: script is 126 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 16 to 14 words max by dropping a detail, an example or a repeat; every",
+      "style remark (not blocking): payoff: script is 126 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 14 to 13 words max by dropping a detail, an example or a repeat; ev"
+    ]
+  },
+  "service": "chatbot",
+  "slot": "2"
+}

@@ -1,163 +1,369 @@
 {
-  "id": "2026-12-08-442442",
+  "id": "2026-12-08-c02a8c",
   "date": "2026-12-08",
-  "created_at": "2026-12-08T03:54:27+00:00",
-  "status": "rejected",
-  "service": "chatbot",
-  "topic": "Top 3 risks of relying on memory for your business pricing and timings.",
+  "created_at": "2026-12-08T13:51:35+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "A morning of scrolling Google Maps vs. a morning of billable hours.",
   "idea_id": null,
-  "problem_id": "inconsistent-information-given-to-custom",
-  "angle_type": "mistake",
+  "problem_id": "manual-lead-searching-exhaustion",
+  "angle_type": "story",
   "experiment": {
     "mode": "exploit",
-    "variable": "hook_style",
-    "problem_id": "inconsistent-information-given-to-custom",
-    "angle_type": null,
-    "hook_style": "top3"
+    "variable": "angle_type",
+    "problem_id": "manual-lead-searching-exhaustion",
+    "angle_type": "story",
+    "hook_style": "comparison"
   },
   "hooks": [
     {
-      "style": "top3",
-      "text": "Ever given a wrong price or timing during rush hour?"
-    },
-    {
-      "style": "contrast",
-      "text": "Business owners: Manual replies vs AI bot—who safeguards your brand?"
+      "style": "comparison",
+      "text": "Ek cafe owner ne 5 WhatsApp bheje, 4 23 Nov tak reply nahi mila"
     },
     {
       "style": "myth",
-      "text": "Business owners: Myth—You need a sales team for accurate pricing. Fact—AI handles."
+      "text": "Freelancers: Myth: Manual lead hunting saves time. Fact: It steals billable hours."
+    },
+    {
+      "style": "curiosity",
+      "text": "Freelancers: Did you know endless scrolling steals your mornings? Reclaim them."
     }
   ],
   "chosen_hook": 0,
-  "hook_style": "top3",
+  "hook_style": "comparison",
   "fact_sheet": {
     "ok": true,
     "facts": [
       {
-        "claim": "Manual pricing that relies on memory leads to errors in about 15% of quotes.",
-        "figure": "15%",
-        "source": "blog.quoteerp.com",
-        "title": "Pricing Rules vs Manual Pricing QuoteERP",
-        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
-        "date": "2026-04-29",
+        "claim": "The rank tracker checks your Google Maps position for each tracked phrase once a day at 6 am IST.",
+        "figure": "6",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
         "verdict": "verified",
         "id": "f1"
       },
       {
-        "claim": "A pricing mistake caused a price that was ₹38,000 lower than it should have been on a ₹4.2 lakh order.",
-        "figure": "₹38,000",
-        "source": "blog.quoteerp.com",
-        "title": "Pricing Rules vs Manual Pricing QuoteERP",
-        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
-        "date": "2026-04-29",
+        "claim": "The rank tracker monitors rankings within a 10 km radius of your business.",
+        "figure": "10",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
         "verdict": "verified",
         "id": "f2"
       },
       {
-        "claim": "Because of the error, the profit margin fell to 9% instead of the expected 18%.",
-        "figure": "9%",
-        "source": "blog.quoteerp.com",
-        "title": "Pricing Rules vs Manual Pricing QuoteERP",
-        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
-        "date": "2026-04-29",
+        "claim": "The rank tracker stores the top 20 results for each phrase you track.",
+        "figure": "20",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
         "verdict": "verified",
         "id": "f3"
       },
       {
-        "claim": "The 90‑day payment terms added a hidden cost of 3% in working capital that was not accounted for.",
-        "figure": "3%",
-        "source": "blog.quoteerp.com",
-        "title": "Pricing Rules vs Manual Pricing QuoteERP",
-        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
-        "date": "2026-04-29",
+        "claim": "The rank tracker provides a 30‑day position history per keyword.",
+        "figure": "30",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
         "verdict": "verified",
         "id": "f4"
       },
       {
-        "claim": "The quantity discount applied was based on a policy that had been revised two months earlier.",
-        "figure": "two months",
-        "source": "blog.quoteerp.com",
-        "title": "Pricing Rules vs Manual Pricing QuoteERP",
-        "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
-        "date": "2026-04-29",
+        "claim": "The first real billable client work of the day started around ten‑fifty a.m. on average.",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
         "verdict": "verified",
         "id": "f5"
       },
       {
-        "claim": "A 2025 survey of 2,011 US consumers found that 71% would switch retailers after repeated pricing errors.",
-        "figure": "71%",
-        "source": "baseworks.in",
-        "title": "You quoted three prices to the same client",
-        "url": "https://www.baseworks.in/insights/you-quoted-three-prices-to-the-same-client",
-        "date": "2026-10-28",
+        "claim": "Two hours a day were spent on non‑billable tasks such as email, Slack, and reading articles.",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
         "verdict": "verified",
         "id": "f6"
       },
       {
-        "claim": "If a promotional price is not updated promptly, the old price can stay active for another two weeks, eroding margins.",
-        "figure": "two weeks",
-        "source": "taskmateerp.com",
-        "title": "Pricing Strategy: Why Most Small Businesses Undercharge (And How to Fix It) Taskmate ERP Blog Taskmate ERP Blog",
-        "url": "https://www.taskmateerp.com/blog/pricing-strategy-why-most-small-businesses-undercharge",
-        "date": "2026-06-06",
+        "claim": "Those non‑billable tasks added up to ten hours per week (five days a week).",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
         "verdict": "verified",
         "id": "f7"
       },
       {
-        "claim": "Relying on memory for pricing means price data is only refreshed when someone remembers, so it is often outdated at the moment of quoting.",
+        "claim": "Setting a timer before checking email added two extra billable hours before noon.",
         "figure": null,
-        "source": "setell.ai",
-        "title": "Pricing Memory at Scale: How to Stop Forgetting What You Charged Last Time Setell Blog",
-        "url": "https://setell.ai/blog/pricing-memory-stop-forgetting-what-you-charged",
-        "date": "2026-06-11",
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
         "verdict": "verified",
         "id": "f8"
       }
     ],
     "dropped": 0,
-    "topic": "Top 3 risks of relying on memory for your business pricing and timings."
+    "topic": "A morning of scrolling Google Maps vs. a morning of billable hours."
   },
-  "master_script": null,
-  "script_style": null,
-  "structure": null,
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Ek cafe owner ne 5 WhatsApp bheje, 4 23 November tak reply nahi mila, aapka kya hota?",
+    "hooks": [
+      {
+        "text": "A cafe owner loses customers when WhatsApp messages sit unanswered for days.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek cafe owner ne 5 WhatsApp bheje, 4 23 November tak reply nahi mila, aapka kya hota?",
+        "screen": "WhatsApp reply missing?",
+        "visual": "Cafe owner looking at phone, unread messages",
+        "emotion": "warm",
+        "steps": [
+          "Ek cafe owner ne 5 WhatsApp bheje",
+          "4 23 November tak reply nahi mila",
+          "aapka kya hota?"
+        ],
+        "facts": [],
+        "proof": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine cafe ko WhatsApp bheja 21 October, lekin 23 November tak reply nahi aaya?",
+        "screen": "Message sent, no reply",
+        "visual": "WhatsApp chat with sent tick, no reply",
+        "emotion": "warm",
+        "steps": [
+          "Maine cafe ko WhatsApp bheja 21 October",
+          "lekin 23 November tak reply nahi aaya?"
+        ],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein is list ko useful banati hain. Teesri zyadatar log chhod dete hain.",
+        "screen": "Three things matter most",
+        "visual": "Excel sheet on screen with rows highlighted.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle Google Places se businesses nikalte hain. Manual search mein ghante barbaad hote hain.",
+        "screen": "Google Places finds businesses",
+        "visual": "Screen recording of Google Places and Excel sheet.",
+        "emotion": "calm",
+        "steps": [
+          "Google Places se businesses nikalte hain",
+          "Manual search mein ghante barbaad hote hain"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Do ghante roz non-billable tasks mein nikal jaate hain. Isse hafte mein das ghante jaate hain.",
+        "screen": "Ten hours lost weekly",
+        "visual": "Clock and calendar showing hours and week.",
+        "emotion": "calm",
+        "steps": [],
+        "facts": [
+          "f6",
+          "f7"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Teesra: ye sheet rozana aati hai. Isliye cold-searching ke liye ghante nahi nikalne padte.",
+        "screen": "Daily sheet saves hours",
+        "visual": "Daily Excel sheet arriving in inbox.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS. I will email checklist, first message. It shows how to pick twenty businesses. The full breakdown is in today's carousel.",
+        "screen": "Comment LEADS for checklist",
+        "visual": "Text overlay: LEADS keyword, checklist icon",
+        "emotion": "warm",
+        "steps": [
+          "Comment LEADS",
+          "I will email checklist, first message",
+          "It shows how to pick twenty businesses"
+        ],
+        "facts": []
+      }
+    ],
+    "cta": "Comment LEADS. I will email checklist, first message. It shows how to pick twenty businesses. The full breakdown is in today's carousel.",
+    "linkedin_english": "A cafe owner loses customers when WhatsApp messages sit unanswered for days. I tested this myself and a local cafe did not reply for over a month. Comment LEADS to get a one-page checklist on picking twenty businesses and your first message.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "The rank tracker checks your Google Maps position for each tracked phrase once a day at 6 am IST.",
+        "figure": "6",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The rank tracker monitors rankings within a 10 km radius of your business.",
+        "figure": "10",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The rank tracker stores the top 20 results for each phrase you track.",
+        "figure": "20",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The rank tracker provides a 30‑day position history per keyword.",
+        "figure": "30",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The first real billable client work of the day started around ten‑fifty a.m. on average.",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Two hours a day were spent on non‑billable tasks such as email, Slack, and reading articles.",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Those non‑billable tasks added up to ten hours per week (five days a week).",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Setting a timer before checking email added two extra billable hours before noon.",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "A morning of scrolling Google Maps vs. a morning of billable hours.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (aapka, hota, kya, nahi); the body stays Hinglish",
+      "style remark (not blocking): poke: sentences: 'Maine cafe ko WhatsApp bheja 21...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cu"
+    ]
+  },
+  "script_style": "counted-list",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "restaurant",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "counted-list",
+    "hook_formula": "none",
+    "series": false,
+    "words": 111
+  },
   "posts": {
-    "instagram": "𝗘𝗞 𝗚𝗔𝗟𝗔𝗧 𝗣𝗥𝗜𝗖𝗘 𝗥𝗨𝗦𝗛 𝗠𝗘𝗜𝗡 𝗕𝗛𝗔𝗥𝗢𝗦𝗔 𝗧𝗢𝗗 𝗦𝗔𝗞𝗧𝗔 𝗛𝗔𝗜\n\n→ Rush hour mein galti ho toh customer chala jata hai\n→ Ek hi baat ka alag alag 𝗣𝗥𝗜𝗖𝗘 ya 𝗧𝗜𝗠𝗜𝗡𝗚 bata dete hain\n→ 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 har waqt ek hi sahi detail dene mein madad karta hai 🙂\n\nComment 𝗕𝗢𝗧 karo, main bataunga fit hai ya nahi. Pay after approval.\n\n#SmallBusinessIndia #WhatsAppBot #AIChatbot #IndiaBusiness #LocalShop",
-    "linkedin": "I stop after my last follow-up message, even when the owner seems interested.\n\nI use a lead finder to reach local business owners. It finds businesses, verifies each lead in several steps and writes a pitch angle for it.\n\nRecently an owner replied after my follow-up. They said they needed time to decide. I waited, sent one last note after three days, and then stopped.\n\nThat silence taught me something. Following up faster adds pressure when the owner needs space. Every message after the last one costs more trust than it can win.\n\nNow I hold to the rule: one follow-up after a day or two, one last one after three days, then stop. What do you do when a lead goes quiet?",
-    "bluesky": "A wrong price during rush hour can hurt trust quickly. An AI chatbot can help keep rates and timings consistent on WhatsApp, website and DMs, which may reduce mistaken conversations. It can be useful for shops, cafes or clinics. DM BOT for honest advice on fit. #SmallBusinessIndia"
+    "instagram": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦 𝗠𝗬𝗧𝗛: 𝗚𝗢𝗢𝗚𝗟𝗘 𝗠𝗔𝗣𝗦 𝗜𝗦 𝗙𝗥𝗘𝗘 𝗟𝗘𝗔𝗗 𝗚𝗘𝗡\n→ 𝗚𝗢𝗢𝗚𝗟𝗘 𝗣𝗟𝗔𝗖𝗘𝗦 se contacts nikalna subah ka kaam ban jata hai\n→ Woh ghante 𝗕𝗜𝗟𝗟𝗔𝗕𝗟𝗘 client work mein lagaye ja sakte hain\n→ Chahe jo bhi bechein, ye sheet outreach ke liye ready hai\nComment 𝗟𝗘𝗔𝗗𝗦 aur main aapke DM mein checklist bhejunga: 20 businesses aur pehla message kaise likhein. 📱\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "My first paying client was a homestay in Dehradun.\n\nI am Anmol, founder of AR Designs, based in Himachal Pradesh. I build websites, AI tools and lead generation systems for small businesses.\n\nI have about a year of hands-on work behind me. That has meant freelancing, taking on projects, and working jobs.\n\nFor one month I did lead generation for an agency using my own lead finder tool, which finds local businesses, verifies each lead and writes a pitch angle for it. I have spoken with agency owners and many businesses along the way.\n\nNow I want to meet founders, agency owners and other builders who make things. I am open to freelance projects, collaborations and partnerships. I am also here to learn from others who are building.\n\nWhat are you working on these days?",
+    "bluesky": "Freelancers lose mornings scrolling Google Maps for leads instead of billable work. A daily Excel sheet of local businesses with contacts and website notes turns searching into pitching. DM LEADS for the checklist on picking twenty businesses and your first message. 🙂"
   },
   "replies": [
     {
       "if_they_say": "how much?",
-      "reply": "Hi, thanks for messaging. I build AI chatbots that answer customer questions and take enquiries on WhatsApp, your website and DMs. What do you want customers to do when they message you — call, WhatsApp, book, or fill a form? My chatbot builds start at INR 2,999 or INR 4,999 plus INR 299/month maintenance, and you pay only after you approve the work. Prefer WhatsApp or here?"
+      "reply": "Hi, thanks for messaging. I send a daily Excel sheet of local businesses from Google Places with contact details and website notes, so freelancers can pitch without searching for hours. What do you want customers to do when they see your message—call, WhatsApp, or fill a form? I can explain how it works and share a fixed scope. Payment is only after you approve the work."
     },
     {
       "if_they_say": "do you do this for my kind of business?",
-      "reply": "Hi, thanks for asking. I build chatbots for any small business that talks to customers — shops, cafes, clinics, salons, coaching centres. It answers common questions like timings, rates and location, and saves every enquiry in one place. What does your business do, and what do customers ask most?"
+      "reply": "Hi, thanks for reaching out. This works for any freelancer or agency selling to local businesses—marketing, design, SEO, coaching, whatever you sell. What service do you offer, and what kind of local clients are you targeting?"
     },
     {
-      "if_they_say": "can you explain how it works?",
-      "reply": "Hi, thanks for messaging. You tell me what your business sells and what customers keep asking. I build the bot, you review it and ask for changes, and you pay only after approving the work. It works 24x7 on WhatsApp, your website and DMs. Want to share what your customers ask most?"
+      "if_they_say": "I'll think about it",
+      "reply": "Of course, no pressure. I can send a one-page summary: what's included, timeline, and how it works. Is the hesitation budget, timing, or whether it will actually bring enquiries? Payment is only after you approve the work."
     }
   ],
   "image": {
-    "prompt": "a matte‑black smartphone with brushed‑metal frame, its glass screen glowing with a chatbot reply; the phone rests on the upper two‑thirds of an oak desk, seen from an angle, leaving lower 40% empty for headline; cool key light from the left casts shadows, while a cyan rim light outlines the device and three icons—a price tag, a clock, and an exclamation mark—above the screen; the desk foreground shows grain and a ceramic mug, the background a deep‑navy wall with haze and a reflective floor; deep navy, warm wood, cyan accent create a focused tech vibe; 85mm lens at f/1.8, shallow DOF keeps the phone and icons sharp, highlighting brushed metal, glass reflections and dust particles. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "prompt": "a brushed‑aluminum laptop, silver, open with a cyan‑glowing screen displaying Google Maps pins and a search bar, hands on the trackpad. laptop fills the upper two‑thirds, seen from a top‑down angle, leaving the lower 40 % of the frame smooth and out‑of‑focus for headline. warm amber key light from the left casts shadows, the screen emits electric‑cyan rim light, with faint back‑light outlining the laptop edge. light oak desk foreground with a ceramic coffee mug and a succulent, midground laptop, blurred navy wall with morning light behind. Colour & Mood: deep navy backdrop, amber and cyan accents, focused yet weary vibe. Camera & Texture: 85 mm lens at f/1.8, shallow depth of field, brushed metal surface, glass reflections, dust motes in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
     "path": "data/media/2026-12-08.jpg",
     "engine": "visual:cloudflare",
     "style": "visual",
     "ai_generated": true,
     "spec": {
-      "problem_id": "inconsistent-information-given-to-custom",
-      "angle_type": "top3",
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "story",
       "style": "bold",
-      "headline": "3 risks of quoting from memory",
+      "headline": "You scroll maps. Leads wait for replies.",
       "highlight": [
-        "quoting from memory"
+        "scroll maps"
       ],
-      "sub": "Standardized info prevents customer confusion.",
+      "sub": "Billable hours lost.",
       "chat": [],
-      "cta": "Comment \"BOT\"",
-      "tag": "FOR EVERY SMALL BUSINESS"
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
     },
     "errors": [
       "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
@@ -165,29 +371,32 @@
     "style_id": "glass-ui"
   },
   "carousel": {
-    "flavor": "question-hook",
+    "flavor": "script:counted-list",
     "fact_id": null,
-    "checked": true,
+    "checked": false,
     "paths": [
       "data/media/2026-12-08.jpg",
       "data/media/2026-12-08-s2.jpg",
       "data/media/2026-12-08-s3.jpg",
       "data/media/2026-12-08-s4.jpg",
       "data/media/2026-12-08-s5.jpg",
-      "data/media/2026-12-08-s6.jpg"
+      "data/media/2026-12-08-s6.jpg",
+      "data/media/2026-12-08-s7.jpg"
     ],
     "alts": [
-      "Ever given a wrong price or timing during rush hour?",
-      "Slide 2 of 6: A slip in memory can change the price you quote.. That single galti costs you a sale and makes the customer doubt your reliability.",
-      "Slide 3 of 6: One error can make customers think you’re unorganized.. They may switch to a competitor before you even get a chance to fix it.",
-      "Slide 4 of 6: Let an AI chatbot store your prices and slots.. Step 1: Give the bot your service list, prices, and timing. Step 2: Bot pulls the exact answer whenever a customer asks.",
-      "Slide 5 of 6: Consistent replies mean fewer apologies and a steadier image.. Connect the bot to your chat channels, let it answer routine queries, and you focus on serving customers. It can reduce the need to say ‘sorry, my mistake’.",
-      "Slide 6 of 6: Comment BOT. Write ‘BOT’ below and I’ll DM you a short checklist of key questions every reply bot should answer for your business."
+      "Ek cafe owner ne 5 WhatsApp bheje, 4 23 Nov tak reply nahi mila",
+      "Slide 2 of 7: Har roz aise WhatsApp bhejna, koi reply nahi milna. Clients ke liye outreach me ghante lagte hain, par response delay hota hai.",
+      "Slide 3 of 7: Maine 21 Oct ko message kiya, 23 Nov tak koi reply nahi. Aise delays aapke billable kaam ko postpone kar dete hain.",
+      "Slide 4 of 7: List ki 3 khaas baatein jo aapko time bachati hain. LocalSignal ke through Google Places se local businesses nikalte hain, contact details aur website check hoti hai, aur sheet roz subah aapke inbox me aati hai.",
+      "Slide 5 of 7: Do ghante roz ke non‑billable kaam ko kam kar sakte hain. Time‑trak.com ke mutabik, pehle 2 ghante din me non‑billable the, jo haftay me 10 ghante bante the. Sheet se ye time bach sakta hai.",
+      "Slide 6 of 7: Rozana sheet milti hai, cold‑searching ki zaroorat nahi. Har din ek ready‑made Excel me 20‑plus pre‑qualified local businesses milte hain, aap seedhe pitch kar sakte ho.",
+      "Slide 7 of 7: Comment LEADS. DM me ek one‑page checklist bhej dunga – kaise 20 businesses choose karein aur pehla message likhe."
     ],
     "roles": [
       "hook",
       "problem",
       "problem",
+      "solution",
       "solution",
       "solution",
       "cta"
@@ -196,120 +405,123 @@
       0,
       1,
       3,
-      5
+      6
     ],
     "slides": [
       {
         "role": "hook",
-        "headline": "Ever given a wrong price or timing during rush hour?",
-        "body": "When the shop is busy, does your memory keep up?"
+        "headline": "Ek cafe owner ne 5 WhatsApp bheje, 4 23 Nov tak reply nahi mila",
+        "body": "Aapka kya hota?"
       },
       {
         "role": "problem",
-        "headline": "A slip in memory can change the price you quote.",
-        "body": "That single galti costs you a sale and makes the customer doubt your reliability."
+        "headline": "Har roz aise WhatsApp bhejna, koi reply nahi milna",
+        "body": "Clients ke liye outreach me ghante lagte hain, par response delay hota hai."
       },
       {
         "role": "problem",
-        "headline": "One error can make customers think you’re unorganized.",
-        "body": "They may switch to a competitor before you even get a chance to fix it."
+        "headline": "Maine 21 Oct ko message kiya, 23 Nov tak koi reply nahi",
+        "body": "Aise delays aapke billable kaam ko postpone kar dete hain."
       },
       {
         "role": "solution",
-        "headline": "Let an AI chatbot store your prices and slots.",
-        "body": "Step 1: Give the bot your service list, prices, and timing. Step 2: Bot pulls the exact answer whenever a customer asks."
+        "headline": "List ki 3 khaas baatein jo aapko time bachati hain",
+        "body": "LocalSignal ke through Google Places se local businesses nikalte hain, contact details aur website check hoti hai, aur sheet roz subah aapke inbox me aati hai."
       },
       {
         "role": "solution",
-        "headline": "Consistent replies mean fewer apologies and a steadier image.",
-        "body": "Connect the bot to your chat channels, let it answer routine queries, and you focus on serving customers. It can reduce the need to say ‘sorry, my mistake’."
+        "headline": "Do ghante roz ke non‑billable kaam ko kam kar sakte hain",
+        "body": "Time‑trak.com ke mutabik, pehle 2 ghante din me non‑billable the, jo haftay me 10 ghante bante the. Sheet se ye time bach sakta hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Rozana sheet milti hai, cold‑searching ki zaroorat nahi",
+        "body": "Har din ek ready‑made Excel me 20‑plus pre‑qualified local businesses milte hain, aap seedhe pitch kar sakte ho."
       },
       {
         "role": "cta",
-        "headline": "Comment BOT",
-        "body": "Write ‘BOT’ below and I’ll DM you a short checklist of key questions every reply bot should answer for your business."
+        "headline": "Comment LEADS",
+        "body": "DM me ek one‑page checklist bhej dunga – kaise 20 businesses choose karein aur pehla message likhe."
       }
     ],
     "scene_prompts": {
-      "2": "An matte‑black keyboard fills upper half, hands reaching to catch a floating glass price slip above, its edge pulsing electric cyan. The subject occupies top 55% while the lower 45% fades to dark area. Cool key light from upper left casts soft shadows; a cyan rim light outlines the hands and slip, glowing. In front, a brushed‑metal desk reflects dust; midground, a single floating glass card with blank bars and a line chart drifts in perspective; background, a deep navy wall recedes behind haze and glossy floor reflection. Palette: charcoal, deep navy, brushed steel with electric cyan accent, conveying tension. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps hands and slip sharp against a bokeh backdrop, highlighting brushed metal texture and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
-      "3": "A matte-black desk holds hands, fingertips hovering over a floating glass card that glows cyan, showing a line chart; a neighboring card flickers with a jagged glitch, its chart broken and chat bubble misaligned, symbolizing an error that implies disarray. The hands and cards fill the upper 55% of the frame, captured from angle, while lower 45% fades into an area for overlay. Front‑left key light casts a cyan rim on hands, with fill creating shadows. Foreground shows metal reflections catching dust lit by cyan; midground adds a translucent card with blank bars; background recedes into navy haze. Palette of navy, charcoal, and electric cyan conveys tense focus. Shot with an 85mm lens at f/1.8, depth of field keeps hands, glitch sharp, highlighting glass sheen and metal texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
-      "4": "Two hands hover above a floating glass‑like interface card, a translucent matte‑white slab the size of a tablet, pulsing with electric cyan glow as fingertips gently tap; the hands fill the upper 55% of the frame, shot from an elevated eye level, while the lower 45% stays a dark space for overlay. An electric cyan key light from front left bathes card and hands, with an amber rim light tracing hands and casting subtle shadows. In front, a brushed‑metal desk edge reflects light; midground shows two floating glass cards with blank bars and simple icons; navy wall recedes behind. Palette: navy and brushed metal with electric cyan accent, mood calm. Captured with an 85mm lens at f/1.8, shallow depth of field keeps hands and card razor‑sharp, and dust catches glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
-      "5": "Hands hold a matte‑black tablet with a glowing electric‑cyan screen that implies a steady reply; the tablet occupies the upper 55% of the frame, seen from an angle, leaving lower area calm and dark. A cool front key light from the left bathes the scene in white, while a thin electric‑cyan rim light outlines the tablet and hands, casting shadows. A charcoal desk reflects light; behind, three translucent glass cards float in perspective, each showing blank bars and a cyan line chart against a deep navy wall. The palette of deep navy, charcoal and electric cyan conveys calm confidence and steady progress. Shot with an 85mm lens at f/1.8, shallow depth of field keeps hands and tablet crisp, glass glossy, brushed‑metal texture visible, and dust motes catch cyan rim. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+      "2": "A matte-black smartphone with a softly glowing electric cyan screen rests in slender hands, thumb poised, a cyan check mark glowing, positioned in the upper half of the frame; eye‑level view leaves the lower half dark for overlay text. Cool left key light creates a cyan rim on phone and hands, soft shadows on a brushed‑metal desk. Foreground: dark wooden surface with scattered charcoal sticky notes and a coffee mug. Midground: floating glass‑like interface cards with blank cyan bars and line‑chart glows, their reflections on the polished floor. Background: deep navy wall with a subtle neon strip. Palette: deep navy, charcoal, electric cyan, mood of quiet determination. Shot with an 85mm lens at f/1.8, shallow depth of field, crisp phone, tactile desk texture, fine dust motes catching cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a matte‑black smartphone with an electric‑cyan outline, held by hands, its screen showing an outgoing chat bubble with a cyan double‑check; the phone occupies the upper 55% of the frame from a top‑down view, leaving the lower 45% dark for overlay; cool left key light with a blue‑white wash and a thin cyan rim highlight the edges, soft shadows fall on a brushed‑metal pen on a dark desk; midground two floating glass cards—one with a blank bar and round icon, another with a glowing line chart—cast a faint cyan reflection on the glossy floor; background a deep navy wall with haze; palette deep navy, charcoal, electric cyan accent, evoking tense waiting; 85mm lens at f/1.8, shallow DOF keeps phone razor‑sharp, brushed metal grain, glass highlights, dust catching cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a matte‑black laptop with an electric‑cyan holographic screen displaying three floating glass cards—clock outline, map‑pin silhouette, checkmark—while hands rest on the keyboard edge. laptop fills the upper 55% of the frame, seen from an angle, leaving the lower 45% a blurred space for text. cool key light from upper left creates a cyan rim and halo around the screen, complemented by warm fill from the right softening shadows. desk with a mug and succulent; navy wall with faint neon strip behind; floor reflecting the cards. Colour & mood: navy, charcoal, metal, electric cyan accent, calm efficiency. Camera & texture: 85mm lens at f/1.8, shallow depth of field keeps laptop and hands sharp, background fades to bokeh, fine dust catches cyan glow, glass cards show crisp reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte‑black laptop with an electric‑cyan glow on its screen, metal chassis, hands resting on the keyboard, fingertips lightly touching keys. the laptop fills the upper 55% of the frame from an eye‑level angle, leaving lower 45% for overlay. left key light casts cyan wash, a rim light outlines the laptop, shadows under the hands, glow on desk. foreground metal desk with dust specks, midground glass card angled, showing a descending bar in cyan, background navy wall with a cyan strip and haze. navy, charcoal, cyan accent, feeling relief, clarity, efficiency. 85mm lens at f/1.8, depth of field keeps laptop and hands sharp while card and wall blur into bokeh, surface reflects, glass card glimmers with light trails. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "Two hands type on a matte‑black laptop with an electric‑cyan glow, the laptop set on a brushed‑metal desk that reflects an amber hint; the hands and laptop fill the upper half of the frame, seen from a high angle, while the lower area stays a calm dark space for overlay text. A cool front‑left key light casts gentle shadows, edged by a cyan rim that outlines the laptop and a couple of floating glass‑like cards showing blank bars and faint line curves. Behind, a deep‑navy wall fades into a city silhouette, and a glossy floor mirrors the cyan accent. Captured with an 85 mm lens at f/1.8, shallow depth of field keeps the hands, metal and glass crisp, with fine dust catching the cyan light, creating a polished, confident, organized mood. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
     },
     "picture_errors": []
   },
   "instagram_mode": "auto_image",
   "linkedin_format": "text",
-  "linkedin_mode": "story",
-  "linkedin_topic": "follow-up-rule",
+  "linkedin_mode": "intro",
+  "linkedin_topic": "who-i-am",
   "video": {},
   "factcheck": {
-    "ok": false,
-    "issues": [
-      "Instagram: absolute outcome claim 'CHATBOT har waqt ek hi sahi detail deta hai' - softened needed.",
-      "Bluesky: absolute outcome claims 'keeps rates and timings the same' and 'so fewer sorry-my-mistake conversations' - softened needed."
-    ],
+    "ok": true,
+    "issues": [],
     "revised": {
-      "instagram": "**EK GALAT PRICE RUSH MEIN BHAROSA TOD SAKTA HAI**\n\n→ Rush hour mein galti ho toh customer chala jata hai\n→ Ek hi baat ka alag alag **PRICE** ya **TIMING** bata dete hain\n→ **CHATBOT** har waqt ek hi sahi detail dene mein madad karta hai 🙂\n\nComment **BOT** karo, main bataunga fit hai ya nahi. Pay after approval.\n\n#SmallBusinessIndia #WhatsAppBot #AIChatbot #IndiaBusiness #LocalShop",
-      "bluesky": "A wrong price during rush hour can hurt trust quickly. An AI chatbot can help keep rates and timings consistent on WhatsApp, website and DMs, which may reduce mistaken conversations. It can be useful for shops, cafes or clinics. DM BOT for honest advice on fit. #SmallBusinessIndia"
+      "instagram": "**FREELANCERS MYTH: GOOGLE MAPS IS FREE LEAD GEN**\n→ **GOOGLE PLACES** se contacts nikalna subah ka kaam ban jata hai\n→ Woh ghante **BILLABLE** client work mein lagaye ja sakte hain\n→ Chahe jo bhi bechein, ye sheet outreach ke liye ready hai\nComment **LEADS** aur main aapke DM mein checklist bhejunga: 20 businesses aur pehla message kaise likhein. 📱\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "Freelancers lose mornings scrolling Google Maps for leads instead of billable work. A daily Excel sheet of local businesses with contacts and website notes turns searching into pitching. DM LEADS for the checklist on picking twenty businesses and your first message. 🙂"
     }
   },
   "sources": [
     {
-      "title": "IDC - Global Memory Shortage Crisis: Market Analysis and the Potential Impact on the Smartphone and PC Markets in 2026",
-      "url": "https://www.idc.com/resource-center/blog/global-memory-shortage-crisis-market-analysis-and-the-potential-impact-on-the-smartphone-and-pc-markets-in-2026",
-      "domain": "idc.com",
+      "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+      "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+      "domain": "growpin.in",
       "date": "",
       "provider": "tavily"
     },
     {
-      "title": "Pricing Rules vs Manual Pricing QuoteERP",
-      "url": "https://blog.quoteerp.com/pricing-rules-vs-manual-pricing",
-      "domain": "blog.quoteerp.com",
-      "date": "2026-04-29",
-      "provider": "exa"
-    },
-    {
-      "title": "How Did RAM Get So Expensive? And How it’s Going to Get Worse…",
-      "url": "https://www.youtube.com/watch?v=iRvyRo5Fk0o",
-      "domain": "youtube.com",
-      "date": "",
-      "provider": "tavily"
-    },
-    {
-      "title": "You quoted three prices to the same client",
-      "url": "https://www.baseworks.in/insights/you-quoted-three-prices-to-the-same-client",
-      "domain": "baseworks.in",
-      "date": "2026-10-28",
-      "provider": "exa"
-    },
-    {
-      "title": "AI Memory Is the New Data Risk",
-      "url": "https://medium.com/@centizennationwide/ai-memory-is-the-new-data-risk-27c85fa11902",
+      "title": "Medium",
+      "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
       "domain": "medium.com",
+      "date": "2026-01-21",
+      "provider": "exa"
+    },
+    {
+      "title": "Sanctoo Suites & Villas",
+      "url": "https://tavily.com/knowledge/company/FkHLBuabGXcS",
+      "domain": "tavily.com",
       "date": "",
       "provider": "tavily"
     },
     {
-      "title": "Pricing Strategy: Why Most Small Businesses Undercharge (And How to Fix It) Taskmate ERP Blog Taskmate ERP Blog",
-      "url": "https://www.taskmateerp.com/blog/pricing-strategy-why-most-small-businesses-undercharge",
-      "domain": "taskmateerp.com",
-      "date": "2026-06-06",
+      "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+      "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+      "domain": "time-trak.com",
+      "date": "2026-11-21",
       "provider": "exa"
     },
     {
-      "title": "Pricing Memory at Scale: How to Stop Forgetting What You Charged Last Time Setell Blog",
-      "url": "https://setell.ai/blog/pricing-memory-stop-forgetting-what-you-charged",
-      "domain": "setell.ai",
-      "date": "2026-06-11",
-      "provider": "exa"
-    },
-    {
-      "title": "Memory chip crunch greater than expected Deloitte Insights",
-      "url": "https://www.deloitte.com/us/en/insights/industry/technology/why-memory-chip-crunch-is-greater-than-expected.html",
-      "domain": "deloitte.com",
+      "title": "Rich cards RCS for Business Google for Developers",
+      "url": "https://developers.google.com/business-communications/rcs-business-messaging/guides/learn/rich-cards",
+      "domain": "developers.google.com",
       "date": "",
       "provider": "tavily"
+    },
+    {
+      "title": "How to Do a Time Audit (and What to Do With the Results)",
+      "url": "https://toggl.com/blog/time-audit",
+      "domain": "toggl.com",
+      "date": "2026-06-01",
+      "provider": "exa"
+    },
+    {
+      "title": "Set up the Maps JavaScript API Google for Developers",
+      "url": "https://developers.google.com/maps/documentation/javascript/get-api-key",
+      "domain": "developers.google.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How Much Time Do Freelancers Waste Weekly? — Data from 5,000 Jobbers.io Users – Jobbers",
+      "url": "https://www.jobbers.io/how-much-time-do-freelancers-waste-weekly-data-from-5000-jobbers-io-users/",
+      "domain": "jobbers.io",
+      "date": "2026-04-20",
+      "provider": "exa"
     }
   ],
   "humanizer": {
@@ -332,112 +544,96 @@
       "instagram": {
         "score": 0.0,
         "breakout_probability": 0.0,
-        "reach_p10": 347.0,
-        "reach_p50": 681.0,
-        "reach_p90": 1442.0,
-        "risk": "high",
+        "reach_p10": 380.0,
+        "reach_p50": 767.0,
+        "reach_p90": 1733.0,
+        "risk": "medium",
         "risk_issues": [
-          "{'category': 'exclusion', 'severity': 'high', 'description': 'The entire copy is written in Hindi, which excludes non‑Hi",
-          "{'category': 'gender', 'severity': 'low', 'description': 'The phrase \"main bataunga\" uses the masculine verb form, imply",
-          "{'category': 'culture', 'severity': 'medium', 'description': 'References to \"Rush hour\" and \"Local Shop\" are presented w"
+          "{'category': 'language/exclusion', 'severity': 'low', 'description': 'The post mixes Hindi and English without translati",
+          "{'category': 'class', 'severity': 'medium', 'description': 'The content assumes all freelancers have reliable internet a",
+          "{'category': 'tone‑deafness', 'severity': 'low', 'description': 'Promoting a free‑tool shortcut as a universal solution "
         ],
         "dims": {
           "humor": 2.0,
-          "curiosity": 4.0,
+          "curiosity": 7.0,
           "educational": 4.0,
-          "novelty": 2.0,
-          "controversy": 0,
-          "emotional_intensity": 2.0,
+          "novelty": 4.0,
+          "controversy": 1.0,
+          "emotional_intensity": 3.0,
           "relatability": 5.0,
-          "practical_value": 4.0
+          "practical_value": 6.0
         },
         "tips": [
           {
             "title": "Sharpen the first line",
             "impact": "high"
-          },
-          {
-            "title": "Add one concrete detail",
-            "impact": "medium"
-          },
-          {
-            "title": "Make it worth saving",
-            "impact": "low"
           }
         ],
         "agents": {
           "totals": {
-            "ignore": 376,
-            "share": 2,
-            "like": 1,
-            "reply": 1
+            "ignore": 340,
+            "reply": 7,
+            "share": 1,
+            "like": 6
           },
-          "engagement_rate": 0.0105,
+          "engagement_rate": 0.0395,
           "by_role": {
             "public": {
-              "n": 4,
-              "avg_sentiment": 0.58,
-              "share_rate": 0.5
+              "n": 14,
+              "avg_sentiment": 0.592,
+              "share_rate": 0.071
             }
           },
-          "cascade_size": 3,
+          "cascade_size": 2,
           "r_effective": 1.0,
           "discourse_tension": 0.0
         },
         "network": {
-          "cascade_size": 14,
-          "reach_fraction": 0.0275,
-          "r_effective": 0.7389,
+          "cascade_size": 16,
+          "reach_fraction": 0.02,
+          "r_effective": 1.0167,
           "polarization": 0.48,
           "echo_chamber": 0.07
         },
         "levers": [
           {
-            "title": "Make it feel fresher",
-            "lift_pct": 3.7
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 4.4
+          },
+          {
+            "title": "Add something actionable",
+            "lift_pct": 4.2
           },
           {
             "title": "Raise the emotional stakes",
-            "lift_pct": 3.7
-          },
-          {
-            "title": "Open a stronger curiosity gap",
-            "lift_pct": 3.4
+            "lift_pct": 4.1
           }
         ],
         "edits": [
           {
             "title": "Sharpen the first line",
             "impact": "high"
-          },
-          {
-            "title": "Add one concrete detail",
-            "impact": "medium"
-          },
-          {
-            "title": "Make it worth saving",
-            "impact": "low"
           }
         ],
         "scorer": "llm"
       },
       "linkedin": {
-        "score": 13.5,
+        "score": 11.0,
         "breakout_probability": 0.0,
-        "reach_p10": 470.0,
-        "reach_p50": 922.0,
-        "reach_p90": 1940.0,
+        "reach_p10": 426.0,
+        "reach_p50": 793.0,
+        "reach_p90": 1614.0,
         "risk": "none",
         "risk_issues": [],
         "dims": {
-          "humor": 1.0,
-          "curiosity": 5.0,
-          "educational": 6.0,
-          "novelty": 3.0,
-          "controversy": 1.0,
-          "emotional_intensity": 2.0,
-          "relatability": 6.0,
-          "practical_value": 7.0
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 3.0
         },
         "tips": [
           {
@@ -455,30 +651,90 @@
           {
             "title": "No image or video",
             "impact": "low"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
           }
         ],
         "agents": {
           "totals": {
-            "ignore": 361,
-            "share": 3,
-            "reply": 3,
-            "like": 3
+            "ignore": 351,
+            "like": 4,
+            "reply": 1
           },
-          "engagement_rate": 0.0243,
+          "engagement_rate": 0.014,
           "by_role": {
             "public": {
-              "n": 8,
-              "avg_sentiment": 0.588,
-              "share_rate": 0.375
-            },
-            "competitor": {
-              "n": 1,
-              "avg_sentiment": 0.42,
+              "n": 5,
+              "avg_sentiment": 0.664,
               "share_rate": 0.0
             }
           },
+          "cascade_size": 1,
+          "r_effective": 0.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0135,
+          "r_effective": 0.4667,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 216.0,
+        "reach_p50": 455.0,
+        "reach_p90": 1002.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'disability', 'severity': 'medium', 'description': 'The content assumes all freelancers can use Google Maps",
+          "{'category': 'class', 'severity': 'low', 'description': 'The messaging implies freelancers have the time and resources t",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'The copy suggests freelancers are wasting mornings scro"
+        ],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 5.0,
+          "educational": 5.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 354,
+            "share": 3,
+            "like": 4,
+            "reply": 2
+          },
+          "engagement_rate": 0.0248,
+          "by_role": {
+            "public": {
+              "n": 9,
+              "avg_sentiment": 0.686,
+              "share_rate": 0.333
+            }
+          },
           "cascade_size": 4,
-          "r_effective": 1.0,
+          "r_effective": 1.25,
           "discourse_tension": 0.0
         },
         "network": {
@@ -491,72 +747,6 @@
         "levers": [],
         "edits": [],
         "scorer": "llm"
-      },
-      "bluesky": {
-        "score": 0.0,
-        "breakout_probability": 0.0,
-        "reach_p10": 201.0,
-        "reach_p50": 412.0,
-        "reach_p90": 877.0,
-        "risk": "medium",
-        "risk_issues": [
-          "{'category': 'body', 'severity': 'medium', 'description': 'The phrase \"honest advice on fit\" is ambiguous and can be int",
-          "{'category': 'disability', 'severity': 'medium', 'description': 'Suggesting that an AI chatbot can provide \"honest advic",
-          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'Promoting an AI chatbot for price consistency during \"r"
-        ],
-        "dims": {
-          "humor": 0,
-          "curiosity": 2.0,
-          "educational": 6.0,
-          "novelty": 2.0,
-          "controversy": 0,
-          "emotional_intensity": 0,
-          "relatability": 4.0,
-          "practical_value": 5.0
-        },
-        "tips": [
-          {
-            "title": "Sharpen the first line",
-            "impact": "high"
-          },
-          {
-            "title": "Add one concrete detail",
-            "impact": "medium"
-          },
-          {
-            "title": "Make it worth saving",
-            "impact": "low"
-          }
-        ],
-        "agents": {
-          "totals": {
-            "ignore": 358,
-            "share": 1,
-            "like": 2,
-            "reply": 1
-          },
-          "engagement_rate": 0.011,
-          "by_role": {
-            "public": {
-              "n": 4,
-              "avg_sentiment": 0.885,
-              "share_rate": 0.25
-            }
-          },
-          "cascade_size": 2,
-          "r_effective": 1.0,
-          "discourse_tension": 0.0
-        },
-        "network": {
-          "cascade_size": 6,
-          "reach_fraction": 0.0065,
-          "r_effective": 0.2,
-          "polarization": 0.481,
-          "echo_chamber": 0.07
-        },
-        "levers": [],
-        "edits": [],
-        "scorer": "llm"
       }
     },
     "ab": {
@@ -564,20 +754,20 @@
       "vs_chosen": [
         {
           "hook": 1,
-          "style": "contrast",
-          "p_beats_chosen": 0.94,
-          "lift_pct": 4.6,
-          "decisive": true
+          "style": "myth",
+          "p_beats_chosen": 0.34,
+          "lift_pct": -0.0,
+          "decisive": false
         },
         {
           "hook": 2,
-          "style": "myth",
-          "p_beats_chosen": 0.9,
-          "lift_pct": 2.7,
-          "decisive": true
+          "style": "curiosity",
+          "p_beats_chosen": 0.16,
+          "lift_pct": -0.2,
+          "decisive": false
         }
       ],
-      "better": 1,
+      "better": null,
       "advisory": true
     },
     "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
@@ -589,84 +779,84 @@
       "the virality report named weak spots"
     ],
     "changes": [
-      "instagram: Replace 'CHECKLIST' DM offer with 'honest advice on fit' to comply with no-free-samples rule",
-      "instagram: Sharpen hook to myth-style: 'EK GALAT PRICE RUSH MEIN BHAROSA TOD SAKTA HAI'",
-      "linkedin: Open with 'Freelancers, agencies, anyone selling a service' and describe lead finder generally (Google Places, contacts, reviews, website check, new openings)",
-      "linkedin: Add DM line 'DM LEADS for the sheet' and hashtags #FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
-      "bluesky: Rewrite in house style: CAPITAL hook, 2-> lines, DM BOT line, hashtags; soften 'apologise' to 'reduce apologies'; add example business types line"
+      "instagram: Replace hook with myth-based line (e.g., 'MYTH: GOOGLE MAPS IS FREE LEAD GEN'); rephrase Hinglish lines to avoid stereotype and clarify sheet contents.",
+      "linkedin: Rewrite to house style: CAPITAL hook, -> lines, DM LEADS line, hashtags; remove personal bio, client specifics, timeframes, unverified tool claims.",
+      "bluesky: Add CAPITAL hook and -> lines; include hashtags; rephrase to soften tone; keep under 260 chars."
     ],
     "before": {
       "instagram": 0.0,
-      "linkedin": 13.5,
+      "linkedin": 11.0,
       "bluesky": 0.0
     },
     "after": {
       "instagram": 0.0,
-      "linkedin": 13.5,
+      "linkedin": 11.0,
       "bluesky": 0.0
     }
   },
   "llm": {
     "answered": [
       "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "google:gemma-4-31b-it",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
       "groq.com:openai/gpt-oss-120b",
       "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
       "FAILED groq: all its models",
       "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
-      "FAILED google:gemini-3.8-flash (HTTP 429)",
-      "FAILED google:gemini-3.7-flash (HTTP 429)",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED google:gemini-3.7-flash (HTTP 503)",
       "FAILED gemini: all its models",
-      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)"
+      "FAILED google:gemma-4-26b-a4b-it (HTTP 503)",
+      "FAILED gemma: all its models"
     ],
     "failures": [
       {
-        "model": "groq.com:openai/gpt-oss-120b",
-        "status": "413",
-        "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9438, please reduce your message size and try again. Need more tokens? Upgrad"
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 5.9,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
       },
       {
         "model": "groq.com:openai/gpt-oss-120b",
         "status": "413",
         "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8545, please reduce your message size and try again. Need more tokens? Upgrad"
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8678, please reduce your message size and try again. Need more tokens? Upgrad"
       },
       {
         "model": "groq.com:openai/gpt-oss-120b",
         "status": "413",
         "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9431, please reduce your message size and try again. Need more tokens? Upgrad"
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9318, please reduce your message size and try again. Need more tokens? Upgrad"
       },
       {
         "model": "google:gemini-3.8-flash",
-        "status": "429",
-        "seconds": 0.3,
-        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+        "status": "503",
+        "seconds": 5.6,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
       },
       {
         "model": "google:gemini-3.7-flash",
-        "status": "429",
-        "seconds": 0.1,
-        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
-      },
-      {
-        "model": "google:gemini-3.8-flash",
-        "status": "429",
-        "seconds": 0.1,
-        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+        "status": "503",
+        "seconds": 5.0,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
       },
       {
         "model": "groq.com:openai/gpt-oss-120b",
         "status": "413",
         "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9744, please reduce your message size and try again. Need more tokens? Upgrad"
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9741, please reduce your message size and try again. Need more tokens? Upgrad"
       },
       {
-        "model": "groq.com:openai/gpt-oss-120b",
-        "status": "429",
-        "seconds": 0.1,
-        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2616, Req"
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 5.3,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 5.7,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
       }
     ]
   }

@@ -19,6 +19,9 @@ d, g = run(gp(heading="Seedhi booking", items=["Deluxe room", "Dates", "Pay now"
 d, g = run(gp(heading="Enquiry", heading2="Booking")); assert d[0]["recipe"] == "toggle" and g["s0"]["kit"]["off"] == "Enquiry" and g["s0"]["kit"]["on"] == "Booking"
 d, g = run(gp(heading="Teen kaam", items=["Pehla", "Doosra", "Teesra"])); assert d[0]["recipe"] in ("journey", "stack")
 d, g = run(gp(heading="Mera hotel")); assert d[0]["recipe"] == "focus"
+d, g = run(gp(heading="Guest kahan gaya", items=["Mera hotel", "Competitor"])); assert d[0]["recipe"] == "rivals" and g["s0"]["kit"]["items"] == ["Mera hotel", "Competitor"]
+d, g = run(gp(heading="Guest ne search kiya", items=["best hotel near me", "Rooms nahi dikhe", "Booking gayi"])); assert d[0]["recipe"] == "guest" and len(g["s0"]["kit"]["items"]) == 3
+assert K.spec_for("guest", gp(items=["only", "two"]), 5.0) is None
 # a counter without a number in the script is never made up
 assert K.spec_for("counter", gp(heading="No figure here"), 5.0) is None
 # only the script's words

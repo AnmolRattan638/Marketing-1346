@@ -9,6 +9,7 @@ import json
 import os
 from datetime import date
 
+from . import palettes
 from .brand import load_palette
 from .common import ROOT, log
 
@@ -101,12 +102,16 @@ def pick_look(seed: str, cfg: dict) -> dict:
     preset.update({k: v for k, v in (lc.get("force") or {}).items() if k in ("caption", "transitions", "bg", "mode", "variant")})
     base = load_palette(cfg)
     look = {**preset, "palette": palette_mode(preset["mode"], base)}
+    if lc.get("palettes", True):                           # the ten six-colour palettes replace the brand-derived colour modes
+        look["palette_name"], look["palette"] = palettes.pick(cfg, n)
+    if not lc.get("static_background", True):              # no backdrop at all: the elements carry the screen (avatar off)
+        look.update(bg="none", signature=False, vignette=min(look["vignette"], 0.2))
     try:
         STATE.parent.mkdir(exist_ok=True)
         STATE.write_text(json.dumps({"n": n, "preset": preset["name"]}))
     except OSError:
         pass
-    log(f"look: preset {preset['name']} (captions={look['caption']}, colour={look['mode']}, backdrop={look['bg']}, transitions={look['transitions']}, templates={look['variant']})")
+    log(f"look: preset {preset['name']} palette={look.get('palette_name', 'brand')} (captions={look['caption']}, colour={look['mode']}, backdrop={look['bg']}, transitions={look['transitions']}, templates={look['variant']})")
     return look
 
 

@@ -1,6 +1,8 @@
 """Element-kit scenes: the animated parts of the imported Locomotion templates (template/src/elements) assembled full-frame from the SCRIPT's own words.
 
 A scene that would otherwise be a heading on an empty screen (layout title / strike / tiles / a plain step) becomes `layout: "kit"` with one recipe:
+  rivals   two named places, one of them a competitor    two buildings: yours lights up window by window, the competitor stays dark and gets crossed out
+  guest    3-4 items = what a guest types, what they do not find, how it ends    a search bar typing the query, crossed-out rows, a stamp with the outcome
   counter  the script says a number ("850+")        a number rolling up, a bar filling, rising bars with a sparkline
   slots    a booking / room / date scene            options appear, one is picked, a confirm button pops
   toggle   a heading + heading2 pair (two states)   a switch flips from the first word to the second
@@ -19,11 +21,13 @@ import re
 from .common import ROOT, log
 
 STATE = ROOT / "state" / "last_kit.json"
-RECIPES = ("journey", "stack", "counter", "slots", "toggle", "focus")
+RECIPES = ("journey", "stack", "counter", "slots", "toggle", "focus", "rivals", "guest")
 ELIGIBLE = ("title", "strike", "tiles", "step")
 BOOKING = re.compile(r"\b(book|booking|reserv\w*|slot|room|rooms|date|check[- ]?in|appointment|table)\b", re.I)
 NUMBER = re.compile(r"(?<![\w.])(\d[\d,]{0,8})(\+|%|k|K|x)?(?![\w])")
-MAX_ITEMS = {"journey": 4, "stack": 5, "slots": 3}
+MAX_ITEMS = {"journey": 4, "stack": 5, "slots": 3, "rivals": 2, "guest": 4}
+RIVAL = re.compile(r"\b(competitor|competitors|rival|rivals|bagal|baghal|doosre|dusre|paas wale)\b", re.I)
+GUEST = re.compile(r"\b(search|google|dhoond\w*|guest|customer|jaanna|dekh\w*)\b", re.I)
 
 
 def _number(texts: list[str]) -> tuple[int, str, str] | None:
@@ -52,6 +56,11 @@ def choose(gp: dict, narration: str, rng: random.Random, last: str | None) -> st
     head = f"{gp.get('heading') or ''} {gp.get('heading2') or ''}"
     if _number([gp.get("heading") or ""] + items):
         return "counter"
+    alltext = " ".join(items) + " " + head + " " + (narration or "")
+    if len(items) == 2 and RIVAL.search(alltext):
+        return "rivals"
+    if len(items) >= 3 and GUEST.search(" ".join(items) + " " + head):
+        return "guest"
     if len(items) >= 2 and BOOKING.search(" ".join(items) + " " + head):
         return "slots"
     if gp.get("heading2") and not items:
@@ -71,11 +80,14 @@ def spec_for(recipe: str, gp: dict, seconds: float) -> dict | None:
     heading_at = float(t.get("heading", 0.3))
     spec: dict = {"recipe": recipe, "heading": head[:30], "heading2": str(gp.get("heading2") or "")[:30], "kicker": str(gp.get("kicker") or "")[:40],
                   "chips": [str(c)[:24] for c in (gp.get("chips") or [])][:3], "items": [], "times": {"heading": heading_at, "items": [], "chips": float(t.get("chips", heading_at + 1.5))}}
-    if recipe in ("journey", "stack", "slots"):
-        if len(items) < 2:
+    if recipe in ("journey", "stack", "slots", "rivals", "guest"):
+        if len(items) < (3 if recipe == "guest" else 2):
             return None
         spec["items"] = items
         spec["times"]["items"] = _times(gp, len(items), seconds)
+        if recipe == "rivals":
+            spec["stamp"] = (spec["chips"][0] if spec["chips"] else "\u2717")[:14]
+            spec["chips"] = []
         if recipe == "slots":
             spec["confirm"] = (spec["chips"][0] if spec["chips"] else "OK")[:14]
             spec["confirmAt"] = round(min(spec["times"]["items"][-1] + 0.7, max(seconds - 0.5, 1.0)), 3)

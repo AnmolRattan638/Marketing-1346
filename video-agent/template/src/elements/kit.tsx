@@ -180,7 +180,7 @@ export const KToggle: React.FC<{ off: string; on: string; at: number }> = ({ off
 export const KStamp: React.FC<{ word: string; at: number; rotate?: number }> = ({ word, at, rotate = -8 }) => {
   const s = useP(at, SPR.hit);
   return (
-    <div style={{ display: "inline-block", opacity: Math.min(1, s * 3), transform: `rotate(${rotate}deg) scale(${interpolate(s, [0, 1], [2.4, 1])})`, border: `10px solid ${THEME.accent}`, borderRadius: 24, padding: "14px 44px", color: THEME.accent, ...SERIF_UP, fontSize: 110, letterSpacing: 4, boxShadow: `0 0 50px ${THEME.glow}`, backgroundColor: "rgba(6,8,13,0.55)" }}>
+    <div style={{ display: "inline-block", opacity: Math.min(1, s * 3), transform: `rotate(${rotate}deg) scale(${interpolate(s, [0, 1], [2.4, 1])})`, border: `10px solid ${THEME.accent}`, borderRadius: 24, padding: "14px 44px", color: THEME.accent, ...SERIF_UP, fontSize: 110, letterSpacing: 4, boxShadow: `0 0 50px ${THEME.glow}`, backgroundColor: `${THEME.bgTop}8c` }}>
       {word}
     </div>
   );
@@ -260,4 +260,43 @@ export const KGlowButton: React.FC<{ text: string; at: number }> = ({ text, at }
 export const KLine: React.FC<{ at: number; w?: number }> = ({ at, w = 420 }) => {
   const s = useP(at, SPR.card);
   return <div style={{ height: 8, width: w * Math.min(1, s), margin: "0 auto", borderRadius: 4, backgroundColor: THEME.accent, boxShadow: `0 0 24px ${THEME.glow}` }} />;
+};
+
+// A building whose windows light up one by one (a hotel that is found / a competitor that stays dark). New element, same spring family as the node and slot pops.
+export const KBuilding: React.FC<{ label: string; at: number; lit: boolean; markAt?: number; mark?: string }> = ({ label, at, lit, markAt, mark }) => {
+  const { frame, fps } = useFrameFps();
+  const enter = pop(frame, fps, at, { ...SPR.card, mass: 0.8 });
+  const W = 400, H = 560, cols = 3, rows = 5;
+  const m = markAt !== undefined ? pop(frame, fps, markAt, { ...SPR.hit, mass: 0.8 }) : 0;
+  return (
+    <div style={{ width: W, textAlign: "center", opacity: Math.min(1, enter * 1.4), transform: `translateY(${(1 - enter) * 40}px)`, position: "relative" }}>
+      <div style={{ ...SERIF_UP, fontSize: 44, color: lit ? THEME.accent : THEME.muted, marginBottom: 22, letterSpacing: -1, minHeight: 100 }}>{label}</div>
+      <div style={{ width: W, height: H, borderRadius: "28px 28px 0 0", backgroundColor: THEME.card, border: `3px solid ${lit ? THEME.accent : THEME.cardEdge}`, boxShadow: lit ? `0 0 90px ${THEME.glow}` : "none", padding: "40px 36px", display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 22, alignContent: "start", position: "relative" }}>
+        {Array.from({ length: cols * rows }, (_, i) => {
+          const on = lit && pop(frame, fps, at + 0.25 + i * 0.07, { ...SPR.bounce, mass: 0.8 }) > 0.5;
+          return <div key={i} style={{ height: 62, borderRadius: 8, backgroundColor: on ? THEME.accent : THEME.bgBottom, opacity: on ? 1 : 0.7, boxShadow: on ? `0 0 24px ${THEME.glow}` : "none" }} />;
+        })}
+        <div style={{ position: "absolute", bottom: 0, left: W / 2 - 50, width: 100, height: 90, borderRadius: "16px 16px 0 0", backgroundColor: lit ? THEME.accent2 : THEME.bgTop, border: `3px solid ${lit ? THEME.accent : THEME.cardEdge}`, borderBottom: "none" }} />
+      </div>
+      {mark ? (
+        <div style={{ position: "absolute", left: 0, right: 0, top: 250, opacity: Math.min(1, m * 3), transform: `scale(${interpolate(m, [0, 1], [2.2, 1])}) rotate(-6deg)` }}>
+          <div style={{ display: "inline-block", border: `8px solid ${THEME.muted}`, borderRadius: 20, padding: "8px 30px", color: THEME.text, backgroundColor: `${THEME.bgTop}d9`, ...SERIF_UP, fontSize: 72 }}>{mark}</div>
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
+// A search bar that types the query with a caret (typewriter-reveal), a magnifier on the left.
+export const KSearch: React.FC<{ text: string; at: number; w?: number }> = ({ text, at, w = 900 }) => {
+  const { frame, fps } = useFrameFps();
+  const enter = pop(frame, fps, at, { ...SPR.card, mass: 0.8 });
+  const n = Math.max(0, Math.min(text.length, Math.floor((frame / fps - (at + 0.25)) * 16)));
+  const caret = Math.floor(frame / (fps * 0.5)) % 2 === 0;
+  return (
+    <div style={{ width: w, borderRadius: 999, backgroundColor: THEME.card, border: `3px solid ${THEME.accent}`, boxShadow: `0 0 50px ${THEME.glowSoft}`, padding: "30px 48px", display: "flex", alignItems: "center", gap: 28, opacity: Math.min(1, enter * 1.4), transform: `scale(${0.94 + 0.06 * enter})` }}>
+      <svg width="54" height="54" viewBox="0 0 54 54"><circle cx="22" cy="22" r="15" fill="none" stroke={THEME.accent} strokeWidth="6" /><line x1="33" y1="33" x2="49" y2="49" stroke={THEME.accent} strokeWidth="6" strokeLinecap="round" /></svg>
+      <div style={{ fontFamily: FONT_HEAD, fontWeight: 600, fontSize: 52, color: THEME.text, whiteSpace: "nowrap", overflow: "hidden" }}>{text.slice(0, n)}<span style={{ opacity: caret ? 1 : 0, color: THEME.accent }}>|</span></div>
+    </div>
+  );
 };

@@ -234,7 +234,7 @@
   "voice_language": "hi",
   "align_script": true,
   "avatar": {
-    "enabled": true,
+    "enabled": false,
     "max_scenes": 2,
     "presenter": true,
     "pose_seconds": 3.2

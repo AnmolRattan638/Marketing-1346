@@ -341,5 +341,12 @@
     "topic": "A static 'Sale' flyer vs. an AI animated offer: Why one blends in and the other breaks the scroll.",
     "hook_style": "comparison",
     "status": "rejected"
+  },
+  {
+    "date": "2026-12-08",
+    "service": "chatbot",
+    "topic": "Top 3 risks of relying on memory for your business pricing and timings.",
+    "hook_style": "top3",
+    "status": "rejected"
   }
 ]

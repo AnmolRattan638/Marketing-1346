@@ -6,3 +6,11 @@ Config.setConcurrency(null); // use all cores
 // Files the agent stages live under ./public/assets/run, and manifest paths
 // look like "assets/run/narration/s1.mp3" (relative to ./public).
 Config.setPublicDir("public");
+
+// The imported Opus motions load Google Fonts at import time (a network fetch per render): replace them with the template's own font (src/opus/fontstub.ts).
+Config.overrideWebpackConfig((c) => {
+  // eslint-disable-next-line @typescript-eslint/no-var-requires
+  const webpack = require("webpack");
+  const stub = require("path").resolve(process.cwd(), "src/opus/fontstub.ts");
+  return { ...c, plugins: [...(c.plugins || []), new webpack.NormalModuleReplacementPlugin(/^@remotion\/google-fonts\/.*/, stub)] };
+});

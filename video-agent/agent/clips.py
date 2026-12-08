@@ -97,7 +97,7 @@ RULES = [
     ("agree", re.compile(r"\b(proof|result|study|research|data|case study|exactly|bilkul|sach|tested|verified)\b", re.I)),
     ("excited", re.compile(r"\b(free|double|10x|\d+\s*(x|percent|%)|zyada|badh|boost|grow|jackpot|mazaa|kamaal)\b", re.I)),
 ]
-FULL = ("chat", "site", "ba", "tpl", "kit", "avatar", "hook")      # a picture fills the screen: the presenter shrinks / hides
+FULL = ("chat", "site", "ba", "tpl", "kit", "opus", "avatar", "hook")      # a picture fills the screen: the presenter shrinks / hides
 
 
 def intent(text: str, i: int, n: int, layout: str | None, have: set[str]) -> str:

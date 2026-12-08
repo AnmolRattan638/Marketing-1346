@@ -216,6 +216,7 @@
     "lead_gen": "AI agents that find high-intent leads and reach out for you, automatically. Talk about lead generation agents, not websites.",
     "reel_scripts": "Script writing for short reels: hooks, structure, spoken rhythm."
   },
+  "opus": {"enabled": true, "max_per_video": 2},
   "kit": {
     "enabled": true,
     "max_per_video": 4

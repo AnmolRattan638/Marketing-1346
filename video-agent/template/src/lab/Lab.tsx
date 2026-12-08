@@ -10,7 +10,7 @@ applyTheme();
 const mk = (id: string): React.FC<{ variant?: string; props?: Record<string, unknown>; anchors?: [number, number][] }> => ({ variant = "default", props = {}, anchors }) => (
   <GraphicScene layout="tpl" words={[]} times={{ heading: 0, mock: 0, items: [], chips: 0 }} tpl={{ id, variant, props, anchors }} showProgress={false} />
 );
-const kitComp: React.FC<{ spec: KitSpec }> = ({ spec }) => <GraphicScene layout="kit" words={[]} times={{ heading: 0, mock: 0, items: [], chips: 0 }} kit={spec} showProgress={false} />;
+const kitComp: React.FC<{ spec: KitSpec; palette?: Record<string, string> }> = ({ spec, palette }) => { applyTheme(palette as any, { bg: "none", signature: false, vignette: 0.2 }); return <GraphicScene layout="kit" words={[]} times={{ heading: 0, mock: 0, items: [], chips: 0 }} kit={spec} showProgress={false} />; };
 const T = { heading: 0.2, items: [1.0, 1.8, 2.6, 3.4], chips: 3.6 };
 export const KIT_DEMOS: Record<string, KitSpec> = {
   "kit-journey": { recipe: "journey", heading: "Guest ka safar", kicker: "Step by step", items: ["Google par dekha", "Rooms dekhe", "Booking mili"], times: T },
@@ -18,6 +18,8 @@ export const KIT_DEMOS: Record<string, KitSpec> = {
   "kit-counter": { recipe: "counter", heading: "Leads mile", value: 850, suffix: "+", label: "leads found", times: T },
   "kit-slots": { recipe: "slots", heading: "Seedhi booking", items: ["Deluxe room", "12 Dec", "Pay now"], times: T, confirm: "Book", confirmAt: 3.4 },
   "kit-toggle": { recipe: "toggle", heading: "Enquiry ya booking", off: "Enquiry form", on: "Booking engine", times: T },
+  "kit-rivals": { recipe: "rivals", heading: "Guest kahan gaya", items: ["Mera hotel", "Competitor"], times: T, stamp: "NAHI MILA" },
+  "kit-guest": { recipe: "guest", heading: "Guest ne search kiya", items: ["best hotel near me", "Rooms nahi dikhe", "Rate nahi mila", "Booking gayi"], times: T },
   "kit-focus": { recipe: "focus", heading: "Mera hotel", kicker: "Sochiye", chips: ["Rooms", "Rates"], times: T },
 };
 export const LabRoot: React.FC = () => (

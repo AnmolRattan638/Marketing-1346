@@ -18,7 +18,9 @@ export const Background: React.FC<{ punch?: boolean; ghost?: string }> = ({ punc
       style={{
         background: punch
           ? `linear-gradient(150deg, ${THEME.accent}, ${THEME.accent2} 75%)`
-          : `linear-gradient(160deg, ${FX.royalDeep}, ${FX.royal} 50%, ${FX.royalDeep})`      // the signature backdrop: deep royal navy, crisp gold light bands on top (no blur)
+          : LOOK.signature
+            ? `linear-gradient(160deg, ${FX.royalDeep}, ${FX.royal} 50%, ${FX.royalDeep})`
+            : `linear-gradient(170deg, ${THEME.bgTop}, ${THEME.bgBottom} 75%, ${THEME.bgTop})`      // the signature backdrop: deep royal navy, crisp gold light bands on top (no blur)
       }}
     >
       <AbsoluteFill
@@ -47,7 +49,7 @@ export const Background: React.FC<{ punch?: boolean; ghost?: string }> = ({ punc
           </div>
         </AbsoluteFill>
       ) : null}
-      {!punch ? <Signature t={t} width={width} height={height} /> : null}
+      {!punch && LOOK.signature ? <Signature t={t} width={width} height={height} /> : null}
       <Pattern kind={LOOK.bg} t={t} width={width} height={height} />
       <AbsoluteFill style={{ display: LOOK.bg === "specks" || LOOK.bg === "aurora" || LOOK.bg === "orbs" ? "block" : "none" }}>
         {specks.map((s, i) => (

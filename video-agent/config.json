@@ -196,7 +196,8 @@
       "stack",
       "typewriter"
     ],
-    "force": {}
+    "force": {},
+    "static_background": false
   },
   "look": {
     "progress_bar": true,

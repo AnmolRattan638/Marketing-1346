@@ -2,9 +2,9 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { Heading } from "../graphics/Heading";
 import { LOGO_SAFE_TOP, THEME } from "../graphics/theme";
-import { KCard, KChips, KCounter, KGrowth, KLine, KNodeFlow, KRows, KSlots, KStamp, KToast, KToggle, KGlowButton, timeAt } from "./kit";
+import { KBuilding, KSearch, KCard, KChips, KCounter, KGrowth, KLine, KNodeFlow, KRows, KSlots, KStamp, KToast, KToggle, KGlowButton, timeAt } from "./kit";
 
-export type KitRecipe = "journey" | "stack" | "counter" | "slots" | "toggle" | "focus";
+export type KitRecipe = "journey" | "stack" | "counter" | "slots" | "toggle" | "focus" | "rivals" | "guest";
 export interface KitSpec {
   recipe: KitRecipe;
   heading: string;
@@ -21,7 +21,7 @@ export interface KitSpec {
   on?: string;
   confirm?: string; // slots: the button word
   confirmAt?: number;
-  stamp?: string; // optional stamp that slams after the last item
+  stamp?: string; // optional stamp that slams after the last item (rivals: the word over the dark building)
   stampAt?: number;
 }
 
@@ -57,6 +57,24 @@ export const KitScene: React.FC<{ spec: KitSpec }> = ({ spec }) => {
         <KSlots items={items} times={times.items} base={base} selected={Math.min(1, items.length - 1)} confirm={spec.confirm || "OK"} confirmAt={spec.confirmAt ?? timeAt(times.items, items.length - 1, base) + 0.7} />
       </div>
     );
+  } else if (recipe === "rivals") {
+    const t0 = timeAt(times.items, 0, base), t1 = timeAt(times.items, 1, base);
+    body = (
+      <div style={{ position: "absolute", left: 90, right: 90, top: 640, display: "flex", justifyContent: "space-between" }}>
+        <KBuilding label={items[0] || ""} at={t0} lit />
+        <KBuilding label={items[1] || ""} at={t1} lit={false} markAt={t1 + 0.6} mark={spec.stamp || "\u2717"} />
+      </div>
+    );
+  } else if (recipe === "guest") {
+    const mid = items.slice(1, -1), last = items[items.length - 1];
+    const tMid = mid.map((_, i) => timeAt(times.items, i + 1, base));
+    body = (
+      <>
+        <div style={{ position: "absolute", left: 90, top: 700 }}><KSearch text={items[0] || ""} at={timeAt(times.items, 0, base)} /></div>
+        {mid.length ? <div style={{ position: "absolute", left: 90, top: 900 }}><KCard at={tMid[0] - 0.2} pad={44} w={900}><KRows items={mid} times={tMid} base={base} icon="cross" size={52} gap={34} dim /></KCard></div> : null}
+        <div style={{ position: "absolute", left: 0, right: 0, top: 1240, textAlign: "center" }}><KStamp word={last} at={timeAt(times.items, items.length - 1, base)} /></div>
+      </>
+    );
   } else if (recipe === "toggle") {
     body = <div style={{ position: "absolute", left: 0, right: 0, top: 760 }}><KToggle off={spec.off || ""} on={spec.on || ""} at={base} /></div>;
   } else {
@@ -71,7 +89,7 @@ export const KitScene: React.FC<{ spec: KitSpec }> = ({ spec }) => {
     <AbsoluteFill>
       {top}
       {body}
-      {spec.stamp ? <div style={{ position: "absolute", left: 0, right: 0, top: 1260, textAlign: "center" }}><KStamp word={spec.stamp} at={spec.stampAt ?? base + 2} /></div> : null}
+      {spec.stamp && recipe !== "rivals" ? <div style={{ position: "absolute", left: 0, right: 0, top: 1260, textAlign: "center" }}><KStamp word={spec.stamp} at={spec.stampAt ?? base + 2} /></div> : null}
       {recipe !== "focus" && chips.length ? <div style={{ position: "absolute", left: 80, right: 80, top: 1330 }}><KChips labels={chips} times={[times.chips]} base={times.chips} size={32} /></div> : null}
     </AbsoluteFill>
   );

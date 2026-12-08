@@ -348,5 +348,12 @@
     "topic": "Top 3 risks of relying on memory for your business pricing and timings.",
     "hook_style": "top3",
     "status": "rejected"
+  },
+  {
+    "date": "2026-12-08",
+    "service": "lead_gen",
+    "topic": "A morning of scrolling Google Maps vs. a morning of billable hours.",
+    "hook_style": "comparison",
+    "status": "published"
   }
 ]

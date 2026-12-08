@@ -1,3 +1,3 @@
-- Rotate hook style: use **contrast** (1.44x) or **top3** (1.32x) next; pause **question** hooks (overused in last 5 posts).
-- Avoid repeating "WhatsApp enquiries" or "same questions" phrasing for chatbot — used in 3 of last 4 chatbot posts.
-- Posts must read like a developer showing real work, never an ad. No demos, samples, or niche-specific claims.
+- Hook style to try next: **contrast** (1.44x, n=4) or **curiosity** (1.25x, n=1) — rotate away from overused *question* and *comparison*.
+- Avoid: repeating "Top 3" (used Nov 28, Dec 3), "Static vs" comparisons (used Dec 5, 6, 7), animated-ads angles (lowest per-reach earnings).
+- Every post must read like a developer sharing real work, never an ad. No demos, samples, guarantees, or niche targeting.

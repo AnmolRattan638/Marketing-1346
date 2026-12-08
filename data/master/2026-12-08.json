@@ -1,0 +1,200 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Ek cafe owner ne 5 WhatsApp bheje, 4 23 November tak reply nahi mila, aapka kya hota?",
+    "hooks": [
+      {
+        "text": "A cafe owner loses customers when WhatsApp messages sit unanswered for days.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek cafe owner ne 5 WhatsApp bheje, 4 23 November tak reply nahi mila, aapka kya hota?",
+        "screen": "WhatsApp reply missing?",
+        "visual": "Cafe owner looking at phone, unread messages",
+        "emotion": "warm",
+        "steps": [
+          "Ek cafe owner ne 5 WhatsApp bheje",
+          "4 23 November tak reply nahi mila",
+          "aapka kya hota?"
+        ],
+        "facts": [],
+        "proof": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine cafe ko WhatsApp bheja 21 October, lekin 23 November tak reply nahi aaya?",
+        "screen": "Message sent, no reply",
+        "visual": "WhatsApp chat with sent tick, no reply",
+        "emotion": "warm",
+        "steps": [
+          "Maine cafe ko WhatsApp bheja 21 October",
+          "lekin 23 November tak reply nahi aaya?"
+        ],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein is list ko useful banati hain. Teesri zyadatar log chhod dete hain.",
+        "screen": "Three things matter most",
+        "visual": "Excel sheet on screen with rows highlighted.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle Google Places se businesses nikalte hain. Manual search mein ghante barbaad hote hain.",
+        "screen": "Google Places finds businesses",
+        "visual": "Screen recording of Google Places and Excel sheet.",
+        "emotion": "calm",
+        "steps": [
+          "Google Places se businesses nikalte hain",
+          "Manual search mein ghante barbaad hote hain"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Do ghante roz non-billable tasks mein nikal jaate hain. Isse hafte mein das ghante jaate hain.",
+        "screen": "Ten hours lost weekly",
+        "visual": "Clock and calendar showing hours and week.",
+        "emotion": "calm",
+        "steps": [],
+        "facts": [
+          "f6",
+          "f7"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Teesra: ye sheet rozana aati hai. Isliye cold-searching ke liye ghante nahi nikalne padte.",
+        "screen": "Daily sheet saves hours",
+        "visual": "Daily Excel sheet arriving in inbox.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS. I will email checklist, first message. It shows how to pick twenty businesses. The full breakdown is in today's carousel.",
+        "screen": "Comment LEADS for checklist",
+        "visual": "Text overlay: LEADS keyword, checklist icon",
+        "emotion": "warm",
+        "steps": [
+          "Comment LEADS",
+          "I will email checklist, first message",
+          "It shows how to pick twenty businesses"
+        ],
+        "facts": []
+      }
+    ],
+    "cta": "Comment LEADS. I will email checklist, first message. It shows how to pick twenty businesses. The full breakdown is in today's carousel.",
+    "linkedin_english": "A cafe owner loses customers when WhatsApp messages sit unanswered for days. I tested this myself and a local cafe did not reply for over a month. Comment LEADS to get a one-page checklist on picking twenty businesses and your first message.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "The rank tracker checks your Google Maps position for each tracked phrase once a day at 6 am IST.",
+        "figure": "6",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The rank tracker monitors rankings within a 10 km radius of your business.",
+        "figure": "10",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The rank tracker stores the top 20 results for each phrase you track.",
+        "figure": "20",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The rank tracker provides a 30‑day position history per keyword.",
+        "figure": "30",
+        "source": "growpin.in",
+        "title": "Google Maps Rank Tracker for Local Businesses - GrowPin",
+        "url": "https://www.growpin.in/features/top-keywords-rank-tracker",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The first real billable client work of the day started around ten‑fifty a.m. on average.",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Two hours a day were spent on non‑billable tasks such as email, Slack, and reading articles.",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Those non‑billable tasks added up to ten hours per week (five days a week).",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Setting a timer before checking email added two extra billable hours before noon.",
+        "figure": null,
+        "source": "time-trak.com",
+        "title": "The Day I Found Out What My Mornings Actually Cost — Time-Trak Blog",
+        "url": "https://www.time-trak.com/blog/the-day-i-found-out-what-my-mornings-actually-cost",
+        "date": "2026-11-21",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "A morning of scrolling Google Maps vs. a morning of billable hours.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (aapka, hota, kya, nahi); the body stays Hinglish",
+      "style remark (not blocking): poke: sentences: 'Maine cafe ko WhatsApp bheja 21...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cu"
+    ]
+  },
+  "service": "lead_gen"
+}

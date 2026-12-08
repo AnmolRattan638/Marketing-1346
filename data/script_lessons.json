@@ -292,7 +292,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 59,
+  "count": 60,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -438,7 +438,7 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 34,
+  "count": 35,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
@@ -566,7 +566,7 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 26,
+  "count": 27,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
@@ -1110,31 +1110,27 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 238,
+  "count": 240,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
     "on": "2026-12-08",
-    "mistake": "rehook: sentences: 'Log aksar ek zaroori cheez miss...' has 15 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
-   },
-   {
-    "on": "2026-12-08",
-    "mistake": "fix: sentences: 'Mera AI chatbot har WhatsApp message...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
-   },
-   {
-    "on": "2026-12-08",
     "mistake": "payoff: sentences: 'Isse aapke customers ko hamesha turant...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2026-12-08",
+    "mistake": "cta: sentences: 'I will send you a one-page...' has 15 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2026-12-08",
+    "mistake": "poke: sentences: 'Maine cafe ko WhatsApp bheja 21...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 63,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (hai, kiya, ko, nahi); the body stays Hinglish",
+  "count": 64,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aapka, hota, kya, nahi); the body stays Hinglish",
   "recent": [
-   {
-    "on": "2026-12-07",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aap, bhi, hain, ko); the body stays Hinglish"
-   },
    {
     "on": "2026-12-08",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hain, ko, mein); the body stays Hinglish"
@@ -1142,6 +1138,10 @@
    {
     "on": "2026-12-08",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, kiya, ko, nahi); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-08",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapka, hota, kya, nahi); the body stays Hinglish"
    }
   ]
  },
@@ -1222,7 +1222,7 @@
   ]
  },
  "other:the hook must be a statement with a stak": {
-  "count": 11,
+  "count": 12,
   "rule": "the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
   "recent": [
    {

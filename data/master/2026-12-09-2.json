@@ -1,0 +1,212 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Mera cafe reel sirf hello se start hota, viewers turant chala jate?",
+    "hooks": [
+      {
+        "text": "A cafe reel that starts with hello loses viewers in 1.5 seconds.",
+        "score": 11.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Mera cafe reel sirf hello se start hota, viewers turant chala jate?",
+        "screen": "Hello? Viewers Nikalte",
+        "visual": "Cafe owner phone, reel opens with 'Hello', viewers swipe away quickly",
+        "emotion": "warm",
+        "steps": [
+          "cafe reel start hello",
+          "viewers turant chala jate"
+        ],
+        "facts": [
+          "f1",
+          "f2"
+        ],
+        "example": null
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko cafe ko message kiya, lekin 23 November tak koi reply nahi aaya?",
+        "screen": "Message bheja, reply?",
+        "visual": "WhatsApp chat screenshot, message sent on 21 Oct, no reply by 23 Nov",
+        "emotion": "warm",
+        "steps": [
+          "cafe ko message kiya",
+          "koi reply nahi aaya"
+        ],
+        "facts": [],
+        "example": null,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen steps decide reel. Teesra step log miss kar dete hain.",
+        "screen": "Teen steps. Teesra sabse zaroori.",
+        "visual": "Text builds Teen steps then blurs the third step to hold attention.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "fix",
+        "line": "Pehla: 1.5 second mein hook, kyunki viewer rukta hai.",
+        "screen": "Hook 1.5 sec, viewer rukta",
+        "visual": "Timer overlay shows 1.5 seconds, highlight hook text",
+        "emotion": "warm",
+        "steps": [
+          "1.5 second hook",
+          "viewer rukta hai"
+        ],
+        "facts": [
+          "f1"
+        ],
+        "example": null
+      },
+      {
+        "beat": "payoff",
+        "line": "Doosra: Kyunki teen hooks hain, result dikhayein ya urgent sawal poochein.",
+        "screen": "Result dikhayein, urgent sawal",
+        "visual": "Screen shows result, then a question mark appears",
+        "emotion": "warm",
+        "steps": [
+          "teen hooks hain",
+          "result dikhayein",
+          "urgent sawal poochein"
+        ],
+        "facts": [
+          "f8"
+        ],
+        "example": null
+      },
+      {
+        "beat": "recap",
+        "line": "Teesra: bold fact bolna, kyunki viewer seekhta hai. Cafe reel bach jata hai.",
+        "screen": "Teesra: bold fact",
+        "visual": "Cafe owner reads a bold fact on camera; text shows the third step.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f8"
+        ],
+        "example": null
+      },
+      {
+        "beat": "cta",
+        "line": "Comment SCRIPT. I will DM a reel script checklist and fill in template. The full breakdown is in today's carousel.",
+        "screen": "Comment SCRIPT",
+        "visual": "Developer points to the comment box; the keyword SCRIPT appears in bold.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "example": null
+      }
+    ],
+    "cta": "Comment SCRIPT. I will DM a reel script checklist and fill in template. The full breakdown is in today's carousel.",
+    "linkedin_english": "A cafe reel that starts with hello loses viewers in 1.5 seconds. Most small businesses miss the hook, the result, and the bold third line. Comment SCRIPT and I will send you a checklist with the lines every business reel script needs and a fill-in template.",
+    "marketing": {
+      "keyword": "SCRIPT",
+      "gets": "a one-page checklist: the 5 lines every business reel script needs, and a fill-in template",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "The first 1.5 seconds decide whether someone watches or scrolls.",
+        "figure": "1.5",
+        "source": "techassistant.co.in",
+        "title": "Instagram Reels Algorithm 2026: Tips for Small Business",
+        "url": "https://www.techassistant.co.in/blogs/instagram-reels-algorithm-2026-indian-small-business-viral",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Viewers decide whether to stay within one to three seconds.",
+        "figure": "1 to 3",
+        "source": "pathwisehq.com",
+        "title": "Reels: hook in the first seconds Pathwise",
+        "url": "https://pathwisehq.com/learn/instagram-business/04-reels",
+        "date": "2026-11-04",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Scroll-triggered popups achieve a 5.37% overall conversion rate.",
+        "figure": "5.37%",
+        "source": "viewers.com",
+        "title": "Scroll-Triggered Popups vs Time-Delay Popups: Which Performs Better - Viewers.com",
+        "url": "https://viewers.com/scroll-triggered-vs-time-delay/",
+        "date": "2026-04-04",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Time-delay popups average a 4.42% conversion rate.",
+        "figure": "4.42%",
+        "source": "viewers.com",
+        "title": "Scroll-Triggered Popups vs Time-Delay Popups: Which Performs Better - Viewers.com",
+        "url": "https://viewers.com/scroll-triggered-vs-time-delay/",
+        "date": "2026-04-04",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Only 20–30% of readers reach the end of long-form blog posts (2,000+ words).",
+        "figure": "20–30%",
+        "source": "getsleek.io",
+        "title": "What Is Scroll Depth Tracking and Why It Matters Sleek Analytics",
+        "url": "https://getsleek.io/blog/what-is-scroll-depth",
+        "date": "2026-05-01",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A typical small-business AI automation uses three parts: a trigger, an AI model, and an action.",
+        "figure": "three",
+        "source": "amionyx.com",
+        "title": "AI Automation for Small Business in India: 9 Ideas Amionyx",
+        "url": "https://amionyx.com/blog/ai-automation-ideas-for-small-businesses-in-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Most small businesses need seven small workflows, each with a trigger, timing, owner, and stop rule.",
+        "figure": "seven",
+        "source": "be12media.com",
+        "title": "Marketing Automation Examples in India Be12 Media",
+        "url": "https://be12media.com/blog/marketing-automation-examples-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "The three strongest hooks are showing the finished result immediately, asking an urgent question, or stating a bold counter-intuitive fact.",
+        "figure": "three",
+        "source": "pathwisehq.com",
+        "title": "Reels: hook in the first seconds Pathwise",
+        "url": "https://pathwisehq.com/learn/instagram-business/04-reels",
+        "date": "2026-11-04",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "The 'Hello Guys' scroll trigger",
+    "service": "reel_scripts",
+    "keyword": "SCRIPT",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehla: 1.5 second mein hook, kyunki viewer rukta hai.\"",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (hota); the body stays Hinglish"
+    ]
+  },
+  "service": "reel_scripts",
+  "slot": "2"
+}

@@ -1,31 +1,36 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "stage": "brand new under 100 followers",
-  "followers": 8,
-  "summary": "Weakest area: hooks failing — 69% reel skip rate in first 3 seconds, last 7 Instagram posts zero engagement. Bio violates brand rules (niche, region, timeframe, free offer). LinkedIn growing but zero posts in 30 days.",
-  "guidance": "- Hook style to try next: **contrast** (1.44x, n=4) or **curiosity** (1.25x, n=1) — rotate away from overused *question* and *comparison*.\n- Avoid: repeating \"Top 3\" (used Nov 28, Dec 3), \"Static vs\" comparisons (used Dec 5, 6, 7), animated-ads angles (lowest per-reach earnings).\n- Every post must read like a developer sharing real work, never an ad. No demos, samples, guarantees, or niche targeting.",
+  "followers": 6,
+  "summary": "All platforms under 100 followers with near-zero engagement. Instagram bio violates brand rules (niche, region, pricing, timeframe, free offer). Reels lose 69% viewers in first 3 seconds. Learning loop data is low-confidence hints only.",
+  "guidance": "- Rotate hook styles: lead with contrast or question (highest hint scores), avoid overusing top3/comparison\n- Stop repeating \"Top 3\" and \"vs\" framings; they've appeared 5+ times in two weeks\n- First 3 seconds of reels must stop the scroll: open with a visible problem or blunt observation, no logo/name intro\n- Every post reads like a developer noting a real pattern, never a pitch; no guarantees, no demos, no invented stats\n- Bio must be fixed: remove niches, Himachal mention, Rs 1499/24 hrs, and free site check (only allowed in website posts)",
   "instructions": {
-    "research": "List 5 common frustrations freelancers/agencies voice online about finding local business clients (time wasted, stale lists, no contact details).",
-    "analysis": "Note: lead_gen service scores 1.48x median; mistake angle 1.21x (n=13). Use mistake/contrast framing for today's LocalSignal post.",
-    "writer": "Open with 'Freelancers' or 'Agencies'. Use contrast hook: manual research vs filterable sheet. Describe sheet generally: Google Places data, contact details, review counts, website checks, newly opened. No niche examples. End with 'pay after approval' + DM for honest fit check.",
-    "image": "Desk-glow style (1.44x) — clean spreadsheet screenshot on laptop with warm light, no logos, text overlay: 'Manual list → Filterable sheet'.",
-    "video": "Skip reel today — 69% first-3s drop. If video needed, use retention-v2 structure (0.85x, n=5) with immediate visual contrast in frame 1."
+    "research": "List 5 common SEO blog writing pains for Indian small businesses (e.g., no time to write, don't know keywords, inconsistent posting, content doesn't rank, hire agencies too expensive). Keep it general across industries.",
+    "analysis": "With <100 followers, treat all pattern scores as noise. Do not optimise for any single hook/style yet; just avoid the formats that have visibly flopped (reels with 70%+ skip rate, static images with 0 reach).",
+    "writer": "Write one SEO blog writing post using a contrast hook: show the gap between 'posting randomly' and 'publishing with keyword intent'. No promises of rankings/traffic. End with 'pay after approval' + DM for honest fit check.",
+    "image": "Use a desk-glow or silhouette style shot of your screen showing a keyword planner or content calendar (blurred text). No client logos, no 'before/after' claims. Caption continues the developer-voice note.",
+    "video": "If filming a reel, script the first 3 seconds as a tight shot: you scrolling a blank blog draft, muttering 'another week, zero posts'. Cut to calendar view. No talking head intro. Target 15-20s total."
   },
   "manual_tips": [
-    "Update Instagram bio: remove niches (hotels, cafes, gyms, homestays), region (Himachal), timeframe (24 hrs), and free site check offer — keep only 'Websites, chatbots, AI ads, lead gen for small businesses across India. Pay after approval. DM to chat.'",
-    "Comment thoughtfully on 5 LinkedIn posts by Indian freelancers/agencies discussing client acquisition struggles — no self-promo.",
-    "Send 3 connection requests on LinkedIn to Indian freelancers who post about lead generation, with a brief note: 'Building LocalSignal for local leads — would value your perspective.'"
+    "Update Instagram bio to: 'Freelance web developer • Websites • AI chatbots • AI animated ads • Lead gen • SEO blogs • India-wide • Pay after approval • DM for honest advice'",
+    "Spend 15 min commenting on 5 LinkedIn posts by Indian small business owners (cafes, gyms, clinics, D2C) about content consistency struggles — no selling, just empathy",
+    "Reply to 3 Instagram Stories from local business accounts (any city) asking about their blog/content routine; keep it conversational"
   ],
   "weak_signals": [
     {
       "id": "zero_engagement_streak",
       "platform": "instagram",
-      "detail": "the last 7 settled posts got zero likes, comments, shares and saves"
+      "detail": "the last 9 settled posts got zero likes, comments, shares and saves"
+    },
+    {
+      "id": "follower_stall",
+      "platform": "instagram",
+      "detail": "10 posts in 7 days and followers changed by -1"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 69% of viewers in the first 3 seconds across 17 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 69% of viewers in the first 3 seconds across 18 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
@@ -45,7 +50,7 @@
     {
       "id": "zero_engagement_streak",
       "platform": "bluesky",
-      "detail": "the last 9 settled posts got zero likes, comments, shares and saves"
+      "detail": "the last 10 settled posts got zero likes, comments, shares and saves"
     },
     {
       "id": "follower_stall",

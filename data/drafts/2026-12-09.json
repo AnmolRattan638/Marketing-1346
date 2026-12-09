@@ -1,0 +1,755 @@
+{
+  "id": "2026-12-09-2c09e3",
+  "date": "2026-12-09",
+  "created_at": "2026-12-09T15:56:59+00:00",
+  "status": "pending",
+  "service": "seo_blogs",
+  "topic": "The 'I'll do it this weekend' loop",
+  "idea_id": null,
+  "problem_id": "lack-of-time-to-create-content",
+  "angle_type": "comparison",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "lack-of-time-to-create-content",
+    "angle_type": null,
+    "hook_style": "contrast"
+  },
+  "hooks": [
+    {
+      "style": "comparison",
+      "text": "Sunday plans a blog, Monday site still empty?"
+    },
+    {
+      "style": "question",
+      "text": "Entrepreneurs: Want a weekly blog without spending evenings?"
+    },
+    {
+      "style": "myth",
+      "text": "Founders: Myth—writing steals time. Fact—content automates replies."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "comparison",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "97% of small business owners admit to working weekends.",
+        "figure": "97%",
+        "source": "blog.magicteams.ai",
+        "title": "How to Stop Working Weekends as a Founder (Without Dropping the Ball)",
+        "url": "https://blog.magicteams.ai/blog/how-to-stop-working-weekends-as-a-founder/",
+        "date": "2026-06-21",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "33% of small business owners work more than 50 hours per week.",
+        "figure": "33%",
+        "source": "blog.magicteams.ai",
+        "title": "How to Stop Working Weekends as a Founder (Without Dropping the Ball)",
+        "url": "https://blog.magicteams.ai/blog/how-to-stop-working-weekends-as-a-founder/",
+        "date": "2026-06-21",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "25% of small business owners work more than 60 hours per week.",
+        "figure": "25%",
+        "source": "blog.magicteams.ai",
+        "title": "How to Stop Working Weekends as a Founder (Without Dropping the Ball)",
+        "url": "https://blog.magicteams.ai/blog/how-to-stop-working-weekends-as-a-founder/",
+        "date": "2026-06-21",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "87% of entrepreneurs reported anxiety, depression, or burnout.",
+        "figure": "87%",
+        "source": "blog.magicteams.ai",
+        "title": "How to Stop Working Weekends as a Founder (Without Dropping the Ball)",
+        "url": "https://blog.magicteams.ai/blog/how-to-stop-working-weekends-as-a-founder/",
+        "date": "2026-06-21",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Over 60% of small business owners report high stress levels affecting their health.",
+        "figure": "over 60%",
+        "source": "pxconsulting.in",
+        "title": "Founder Productivity: Running a Business Without Burning Out - PX Consulting",
+        "url": "https://pxconsulting.in/founder-productivity-running-a-business-without-burning-out/",
+        "date": "2026-02-25",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Nearly 40% of small business owners say their business negatively impacts personal relationships.",
+        "figure": "nearly 40%",
+        "source": "pxconsulting.in",
+        "title": "Founder Productivity: Running a Business Without Burning Out - PX Consulting",
+        "url": "https://pxconsulting.in/founder-productivity-running-a-business-without-burning-out/",
+        "date": "2026-02-25",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The average MSME founder works 60-70 hours per week.",
+        "figure": "60-70",
+        "source": "pxconsulting.in",
+        "title": "Founder Productivity: Running a Business Without Burning Out - PX Consulting",
+        "url": "https://pxconsulting.in/founder-productivity-running-a-business-without-burning-out/",
+        "date": "2026-02-25",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Weekend tuition is a suitable part-time business idea that can be run on weekends.",
+        "figure": null,
+        "source": "growthlife.in",
+        "title": "35 Small Business Ideas in India (2026 List) GrowthLife",
+        "url": "https://growthlife.in/small-business-ideas-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "The 'I'll do it this weekend' loop"
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗦𝗨𝗡𝗗𝗔𝗬 𝗣𝗟𝗔𝗡𝗦 𝗔 𝗕𝗟𝗢𝗚, 𝗠𝗢𝗡𝗗𝗔𝗬 𝗘𝗡𝗤𝗨𝗜𝗥𝗜𝗘𝗦 𝗦𝗧𝗜𝗟𝗟 𝗠𝗜𝗦𝗦𝗜𝗡𝗚?\n→ 𝗕𝗟𝗢𝗚 likhne ka time nahi milta? Delegate karo, Sunday set karo.\n→ Café, salon ya clinic – sabke liye simple 𝗦𝗖𝗛𝗘𝗗𝗨𝗟𝗘.\n→ Consistent 𝗦𝗘𝗢 blogs answer queries, keep site fresh.\nComment 𝗕𝗟𝗢𝗚 and I’ll DM you to discuss how it fits your business. 📩\n\n#SmallBusinessIndia #IndianBusiness #WebsiteTips #SEO",
+    "linkedin": "I send one follow-up after a day or two, then one last one after three days.\n\nA business owner replied to my first message and went quiet. I felt the urge to write again the next morning. Instead, I waited.\n\nI sent one follow-up after two days. There was no reply.\n\nI sent one last message on day three. Then I stopped.\n\nFaster follow-ups add pressure when an owner needs space to decide. Every message after the last one costs more trust than it can win. I learned that silence is not a no, and pushing harder does not win trust.\n\nNow I follow the rule and let the owner decide in their own time. What do you do when a lead goes quiet?",
+    "bluesky": "𝗦𝗨𝗡𝗗𝗔𝗬 𝗣𝗟𝗔𝗡𝗦 𝗔 𝗕𝗟𝗢𝗚, 𝗠𝗢𝗡𝗗𝗔𝗬 𝗘𝗡𝗤𝗨𝗜𝗥𝗜𝗘𝗦 𝗦𝗧𝗜𝗟𝗟 𝗠𝗜𝗦𝗦𝗜𝗡𝗚?\n→ 𝗕𝗟𝗢𝗚 writing takes time, let a specialist handle it.\n→ Set a 𝗦𝗖𝗛𝗘𝗗𝗨𝗟𝗘: brief Sunday, get Monday-ready post.\nComment 𝗕𝗟𝗢𝗚 to discuss your needs."
+  },
+  "replies": [
+    {
+      "if_they_say": "How much?",
+      "reply": "Hi, thanks for reaching out. I write monthly SEO blogs that answer real customer questions. What action do you want readers to take – call, WhatsApp, or book a service? Packages run INR 1,499 to 3,999 per month, and you pay only after you approve the work. Shall I send a quick outline?"
+    },
+    {
+      "if_they_say": "Do you do this for my kind of business?",
+      "reply": "Hi, thanks for your message. I help small businesses like boutiques, cafes, gyms, salons get fresh website content with SEO‑focused blogs. What are the top three questions your customers ask you? That will shape the first article."
+    },
+    {
+      "if_they_say": "Can you start this week?",
+      "reply": "Hi, thanks for the interest. I start by getting a brief of what you sell and the common questions your customers ask. I draft the post, you review, then we publish. If you share the brief this weekend, the first article can be ready by next Monday. Does that timeline work for you?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with a deep‑blue‑violet glow, a white ceramic coffee mug steaming, and a cream sticky note with a hand‑drawn sun and checkmark; laptop and mug fill the upper two‑thirds, shot from a slight high angle, leaving a calm lower 40% for headline; cool blue rim light outlines the laptop, while a warm spill from a desk lamp highlights the mug, casting shadows on a dark indigo desk; dark indigo wood desk, scattered paper edges, and a blurred office background with faint dust; deep indigo with violet accent, conveying focused quiet productivity; 85mm lens at f/1.8, shallow depth isolates laptop and mug, showing brushed metal edges, glass reflections, and dust motes. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-09.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "lack-of-time-to-create-content",
+      "angle_type": "contrast",
+      "style": "bold",
+      "headline": "Sunday's plan. Monday's empty site.",
+      "highlight": [
+        "empty site"
+      ],
+      "sub": "Daily operations usually win over the blog.",
+      "cta": "Comment \"BLOG\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "silhouette"
+  },
+  "carousel": {
+    "flavor": "question-hook",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-09.jpg",
+      "data/media/2026-12-09-s2.jpg",
+      "data/media/2026-12-09-s3.jpg",
+      "data/media/2026-12-09-s4.jpg",
+      "data/media/2026-12-09-s5.jpg",
+      "data/media/2026-12-09-s6.jpg"
+    ],
+    "alts": [
+      "Sunday plans a blog, Monday site still empty?",
+      "Slide 2 of 6: The gap steals your visibility each week.. While you focus on orders, the missing blog leaves customers without answers and your site loses chances to be found.",
+      "Slide 3 of 6: It also adds extra work for you.. You end up answering the same questions on WhatsApp or phone, taking time away from serving new customers.",
+      "Slide 4 of 6: Let a specialist handle the writing.. A professional SEO writer researches keywords, crafts the post, and delivers it ready to publish, so you skip the Sunday scramble.",
+      "Slide 5 of 6: Use a simple monthly rhythm to keep posts flowing.. At the start of each month give a short brief, receive a batch of ready SEO‑optimized posts by mid month, then publish them on Sundays for your business across India.",
+      "Slide 6 of 6: Comment BLOG. Drop a comment and I’ll DM you a one‑page checklist: 12 common customer questions and how to turn each into a blog post."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Sunday plans a blog, Monday site still empty?",
+        "body": "Do you often promise a fresh post on Sunday but see nothing on Monday?"
+      },
+      {
+        "role": "problem",
+        "headline": "The gap steals your visibility each week.",
+        "body": "While you focus on orders, the missing blog leaves customers without answers and your site loses chances to be found."
+      },
+      {
+        "role": "problem",
+        "headline": "It also adds extra work for you.",
+        "body": "You end up answering the same questions on WhatsApp or phone, taking time away from serving new customers."
+      },
+      {
+        "role": "solution",
+        "headline": "Let a specialist handle the writing.",
+        "body": "A professional SEO writer researches keywords, crafts the post, and delivers it ready to publish, so you skip the Sunday scramble."
+      },
+      {
+        "role": "solution",
+        "headline": "Use a simple monthly rhythm to keep posts flowing.",
+        "body": "At the start of each month give a short brief, receive a batch of ready SEO‑optimized posts by mid month, then publish them on Sundays for your business across India."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment BLOG",
+        "body": "Drop a comment and I’ll DM you a one‑page checklist: 12 common customer questions and how to turn each into a blog post."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a dark silhouette from behind, hands on a matte‑black laptop with brushed‑metal edges, a faint deep‑blue rim outlines the figure; silhouette in upper 55% from a high angle, lower 45% dim space for overlay; cool left key light casts indigo shadows, thin violet rim highlights the silhouette, soft glow from a translucent void shaped like an empty blog page hovers above the laptop, releasing particles; foreground a sleek metal desk with scattered empty white folders, midground silhouette and void, background deep indigo wall with faint network lines and floating specks; deep indigo base, deep‑blue accent, violet highlights, conveying urgent focus; 85mm lens at f/1.8, shallow depth of field keeps silhouette sharp, brushed‑metal reflections and fine dust caught in the glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "A dark silhouette of a freelancer at a matte‑black desk, hands on a brushed‑metal laptop with a soft violet screen glow and a sleek smartphone in the right hand pulsing a deep‑blue notification halo, silhouette in upper 55% seen from slight high angle, leaving calm dim lower 45% for text; cool left key light casts indigo wash and thin violet rim on shoulders, subtle shadows on desk; foreground scattered sticky‑note squares and a ceramic mug, midground a thin stack of printed blog drafts and a small fern, background deep indigo wall with faint violet network lines and drifting particles; palette deep indigo with deep blue accent, focused yet slightly overwhelmed mood; shot with 85 mm at f/1.8, shallow depth of field, brushed metal texture and fine dust motes catching glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a matte-black laptop with a glowing indigo screen, brushed keyboard lit by a deep‑blue backlight, and a stylus hovering as a feather‑shaped pen; the laptop and pen fill the upper 55% of the frame, shot from an eye‑level angle leaving the lower 45% as a calm area for overlay text; front‑left key light washes the scene in blue, a violet rim outlines the dark silhouette of the writer’s back, casting shadows; a brushed‑steel desk holds a ceramic mug and paper stack, the background recedes into an indigo wall with sheen; indigo base, soft blue accent, violet hints, conveying calm confidence; 85mm lens at f/1.8, shallow depth of field keeps laptop and pen razor‑sharp, metal surface shows dust catching the glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "On a brushed‑metal desk, a matte‑black laptop with a softly glowing indigo screen sits beneath a dark silhouette seen from behind, hands resting on the keyboard; a circular rhythm ring with three luminous blue‑violet nodes floats above the laptop, representing a monthly flow; the subject fills the upper 55% of the frame in an eye‑level view, leaving a calm dark lower area for overlay; key light from the left in cool blue and a violet rim light outline the silhouette, casting soft shadows, while fine dust particles catch the glow; behind, a deep indigo wall provides a smooth backdrop; palette of deep indigo, soft blue, violet accent conveys organized relief; shot with an 85mm lens at f/1.8, shallow depth of field highlights brushed‑metal texture and crisp foreground. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "manual_reel",
+  "linkedin_format": "text",
+  "linkedin_mode": "story",
+  "linkedin_topic": "follow-up-rule",
+  "video": {
+    "hook_first_3s": "Blog empty again? + Kaam itna hai ki likhne ka time hi nahi milta?",
+    "concept": "A small business owner watches a blank blog draft, clicks to request a writer, receives a ready post, publishes it, and the scene loops back to the initial empty‑blog question.",
+    "parts": [
+      {
+        "time": "0-10s",
+        "voiceover": "Kaam itna hai ki likhne ka time hi nahi milta?",
+        "story": "Hands scroll a blank dark‑mode blog draft; cold blue screen glows. A click changes light to warm gold, a polished blog title and intro appear instantly.",
+        "flow_prompt": "A deeply relatable non-commercial indie-film style cinematic micro-story for 'AR Designs', shot on ARRI Alexa Mini LF with a 100mm Macro Anamorphic lens, 4K resolution, 60fps, Kodak Vision3 500T film emulation with rich halation, a warm 3200K tungsten architectural desk lamp casting soft diffused shadows, in a minimalist white workspace with a Nordic oak wood desk, featuring a Space Silver MacBook Pro.\n[00:00-00:03 / Story 0-3s] Locked-off architectural wide shot on a 35mm anamorphic lens at f/2.8 opens on a Nordic oak desk where a Space Silver MacBook Pro glows with cold blue light from a blank dark-mode blog draft. A blurred fingertip scrolls, hovers above trackpad. Rack-focus from screen pixels to glass reflection on an 85mm macro lens at f/1.4 shifts depth as finger presses down. Micro-dolly push-in on a 50mm anamorphic lens at f/2.0 tightens on screen. Brushed aluminium reflects pixels, crisp glass reflections capture fingertip, and volumetric dust motes hang still.\n[00:03-00:06 / Story 3-6s] Horizontal slider tracking shot on a 50mm anamorphic lens at f/2.0 follows a trackpad swipe that snaps the screen from cold blue to warm 3200K tungsten gold from matte-white architectural lamp. A polished blog title and intro appear instantly. Slow gimbal ease-out on a 100mm macro anamorphic lens at f/2.0 reveals warm desk. Slight tilt-up with centre razor-sharp focus on an 85mm macro lens at f/1.4 centres text as heading snaps bold and paragraph tidies into clean lines. Rich halation rings lamp and volumetric dust motes dance in air.\n[00:06-00:08 / Story 6-8s] Crane-style pull-back on a 35mm anamorphic lens at f/2.8 widens to show full desk as a blurred fingertip rests on Nordic oak wood beside Space Silver MacBook Pro. Screen glows warm gold with completed intro under matte-white architectural lamp. Macro probe-lens tracking shot on a 100mm macro anamorphic lens at f/2.0 follows matte-white brief card sliding into frame. Brushed aluminium gleams under 3200K tungsten light, crisp glass reflections capture card’s edge, and soft moving shadows stretch across desk as volumetric dust motes settle slowly.\n[00:08-00:10 / Story 8-10s] Locked-off architectural wide shot on a 50mm anamorphic lens at f/2.0 holds the warm final frame as the cursor blinks once beside the intro paragraph on the Space Silver MacBook Pro. The matte-white architectural lamp remains the only light on the Nordic oak desk. Overhead top-down glide on a 35mm anamorphic lens at f/2.8 glides toward the empty brief card. Rich halation surrounds the lamp, creamy bokeh softens the metal studio microphone, and volumetric dust motes drift slowly toward the frame edge.\nAudio & Voiceover Sync: A tense silence opens the clip. A warm conversational voice asks the question, followed by a single heavy key click. A crisp trackpad swipe and subtle studio light-switch click mark the turn. Rhythmic ASMR mechanical keystrokes build, then stop. A relieved exhale arrives as a warm lo-fi ambient synth pad sustains. A lingering vinyl tail fades into silence. Warm, conversational, like a friend sharing a secret voiceover: \"Kaam itna hai ki likhne ka time hi nahi milta?\"",
+        "beat_sheet": "[00:00 - 00:01] Frame 1-60: The Cold Open\nVisual: On a Nordic oak wood desk, a Space Silver MacBook Pro glows with cold blue light from a blank dark-mode blog draft. Brushed aluminium reflects harsh screen pixels. A matte-white architectural lamp stands idle beside a metal studio microphone. Crisp glass reflections show only a blurred fingertip scrolling. Volumetric dust motes hang still. Tense silence fills the room.\nStory Feel: Dabav mehsoos ho raha hai, shuruat kaise karein samajh nahi aata.\nCamera & Lens: Locked-off architectural wide shot on a 35mm anamorphic lens at f/2.8, holding the cold blue frame steady.\nAudio Cue: A tense silence. No dialogue yet.\n\n[00:01 - 00:02] Frame 61-120: The Hovering Finger\nVisual: The Space Silver MacBook Pro screen remains cold blue, showing the empty dark-mode blog draft with a blinking cursor. A blurred fingertip hovers above the trackpad, casting soft moving shadows on the Nordic oak desk. The matte-white architectural lamp emits no glow yet. Crisp glass reflections capture the fingertip’s hesitation. Rich halation begins to fringe the screen edges.\nStory Feel: Kaam bohot hai, likhne ka time kahan se nikalun samajh nahi aata.\nCamera & Lens: Rack-focus from the screen pixels to the glass reflection on an 85mm macro lens at f/1.4, shifting depth softly.\nAudio Cue: A warm, conversational voice asks: Kaam itna hai ki likhne ka time hi nahi milta? A single heavy key click follows.\n\n[00:02 - 00:03] Frame 121-180: The Moment Before\nVisual: Cold blue still dominates the Nordic oak desk. The blurred fingertip presses down on the trackpad but nothing changes yet. The Space Silver MacBook Pro screen shows only the blank draft. Brushed aluminium reflects the harsh blue glare. Crisp glass reflections hold the fingertip’s tension. Volumetric dust motes wait in the still air.\nStory Feel: Umeed hai ki kuch ho jaye, par abhi kuch nahi hua.\nCamera & Lens: Micro-dolly push-in on a 50mm anamorphic lens at f/2.0, tightening on the frozen screen.\nAudio Cue: A single heavy key click echoes. The tense silence holds for one more beat.\n\n[00:03 - 00:04] Frame 181-240: The Light Switches\nVisual: A crisp trackpad swipe triggers the change: the cold blue screen light snaps to warm 3200K tungsten gold from the matte-white architectural lamp. A polished blog title and intro paragraph appear instantly on the dark-mode page. Brushed aluminium reflects the new gold glow. Volumetric dust motes begin to dance in the lamp light.\nStory Feel: Rahat milti hai, jaise koi bojh halka ho gaya.\nCamera & Lens: Horizontal slider tracking shot alongside the cursor on a 50mm anamorphic lens at f/2.0, following the light shift.\nAudio Cue: A crisp trackpad swipe. A subtle studio light-switch click. The cold blue hum cuts out.\n\n[00:04 - 00:05] Frame 241-300: Gold Fills the Frame\nVisual: Warm 3200K tungsten light now fills the Nordic oak desk, casting soft diffused shadows around the Space Silver MacBook Pro. The screen shows the finished blog title and intro, with a small emblem reading “Draft ready.” Rich halation rings the lamp. Soft lens flare touches the edge of the glass. Dust motes float visibly.\nStory Feel: Ab kuch bhi possible lag raha hai, dil halka hua.\nCamera & Lens: Slow gimbal ease-out on a 100mm macro anamorphic lens at f/2.0, revealing the warm desk surface.\nAudio Cue: Rhythmic ASMR mechanical keystrokes begin softly. A warm lo-fi ambient synth pad fades in underneath.\n\n[00:05 - 00:06] Frame 301-360: The Paragraph Settles\nVisual: On the Space Silver MacBook Pro screen, a heading snaps into bold type and the paragraph beneath tidies itself into clean short lines. Brushed aluminium reflects the crisp text. The 3200K lamp casts a golden glow over the Nordic oak desk. Volumetric dust motes drift in slow motion. Creamy bokeh blurs the metal studio microphone in the background.\nStory Feel: Likhta hua dekhta hoon, jaise koi saath de raha ho.\nCamera & Lens: Slight tilt-up with the centre in razor-sharp focus on an 85mm macro lens at f/1.4, centring the text.\nAudio Cue: Rhythmic ASMR mechanical keystrokes continue. The warm lo-fi ambient synth pad swells gently.\n\n[00:06 - 00:07] Frame 361-420: Hand Begins to Relax\nVisual: The blurred fingertip rests on the Nordic oak desk beside the Space Silver MacBook Pro. The screen glows warm gold with the completed intro. Crisp glass reflections show the room’s soft light. A matte-white architectural lamp bathes the scene in 3200K tungsten warmth. Volumetric dust motes settle slowly in the golden air.\nStory Feel: Ab darr nahi hai, bas shuru karna hai.\nCamera & Lens: Crane-style pull-back on a 35mm anamorphic lens at f/2.8, widening to show the full desk.\nAudio Cue: The keystrokes stop. A relieved exhale is heard. The warm lo-fi ambient synth pad holds steady.\n\n[00:07 - 00:08] Frame 421-480: Setup for the Brief\nVisual: The hand slides a matte-white brief card into the frame beside the Space Silver MacBook Pro. The screen still shows the warm gold blog draft. Brushed aluminium gleams under the 3200K lamp. Crisp glass reflections capture the card’s edge. Soft moving shadows stretch across the Nordic oak desk as the hand prepares to write.\nStory Feel: Ab aage badhna hai, likhna shuru karna hai.\nCamera & Lens: Macro probe-lens tracking shot on a 100mm macro anamorphic lens at f/2.0, following the card’s edge.\nAudio Cue: A warm lo-fi ambient synth pad continues. A soft paper rustle suggests the brief card being placed.\n\n[00:08 - 00:09] Frame 481-540: Cursor Blinks Ready\nVisual: The Space Silver MacBook Pro holds the finished blog post under warm 3200K tungsten light. The cursor blinks once beside the intro paragraph. Rich halation surrounds the matte-white architectural lamp. Creamy bokeh softens the metal studio microphone. Volumetric dust motes drift lazily in the golden glow.\nStory Feel: Sab theek hai, ab bas publish karna baki hai.\nCamera & Lens: Locked-off architectural wide shot on a 50mm anamorphic lens at f/2.0, holding the warm final frame.\nAudio Cue: The warm lo-fi ambient synth pad sustains. A lingering vinyl tail begins to fade at the very end.\n\n[00:09 - 00:10] Frame 541-600: Tail into Silence\nVisual: The warm 3200K tungsten lamp remains the only light on the Nordic oak desk. The Space Silver MacBook Pro shows the completed post, ready for the next step. Crisp glass reflections hold the room’s calm. Volumetric dust motes drift slowly toward the frame edge. Soft moving shadows stretch across the brushed aluminium surface, setting up the brief form.\nStory Feel: Ab aage kya hoga, pata hai bas shuru karna hai.\nCamera & Lens: Overhead top-down glide on a 35mm anamorphic lens at f/2.8, gliding toward the empty brief card.\nAudio Cue: The warm lo-fi ambient synth pad fades out completely. Silence returns, matching the opening beat."
+      },
+      {
+        "time": "10-20s",
+        "voiceover": "Ek simple brief, aur likha hua milta hai.",
+        "story": "A hand opens a brief form, types key points, hits send. Instantly a draft fills the page, the writer’s text aligns, and the hand relaxes.",
+        "flow_prompt": "Continuing the non-commercial indie-film style cinematic micro-story for 'AR Designs', shot on ARRI Alexa Mini LF with a 100mm Macro Anamorphic lens, 4K resolution, 60fps, Kodak Vision3 500T film emulation with rich halation, a warm 3200K tungsten architectural desk lamp casting soft diffused shadows, in a minimalist white workspace with a Nordic oak wood desk, featuring a Space Silver MacBook Pro.\n[00:00-00:03 / Story 10-13s] A micro-dolly push-in on a 50mm anamorphic lens at f/2.0 opens on the Space Silver MacBook Pro resting on a Nordic oak wood desk, where a cursor blinks beside a stiff intro paragraph under cold blue screen light. A fingertip enters to open a brief form, tracked by a horizontal slider on an 85mm macro lens at f/1.4 as key points are typed into a selection box reading 'Write about sustainable home design.' Rich halation, brushed aluminium, and volumetric dust motes fill the frame.\n[00:03-00:06 / Story 13-16s] A slow gimbal ease-out on a 100mm macro anamorphic lens at f/2.0 captures the hand hitting send, collapsing the form into a clean slate as the screen shifts from cold blue to warm tungsten gold. Then a slight tilt-up on a 50mm anamorphic lens at f/2.0 keeps the centre razor-sharp while a draft instantly fills the page with clear headings and short paragraphs beside a clean search results page, illuminated by a 3200K tungsten lamp with crisp glass reflections.\n[00:06-00:08 / Story 16-18s] A macro probe-lens tracking shot on an 85mm macro lens at f/1.4 glides over the screen as the writer's text aligns itself, a heading typing into place while the paragraph underneath tidies. Warm 3200K tungsten light fills the workspace with soft lens flare on the edge of the glass, and a crane-style pull-back on a 35mm anamorphic lens at f/2.8 reveals the hand resting relaxed beside a sleek studio microphone on the Nordic oak desk.\n[00:08-00:10 / Story 18-20s] A locked-off architectural wide shot on a 50mm anamorphic lens at f/2.0 holds the warm final frame as the cursor blinks once beside the intro paragraph on the Space Silver MacBook Pro. The matte-white architectural lamp remains the only light on the Nordic oak desk, with volumetric dust motes drifting in the golden light and creamy bokeh softening the background, setting up the published badge and traffic stats for the next clip.\nAudio & Voiceover Sync: Tense silence opens the clip, followed by a single heavy key click and a crisp trackpad swipe. Rhythmic ASMR mechanical keystrokes build as the brief is typed, then a decisive delete-key thud marks the clean slate. A warm lo-fi ambient synth pad swells as the draft appears, softening into a relieved exhale, and ends with a lingering vinyl tail fading back into silence. Intimate, grounded, conversational, like a friend voiceover: \"Ek simple brief, aur likha hua milta hai.\"",
+        "beat_sheet": "[00:10 - 00:11] Frame 1-60: The Stiff Open\nVisual: Space Silver MacBook Pro sits on a Nordic oak wood desk, cursor blinking once beside a single stiff intro paragraph on the dark-mode screen. Cold blue screen glow hits the matte-white architectural lamp base and a fingertip entering from the right. Warm 3200K tungsten light mixes with brushed aluminium chassis, crisp glass reflections, and volumetric dust motes.\nStory Feel: Kuchh khaas likhna hai, par shuruat nahi ho rahi.\nCamera & Lens: Micro-dolly push-in slowly tightens on the MacBook Pro screen and blinking cursor beside the stiff intro paragraph, shot on a 50mm anamorphic lens at f/2.0.\nAudio Cue: Tense silence, then a single heavy key click.\n\n[00:11 - 00:12] Frame 61-120: Opening the Brief\nVisual: Fingertip taps to open a brief form overlay on the Space Silver MacBook Pro screen. A selection box appears with empty fields under harsh cold blue screen light. The matte-white architectural lamp casts soft diffused shadows across the Nordic oak desk, while rich halation glows around the lamp arm and crisp glass reflections shift.\nStory Feel: Form kholna hai, shabdon ko sahi jagah dena hai.\nCamera & Lens: Rack-focus shifts from the screen pixels forming the brief form to the fingertip's reflection in the glass, captured on a 35mm anamorphic lens at f/2.8.\nAudio Cue: Crisp trackpad swipe.\n\n[00:12 - 00:13] Frame 121-180: Typing Key Points\nVisual: Fingertip types key points into the brief form, words appearing inside a small selection box that reads 'Write about sustainable home design' in six words. Rhythmic mechanical keystrokes echo as cold blue light illuminates the Space Silver MacBook Pro brushed aluminium edges. Soft lens flare appears on the edge of the glass screen.\nStory Feel: Chhote chhote points, jaise dimaag se kagaz par utar rahe hon.\nCamera & Lens: Horizontal slider tracking shot moves alongside the cursor as each key press appears in the selection box, filmed with an 85mm macro lens at f/1.4.\nAudio Cue: Rhythmic ASMR mechanical keystrokes.\n\n[00:13 - 00:14] Frame 181-240: Rejecting the Draft\nVisual: Hand hits send and the brief form collapses into a clean slate. The screen blinks from cold blue to warm tungsten gold as the matte-white architectural lamp brightens. A decisive delete-key thud removes the stiff intro paragraph, leaving empty space beside a blinking cursor on the Space Silver MacBook Pro.\nStory Feel: Purana draft mita diya, ab naye tareeke ka intezar.\nCamera & Lens: Slow gimbal ease-out pulls back, form collapses and screen shifts from cold blue to warm tungsten gold, on a 100mm macro anamorphic lens at f/2.0.\nAudio Cue: Decisive delete-key thud.\n\n[00:14 - 00:15] Frame 241-300: Draft Appears\nVisual: Instantly a draft fills the page with clear headings and short paragraphs taking shape on the dark-mode page beside a clean search results page. Warm 3200K tungsten light replaces the cold blue screen glow as the hand relaxes on the Nordic oak desk next to a sleek studio microphone.\nStory Feel: Jaadui nahi, bas sahi shabd sahi jagah par.\nCamera & Lens: Slight tilt-up keeps centre in razor-sharp focus as draft fills page and paragraphs align under warm tungsten light, on a 50mm anamorphic lens at f/2.0.\nAudio Cue: Warm lo-fi ambient synth pad begins.\n\n[00:15 - 00:16] Frame 301-360: Text Aligns\nVisual: The writer's text aligns itself as a heading is typed and the paragraph underneath tidies into place. Crisp glass reflections ripple across the Space Silver MacBook Pro screen while volumetric dust motes drift in the golden lamp light. Creamy bokeh softens the sleek studio microphone in the background.\nStory Feel: Likhwa liya, ab bas publish karna baki hai.\nCamera & Lens: Macro probe-lens tracking shot glides over the screen as heading types itself and paragraph underneath tidies into place, using an 85mm macro lens at f/1.4.\nAudio Cue: Rhythmic ASMR mechanical keystrokes soften into a stop.\n\n[00:16 - 00:18] Frame 361-480: Hand Relaxes\nVisual: Hand rests relaxed beside the sleek studio microphone on the Nordic oak desk, fingers open and still. Warm tungsten light fills the workspace with soft lens flare on the edge of the glass screen. The cursor blinks once beside the completed intro paragraph on the Space Silver MacBook Pro.\nStory Feel: Kaam hua, ab saans lene ka waqt hai.\nCamera & Lens: Crane-style pull-back reveals relaxed hand beside sleek studio microphone as warm tungsten light fills workspace, on a 35mm anamorphic lens at f/2.8.\nAudio Cue: Relieved exhale. \"Ek simple brief, aur likha hua milta hai.\"\n\n[00:18 - 00:20] Frame 481-600: Warm Hold\nVisual: Locked-off architectural wide shot holds the warm final frame as the cursor blinks once beside the intro paragraph on the Space Silver MacBook Pro. The matte-white architectural lamp remains the only light on the Nordic oak desk, setting up the published badge and traffic stats in the next clip.\nStory Feel: Aage kya hoga, yeh dekhne ke liye taiyaar rehna.\nCamera & Lens: Locked-off architectural wide shot holds warm final frame with cursor blinking beside intro paragraph on Space Silver MacBook Pro, 50mm anamorphic lens at f/2.0.\nAudio Cue: Lingering vinyl tail fades to silence."
+      },
+      {
+        "time": "20-30s",
+        "voiceover": "DM 'BLOG' to get your first post today.",
+        "story": "The completed post shows a published badge, traffic stats rise, and a DM prompt appears. The screen flashes the opening question, closing the loop.",
+        "flow_prompt": "The final act of a non-commercial indie-film style cinematic micro-story for 'AR Designs', shot on ARRI Alexa Mini LF with a 50mm Anamorphic lens, 4K resolution, 60fps, Kodak Vision3 500T film emulation with rich halation, a warm 3200K tungsten architectural desk lamp casting soft diffused shadows, in a minimalist white workspace with a Nordic oak wood desk, featuring a Space Silver MacBook Pro.\n[00:00-00:03 / Story 20-23s] A locked-off architectural wide shot on a 50mm anamorphic lens at f/2.0 holds the Space Silver MacBook Pro on Nordic oak desk under a matte-white lamp. A Published emblem glows on the screen while stats climb beside the post. Screen glow contrasts with 3200K tungsten light as dust motes drift in halation. A micro-dolly push-in on an 85mm macro lens at f/1.4 tightens on numbers, then a rack-focus on a 100mm macro anamorphic lens at f/2.0 shifts from pixels to a blurred fingertip reflection as a New message prompt appears.\n[00:03-00:06 / Story 23-26s] A slow gimbal ease-out on a 35mm anamorphic lens at f/2.8 reveals the Space Silver MacBook Pro screen holding the post and a DM prompt while a fingertip rests near the trackpad. Warm lo-fi light fills the frame as the 3200K tungsten lamp becomes the sole source, pushing back blue glow. Halation rings the matte-white lamp. Then a horizontal slider tracking shot on a 50mm anamorphic lens at f/2.0 follows a hand swiping the trackpad; stats vanish with a delete-key thud, leaving post beside clean void on Nordic oak desk.\n[00:06-00:08 / Story 26-28s] A slight tilt-up with centre in razor-sharp focus on an 85mm macro lens at f/1.4 shows the screen flashing the opening question What do I write in a small emblem while the dark-mode page dims and warm 3200K tungsten light dominates the Space Silver MacBook Pro. Then a crane-style pull-back on a 35mm anamorphic lens at f/2.8 moves to a locked-off architectural wide of the minimalist white workspace, leaving empty white space for typography around the Nordic oak desk and matte-white lamp.\n[00:08-00:10 / Story 28-30s] A locked-off architectural wide shot on a 50mm anamorphic lens at f/2.0 holds the clean Nordic oak desk with the Space Silver MacBook Pro showing only What do I write on its dim screen. The matte-white lamp is the sole light, casting soft shadows and rich halation as dust motes settle. A slow gimbal ease-out on a 100mm macro anamorphic lens at f/2.0 drifts gently, leaving empty space for typography untouched before the sound fades into silence.\nAudio & Voiceover Sync: Tense silence opens, then a single heavy key click as the badge appears, rhythmic ASMR mechanical keystrokes as stats rise, a crisp trackpad swipe with the DM prompt, a decisive delete-key thud clearing the dashboard, a relieved exhale, warm lo-fi ambient synth pad beneath, a subtle studio light-switch click, a lingering vinyl tail fading back into the silence that opened clip one. Warm, hushed, conversational, like a friend sharing a secret voiceover: \"DM 'BLOG' to get your first post today.\"",
+        "beat_sheet": "[00:20 - 00:21] Frame 1-60: Published Badge Glows\nVisual: The Space Silver MacBook Pro sits on the Nordic oak desk under the matte-white architectural lamp. A small \"Published\" emblem glows beside the blog heading on the dark-mode screen. Warm 3200K tungsten light pools on brushed aluminium, while volumetric dust motes drift in the golden halo. The cursor blinks once beside the intro paragraph.\nStory Feel: Kaam khatam hua, ab sukoon aur raahat ka ehsas hai.\nCamera & Lens: locked-off architectural wide shot on 50mm anamorphic lens at f/2.0, centre sharp, soft bokeh at edges.\nAudio Cue: Tense silence holds, then a single heavy key click as the badge appears.\n\n[00:21 - 00:22] Frame 61-120: Stats Tick Upward\nVisual: Beside the published post, a clean search results page shows traffic stats climbing in small digits. The cold harsh blue glow of the screen spills onto the Space Silver MacBook Pro chassis, contrasting with the warm tungsten gold lamp light. Crisp glass reflections catch the rising numbers on the screen surface.\nStory Feel: Number badhte ja rahe hain, dil halka ho gaya.\nCamera & Lens: micro-dolly push-in on 85mm macro lens at f/1.4, shallow depth, creamy bokeh behind stats.\nAudio Cue: Rhythmic ASMR mechanical keystrokes accompany each rising digit.\n\n[00:22 - 00:23] Frame 121-180: DM Prompt Appears\nVisual: A soft blurred reflection of a fingertip appears on the screen glass as a small \"New message\" prompt fades in beside the post. The matte-white architectural lamp casts rich halation around its edges, while volumetric dust motes swirl in the 3200K tungsten beam. Brushed aluminium stays cool in shadow.\nStory Feel: Ab aage badhne ka waqt aa gaya hai.\nCamera & Lens: rack-focus from the screen pixels to the glass reflection on 100mm macro anamorphic lens at f/2.0.\nAudio Cue: A crisp trackpad swipe signals the prompt arriving.\n\n[00:23 - 00:24] Frame 181-240: The Invitation Spoken\nVisual: The Space Silver MacBook Pro screen holds the post and the DM prompt while a fingertip rests near the trackpad. Warm lo-fi light fills the frame as the 3200K lamp becomes the sole source, pushing back the cold blue screen glow. Rich halation rings the lamp shade on the Nordic oak desk.\nStory Feel: Dost jaise raaz bata raha ho, aaram se.\nCamera & Lens: slow gimbal ease-out on 35mm anamorphic lens at f/2.8, wide desk view, soft lens flare on glass edge.\nAudio Cue: Warm lo-fi ambient synth pad begins, then the voice says: \"DM 'BLOG' to get your first post today.\"\n\n[00:24 - 00:25] Frame 241-300: Screen Clears Calmly\nVisual: Only a hand enters the frame, fingers performing a calm swipe across the trackpad. The traffic stats vanish in a decisive delete-key thud, leaving the blog post and a clean void beside it. The matte-white lamp glows warmly on brushed aluminium, and soft moving shadows drift across the Nordic oak surface.\nStory Feel: Sab saaf, sab simple, bas aage badhna hai.\nCamera & Lens: horizontal slider tracking shot alongside the cursor on 50mm anamorphic lens at f/2.0, sharp focus on trackpad.\nAudio Cue: A decisive delete-key thud clears the dashboard, followed by a relieved exhale.\n\n[00:25 - 00:26] Frame 301-360: Opening Question Flashes\nVisual: The screen flashes the opening question in a small emblem: \"What do I write?\" The dark-mode page dims, letting the warm 3200K tungsten lamp dominate the Space Silver MacBook Pro. Crisp glass reflections show the question faintly, while volumetric dust motes float in the golden lamp light above the Nordic oak desk.\nStory Feel: Pehle sawal wapas aaya, ab jawab wapas mil gaya.\nCamera & Lens: slight tilt-up with the centre in razor-sharp focus on 85mm macro lens at f/1.4, creamy bokeh behind screen.\nAudio Cue: A relieved exhale lingers as the question appears on screen.\n\n[00:26 - 00:27] Frame 361-420: Wide Frame Opens\nVisual: The camera pulls back to a locked-off architectural wide shot of the minimalist white workspace. The Space Silver MacBook Pro sits centre frame on the Nordic oak desk, screen showing only \"What do I write?\" Empty white space surrounds the desk for typography. The matte-white lamp casts soft diffused shadows and rich halation.\nStory Feel: Khali jagah, khali sawal, aur poora sukoon.\nCamera & Lens: crane-style pull-back on 35mm anamorphic lens at f/2.8, wide perspective, soft edge flare.\nAudio Cue: Warm lo-fi ambient synth pad continues softly beneath the silence.\n\n[00:27 - 00:28] Frame 421-480: Dust Settles Quietly\nVisual: The locked-off architectural wide shot holds steady on the Nordic oak desk and Space Silver MacBook Pro. Volumetric dust motes drift slowly in the golden 3200K tungsten light, catching in the matte-white lamp glow. The screen remains dim with the question centred, leaving generous empty space for typography on both sides.\nStory Feel: Raat gehri hai, lekin roshni kamal ki hai.\nCamera & Lens: locked-off architectural wide shot on 50mm anamorphic lens at f/2.0, absolute stillness, sharp centre focus.\nAudio Cue: A subtle studio light-switch click marks the final stillness.\n\n[00:28 - 00:29] Frame 481-540: Empty Space Holds\nVisual: The same locked-off wide frame continues, now with the screen brightness lowered so only the warm tungsten lamp illuminates the brushed aluminium MacBook and Nordic oak wood. Empty space dominates the right side for typography. Soft lens flare kisses the edge of the screen glass as dust motes settle.\nStory Feel: Bas itna hi, bas yahin rukna hai ab.\nCamera & Lens: slow gimbal ease-out on 100mm macro anamorphic lens at f/2.0, gentle drift, creamy bokeh.\nAudio Cue: A lingering vinyl tail begins to fade underneath the quiet room tone.\n\n[00:29 - 00:30] Frame 541-600: Silence Returns\nVisual: The locked-off architectural wide shot ends on the clean Nordic oak desk with the Space Silver MacBook Pro showing only \"What do I write?\" on its dark screen. The matte-white lamp is the sole light, casting soft shadows and rich halation. Empty space for typography remains untouched as the image holds.\nStory Feel: Shuruat wapas aa gayi, aur sab kuch shuru hone ko hai.\nCamera & Lens: locked-off architectural wide shot on 50mm anamorphic lens at f/2.0, final still frame, no movement.\nAudio Cue: The sound fades completely back into the tense silence that opened clip one."
+      }
+    ],
+    "voiceover": "Kaam itna hai ki likhne ka time hi nahi milta? Ek simple brief, aur likha hua milta hai. DM 'BLOG' to get your first post today.",
+    "warnings": []
+  },
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Free service offer ('free Sunday') not allowed per brand rules",
+      "Free checklist offer implies a free audit, not allowed per brand rules",
+      "Implied free resource ('quick checklist') not allowed"
+    ],
+    "revised": {
+      "instagram": "**SUNDAY PLANS A BLOG, MONDAY ENQUIRIES STILL MISSING?**\n→ **BLOG** likhne ka time nahi milta? Delegate karo, Sunday set karo.\n→ Café, salon ya clinic – sabke liye simple **SCHEDULE**.\n→ Consistent **SEO** blogs answer queries, keep site fresh.\nComment **BLOG** and I’ll DM you to discuss how it fits your business. 📩\n\n#SmallBusinessIndia #IndianBusiness #WebsiteTips #SEO",
+      "bluesky": "**SUNDAY PLANS A BLOG, MONDAY ENQUIRIES STILL MISSING?**\n→ **BLOG** writing takes time, let a specialist handle it.\n→ Set a **SCHEDULE**: brief Sunday, get Monday-ready post.\nComment **BLOG** to discuss your needs."
+    }
+  },
+  "sources": [
+    {
+      "title": "Looking for Latest small business India Updates? Breaking Stories & News Today - TIMESBULL",
+      "url": "https://www.timesbull.com/tag/small-business-india",
+      "domain": "timesbull.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Stop Working Weekends as a Founder (Without Dropping the Ball)",
+      "url": "https://blog.magicteams.ai/blog/how-to-stop-working-weekends-as-a-founder/",
+      "domain": "blog.magicteams.ai",
+      "date": "2026-06-21",
+      "provider": "exa"
+    },
+    {
+      "title": "35 Small Business Ideas in India (2026 List) GrowthLife",
+      "url": "https://growthlife.in/small-business-ideas-india",
+      "domain": "growthlife.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Founder Productivity: Running a Business Without Burning Out - PX Consulting",
+      "url": "https://pxconsulting.in/founder-productivity-running-a-business-without-burning-out/",
+      "domain": "pxconsulting.in",
+      "date": "2026-02-25",
+      "provider": "exa"
+    },
+    {
+      "title": "How to Start an Ecommerce Business in India (2026)",
+      "url": "https://d2c-acquisitionlab.com/guides/how-to-start-ecommerce-business-india",
+      "domain": "d2c-acquisitionlab.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "From Missed Leads to a Mission: An AI Automation Story",
+      "url": "https://digicovai.com/blog/from-missed-leads-to-a-mission-how-it-all-began",
+      "domain": "digicovai.com",
+      "date": "2026-09-11",
+      "provider": "exa"
+    },
+    {
+      "title": "Bill Beach on the Future of United States’ Economic Statistics and Fiscal Position Mercatus Center",
+      "url": "https://www.mercatus.org/macro-musings/bill-beach-future-united-states-economic-statistics-and-fiscal-position",
+      "domain": "mercatus.org",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "State of the Procrasti-nation! British Gas reveals the jobs Brits are avoiding most – and encourages households to get winter-ready this...",
+      "url": "https://www.centrica.com/media-centre/news/2026/state-of-the-procrasti-nation-british-gas-reveals-the-jobs-brits-are-avoiding-most-and-encourages-households-to-get-winter-ready-this-summer/",
+      "domain": "centrica.com",
+      "date": "2026-07-30",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 3.1,
+        "breakout_probability": 0.0,
+        "reach_p10": 358.0,
+        "reach_p50": 724.0,
+        "reach_p90": 1586.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'low', 'description': \"The mix of English and Hindi (e.g., 'likhne ka time nahi mi",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': \"Describing the schedule as 'simple' could be perceived "
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 3.0,
+          "educational": 6.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 5.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 348,
+            "share": 2,
+            "like": 4,
+            "reply": 2
+          },
+          "engagement_rate": 0.0225,
+          "by_role": {
+            "public": {
+              "n": 8,
+              "avg_sentiment": 0.718,
+              "share_rate": 0.25
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 2.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Add something actionable",
+            "lift_pct": 3.7
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.6
+          },
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.6
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 12.5,
+        "breakout_probability": 0.0,
+        "reach_p10": 462.0,
+        "reach_p50": 891.0,
+        "reach_p90": 1865.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 7.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 6.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 355,
+            "share": 3,
+            "reply": 2,
+            "like": 4
+          },
+          "engagement_rate": 0.0247,
+          "by_role": {
+            "public": {
+              "n": 9,
+              "avg_sentiment": 0.673,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 11.9,
+        "breakout_probability": 0.0,
+        "reach_p10": 207.0,
+        "reach_p50": 427.0,
+        "reach_p90": 930.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 3.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 369,
+            "share": 2,
+            "like": 1
+          },
+          "engagement_rate": 0.0081,
+          "by_role": {
+            "public": {
+              "n": 3,
+              "avg_sentiment": 0.753,
+              "share_rate": 0.667
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0135,
+          "r_effective": 0.4667,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "question",
+          "p_beats_chosen": 0.5,
+          "lift_pct": 0.0,
+          "decisive": false
+        },
+        {
+          "hook": 2,
+          "style": "myth",
+          "p_beats_chosen": 0.12,
+          "lift_pct": -1.1,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Swap hashtags to business-owner tags (#SmallBusinessIndia #IndianBusiness #WebsiteTips #SEO), sharpen hook to highlight lost enquiries, add one line with 2-3 varied business examples",
+      "linkedin: Rewrite as lead-gen post for freelancers/agencies with CAPITAL hook, -> lines describing lead sheet generally, DM line with keyword LEADS, 4 national hashtags",
+      "bluesky: Add CAPITAL hook, one -> line with concrete tip, DM line with keyword BLOG, 2-3 national hashtags, keep under 260 chars"
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 12.5,
+      "bluesky": 9.8
+    },
+    "after": {
+      "instagram": 3.1,
+      "linkedin": 12.5,
+      "bluesky": 11.9
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED google:gemini-3.8-flash (ProviderDown)",
+      "FAILED google:gemini-3.7-flash (ProviderDown)",
+      "FAILED gemini: all its models"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 747, Requ"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1735, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7975, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7967, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 43.8,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8020, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4069, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1923, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7043, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5247, Req"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "ProviderDown",
+        "seconds": 243.8,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "ProviderDown",
+        "seconds": 248.2,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 34.1,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 13287, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 33.8,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10188, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 35.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7992, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.9,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 8000, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7987, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7988, Req"
+      }
+    ]
+  }
+}

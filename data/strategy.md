@@ -1,3 +1,5 @@
-- Hook style to try next: **contrast** (1.44x, n=4) or **curiosity** (1.25x, n=1) — rotate away from overused *question* and *comparison*.
-- Avoid: repeating "Top 3" (used Nov 28, Dec 3), "Static vs" comparisons (used Dec 5, 6, 7), animated-ads angles (lowest per-reach earnings).
-- Every post must read like a developer sharing real work, never an ad. No demos, samples, guarantees, or niche targeting.
+- Rotate hook styles: lead with contrast or question (highest hint scores), avoid overusing top3/comparison
+- Stop repeating "Top 3" and "vs" framings; they've appeared 5+ times in two weeks
+- First 3 seconds of reels must stop the scroll: open with a visible problem or blunt observation, no logo/name intro
+- Every post reads like a developer noting a real pattern, never a pitch; no guarantees, no demos, no invented stats
+- Bio must be fixed: remove niches, Himachal mention, Rs 1499/24 hrs, and free site check (only allowed in website posts)

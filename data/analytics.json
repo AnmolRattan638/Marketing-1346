@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
-        "reach": 1,
-        "views": 2,
+        "impressions": 29,
+        "reach": 25,
+        "views": 29,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 100,
-        "avg_watch_s": 2.399,
+        "skip_rate": 58.3,
+        "avg_watch_s": 5.183,
         "duration_s": 49
       },
       "matched": null
@@ -33,9 +33,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
-        "reach": null,
-        "views": 2,
+        "impressions": 4,
+        "reach": 1,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -101,7 +101,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 55.6,
-        "avg_watch_s": 8.18,
+        "avg_watch_s": 7.572,
         "duration_s": 42
       },
       "matched": null
@@ -125,7 +125,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 92.1,
-        "avg_watch_s": 1.826,
+        "avg_watch_s": 1.831,
         "duration_s": 41
       },
       "matched": null
@@ -139,9 +139,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 3,
-        "reach": 2,
-        "views": 3,
+        "impressions": 5,
+        "reach": 3,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -303,9 +303,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 5,
-        "reach": 1,
-        "views": 5,
+        "impressions": 6,
+        "reach": 2,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -607,17 +607,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 29,
-        "reach": 22,
-        "views": 29,
+        "impressions": 30,
+        "reach": 23,
+        "views": 30,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 79.2,
-        "avg_watch_s": 4.498,
+        "skip_rate": 80,
+        "avg_watch_s": 4.373,
         "duration_s": 35
       },
       "matched": null
@@ -771,17 +771,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 108,
-        "reach": 94,
-        "views": 108,
+        "impressions": 109,
+        "reach": 95,
+        "views": 109,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 52.9,
-        "avg_watch_s": 4.844,
+        "skip_rate": 53.4,
+        "avg_watch_s": 4.806,
         "duration_s": 53
       },
       "matched": null
@@ -3054,7 +3054,7 @@
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 79,
+      "followers": 83,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -3545,9 +3545,17 @@
         "linkedin": 79,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-09",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 83,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-08T18:29:59+00:00"
+  "updated_at": "2026-12-09T11:26:05+00:00"
 }

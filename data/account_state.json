@@ -2,19 +2,19 @@
   "date": "2026-12-10",
   "stage": "brand new under 100 followers",
   "followers": 6,
-  "summary": "All platforms under 100 followers with near-zero engagement. Instagram reels lose 70% viewers in first 3 seconds; animated ads earn 0% of chatbot per reach. Bio violates rules: niche/region targeting, '24 hrs' timeframe, free offer outside website posts.",
-  "guidance": "- Hook: use contrast or question (top3 earns 0% for animated ads); rotate styles\n- Format: reels only (images earn 0%); first 3 seconds must stop scroll\n- Content: show developer at work (desk-glow style 1.35x); no client claims, no demos\n- Avoid: single niche, timeframes, guaranteed results, free audits/samples\n- Offer only: pay after approval + short DM conversation",
+  "summary": "All platforms under 100 followers. Instagram engagement near zero (median 0, last 9 posts zero engagement). Reels lose 70% viewers in first 3 seconds. LinkedIn has 0 posts in 30 days per live data. Bio violates brand rules: niche/region targeting, promised timeframe, unauthorized free offer.",
+  "guidance": "- Hook style: rotate to **contrast** (1.44x, n=4) and **question** (1.34x, n=12); avoid top3 (overused) and comparison (low retention).\n- Topics: stop repeating \"manual research vs sheet\" and \"static vs animated\" comparisons; they're exhausted. Address the top problems: inconsistent info given to customers, repeated basic questions, lack of budget.\n- Format: reels only (images earn 0% of reels per reach). First 3 seconds must show a relatable pain point visually — no talking head intros.\n- Voice: write as a developer sharing real work, never an ad. No demos, samples, guarantees, or niche/region claims.\n- CTA: only \"pay after approval\" or \"DM for honest advice on fit.\"",
   "instructions": {
-    "research": "List 5 common ad frustrations for Indian small businesses (any type) that motion solves: e.g. static flyers ignored, phone photos look amateur, no budget for video production.",
-    "analysis": "Compare static vs AI-animated ad concept: one blends in feed, other breaks scroll. Note: no performance claims, only visual difference.",
-    "writer": "Write a contrast hook reel script: 'Static sale flyer vs AI animated offer — one blends, one breaks scroll.' End with 'Pay after approval. DM to see if it fits.' No niche, no results promised.",
-    "image": "Record screen of your editor timeline adding motion to a generic product photo. Desk-glow lighting, code/animation panels visible. No client branding.",
-    "video": "Shoot 15-sec reel: first 3 seconds show static flyer → animated version side-by-side. Caption: 'Motion catches eyes static can't. Pay after approval.'"
+    "research": "Find 3 real Indian small-business scenarios (different industries, cities) where inconsistent pricing/timings on WhatsApp cause confusion — e.g., a Jaipur coaching centre, a Kochi salon, a Bhopal gym. Note the exact questions customers repeat.",
+    "analysis": "From the 9 chatbot posts published, list which hook styles were used and their engagement (even if zero). Identify the one untested high-signal style (contrast) and confirm no post has used a pure contrast hook for chatbot yet.",
+    "writer": "Write a contrast hook post for chatbot: show two short WhatsApp threads side-by-side — one where the owner gives different prices/timings to different customers, another where a single source of truth keeps it consistent. No business names, no demo offer. End with \"Pay after approval. DM if this fits.\"",
+    "image": "Create a split-screen carousel slide: left side shows 3 chat bubbles with conflicting prices (₹2,500 / ₹3,000 / ₹2,000) labeled \"Memory\". Right side shows one clean card with price ₹2,500 labeled \"Single source\". Use desk-glow style (1.35x). No logos, no brand colors.",
+    "video": "Skip video today. Reel skip rate 70% means hook fails. Fix static creative first."
   },
   "manual_tips": [
-    "Update Instagram bio: remove 'hotels, cafes, gyms & homestays in Himachal', 'Rs 1499', '24 hrs'. Keep only: 'Websites, AI chatbots, animated ads, lead sheets for Indian small businesses. Pay after approval. Free 3-fix site check on WhatsApp.'",
-    "Comment thoughtfully on 5 posts from Indian small business accounts (varied industries) — ask about their ad challenges, don't pitch.",
-    "Post today's reel before 11 AM IST; reply to every comment within 1 hour."
+    "Update Instagram bio to: \"AI chatbots, animated ads, lead sheets & websites for small businesses across India. Pay after approval. DM for honest advice.\" (Removes niche, region, timeframe, unauthorized free offer.)",
+    "Comment on 5 posts by Indian freelancers/agencies discussing lead generation or client communication struggles — add a genuine insight, no self-promo.",
+    "Reply to every story mention or tag from collaborators (editorxyz_official, shiven_xyz) with a relevant question about their workflow, not a pitch."
   ],
   "weak_signals": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "10 posts in 7 days and followers changed by -1"
+      "detail": "8 posts in 7 days and followers changed by -1"
     },
     {
       "id": "high_skip_rate",
@@ -60,7 +60,7 @@
     {
       "id": "follower_stall",
       "platform": "bluesky",
-      "detail": "4 posts in 7 days and followers changed by +0"
+      "detail": "3 posts in 7 days and followers changed by +0"
     }
   ]
 }

@@ -1,5 +1,5 @@
-- Hook: use contrast or question (top3 earns 0% for animated ads); rotate styles
-- Format: reels only (images earn 0%); first 3 seconds must stop scroll
-- Content: show developer at work (desk-glow style 1.35x); no client claims, no demos
-- Avoid: single niche, timeframes, guaranteed results, free audits/samples
-- Offer only: pay after approval + short DM conversation
+- Hook style: rotate to **contrast** (1.44x, n=4) and **question** (1.34x, n=12); avoid top3 (overused) and comparison (low retention).
+- Topics: stop repeating "manual research vs sheet" and "static vs animated" comparisons; they're exhausted. Address the top problems: inconsistent info given to customers, repeated basic questions, lack of budget.
+- Format: reels only (images earn 0% of reels per reach). First 3 seconds must show a relatable pain point visually — no talking head intros.
+- Voice: write as a developer sharing real work, never an ad. No demos, samples, guarantees, or niche/region claims.
+- CTA: only "pay after approval" or "DM for honest advice on fit."

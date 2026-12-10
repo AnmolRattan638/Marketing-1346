@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import {ease, lerp, prog} from '../core/ease';
 import {useStage} from '../core/stage';
 import {TFont, estWidth, tfonts} from '../core/text-kit';
@@ -70,7 +70,7 @@ const LogoLockupOutro: React.FC<Props> = ({name, mark, src, motto, font, ink, ac
       </svg>
       {!ghost && markIn > 0 ? (
         <div style={{position: 'absolute', inset: 0, opacity: markIn, borderRadius: icon * 0.24, overflow: 'hidden', background: accent, display: 'flex', alignItems: 'center', justifyContent: 'center', color: NEG, fontFamily: tfonts[font], fontWeight: 800, fontSize: icon * 0.42, letterSpacing: '-0.02em'}}>
-          {src ? <Img src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> : mark}
+          {src ? <Img src={/^(https?:|data:)/.test(src) ? src : staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> : mark}
         </div>
       ) : null}
     </div>

@@ -116,7 +116,7 @@
   ]
  },
  "connectors": {
-  "count": 51,
+  "count": 52,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
@@ -302,7 +302,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 65,
+  "count": 66,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -311,11 +311,11 @@
    },
    {
     "on": "2026-12-10",
-    "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
+    "mistake": "rehook: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    },
    {
     "on": "2026-12-10",
-    "mistake": "rehook: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
+    "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    }
   ]
  },
@@ -448,7 +448,7 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 38,
+  "count": 39,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
@@ -576,7 +576,7 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 30,
+  "count": 31,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
@@ -1120,31 +1120,27 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 267,
+  "count": 271,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
     "on": "2026-12-10",
-    "mistake": "fix: sentences: 'Script likho, motion attract karta hai;...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "recap: sentences: 'Teesri baat: video ke saath call...' has 15 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
     "on": "2026-12-10",
-    "mistake": "payoff: sentences: 'Video bina clear CTA ke khatam...' has 23 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "cta: sentences: 'I will send you a one-page...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
     "on": "2026-12-10",
-    "mistake": "recap: sentences: 'Isliye aapke cafe ki reels views...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "mistake": "poke: sentences: 'Maine 21 October ko ek cafe...' has 21 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 70,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (hain, ke, lekin, nahi); the body stays Hinglish",
+  "count": 71,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (kyunki, mein, nahi); the body stays Hinglish",
   "recent": [
-   {
-    "on": "2026-12-09",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hota); the body stays Hinglish"
-   },
    {
     "on": "2026-12-10",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aap, aapka, agar, hai); the body stays Hinglish"
@@ -1152,6 +1148,10 @@
    {
     "on": "2026-12-10",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hain, ke, lekin, nahi); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-10",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (kyunki, mein, nahi); the body stays Hinglish"
    }
   ]
  },
@@ -1232,11 +1232,11 @@
   ]
  },
  "other:the hook must be a statement with a stak": {
-  "count": 14,
+  "count": 15,
   "rule": "the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
   "recent": [
    {
-    "on": "2026-12-09",
+    "on": "2026-12-10",
     "mistake": "sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question"
    }
   ]

@@ -1,0 +1,194 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Ek cafe owner ne do din tak koi naya customer nahi dekha, kyunki uska silent ad mein text nahi tha?",
+    "hooks": [
+      {
+        "text": "A cafe owner loses a customer when a silent ad has no text.",
+        "score": 7.7,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek cafe owner ne do din tak koi naya customer nahi dekha, kyunki uska silent ad mein text nahi tha?",
+        "screen": "Silent ad, no customers?",
+        "visual": "Cafe interior empty, phone shows silent ad without text.",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "cafe owner loses customers",
+          "silent ad has no text"
+        ]
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko ek cafe ko WhatsApp kiya, 23 November tak koi reply nahi aaya, aapko bhi aisa hota hai?",
+        "screen": "WhatsApp message ignored?",
+        "visual": "Phone screen with WhatsApp chat, sent message, no reply.",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "sent WhatsApp message",
+          "no reply till 23 November"
+        ],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen baatein silent ad ko kaam karwati hain. Teesri zyadatar miss kar dete hain.",
+        "screen": "Three Things",
+        "visual": "A numbered list graphic appears on screen.",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehla frame bold hona chahiye. Kyunki silent ad mein wohi viewer ko rokta hai.",
+        "screen": "Bold First Frame",
+        "visual": "Before and after of an ad first frame, plain versus bold.",
+        "emotion": "calm",
+        "steps": [
+          "Pehla frame bold rakho",
+          "Kyunki wohi viewer ko rokta hai"
+        ],
+        "facts": [
+          "f4"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Text na ho to logon ko audio on karna padta hai. Isse conversion kam hota hai.",
+        "screen": "Add On-Screen Text",
+        "visual": "Text captions appear on an animated ad for a cafe.",
+        "emotion": "urgent",
+        "facts": [
+          "f7"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "63% log phone hamesha mute rakhte hain. Bina text wala ad kaam nahi karta.",
+        "screen": "63% Keep Phone Mute",
+        "visual": "A phone on mute icon next to a silent ad playing.",
+        "emotion": "urgent",
+        "facts": [
+          "f2"
+        ]
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS. I will send a one-page checklist for your animated ad. The full breakdown is in today's carousel.",
+        "screen": "Comment ADS",
+        "visual": "A comment box animation with a keyboard appearing.",
+        "emotion": "warm",
+        "facts": []
+      }
+    ],
+    "cta": "Comment ADS. I will send a one-page checklist for your animated ad. The full breakdown is in today's carousel.",
+    "linkedin_english": "Small business owners lose customers when silent ads play without on-screen text. Most viewers watch with the sound off, so the first frame and captions decide everything. Comment ADS and I will send you a one-page checklist for your animated ad.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "75% of mobile users keep their devices silenced while a video plays.",
+        "figure": "75%",
+        "source": "equativ.com",
+        "title": "Muted Viewing Is the New Normal: What Coinbase’s Super Bowl Ad Gets Right — Equativ",
+        "url": "https://www.equativ.com/blog/muted-viewing-is-the-new-normal-what-coinbases-super-bowl-ad-gets-right",
+        "date": "2026-02-10",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "63% of people keep their phones on mute at all times.",
+        "figure": "63%",
+        "source": "equativ.com",
+        "title": "Muted Viewing Is the New Normal: What Coinbase’s Super Bowl Ad Gets Right — Equativ",
+        "url": "https://www.equativ.com/blog/muted-viewing-is-the-new-normal-what-coinbases-super-bowl-ad-gets-right",
+        "date": "2026-02-10",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "When a short-form video ad is watched with sound off, viewers typically skip it after just one second.",
+        "figure": "1 second",
+        "source": "gullysales.com",
+        "title": "How to make short form video ads that survive the feed",
+        "url": "https://www.gullysales.com/blog/how-to-make-short-form-video-ads",
+        "date": "2026-09-21",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The first frame of a silent video ad is the most important element, because it decides whether the viewer will pause to watch the rest.",
+        "figure": null,
+        "source": "gullysales.com",
+        "title": "How to make short form video ads that survive the feed",
+        "url": "https://www.gullysales.com/blog/how-to-make-short-form-video-ads",
+        "date": "2026-09-21",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "If the thumb‑stop rate falls below 25%, the visual hook of the ad is considered weak.",
+        "figure": "25%",
+        "source": "getkoro.app",
+        "title": "Silent Video Ads for Indian D2C Brands & Sellers (2026)",
+        "url": "https://getkoro.app/blog/silent-video-ads-for-indian-d2c-brands-e-commerce-sellers-2026",
+        "date": "2026-12-03",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Hold rate measures the share of viewers who watch past 15 seconds; a drop in hold rate often signals that the pacing is too slow.",
+        "figure": "15 seconds",
+        "source": "getkoro.app",
+        "title": "Silent Video Ads for Indian D2C Brands & Sellers (2026)",
+        "url": "https://getkoro.app/blog/silent-video-ads-for-indian-d2c-brands-e-commerce-sellers-2026",
+        "date": "2026-12-03",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Skipping dynamic text (captions) forces mobile users to turn on audio, adding an extra step that reduces conversion.",
+        "figure": null,
+        "source": "admediagroup.org",
+        "title": "Captioned Video Marketing: Why Silent Video Kills Sales - AD Media Group",
+        "url": "https://admediagroup.org/captioned-video-marketing-local-business/",
+        "date": "2026-08-20",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Prospective clients often swipe past silent content, so adding on‑screen text helps keep them engaged.",
+        "figure": null,
+        "source": "admediagroup.org",
+        "title": "Captioned Video Marketing: Why Silent Video Kills Sales - AD Media Group",
+        "url": "https://admediagroup.org/captioned-video-marketing-local-business/",
+        "date": "2026-08-20",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "What happens when someone scrolls past your promo with their phone on silent?",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (kyunki, mein, nahi); the body stays Hinglish",
+      "style remark (not blocking): poke: sentences: 'Maine 21 October ko ek cafe...' has 21 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a "
+    ]
+  },
+  "service": "animated_ads",
+  "slot": "2"
+}

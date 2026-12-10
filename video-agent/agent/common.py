@@ -38,3 +38,9 @@ def media_duration(path: Path) -> float:
         capture=True,
     )
     return float(p.stdout.strip())
+
+
+def outro_seconds(cfg: dict) -> float:
+    """How long the closing logo scene runs: the lockup's own length (look.outro_lockup_seconds) or the classic logo's (look.outro_seconds). One source for the manifest and the presenter's hide window."""
+    look = cfg.get("look") or {}
+    return float(look.get("outro_lockup_seconds", 3.2)) if look.get("outro_style", "lockup") == "lockup" else float(look.get("outro_seconds", 1.8))

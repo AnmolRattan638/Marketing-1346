@@ -7,7 +7,7 @@ import subprocess
 from datetime import date
 
 from . import clips
-from .common import ROOT, WORK, log
+from .common import ROOT, WORK, log, outro_seconds
 
 POSES = 4
 PLAIN = ("title", "punch")          # heading-only scenes that the character can take over without hiding a picture
@@ -143,7 +143,7 @@ def presenter(built: list, scene_frames: list[int], cfg: dict, fps: int, has_out
             c["src"] = srcs[c["src"]]
         hide = [[c["f"], c["f"] + c["n"]] for c in cuts if c["frame"] == "none"]
         if has_outro:
-            hide.append([sum(scene_frames), sum(scene_frames) + int(float((cfg.get("look") or {}).get("outro_seconds", 1.8)) * fps) + 5])
+            hide.append([sum(scene_frames), sum(scene_frames) + int(outro_seconds(cfg) * fps) + 5])
         merged: list[list[int]] = []
         for r in sorted(hide):                       # touching ranges (a hook cut in two clips) become one
             if merged and r[0] <= merged[-1][1]:
@@ -177,7 +177,7 @@ def presenter(built: list, scene_frames: list[int], cfg: dict, fps: int, has_out
             cuts.append({"f": start + f, "i": pose})
         start += frames
     if has_outro:
-        hide.append([start, start + int(float((cfg.get("look") or {}).get("outro_seconds", 1.8)) * fps) + 5])
+        hide.append([start, start + int(outro_seconds(cfg) * fps) + 5])
     merged: list[list[int]] = []
     for r in hide:                                    # touching ranges become one
         if merged and r[0] <= merged[-1][1]:

@@ -139,7 +139,8 @@ for i, (scn, cr) in enumerate(zip(m["scenes"], credits)):
             assert f["atSecond"] in p["pulses"], "the picture hits with the graphic"
         assert any(abs(c["atSecond"] - max(0, f["atSecond"] - sfx_plan.LEAD.get(fx_plan.SFX_FOR[f["type"]], 0))) < 0.35 for c in scn["sfx"]), (scn["id"], f, scn["sfx"])
 shutil.rmtree(run_dir, ignore_errors=True)
-assert m["scenes"][-1]["id"] == "outro" and m["scenes"][-1]["props"]["layout"] == "logo", "the reel ends on the logo animation"
+last = m["scenes"][-1]["props"]
+assert m["scenes"][-1]["id"] == "outro" and (last["layout"] == "logo" or (last["layout"] == "opus" and last["opus"]["id"] == "logo-lockup-outro" and last["opus"].get("full"))), "the reel ends on the logo animation"
 assert sum(1 for c in credits if c.get("source") in ("stock", "photo") or any(x.get("type") in ("stock", "photo") for x in c.get("shots", []))) <= 1
 # 5. smart caption placement: a flat picture keeps the bottom position, a busy lower half moves the captions up, a broken file never stops a reel
 from agent import caption_zones as cz

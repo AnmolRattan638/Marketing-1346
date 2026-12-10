@@ -20,13 +20,16 @@ import re
 from datetime import date
 
 from .common import ROOT, log
+from .graphics import _find
 from .kit import BOOKING, _number, _times
 
 CATALOG = ROOT / "opus_data" / "opus_motions.json"
 EXTRAS = ROOT / "opus_data" / "opus_extras.json"      # hand-written motions adapted from other projects (template/src/opus/extras); never regenerated
-IDS = {"funnel": "funnel-conversion", "myth": "myth-vs-fact", "calendar": "appointment-booking-calendar", "steps": "step-process-numbered"}
+IDS = {"funnel": "funnel-conversion", "myth": "myth-vs-fact", "calendar": "appointment-booking-calendar", "steps": "step-process-numbered",
+       "underline": "marker-underline-title", "impact": "impact-punch"}      # the last two are the video-shotcraft motions (template/src/opus/extras): they take a heading, not a list
 MIN_SECONDS = {"funnel": 5.0, "myth": 4.5, "calendar": 5.0, "steps": 4.5}
 ELIGIBLE = ("title", "strike", "tiles", "step")
+EXTRA_LAYOUT = {"underline": "title", "impact": "punch"}      # the layout of the planner graphic each shotcraft recipe replaces
 MYTH = re.compile(r"\b(myth|myths|galat\w*|jhooth\w*|jhuth\w*|sach\w*|asli|reality|fact)\b", re.I)
 ICONS = ("user", "target", "gear", "chart", "check")
 UNAVAILABLE = {1, 2, 8, 9}
@@ -90,6 +93,8 @@ MYTH_SETTLED, MYTH_STAMP, MYTH_FLIP = 24, 64, 100
 CAL_DAY, CAL_SLOT, CAL_CONFIRM = 62, 120, 164
 STEP_T0, STEP_PER = 22, 36
 FUN_T0, FUN_PER = 10, 15      # funnel-conversion: stage i starts at startAt + 15 i
+UNDERLINE_AT, IMPACT_AT = 30, 34      # marker-underline-title: frame the stroke starts; impact-punch: frame of the hit
+WORD = re.compile(r"[^\W\d_]+", re.U)
 TAIL = 1.3        # seconds the last moment needs to finish before the scene ends
 
 
@@ -147,6 +152,66 @@ def spec_for(recipe: str, gp: dict, seconds: float, today: date | None = None) -
     return {"id": IDS[recipe], "recipe": recipe, "props": props, "warp": warp, "colorProps": _colors(IDS[recipe])}
 
 
+def _spoken(words: list[dict], word: str, fallback: float) -> float:
+    t = _find(words, word)
+    return float(t) if t is not None else fallback
+
+
+def extra_spec(recipe: str, gp: dict, words: list[dict], seconds: float) -> dict | None:
+    """marker-underline-title / impact-punch from a title / punch graphic: the heading's own words, timed to the moment the key word is spoken. None = leave the scene to the kit."""
+    head = str(gp.get("heading") or "").strip()
+    if not head or _number([head]) or gp.get("mock"):
+        return None
+    toks = WORD.findall(head)
+    head_at = float((gp.get("times") or {}).get("heading", 0.3))
+    kicker = str(gp.get("kicker") or "").strip()
+    if recipe == "underline":
+        cand = [w for w in toks if len(w) >= 4]
+        if len(toks) < 2 or not cand or seconds < 3.0:
+            return None
+        mark = max(cand, key=len)
+        at = _spoken(words, mark, head_at + 0.3)
+        if seconds - at < 0.9:
+            return None
+        i = head.lower().find(mark.lower())
+        props = {"lead": head[:i].strip(), "mark": head[i:i + len(mark)], "tail": head[i + len(mark):].strip(), "subtitle": kicker[:40], "font": "sans", "size": 112, "underlineAt": UNDERLINE_AT}
+        anchors = [(at, UNDERLINE_AT)]
+    elif recipe == "impact":
+        if len(toks) != 1 or len(toks[0]) > 12 or seconds < 3.0:
+            return None
+        at = _spoken(words, toks[0], head_at + 0.2)
+        if seconds - at < 1.0:
+            return None
+        props = {"word": toks[0], "caption": kicker[:40], "font": "display", "size": 190, "impactAt": IMPACT_AT}
+        anchors = [(at, IMPACT_AT)]
+    else:
+        return None
+    return {"id": IDS[recipe], "recipe": recipe, "props": props, "warp": warp_for(anchors, head_at), "colorProps": _colors(IDS[recipe])}
+
+
+def apply_extras(graphics: dict, voiced: list, cfg: dict, rng: random.Random) -> list[dict]:
+    """The shotcraft motions on scenes the list recipes left alone: at most extras.underline marker titles and extras.impact punches per video (default 1 each), never on the hook, a proof or a device mock-up."""
+    left = {k: int((cfg.get("opus") or {}).get("extras", {}).get(k, 1)) for k in EXTRA_LAYOUT}
+    done: list[dict] = []
+    for n, (sid, sc, seconds, _mp3, words) in enumerate(voiced):
+        gp = graphics.get(sid)
+        if not gp or n == 0 or (sc.get("graphic") or {}).get("hook_variant"):
+            continue
+        for recipe, layout in EXTRA_LAYOUT.items():
+            if left[recipe] <= 0 or gp.get("layout") != layout or rng.random() < 0.25:
+                continue
+            spec = extra_spec(recipe, gp, words or [], seconds)
+            if not spec:
+                continue
+            at = spec["warp"][1][0] / FPS
+            cue = {"type": "impact", "atSecond": round(at + 0.02, 3), "volume": 0.6} if recipe == "impact" else {"type": "pop", "atSecond": round(at + 0.05, 3), "volume": 0.45}
+            gp.update({"layout": "opus", "opus": spec, "mock": None, "items": [], "chips": [], "sfx": [cue]})
+            left[recipe] -= 1
+            done.append({"scene": sid, "recipe": recipe})
+            break
+    return done
+
+
 def apply(graphics: dict, voiced: list, cfg: dict, seed: str) -> list[dict]:
     """Turn up to max_per_video eligible graphic scenes into Opus scenes, in place. Returns [{scene, recipe}]."""
     oc = cfg.get("opus") or {}
@@ -171,6 +236,7 @@ def apply(graphics: dict, voiced: list, cfg: dict, seed: str) -> list[dict]:
         cues = [{"type": "pop", "atSecond": round(marks[0] + 0.05, 3), "volume": 0.5}] + [{"type": "click", "atSecond": round(m + 0.02, 3), "volume": 0.28} for m in marks[1:4]]
         gp.update({"layout": "opus", "opus": spec, "mock": None, "items": [], "chips": [], "sfx": [c for c in cues if 0 <= c["atSecond"] < seconds - 0.1]})
         done.append({"scene": sid, "recipe": recipe})
+    done += apply_extras(graphics, voiced, cfg, rng)
     if done:
         log("opus: " + ", ".join(f"{d['scene']}={d['recipe']}" for d in done))
     return done

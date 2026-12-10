@@ -7,11 +7,11 @@ from src.agents import linkedin_writer as lw
 
 fx = ls.facts()
 SL.STATE = pathlib.Path(tempfile.mkdtemp()) / "lessons.json"
-GOOD = ("My content system once read “24x7” as “24 times 7.”\n\n"
-        "It is a program that writes short videos, reads them out in an AI voice and posts them every day. I only noticed because the voiceover sounded strange. The script was fine, but the voice said the symbol the way it was written.\n\n"
-        "So I went looking and found more. A price ran into the next word. “4K” became “4 thousand”. A slash turned a short phrase into nonsense.\n\n"
-        "I built a pronunciation list from those mistakes, and now every script is checked for words the voice would say wrong before anything is recorded.\n\n"
-        "It is a small fix, but it taught me something: a system that talks has to be checked by listening, not only by reading.\n\n"
+GOOD = ("I build a content system whose AI voice no longer reads “24x7” as “24 times 7.”\n\n"
+        "It is a program that writes short videos, reads them out in an AI voice and posts them every day. The voiceover sounded strange, though the script was fine, because the voice said the symbol the way it was written.\n\n"
+        "A closer look found more. A price ran into the next word. “4K” became “4 thousand”. A slash turned a short phrase into nonsense.\n\n"
+        "The fix is a pronunciation list built from those mistakes. Each word the voice says wrongly is listed with how it should be said, and every script is checked against the list before anything is recorded, so the same mistake cannot reach a listener twice.\n\n"
+        "It is a small fix with a clear lesson: a system that talks has to be checked by listening, not only by reading.\n\n"
         "If you build things too, I would like to connect and hear what you got wrong first.")
 assert ls.MIN_WORDS <= len(GOOD.split()) <= ls.MAX_WORDS, len(GOOD.split())
 assert ls.problems(GOOD, "story", fx) == [], ls.problems(GOOD, "story", fx)
@@ -37,7 +37,7 @@ assert seen_t == pool
 def tags(text, mode="story", pitch=()): return sorted({p.split("]")[0].split("[")[1] for p in ls.problems(text, mode, fx, pitch)})
 assert "pitchy" in tags(GOOD + "\n\nDM SITE and pay after approval.") and "pitchy" in tags(GOOD.replace("connect", "connect, prices start at ₹999"))
 assert "pitchy" in tags(GOOD + "\n\nHire me for your website.") and "pitchy" not in tags(GOOD + "\n\nHire me for your website.", "pitch", ["Hire me for your website."]), "a sell phrase is only allowed on a pitch day"
-assert "never" in tags(GOOD.replace("My content system", "Ratty, my chatbot")) and "never" in tags(GOOD.replace("a system", "a student project"))
+assert "never" in tags(GOOD.replace("I build a content system", "Ratty, my chatbot")) and "never" in tags(GOOD.replace("a system", "a student project"))
 assert "never" in tags(GOOD.replace("build things", "build things since 3 years"))
 assert "numbers" in tags(GOOD.replace("every script", "every one of 500 scripts")) and "numbers" in tags(GOOD + "\n\nI have 5 clients.")
 assert ls.problems(GOOD.replace("24x7", "24x7"), "story", fx) == [], "numbers that are in the facts file (24, 7, 4) are fine"
@@ -47,7 +47,7 @@ assert "links" in tags(GOOD + "\n\nSee anmolrattan.netlify.app") and "shape" in 
 assert "shape" in tags(GOOD, "question"), "a question post must end with its question"
 assert tags(GOOD.rstrip(" .") + "?\n", "question") == [], "...and passes when it does"
 assert "shape" in tags(GOOD.replace("Anmol", "x"), "intro")
-reason = ls.problems(GOOD.replace("My content system", "Ratty"), "story", fx)[0]
+reason = ls.problems(GOOD.replace("It is a program", "Ratty is a program"), "story", fx)[0]
 assert "\"Ratty\"" in reason and reason.startswith("linkedin[never]:"), reason
 for line in ("The client pays only after approving the work.", "Payment happens only after you approve the final clip.", "You pay after you approve it.", "Pay once approved."):
     assert "pitchy" in tags(GOOD.replace("connect", "connect. " + line)), line          # the phrases from the post that slipped through before
@@ -60,8 +60,8 @@ assert "context" in tags(REAL), tags(REAL)
 assert [p for p in ls.problems(REAL, "story", fx) if "[context]" in p][0].count("content system") == 1 and "writes my scripts and posts" in ls.problems(REAL, "story", fx)[0] + " ".join(ls.problems(REAL, "story", fx))
 assert "context" not in tags(GOOD), "explained in the second paragraph: fine"
 assert "context" in tags(GOOD.replace("It is a program that writes short videos, reads them out in an AI voice and posts them every day. ", "")), "remove the explanation and it fails"
-assert "context" in tags(GOOD.replace("My content system", "Our Lead Finder").replace("It is a program that writes short videos, reads them out in an AI voice and posts them every day. ", "")), "every named thing needs its explanation"
-assert "context" not in tags(GOOD.replace("My content system", "My small program").replace("It is a program that writes short videos, reads them out in an AI voice and posts them every day. ", "")), "no named thing, nothing to explain"
+assert "context" in tags(GOOD.replace("I build a content system", "Our Lead Finder").replace("It is a program that writes short videos, reads them out in an AI voice and posts them every day. ", "")), "every named thing needs its explanation"
+assert "context" not in tags(GOOD.replace("I build a content system", "My small program").replace("It is a program that writes short videos, reads them out in an AI voice and posts them every day. ", "")), "no named thing, nothing to explain"
 for tid in ("24x7", "rejects-itself", "tool-to-platform"):
     assert any("automated content system" in f or "Lead Finder is a tool" in f for f in ls.topic_facts(fx, tid)["facts"][:1]), tid     # those stories start by saying what the thing is
 assert "CONTEXT FIRST" in lw.prompt(fx, "story", "24x7") and "writes my scripts and posts" in lw.prompt(fx, "story", "24x7")
@@ -80,7 +80,7 @@ assert "pitch-share" in tags(GOOD + "\n\nI can help you with a website, message 
 seen = []
 def ask(prompt, system):
     seen.append(prompt)
-    return {"post": GOOD.replace("My content system", "Ratty, my chatbot")} if len(seen) == 1 else {"post": GOOD}
+    return {"post": GOOD.replace("I build a content system", "Ratty, my chatbot")} if len(seen) == 1 else {"post": GOOD}
 res = lw.run("story", "24x7", fx, ask=ask)
 assert res["post"] == GOOD and res["attempts"] == 2 and res["problems"] == []
 assert "YOUR LAST DRAFT WAS REJECTED" in seen[1] and "\"Ratty\"" in seen[1], "the next attempt is told exactly what failed"
@@ -120,16 +120,16 @@ assert 'no post today, nothing was posted' in src
 print("linkedin story test passed: one pitch in five, 30% cap, gate rules, concrete lessons, no post when nothing passes")
 
 # ------------------------------------------------------------------ lead with what is DIFFERENT (everyone can say "I built a lead finder")
-DIFF = ("Most lead finders only guess from Google Maps. Mine also looks for businesses that have just opened.\n\n"
-        "I built Lead Finder, a tool that finds local businesses and checks every lead before I contact it. It searches public news for a new hotel, clinic or gym opening, because a business that has just opened needs a website and customers now. "
+DIFF = ("I build a lead finder that does not only guess from Google Maps: it also looks for businesses that have just opened.\n\n"
+        "Lead Finder is a tool that finds local businesses and checks every lead before anyone contacts it. It searches public news for a new hotel, clinic or gym opening, because a business that has just opened needs a website and customers now. "
         "It also searches recent public posts for owners who are asking for a service, like a clinic looking for a website developer.\n\n"
         "Then it verifies each lead in three stages. The Google listing must be open, the phone number must be a valid Indian number that matches the website, and the email domain must really accept mail.\n\n"
         "It reads the business's own website and finds its public Instagram, Facebook and LinkedIn pages. It spots gaps such as no blog or no online booking, then writes a pitch angle and a one-line opening message from that business's own evidence.\n\n"
         "If you build tools for finding customers, I would like to connect and hear what you check before you reach out.")
-GENERIC = ("I built a lead finder.\n\nIt is a tool that finds leads for small businesses. You pick a city and a type of business, and it gives you a list of names and phone numbers.\n\n"
-           "I made it because I needed leads for my own work. I wanted a list I could call every week without searching by hand.\n\n"
-           "It saves me time and I use it regularly. The list comes in a spreadsheet and I read it each morning with my tea. I clean it, sort it, and start calling the people at the top of the list.\n\n"
-           "It took me a few weeks to build and I learned a lot about spreadsheets and phone numbers along the way. If you build things too, I would like to connect.")
+GENERIC = ("I build a lead finder.\n\nIt is a tool that finds leads for small businesses. You pick a city and a type of business, and it gives you a list of names and phone numbers.\n\n"
+           "It was made for my own work, as a list that can be called every week without searching by hand.\n\n"
+           "It saves time and gets used regularly. The list comes in a spreadsheet that is read each morning with tea. It is cleaned, sorted, and the people at the top of the list come first.\n\n"
+           "It took a few weeks to build and taught a lot about spreadsheets and phone numbers along the way. If you build things too, I would like to connect.")
 tb = lambda text, topic="lead-finder", mode="build": sorted({p.split("]")[0].split("[")[1] for p in ls.problems(text, mode, fx, (), topic)})
 assert ls.MIN_WORDS <= len(GENERIC.split()) <= ls.MAX_WORDS and ls.MIN_WORDS <= len(DIFF.split()) <= ls.MAX_WORDS, (len(GENERIC.split()), len(DIFF.split()))
 assert tb(DIFF) == [], ls.problems(DIFF, "build", fx, (), "lead-finder")
@@ -139,7 +139,7 @@ assert "DIFFERENT" in depth and "just opened" in depth or "newly opened" in dept
 assert tb(GENERIC, mode="story") == [] or "depth" not in tb(GENERIC, mode="story"), "the depth rule is for build posts only"
 assert "depth" not in tb(GENERIC, topic=None), "no topic, no depth rule (old callers)"
 # hype and the banned claims
-assert "hype" in tb(DIFF + " It is a game changer.") and "hype" in tb(DIFF.replace("Mine also", "Mine is the only one that also")) and "hype" in tb(DIFF + " Truly world-class work.")
+assert "hype" in tb(DIFF + " It is a game changer.") and "hype" in tb(DIFF.replace("it also looks", "it is the only one that also looks")) and "hype" in tb(DIFF + " Truly world-class work.")
 assert "never" in tb(DIFF + " It scrapes Instagram and LinkedIn profiles.") and "never" in tb(DIFF + " It logs in and scrapes Facebook pages.")
 assert "never" in tb(DIFF + " It buys contact data.") and "never" in tb(DIFF + " My clients use it every day.") and "never" in tb(DIFF + " Businesses already use it.")
 assert "never" not in tb(DIFF), "'finds their public Instagram, Facebook and LinkedIn pages' is true and allowed"
@@ -178,7 +178,7 @@ for key in ("lead_finder", "localsignal", "content_system", "seo_agent", "sample
 print("cost-is-not-a-selling-point test passed")
 
 # ------------------------------------------------------------------ no self-introduction (and no stock closing) outside the introduction post
-INTRO2 = GOOD.replace("My content system once read", "I am Anmol, and my content system once read", 1)
+INTRO2 = GOOD.replace("I build a content system whose", "I am Anmol, and I build a content system whose", 1)
 assert tags(INTRO2, "intro") == [] and "intro" in tags(INTRO2, "story") and "intro" in tags(INTRO2, "build") and "intro" in tags(INTRO2, "question") and "intro" in tags(INTRO2, "pitch", []), "only the introduction post may introduce"
 for phrase in ("I am Anmol, founder of AR Designs, based in Himachal Pradesh.", "I'm Anmol and I build things.", "My name is Anmol.", "This is Anmol.", "I am a freelance web developer.", "I am the founder of a small studio.", "As a founder of AR Designs I see this daily."):
     assert "intro" in tags(GOOD + " " + phrase), phrase
@@ -209,7 +209,7 @@ assert "repeat" not in sorted({p.split("]")[0].split("[")[1] for p in ls.problem
 assert "repeat" not in sorted({p.split("]")[0].split("[")[1] for p in ls.problems(GOOD, "story", fx)}), "no recent posts, nothing to repeat"
 # the writer retries a self-introduction and a repeated closing, with the exact reason, and records lessons
 SL.STATE = pathlib.Path(tempfile.mkdtemp()) / "lessons5.json"; seen3 = []
-def ask_i(prompt, system): seen3.append(prompt); return {"post": GOOD.replace("My content system once read", "I am Anmol, founder of AR Designs. My content system once read", 1)} if len(seen3) == 1 else {"post": GOOD}
+def ask_i(prompt, system): seen3.append(prompt); return {"post": GOOD.replace("I build a content system whose", "I am Anmol, founder of AR Designs, and I build a content system whose", 1)} if len(seen3) == 1 else {"post": GOOD}
 r1 = lw.run("story", "24x7", fx, ask=ask_i)
 assert r1["post"] == GOOD and r1["attempts"] == 2 and "linkedin[intro]" in seen3[1] and "I am Anmol" in seen3[1]
 assert SL.load()["linkedin-intro"]["count"] == 1 and "I am Anmol" in SL.load()["linkedin-intro"]["recent"][-1]["mistake"]
@@ -239,10 +239,11 @@ vis = json.dumps({k: v for k, v in fx.items() if k not in ("never_say", "interna
 assert not ls.WEAK.search(vis) and "only user" not in vis
 ids = {t["id"]: t["mode"] for t in fx["topics"]}
 assert not {"ignored-outreach", "too-many-follow-ups", "name-a-client", "cold-opener"} & set(ids), ids
-assert ids["open-with-the-problem"] == ids["follow-up-rule"] == "story" and ids["feature-a-client"] == ids["first-message"] == "question"
+assert not {"open-with-the-problem", "follow-up-rule", "feature-a-client", "first-message"} & set(ids), "outreach / client-handling topics are parked, not written"
+assert {t["id"] for t in fx["parked_topics"]["topics"]} == {"open-with-the-problem", "follow-up-rule", "feature-a-client", "first-message"}
 assert fx["goals"]["tone"] == "Warm, calm and confident: friendly and curious, never self-critical."
 # the prompt: confident tone, no confession in the briefs or the hook examples
-for mode, tid in (("story", "follow-up-rule"), ("question", "feature-a-client"), ("build", "lead-finder"), ("intro", "who-i-am")):
+for mode, tid in (("story", "rejects-itself"), ("question", "verify-leads"), ("build", "lead-finder"), ("intro", "who-i-am")):
     pr = lw.prompt(fx, mode, tid)
     assert "TONE: warm, calm and confident" in pr and "never admit weakness, doubt, confusion, failure, inexperience" in pr, mode
     assert "honest admission" not in pr and "still working out" not in pr and "what you are still working out" not in pr and "real situation you are in" not in pr, mode
@@ -250,8 +251,40 @@ assert "never a confession" in lw.BRIEF["story"] and "your own working answer" i
 # the writer retries a confession with the exact reason, records a lesson, and the lesson reaches the next prompt
 SL.STATE = pathlib.Path(tempfile.mkdtemp()) / "lessons6.json"; seen5 = []
 def ask_w(prompt, system): seen5.append(prompt); return {"post": GOOD + " I am unsure how to do this."} if len(seen5) == 1 else {"post": GOOD}
-rw = lw.run("story", "follow-up-rule", fx, ask=ask_w)
+rw = lw.run("story", "rejects-itself", fx, ask=ask_w)
 assert rw["post"] == GOOD and rw["attempts"] == 2 and "linkedin[weakness]" in seen5[1] and "I am unsure" in seen5[1]
 assert SL.load()["linkedin-weakness"]["count"] == 1 and "I am unsure" in SL.load()["linkedin-weakness"]["recent"][-1]["mistake"]
-assert "Never admit weakness" in lw.prompt(fx, "story", "follow-up-rule") and "LAST TIME you wrote this and it was rejected" in lw.prompt(fx, "story", "follow-up-rule")
+assert "Never admit weakness" in lw.prompt(fx, "story", "rejects-itself") and "LAST TIME you wrote this and it was rejected" in lw.prompt(fx, "story", "rejects-itself")
 print("reputation test passed: no confessions, no doubt, no failure stories; confident from experience")
+
+
+# ------------------------------------------------------------------ the two posts that should never have been written
+FOLLOW = ("I stop after my last follow-up message, even when the owner seems interested.\n\n"
+          "I use a lead finder to reach local business owners. It finds businesses, verifies each lead in several steps and writes a pitch angle for it.\n\n"
+          "Recently an owner replied after my follow-up. They said they needed time to decide. I waited, sent one last note after three days, and then stopped.\n\n"
+          "That silence taught me something. Following up faster adds pressure when the owner needs space. Every message after the last one costs more trust than it can win.\n\n"
+          "Now I hold to the rule: one follow-up after a day or two, one last one after three days, then stop. What do you do when a lead goes quiet?")
+CLIENT = ("I wait for a client to say yes before I name them in public.\n\n"
+          "I do not put a client's name on my profile or in a post until they agree. It is a small thing, but it changes how people trust me. I learned that permission matters more than visibility.\n\n"
+          "Asking is part of the job. I try to ask in a way that feels natural to the client, not like a form they have to sign.\n\n"
+          "Some clients want to review the words I will use. Others are happy with a short message. I let them choose how the conversation goes.\n\n"
+          "A public name should come from the client, not from my excitement to share the work.\n\nHow do you ask for permission before sharing a client's name?")
+for name, post, mode in (("follow-up", FOLLOW, "story"), ("client", CLIENT, "question")):
+    t_ = tags(post, mode)
+    assert {"hook", "voice"} <= set(t_), (name, t_)                     # no "I build a..." hook, and the body is a string of "I" sentences
+assert {"weakness", "invented"} <= set(tags(FOLLOW, "story")), tags(FOLLOW, "story")   # follow-ups, silence, pressure, lost trust; "recently an owner replied"
+assert "invented" in tags(CLIENT, "question")                                          # "Some clients want to review the words"
+for bad in ("They went quiet after the message.", "No reply came for a week.", "Being slow to answer costs trust.", "I was too lazy to chase it.", "I forgot to send it on time.", "An owner told me they liked it.", "Recently a client asked for a change.", "Some clients want to review it."):
+    assert {"weakness", "invented"} & set(tags(GOOD + " " + bad)), bad
+for fine in ("It checks every number against the facts.", "Each lead is verified in three stages.", "The voice reads every script out loud."):
+    assert not {"weakness", "invented"} & set(tags(GOOD + " " + fine)), fine
+# the hook: "I build a ..." on every post except the introduction; the body is about the thing
+assert "hook" in tags(GOOD.replace(GOOD.splitlines()[0], "My content system once read “24x7” as “24 times 7.”")) and "hook" not in tags(GOOD)
+assert "hook" not in tags(GOOD.replace("I build a content system", "I build an automated content system"))
+assert "voice" in tags(GOOD + " I check it daily. I also listen to it.") and "voice" not in tags(GOOD + " I check it daily.") and "voice" not in tags(GOOD, "intro")
+# a pitch day keeps working: the "I build a ..." hook is not an offer, and the declared offer sentence is not counted as a body "I"
+assert "pitch-share" not in tags(GOOD + "\n\n" + offer, "pitch", [offer]) and "voice" not in tags(GOOD + "\n\n" + offer, "pitch", [offer])
+# the writer's prompt carries the rules
+pw = lw.prompt(fx, "build", "lead-finder")
+assert "MUST start with 'I build a'" in pw and "NO SCENES, NO PEOPLE" in pw and "follow-ups, replies, silence" in pw and "at most ONE sentence after the hook" in pw
+print("outreach-disclosure test passed: parked topics, I-build hook, thing-as-subject body, no invented scenes, no follow-up / silence / pressure talk")

@@ -30,6 +30,18 @@ WEAK = re.compile(
     r"|\bI\s+(?:do not|don't)\s+want\s+to\s+assume\b|\bI\s+want\s+to\s+get\s+this\s+right\b|\bnot\s+sure\s+how\b|\bI\s+(?:am|'m)\s+(?:not|never)\s+(?:good|ready|confident)\b"
     r"|\bstill\s+(?:figuring|learning|working)\b|\bwent\s+cold\b|\bheard\s+nothing\s+back\b|\b(?:mostly|completely)\s+ignored\b|\bI\s+(?:lost|losing)\s+(?:leads|clients|deals)\b"
     r"|\bmy\s+(?:biggest\s+)?(?:mistake|weakness|failure)\b|\bI\s+(?:need|could use)\s+(?:advice|help|guidance)\b", re.I)
+# Things a public post never says: how slowly or lazily we follow up, who ignored us, pressure on owners, lost trust. Such themes read as a flaw to a prospect even when told as a "rule".
+OUTREACH_FLAW = re.compile(
+    r"\bfollow(?:ing)?[- ]?ups?\b|\bfollowed up\b|\bwent (?:quiet|silent)\b|\b(?:goes|gone|go) (?:quiet|silent)\b|\bsilence\b|\bleft (?:on read|unanswered)\b|\bno (?:reply|response)\b|\bnever (?:replied|replies|responded)\b|\bghost\w*"
+    r"|\b(?:late|slow|delayed)\s+(?:reply|replies|response|responses|follow)|\blazy\b|\bprocrastinat\w*|\bforgot (?:to|about)\b|\bpressure\b|\b(?:cost|costs|lose|lost|losing)\s+(?:more\s+)?trust\b", re.I)
+# an event or a person the facts do not contain ("recently an owner replied", "some clients want to review"): the writer may not invent a scene
+INVENTED_SCENE = re.compile(
+    r"\b(?:recently|last (?:week|month|year)|yesterday|the other day|a few days ago|one (?:day|time))\b[^.\n]{0,80}\b(?:owner|client|lead|customer|founder|someone|they)\b"
+    r"|\b(?:an?|one|the)\s+(?:business\s+|hotel\s+|cafe\s+|clinic\s+|gym\s+)?(?:owner|client|lead|customer|founder)\s+(?:replied|told me|asked me|said|wrote|messaged|called|emailed|agreed|refused|wanted)\b"
+    r"|\b(?:some|other|my)\s+(?:clients|customers)\b|\bmy (?:last|first|latest) (?:client|customer)\b", re.I)
+BODY_I = re.compile(r"^(?:I|I'm|I've|I'd|I'll|My)\b")
+HOOK_BUILD = re.compile(r"^I build (?:a|an)\s+\w", re.I)
+MAX_BODY_I = 1                                    # sentences in the BODY (after the hook) that may start with "I" or "My": the body is about the thing, not about me
 NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
 HYPE = re.compile(r"\b(incredible|amazing|massive|insane|ultimate|unbelievable|revolutionary|world[- ]class|cutting[- ]edge|state[- ]of[- ]the[- ]art|unmatched|unparalleled|best[- ](?:in|ever)|the only|nobody else|no one else|number one|game[- ]chang\w+|next[- ]level|powerhouse)\b", re.I)
 
@@ -118,6 +130,8 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None,
         out.append(f"linkedin[hook]: the first line is {captions.words(first)} words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"{first[:70]}...\"")
     if OPENERS.search(first) or "!" in first or first.isupper() or EMOJI.search(first):
         out.append(f"linkedin[hook]: the first line \"{first[:70]}\" is a generic or loud opener; start with a specific true detail, an admission or a real question")
+    if mode != "intro" and not HOOK_BUILD.search(first):
+        out.append(f"linkedin[hook]: the first line must start with \"I build a\" or \"I build an\" and say what the thing is and does, in 18 words or fewer, for example \"I build a lead finder that checks every business is real before anyone contacts it.\"; yours is \"{first[:70]}\"")
     if not re.search(r"\b(I|I'm|I've|I'd|my|me)\b", text):
         out.append("linkedin[shape]: write in the first person (I, my): this is a person talking")
     for m in LINK.finditer(text):
@@ -143,6 +157,18 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None,
         if old and _alike(closing, _last_para(old)):
             out.append(f"linkedin[repeat]: the closing \"{closing[:70]}\" is almost the same as the closing of a recent post; end differently: the question, a specific closing thought, or a freshly worded invitation")
             break
+    declared_pitch = [p.strip() for p in pitch if isinstance(p, str) and p.strip()]
+    if mode != "intro":
+        body = [s for s in re.split(r"(?<=[.?])\s+|\n+", "\n".join(text.splitlines()[1:])) if s.strip()]
+        body_i = [s.strip() for s in body if BODY_I.match(s.strip()) and not any(s.strip() in d or d in s.strip() for d in declared_pitch)]
+        if len(body_i) > MAX_BODY_I:
+            out.append(f"linkedin[voice]: {len(body_i)} sentences after the hook start with \"I\" or \"My\" (\"{body_i[1][:60]}\"); the body is about the thing, not about you. Make it the subject (\"It checks...\", \"Each lead...\", \"The voice...\") and use at most {MAX_BODY_I} sentence that starts with I or My")
+    m = OUTREACH_FLAW.search(text)
+    if m:
+        out.append(f"linkedin[weakness]: \"{m[0]}\" brings up follow-ups, silence, pressure or lost trust. A prospect reads that as a flaw in how you work, so never write about replies, follow-ups or how fast you answer; write only about what the system does")
+    m = INVENTED_SCENE.search(text)
+    if m:
+        out.append(f"linkedin[invented]: \"{m[0][:70]}\" tells an event or a person that is not in the facts; use only what the facts say, with no owner, client, quote or 'recently' scene")
     m = WEAK.search(text)
     if m:
         out.append(f"linkedin[weakness]: \"{m[0]}\" admits a weakness, doubt or failure in public, which hurts your reputation with prospects. Friendly does not mean self-critical: say what you decided and what you learned, from a position of experience. A mistake may be told only as something a system got wrong and you fixed")
@@ -187,7 +213,7 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None,
             share = captions.words(" ".join(declared)) / max(1, n)
             if share > float((fx.get("rules") or {}).get("pitch_max_share", 0.3)):
                 out.append(f"linkedin[pitch-share]: the offer is {share:.0%} of the post; it must be 30% or less. Shorten the offer or lengthen the story")
-            hidden = [s for s in sentences if OFFER.search(s) and not any(s in d or d in s for d in declared)]
+            hidden = [s for s in sentences if OFFER.search(s) and s not in first and not any(s in d or d in s for d in declared)]      # the hook ("I build a ...") says what the thing is: it is not an offer
             if hidden:
                 out.append(f"linkedin[pitch-share]: \"{hidden[0][:80]}\" is an offer that is not listed in pitch_sentences")
     elif declared:

@@ -427,26 +427,6 @@
       ]
     },
     {
-      "id": "open-with-the-problem",
-      "mode": "story",
-      "check_me": true,
-      "facts": [
-        "I open a first message to a business owner with their problem, not with what I build.",
-        "A business owner thinks about their own problem first, so that is where a first message has to start.",
-        "I test every outreach message with one question: what does this owner already want fixed?"
-      ]
-    },
-    {
-      "id": "follow-up-rule",
-      "mode": "story",
-      "check_me": true,
-      "facts": [
-        "The follow-up rule I work to: one follow-up after a day or two, one last one after three days, then stop.",
-        "Following up faster adds pressure at the moment the owner needs space to decide.",
-        "Every message after the last one costs more trust than it can win."
-      ]
-    },
-    {
       "id": "tool-to-platform",
       "mode": "story",
       "facts": [
@@ -499,23 +479,6 @@
       ]
     },
     {
-      "id": "feature-a-client",
-      "mode": "question",
-      "facts": [
-        "I name a client in public only after they say yes.",
-        "Asking is part of the job, and the best way to ask is one that feels natural to the client."
-      ]
-    },
-    {
-      "id": "first-message",
-      "mode": "question",
-      "check_me": true,
-      "facts": [
-        "I open a first message with the owner's problem, not with what I build.",
-        "The first line decides whether the owner reads the rest."
-      ]
-    },
-    {
       "id": "who-i-am",
       "mode": "intro",
       "facts": [
@@ -535,6 +498,48 @@
       ]
     }
   ],
+  "parked_topics": {
+    "_why": "Parked, not used by the writer: these describe how I handle outreach, follow-ups and client names. Posted, they invite invented scenes and read as admissions (late follow-ups, pressure, silence). Move one back into topics only after a rewrite that says only what the system does.",
+    "topics": [
+      {
+        "id": "open-with-the-problem",
+        "mode": "story",
+        "check_me": true,
+        "facts": [
+          "I open a first message to a business owner with their problem, not with what I build.",
+          "A business owner thinks about their own problem first, so that is where a first message has to start.",
+          "I test every outreach message with one question: what does this owner already want fixed?"
+        ]
+      },
+      {
+        "id": "follow-up-rule",
+        "mode": "story",
+        "check_me": true,
+        "facts": [
+          "The follow-up rule I work to: one follow-up after a day or two, one last one after three days, then stop.",
+          "Following up faster adds pressure at the moment the owner needs space to decide.",
+          "Every message after the last one costs more trust than it can win."
+        ]
+      },
+      {
+        "id": "feature-a-client",
+        "mode": "question",
+        "facts": [
+          "I name a client in public only after they say yes.",
+          "Asking is part of the job, and the best way to ask is one that feels natural to the client."
+        ]
+      },
+      {
+        "id": "first-message",
+        "mode": "question",
+        "check_me": true,
+        "facts": [
+          "I open a first message with the owner's problem, not with what I build.",
+          "The first line decides whether the owner reads the rest."
+        ]
+      }
+    ]
+  },
   "never_say": {
     "phrases": [
       "Old British House",

@@ -23,6 +23,7 @@ from .common import ROOT, log
 from .kit import BOOKING, _number, _times
 
 CATALOG = ROOT / "opus_data" / "opus_motions.json"
+EXTRAS = ROOT / "opus_data" / "opus_extras.json"      # hand-written motions adapted from other projects (template/src/opus/extras); never regenerated
 IDS = {"funnel": "funnel-conversion", "myth": "myth-vs-fact", "calendar": "appointment-booking-calendar", "steps": "step-process-numbered"}
 MIN_SECONDS = {"funnel": 5.0, "myth": 4.5, "calendar": 5.0, "steps": 4.5}
 ELIGIBLE = ("title", "strike", "tiles", "step")
@@ -33,7 +34,7 @@ UNAVAILABLE = {1, 2, 8, 9}
 
 def _colors(motion: str) -> list[str]:
     try:
-        return next(m["colorProps"] for m in json.loads(CATALOG.read_text()) if m["id"] == motion)
+        return next(m["colorProps"] for f in (CATALOG, EXTRAS) for m in json.loads(f.read_text()) if m["id"] == motion)
     except Exception:
         return []
 

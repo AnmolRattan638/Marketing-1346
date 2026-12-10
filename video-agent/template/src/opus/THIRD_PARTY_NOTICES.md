@@ -141,3 +141,10 @@ Documentation and style write-ups of lemo-opuscar are CC BY 4.0 (LemoLab / @lemo
 ## Natural Earth — https://www.naturalearthdata.com/
 Simplified land outlines baked into `src/core/r2-mg2a-land.ts` (used by `holo-globe`) are derived from Natural Earth
 data, which is in the public domain. No attribution is required; we credit it anyway.
+
+
+## video-shotcraft (extras/)
+
+`extras/marker-underline-title.tsx`, `extras/impact-punch.tsx` and `extras/logo-lockup-outro.tsx` are re-written from demos in https://github.com/Vincentwei1021/video-shotcraft
+(`typography/marker-underline-title`, `effects/impact-feedback/AnimeImpact`, `outro/logo-shrink-wordmark-lockup`), licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+Changes: ported to the Opus motion format (size-independent `u` units, props instead of fixed content, no ShotCraft branding), the dashboard target of the impact demo replaced by a word.

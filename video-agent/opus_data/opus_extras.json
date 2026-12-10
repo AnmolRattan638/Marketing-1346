@@ -1,0 +1,179 @@
+[
+ {
+  "id": "marker-underline-title",
+  "title": "Marker underline title",
+  "category": "text",
+  "description": "A big title blur-slides in, then a hand-drawn marker stroke is drawn under its key word, left to right, with a dry-brush edge. An optional subtitle follows.",
+  "useFor": "Underline the one word that matters in a hook or a payoff line, in sync with the spoken word; set lead, mark, tail.",
+  "tags": [
+   "title",
+   "underline",
+   "marker",
+   "highlight",
+   "emphasis",
+   "keyword",
+   "hook",
+   "handwritten",
+   "text"
+  ],
+  "durationInFrames": 90,
+  "bestLength": 90,
+  "takesText": true,
+  "textProps": [
+   "lead",
+   "mark",
+   "tail",
+   "subtitle"
+  ],
+  "colorProps": [
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "lead": {
+    "default": "Meet the",
+    "doc": "words before the underlined word"
+   },
+   "mark": {
+    "default": "new",
+    "doc": "the underlined (italic) word"
+   },
+   "tail": {
+    "default": "website",
+    "doc": "words after the underlined word"
+   },
+   "subtitle": {
+    "default": "",
+    "doc": "small line under the title"
+   },
+   "underlineAt": {
+    "default": 30,
+    "doc": "frame the stroke starts"
+   }
+  }
+ },
+ {
+  "id": "impact-punch",
+  "title": "Impact punch",
+  "category": "fx",
+  "description": "A word creeps, winds back, crash-zooms in and hits: three frames of negative with speed lines and a red/cyan split, a decaying shake, then a caption lands.",
+  "useFor": "One hard hit on a single word (a shocking number, GALAT, STOP) on the beat of the spoken word; once per video.",
+  "tags": [
+   "impact",
+   "punch",
+   "hit",
+   "zoom",
+   "shake",
+   "negative",
+   "anime",
+   "emphasis",
+   "keyword",
+   "shock",
+   "fx"
+  ],
+  "durationInFrames": 90,
+  "bestLength": 90,
+  "takesText": true,
+  "textProps": [
+   "word",
+   "caption"
+  ],
+  "colorProps": [
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "word": {
+    "default": "Bookings",
+    "doc": "the word that gets hit (one short word)"
+   },
+   "caption": {
+    "default": "Guests leave while you sleep",
+    "doc": "line that lands after the hit"
+   },
+   "impactAt": {
+    "default": 34,
+    "doc": "frame of the impact"
+   }
+  }
+ },
+ {
+  "id": "logo-lockup-outro",
+  "title": "Logo lockup outro",
+  "category": "text",
+  "description": "A gapped ring spins and shrinks to the centre, heals, turns into the brand mark with a shockwave, slides left, and the wordmark letters slide in one by one; the motto fades in last.",
+  "useFor": "The closing logo animation of a reel: name, mark (initials) or src (logo image) and a short motto, as the last scene instead of stock footage.",
+  "tags": [
+   "logo",
+   "outro",
+   "brand",
+   "lockup",
+   "wordmark",
+   "ending",
+   "end card",
+   "cta"
+  ],
+  "durationInFrames": 132,
+  "bestLength": 132,
+  "takesText": true,
+  "textProps": [
+   "name",
+   "mark",
+   "motto"
+  ],
+  "colorProps": [
+   "ink",
+   "accent"
+  ],
+  "takesImage": false,
+  "imageProps": [],
+  "loopable": false,
+  "roles": [
+   "subject"
+  ],
+  "formats": [
+   "landscape",
+   "square",
+   "portrait"
+  ],
+  "pairsWith": [],
+  "props": {
+   "name": {
+    "default": "AR Designs",
+    "doc": "wordmark text"
+   },
+   "mark": {
+    "default": "AR",
+    "doc": "initials in the mark tile"
+   },
+   "motto": {
+    "default": "Websites that book guests",
+    "doc": "short line under the lockup"
+   }
+  }
+ }
+]

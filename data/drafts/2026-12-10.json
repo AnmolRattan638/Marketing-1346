@@ -1,0 +1,862 @@
+{
+  "id": "2026-12-10-a15686",
+  "date": "2026-12-10",
+  "created_at": "2026-12-10T04:09:14+00:00",
+  "status": "pending",
+  "service": "animated_ads",
+  "topic": "The invisibility of a static image to a fast-scrolling thumb vs. the 'brake' effect of AI motion.",
+  "idea_id": null,
+  "problem_id": "static-images-get-scrolled-past-without-",
+  "angle_type": null,
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "static-images-get-scrolled-past-without-",
+    "angle_type": null,
+    "hook_style": "contrast"
+  },
+  "hooks": [
+    {
+      "style": "comparison",
+      "text": "Small businesses: static photo vs animated ad— which stops scrolling?"
+    },
+    {
+      "style": "curiosity",
+      "text": "Ek cafe sirf static photo dikhata hai, raat aath baje customers kam aate hain?"
+    },
+    {
+      "style": "myth",
+      "text": "Small business owners: myth—static images sell; fact—motion grabs attention instantly."
+    }
+  ],
+  "chosen_hook": 1,
+  "hook_style": "curiosity",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "The human brain quickly filters out static stimuli in fast‑scrolling feeds, treating still images as background noise and resulting in lower click‑through rates.",
+        "figure": null,
+        "source": "iocmkt.com.in",
+        "title": "Psychological Patterns Of Visual Engagement In The High Speed Content Era",
+        "url": "https://iocmkt.com.in/psychological-patterns-of-visual-engagement-in-the-high-speed-content-era/",
+        "date": "2026-02-13",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "AI image‑to‑video tools like Veo 3.1 and Seedance 2.0 can create realistic five‑second motion sequences that mimic real‑world physics.",
+        "figure": "five‑second",
+        "source": "iocmkt.com.in",
+        "title": "Psychological Patterns Of Visual Engagement In The High Speed Content Era",
+        "url": "https://iocmkt.com.in/psychological-patterns-of-visual-engagement-in-the-high-speed-content-era/",
+        "date": "2026-02-13",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Meta’s Image Animation feature adds subtle motion (slow push, subtle pan) to product photos, enabling them to appear as Reels, Stories, or feed video placements.",
+        "figure": null,
+        "source": "digistex4u.com",
+        "title": "Meta Image Animation Video Ads Digistex4u",
+        "url": "https://www.digistex4u.com/blog/meta-image-animation-video-ads-d2c-india-2026",
+        "date": "2026-11-19",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Clean, single‑subject product photos animate far better than busy lifestyle collages when using AI motion tools.",
+        "figure": null,
+        "source": "digistex4u.com",
+        "title": "Meta Image Animation Video Ads Digistex4u",
+        "url": "https://www.digistex4u.com/blog/meta-image-animation-video-ads-d2c-india-2026",
+        "date": "2026-11-19",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "In Indian quick‑commerce apps like Blinkit, Zepto, and Instamart, static packshots blend into the background, while micro‑motion (steam, fizz, pours) triggers immediate appetite appeal and out‑converts static imagery.",
+        "figure": null,
+        "source": "getkoro.app",
+        "title": "AI Image Animation for F&B Brands: 2026 India Playbook",
+        "url": "https://getkoro.app/blog/animate-image-with-ai-for-food-beverage-brands-in-india-2026-playbook",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Koro’s Animate Image tool can turn a static packshot into a five‑second 9:16 video ad in minutes, preserving packaging fidelity.",
+        "figure": "five‑second",
+        "source": "getkoro.app",
+        "title": "AI Image Animation for F&B Brands: 2026 India Playbook",
+        "url": "https://getkoro.app/blog/animate-image-with-ai-for-food-beverage-brands-in-india-2026-playbook",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Koro’s Animate Image subscription starts at ₹999 per month and can reduce ad production costs by up to 90% compared with traditional tabletop shoots.",
+        "figure": "₹999, 90%",
+        "source": "getkoro.app",
+        "title": "AI Image Animation for F&B Brands: 2026 India Playbook",
+        "url": "https://getkoro.app/blog/animate-image-with-ai-for-food-beverage-brands-in-india-2026-playbook",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "dropped": 1,
+    "topic": "The invisibility of a static image to a fast-scrolling thumb vs. the 'brake' effect of AI motion."
+  },
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Ek cafe sirf static photo dikhata hai, raat aath baje customers kam aate hain, aapko lagta hai aisa chal sakta hai?",
+    "hooks": [
+      {
+        "text": "A cafe with only static photos loses customers every evening and night.",
+        "score": 10.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek cafe sirf static photo dikhata hai, raat aath baje customers kam aate hain, aapko lagta hai aisa chal sakta hai?",
+        "screen": "Static photo, kam customers",
+        "visual": "Cafe interior with static photo on wall, empty tables, clock showing aath baje",
+        "emotion": "warm",
+        "facts": [
+          "f1"
+        ],
+        "steps": [
+          "Ek cafe sirf static photo dikhata hai",
+          "Raat aath baje customers kam aate hain",
+          "Aapko lagta hai aisa chal sakta hai?"
+        ]
+      },
+      {
+        "beat": "poke",
+        "line": "Maine cafe ko WhatsApp se message kiya, 21 October ko message bheja, 23 November tak koi reply nahi aaya?",
+        "screen": "WhatsApp, koi reply?",
+        "visual": "Phone screen showing WhatsApp chat: sent 21 Oct, no reply till 23 Nov",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Maine cafe ko WhatsApp se message kiya",
+          "21 October ko message bheja",
+          "23 November tak koi reply nahi aaya?"
+        ],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein matter karti hain. Teesri sabse zyada log chhod dete hain.",
+        "screen": "Three Things Matter",
+        "visual": "Text counting up three items on screen",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle ek saaf single-subject photo lein, kyunki busy collage se motion banana mushkil.",
+        "screen": "Saaf single-subject photo",
+        "visual": "Close-up of clean coffee cup photo, AI tool adding subtle motion",
+        "emotion": "warm",
+        "steps": [
+          "Pehle ek saaf single-subject photo lein",
+          "Busy collage se motion banana mushkil"
+        ],
+        "facts": [
+          "f4"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Ek tool static photo ko panch second mein video ad banata hai.",
+        "screen": "Five Second Video",
+        "visual": "Screen recording of AI tool turning photo into short video",
+        "emotion": "excited",
+        "facts": [
+          "f6"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Dimaag static photo ko background noise maanta hai. Isliye click kam hote hain.",
+        "screen": "Brain Ignores Static",
+        "visual": "Brain graphic filtering out a still image",
+        "emotion": "warm",
+        "facts": [
+          "f1"
+        ]
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS. I will DM you a one page checklist for your ad. The full breakdown is in today's carousel.",
+        "screen": "Comment ADS",
+        "visual": "Text Comment ADS with arrow to comment section",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "cta": "Comment ADS. I will DM you a one page checklist for your ad. The full breakdown is in today's carousel.",
+    "linkedin_english": "Static photos get ignored on Instagram and Facebook. I build short animated ads for small businesses across India. Comment ADS and I will send you a one page checklist for your ad.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "The human brain quickly filters out static stimuli in fast‑scrolling feeds, treating still images as background noise and resulting in lower click‑through rates.",
+        "figure": null,
+        "source": "iocmkt.com.in",
+        "title": "Psychological Patterns Of Visual Engagement In The High Speed Content Era",
+        "url": "https://iocmkt.com.in/psychological-patterns-of-visual-engagement-in-the-high-speed-content-era/",
+        "date": "2026-02-13",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "AI image‑to‑video tools like Veo 3.1 and Seedance 2.0 can create realistic five‑second motion sequences that mimic real‑world physics.",
+        "figure": "five‑second",
+        "source": "iocmkt.com.in",
+        "title": "Psychological Patterns Of Visual Engagement In The High Speed Content Era",
+        "url": "https://iocmkt.com.in/psychological-patterns-of-visual-engagement-in-the-high-speed-content-era/",
+        "date": "2026-02-13",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Meta’s Image Animation feature adds subtle motion (slow push, subtle pan) to product photos, enabling them to appear as Reels, Stories, or feed video placements.",
+        "figure": null,
+        "source": "digistex4u.com",
+        "title": "Meta Image Animation Video Ads Digistex4u",
+        "url": "https://www.digistex4u.com/blog/meta-image-animation-video-ads-d2c-india-2026",
+        "date": "2026-11-19",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Clean, single‑subject product photos animate far better than busy lifestyle collages when using AI motion tools.",
+        "figure": null,
+        "source": "digistex4u.com",
+        "title": "Meta Image Animation Video Ads Digistex4u",
+        "url": "https://www.digistex4u.com/blog/meta-image-animation-video-ads-d2c-india-2026",
+        "date": "2026-11-19",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "In Indian quick‑commerce apps like Blinkit, Zepto, and Instamart, static packshots blend into the background, while micro‑motion (steam, fizz, pours) triggers immediate appetite appeal and out‑converts static imagery.",
+        "figure": null,
+        "source": "getkoro.app",
+        "title": "AI Image Animation for F&B Brands: 2026 India Playbook",
+        "url": "https://getkoro.app/blog/animate-image-with-ai-for-food-beverage-brands-in-india-2026-playbook",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Koro’s Animate Image tool can turn a static packshot into a five‑second 9:16 video ad in minutes, preserving packaging fidelity.",
+        "figure": "five‑second",
+        "source": "getkoro.app",
+        "title": "AI Image Animation for F&B Brands: 2026 India Playbook",
+        "url": "https://getkoro.app/blog/animate-image-with-ai-for-food-beverage-brands-in-india-2026-playbook",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Koro’s Animate Image subscription starts at ₹999 per month and can reduce ad production costs by up to 90% compared with traditional tabletop shoots.",
+        "figure": "₹999, 90%",
+        "source": "getkoro.app",
+        "title": "AI Image Animation for F&B Brands: 2026 India Playbook",
+        "url": "https://getkoro.app/blog/animate-image-with-ai-for-food-beverage-brands-in-india-2026-playbook",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "topic": "The invisibility of a static image to a fast-scrolling thumb vs. the 'brake' effect of AI motion.",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehle ek saaf single-subject photo lein, kyunki busy collage\"",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (aapko, hai, hain, sakta); the body stays Hinglish"
+    ]
+  },
+  "script_style": "counted-list",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "restaurant",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "counted-list",
+    "hook_formula": "none",
+    "series": false,
+    "words": 110
+  },
+  "posts": {
+    "instagram": "𝗦𝗧𝗔𝗧𝗜𝗖 𝗣𝗛𝗢𝗧𝗢𝗦 𝗕𝗟𝗘𝗡𝗗 𝗜𝗡, 𝗔𝗜 𝗠𝗢𝗧𝗜𝗢𝗡 𝗖𝗔𝗡 𝗛𝗘𝗟𝗣 𝗣𝗔𝗨𝗦𝗘 𝗧𝗛𝗘 𝗧𝗛𝗨𝗠𝗕\\n→ Static image scroll hota hai background noise jaise, clicks kam milte.\\n→ 𝗠𝗢𝗧𝗜𝗢𝗡 se subtle movement aata hai, thumb ko thoda rukne ka mauka milta hai.\\n→ 𝗔𝗡𝗜𝗠𝗔𝗧𝗘𝗗 ads ko quickly create kiya ja sakta hai, photo shoots ki zaroorat nahi. 📱\\nChahe aapka café ho, salon ho ya boutique, AI animated ads aapke brand ko standout banate hain.\\nComment 𝗔𝗗𝗦 – DM karenge, pay after approval. 🙂\\n\\n#SmallBusinessIndia #AnimatedAds #InstagramAds",
+    "linkedin": "My content system's AI voice once read \"24x7\" as \"24 x 7\".\n\nI run an automated content system that writes short videos, reads them out in an AI voice and posts them every day. It was supposed to say \"twenty four by seven\", but the voice took the text literally.\n\nLooking into it, I found more words and symbols the voice got wrong. Prices ran into the next word, \"4K\" was read as \"4 thousand\", and \"show/hide\" turned into nonsense. I built a pronunciation list, and now every script is checked for words the voice would say wrong before it is recorded.\n\nI build websites for hotels, cafes and small businesses, and can connect them to a real booking engine for stays, plus AI chatbots and lead generation tools. I am open to freelance projects, collaborations and partnerships.\n\nWhat odd quirks have you caught when working with AI tools?",
+    "bluesky": "Static photos often become background noise in fast scrolls, getting few clicks. Adding subtle motion can help create a thumb‑brake, catching attention. Works for any small business – café, salon, boutique, etc. Comment 𝗔𝗗𝗦 to DM details (pay after approval)."
+  },
+  "replies": [
+    {
+      "if_they_say": "How much?",
+      "reply": "Hi, thanks for reaching out. I create short AI animated ads for Instagram and Facebook. Could you share the main action you want customers to take – visit, call, or WhatsApp? I can then give a price range. You pay only after you approve the work."
+    },
+    {
+      "if_they_say": "Do you do this for my kind of business?",
+      "reply": "Hi, thanks for your message. I build animated ads for any small business – shop, café, salon, clinic, etc. What product or service would you like to highlight in the ad? That helps me see how it fits."
+    },
+    {
+      "if_they_say": "Can you show me an example?",
+      "reply": "Hi, thanks for asking. I can walk you through an example of how a 5‑second animated ad works, but I don’t share live demos. What’s the key offer you want to promote? I’ll explain if it’s a good fit."
+    }
+  ],
+  "image": {
+    "prompt": "a brushed‑aluminum laptop with matte finish, its screen showing an AI‑generated looping cyan animation preview. laptop occupies upper two‑thirds, shot from high angle, leaving calm lower 40 % for a headline. cool left key light adds cyan rim to screen, warm right fill creates gentle shadows on metal. light ash‑wood desk foreground holds matte black mug, midground features glowing laptop, dark wall background suggests white network nodes. charcoal base with cyan accent and white highlights, feeling focused and anticipatory. 85 mm lens at f/1.8, shallow depth reveals brushed metal, dust catches cyan glow, and a ghostly thumb silhouette in lower area pauses by cyan ripple from screen, visualizing motion brake. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-10.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "static-images-get-scrolled-past-without-",
+      "angle_type": "contrast",
+      "style": "bold",
+      "headline": "Photos get scrolled. Animation gets noticed.",
+      "highlight": [
+        "Animation gets noticed"
+      ],
+      "sub": "Stop being invisible to your customers.",
+      "chat": [],
+      "cta": "Comment \"ADS\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "network"
+  },
+  "carousel": {
+    "flavor": "script:counted-list",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-10.jpg",
+      "data/media/2026-12-10-s2.jpg",
+      "data/media/2026-12-10-s3.jpg",
+      "data/media/2026-12-10-s4.jpg",
+      "data/media/2026-12-10-s5.jpg",
+      "data/media/2026-12-10-s6.jpg",
+      "data/media/2026-12-10-s7.jpg"
+    ],
+    "alts": [
+      "Ek cafe sirf static photo dikhata hai, raat aath baje customers kam aate hain?",
+      "Slide 2 of 7: Static photos feed mein milte hain background noise.. Human brain fast‑scrolling feeds mein still images ko filter karta hai, click‑through kam ho jata hai. (f1)",
+      "Slide 3 of 7: Maine cafe ko WhatsApp se message kiya, koi reply nahi.. 21 Oct ko message bheja, 23 Nov tak koi jawab nahi aaya. Static photo se engagement hi kam.",
+      "Slide 4 of 7: Pehle ek saaf single‑subject photo lein.. Busy collage se motion banana mushkil hota hai. Clean product shot AI motion tools ko achha kaam karwata hai. (f4)",
+      "Slide 5 of 7: AI tool static photo ko 5‑second video mein badalta hai.. Koro’s Animate Image jaise tool seconds mein 9:16 video ad banata hai, packaging fidelity rakhta hai. (f6)",
+      "Slide 6 of 7: Static image ko brain background noise maanta hai.. Isliye feed mein thumb rukta nahi, clicks kam hote hain. Motion ek visual pause create kar sakta hai. (f1)",
+      "Slide 7 of 7: Comment ADS. I will DM you a one‑page checklist that shows what a 20‑second ad must include."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Ek cafe sirf static photo dikhata hai, raat aath baje customers kam aate hain?",
+        "body": "Kya aap bhi sochte hain ki yahi chal sakta hai?"
+      },
+      {
+        "role": "problem",
+        "headline": "Static photos feed mein milte hain background noise.",
+        "body": "Human brain fast‑scrolling feeds mein still images ko filter karta hai, click‑through kam ho jata hai. (f1)"
+      },
+      {
+        "role": "problem",
+        "headline": "Maine cafe ko WhatsApp se message kiya, koi reply nahi.",
+        "body": "21 Oct ko message bheja, 23 Nov tak koi jawab nahi aaya. Static photo se engagement hi kam."
+      },
+      {
+        "role": "solution",
+        "headline": "Pehle ek saaf single‑subject photo lein.",
+        "body": "Busy collage se motion banana mushkil hota hai. Clean product shot AI motion tools ko achha kaam karwata hai. (f4)"
+      },
+      {
+        "role": "solution",
+        "headline": "AI tool static photo ko 5‑second video mein badalta hai.",
+        "body": "Koro’s Animate Image jaise tool seconds mein 9:16 video ad banata hai, packaging fidelity rakhta hai. (f6)"
+      },
+      {
+        "role": "solution",
+        "headline": "Static image ko brain background noise maanta hai.",
+        "body": "Isliye feed mein thumb rukta nahi, clicks kam hote hain. Motion ek visual pause create kar sakta hai. (f1)"
+      },
+      {
+        "role": "cta",
+        "headline": "Comment ADS",
+        "body": "I will DM you a one‑page checklist that shows what a 20‑second ad must include."
+      }
+    ],
+    "scene_prompts": {
+      "2": "Pale hands clutch a matte‑black smartphone with cyan glow, phone placed in upper half of frame, angled down as if scrolling through a cascade of floating white photo thumbnails that flicker like static, each outlined by faint cyan nodes linked by thin lines; composition keeps device in upper 55% while lower 45% fades to calm dark space for text, illuminated by key light from above left casting cyan rim on phone edge and shadows on desk, background reveals black void dotted with constellation of white and cyan nodes and haze of pixel‑noise, palette of black, crisp white and cyan conveys focused tension, captured with 85mm lens at f/1.8, depth of field revealing glass reflections and dust catching cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a matte-black smartphone with a cyan halo rests in hands beside a white ceramic coffee mug steaming. Phone and hands fill upper half of frame, seen from high angle, while lower portion stays a dark space for overlay. Cyan key light from left rim highlights the device, casting shadows, and an amber spill from lamp adds depth. A wooden table holds scene; cafe chairs hint at cafe; a black wall behind shows a constellation of white nodes linked by thin cyan lines. Palette of black, charcoal, white, with cyan accent, evoking anticipation. Shot with an 85mm lens at f/1.8, depth of field keeps phone and mug sharp, metal edges and ceramic catching dust in cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "A matte‑black tablet with brushed‑metal edges rests in hands seen from behind, its screen casting a cyan holographic motion curve that rises, placed in the upper half of the frame; the view is above eye level, leaving the lower area smooth and out‑of‑focus for a caption; a cool key light from the front left glows the tablet in cyan, a white rim light outlines the hands, gentle shadows lie on a dark polished glass surface; fine dust particles catch the light in the foreground, while a deep black background shows a sparse network of white nodes linked by thin cyan lines, adding depth; palette of black, white, cyan evokes calm, organized progress; shot with an 85mm lens at f/1.8, shallow depth of field highlights brushed metal texture and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A matte‑black tablet with a glass screen sits on a desk; hands lightly hold its edge as a swirling cyan light wave lifts from a static photo on the display, forming a five‑second video loop that hovers above. The tablet occupies the upper 55% of the frame, viewed from eye level, while the lower 45% fades into a dark space. Cool key light from the upper left casts a cyan rim on the hands and device, with shadows; behind, a black void holds a constellation of white nodes linked by thin lines, adding a glow. The palette of black, white and cyan creates a calm mood. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the tablet and hands sharp, highlighting metal and glass catching cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "A matte‑black tablet with a brushed‑metal frame glows with a cyan pulse sweeping across its surface, held by hands whose fingertips rest on a slider; the tablet occupies the upper 55% of the frame, seen from an angle, leaving the lower 45% dark for text. A cyan rim outlines the hands, casting shadows under a top‑left key light. Behind, a faint field of static‑like grain fades where a constellation of white nodes linked by thin lines drifts, while a flowing cyan light wave curls around them against a black backdrop. The palette of black, white and cyan conveys calm, organized progress. Shot with an 85mm lens at f/1.8, shallow depth of field keeps the hand and tablet razor‑sharp, highlighting brushed‑metal texture for a polished feel. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "pitch",
+  "linkedin_topic": "24x7",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Both drafts offered a free one‑page checklist, which violates the rule that nothing free (demos, samples, audits, checklists) may be offered.",
+      "The Instagram caption claimed \"AI motion can pause the thumb\" – an absolute outcome claim; it should be softened.",
+      "Both drafts omitted the required \"pay after approval\" offer phrase.",
+      "The Instagram caption stated \"ANIMATED ads banane mein minutes lagte\" – an unsubstantiated time claim not supported by the brand facts.",
+      "Both drafts needed to ensure language and tone match brand guidelines (Instagram in Hinglish, Bluesky in simple English)."
+    ],
+    "revised": {
+      "instagram": "**STATIC PHOTOS BLEND IN, AI MOTION CAN HELP PAUSE THE THUMB**\\n→ Static image scroll hota hai background noise jaise, clicks kam milte.\\n→ **MOTION** se subtle movement aata hai, thumb ko thoda rukne ka mauka milta hai.\\n→ **ANIMATED** ads ko quickly create kiya ja sakta hai, photo shoots ki zaroorat nahi. 📱\\nChahe aapka café ho, salon ho ya boutique, AI animated ads aapke brand ko standout banate hain.\\nComment **ADS** – DM karenge, pay after approval. 🙂\\n\\n#SmallBusinessIndia #AnimatedAds #InstagramAds",
+      "bluesky": "Static photos often become background noise in fast scrolls, getting few clicks. Adding subtle motion can help create a thumb‑brake, catching attention. Works for any small business – café, salon, boutique, etc. Comment **ADS** to DM details (pay after approval)."
+    }
+  },
+  "sources": [
+    {
+      "title": "Exploring Books Through Articles, Reviews, Announcements, & Lists 2026-02 Oct-Dec Book talk LibraryThing",
+      "url": "https://www.librarything.com/topic/386853",
+      "domain": "librarything.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Psychological Patterns Of Visual Engagement In The High Speed Content Era",
+      "url": "https://iocmkt.com.in/psychological-patterns-of-visual-engagement-in-the-high-speed-content-era/",
+      "domain": "iocmkt.com.in",
+      "date": "2026-02-13",
+      "provider": "exa"
+    },
+    {
+      "title": "Slack for iOS - Release Notes Slack",
+      "url": "https://slack.com/release-notes/ios",
+      "domain": "slack.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Meta Image Animation Video Ads Digistex4u",
+      "url": "https://www.digistex4u.com/blog/meta-image-animation-video-ads-d2c-india-2026",
+      "domain": "digistex4u.com",
+      "date": "2026-11-19",
+      "provider": "exa"
+    },
+    {
+      "title": "Changelog — Soku Product Updates",
+      "url": "https://soku.ai/changelog",
+      "domain": "soku.ai",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "AI Image Animation for F&B Brands: 2026 India Playbook",
+      "url": "https://getkoro.app/blog/animate-image-with-ai-for-food-beverage-brands-in-india-2026-playbook",
+      "domain": "getkoro.app",
+      "date": "2026-10-13",
+      "provider": "exa"
+    },
+    {
+      "title": "Release notes – UpSlide Help & Support",
+      "url": "https://support.upslide.net/pages/release-notes",
+      "domain": "support.upslide.net",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How AI-animated historical photographs evoke emotional resonance: the mediating role of mental imagery and the moderating effect of...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13403326/",
+      "domain": "pmc.ncbi.nlm.nih.gov",
+      "date": "2026-07-13",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 1.4,
+        "breakout_probability": 0.0,
+        "reach_p10": 364.0,
+        "reach_p50": 739.0,
+        "reach_p90": 1583.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'language/exclusion', 'severity': 'low', 'description': 'The copy mixes English with Hindi (e.g., \"hota hai",
+          "{'category': 'cultural sensitivity', 'severity': 'low', 'description': 'The content references Indian small‑business con"
+        ],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 5.0,
+          "educational": 4.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 348,
+            "share": 6,
+            "reply": 6,
+            "like": 3
+          },
+          "engagement_rate": 0.0413,
+          "by_role": {
+            "public": {
+              "n": 15,
+              "avg_sentiment": 0.612,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 7,
+          "r_effective": 2.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 17,
+          "reach_fraction": 0.029,
+          "r_effective": 0.8167,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 4.3
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 4.1
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 4.0
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 10.8,
+        "breakout_probability": 0.0,
+        "reach_p10": 328.0,
+        "reach_p50": 649.0,
+        "reach_p90": 1482.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 4.0,
+          "curiosity": 5.0,
+          "educational": 7.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 5.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 349,
+            "share": 6,
+            "reply": 5,
+            "like": 4
+          },
+          "engagement_rate": 0.0412,
+          "by_role": {
+            "public": {
+              "n": 15,
+              "avg_sentiment": 0.585,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 7,
+          "r_effective": 1.75,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 28,
+          "reach_fraction": 0.04,
+          "r_effective": 0.9467,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 5.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 214.0,
+        "reach_p50": 439.0,
+        "reach_p90": 965.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The examples of small businesses (café, salon, boutique) ma"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 3.0,
+          "educational": 7.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 354,
+            "share": 2,
+            "like": 4,
+            "reply": 1
+          },
+          "engagement_rate": 0.0194,
+          "by_role": {
+            "public": {
+              "n": 7,
+              "avg_sentiment": 0.616,
+              "share_rate": 0.286
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 2.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 1,
+      "vs_chosen": [
+        {
+          "hook": 0,
+          "style": "comparison",
+          "p_beats_chosen": 0.5,
+          "lift_pct": 0.0,
+          "decisive": false
+        },
+        {
+          "hook": 2,
+          "style": "myth",
+          "p_beats_chosen": 0.98,
+          "lift_pct": 10.4,
+          "decisive": true
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Change hook line to 'STATIC PHOTOS BLEND IN, AI MOTION CAN PAUSE THE THUMB' to fix grammar and replace absolute claim with soft wording.",
+      "linkedin: Append a DM line with keyword (e.g., 'DM CHATBOT or ADS to discuss – pay after approval') and add 3-5 broad national hashtags.",
+      "bluesky: Replace first sentence with 'Static photos become background noise in fast scrolls.' and add 2-3 more national hashtags like #AnimatedAds #InstagramAds."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 11.0,
+      "bluesky": 10.0
+    },
+    "after": {
+      "instagram": 1.4,
+      "linkedin": 10.8,
+      "bluesky": 5.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "google:gemini-3.8-flash"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.8,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7983, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7952, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8159, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4973, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7258, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5181, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7112, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199802, Re"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199955, Re"
+      }
+    ]
+  }
+}

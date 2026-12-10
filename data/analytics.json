@@ -19,7 +19,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 82.1,
-        "avg_watch_s": 2.882,
+        "avg_watch_s": 2.89,
         "duration_s": 49
       },
       "matched": null
@@ -433,9 +433,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
-        "reach": 2,
-        "views": 4,
+        "impressions": 9,
+        "reach": 3,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3025,7 +3025,7 @@
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 83,
+      "followers": 85,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -3529,12 +3529,12 @@
       "date": "2026-12-10",
       "followers": {
         "instagram": 6,
-        "linkedin": 83,
+        "linkedin": 85,
         "bluesky": 1
       }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-10T03:04:33+00:00"
+  "updated_at": "2026-12-10T22:46:50+00:00"
 }

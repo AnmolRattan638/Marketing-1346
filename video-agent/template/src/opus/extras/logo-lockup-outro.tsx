@@ -20,6 +20,7 @@ type Props = {
   accent: string;
 };
 
+const TOTAL = 132;
 const NEG = '#0A0E16';
 const arcPath = (c: number, r: number, a0: number, a1: number) => {
   const p = (a: number) => [c + r * Math.cos((a * Math.PI) / 180), c + r * Math.sin((a * Math.PI) / 180)];
@@ -31,9 +32,9 @@ const seg = (t: number, a: number, b: number, e = ease.out) => prog(t, a, b, e);
 
 const LogoLockupOutro: React.FC<Props> = ({name, mark, src, motto, font, ink, accent}) => {
   const frame = useCurrentFrame();
-  const {w, u, durationInFrames} = useStage();
-  const t = Math.min(1, frame / Math.max(1, durationInFrames - 1));
-  const DT = 1 / Math.max(1, durationInFrames - 1);
+  const {w, u} = useStage();
+  const t = Math.min(1, frame / (TOTAL - 1)); // the motion's own 132 frames, never the length of the video it sits in (agent/manifest.py stretches it with a warp)
+  const DT = 1 / (TOTAL - 1);
   const icon = 150 * u;
   const gap = 30 * u;
   const fs = Math.min(86 * u, ((w * 0.86 - icon - gap) / Math.max(1, estWidth(name, 1, font, 0.03))));
@@ -104,7 +105,7 @@ export const logoLockupOutro = defineMotion<Props>({
   description: 'A big gapped ring spins and shrinks to the centre, heals, turns into the brand mark with a shockwave, slides left, and the wordmark letters slide in one by one; the motto fades in last.',
   source: ['video-shotcraft demos/outro/logo-shrink-wordmark-lockup (Apache-2.0, ShotCraft)'],
   useFor: 'The closing logo animation of a reel: give name, mark (initials) or src (logo image) and a short motto. Use as the last scene instead of stock footage.',
-  durationInFrames: 132,
+  durationInFrames: TOTAL,
   defaultProps: {name: 'AR Designs', mark: 'AR', src: '', motto: 'Websites that book guests', font: 'grotesk', ink: '#f3f5fb', accent: '#f0c040'},
   propDocs: {
     name: 'wordmark text, shown letter by letter',

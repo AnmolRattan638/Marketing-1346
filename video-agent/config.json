@@ -94,6 +94,9 @@
     "duck_to": 0.07
   },
   "brand": {
+    "name": "AR Designs",
+    "mark": "AR",
+    "motto": "",
     "notes": "Anmol Rattan / AR Designs: AI agent systems (lead generation, autonomous marketing workflows, multi-agent), AI chatbots, websites, AI cartoon animations, motion ads, script and SEO blog writing, for local businesses in North India. Friendly, practical, no hype.",
     "palette": {
       "bgTop": "#06080D",
@@ -202,7 +205,9 @@
   "look": {
     "progress_bar": true,
     "outro_logo": true,
-    "outro_seconds": 1.8
+    "outro_seconds": 1.8,
+    "outro_style": "lockup",
+    "outro_lockup_seconds": 3.2
   },
   "sfx_policy": {
     "cut_sounds": false,
@@ -216,7 +221,8 @@
     "lead_gen": "AI agents that find high-intent leads and reach out for you, automatically. Talk about lead generation agents, not websites.",
     "reel_scripts": "Script writing for short reels: hooks, structure, spoken rhythm."
   },
-  "opus": {"enabled": true, "max_per_video": 2},
+  "opus": {"enabled": true, "max_per_video": 2, "extras": {"underline": 1, "impact": 1}},
+  "pixelfx": {"enabled": true, "max_per_video": 3},
   "kit": {
     "enabled": true,
     "max_per_video": 4

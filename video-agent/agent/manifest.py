@@ -8,7 +8,7 @@ from datetime import date
 
 from .sfx_plan import assign_files, kinds_available
 from .brand import load_palette
-from .common import ROOT, WORK, log
+from .common import ROOT, WORK, log, outro_seconds
 from . import proof as _proof
 
 
@@ -74,6 +74,26 @@ def _outro(cfg: dict):
     return lg
 
 
+LOCKUP_FRAMES = 132      # the logo-lockup-outro motion's own length (template/src/opus/extras/logo-lockup-outro.tsx)
+
+
+def lockup_outro(logo: dict, plan: dict, cfg: dict, fps: int, cues: list) -> dict:
+    """The closing scene: the ring shrinks into your mark, the wordmark slides in letter by letter, the motto fades in. The motion is 132 frames long; a warp stretches it to look.outro_lockup_seconds
+    and holds its last frame for the final 14 so the fade to black starts on a finished lockup."""
+    brand = cfg.get("brand") or {}
+    name = str(brand.get("name") or "AR Designs").strip()[:20]
+    mark = str(brand.get("mark") or "".join(w[0] for w in name.split()[:2]) or name[:2]).strip()[:3].upper()
+    motto = str(brand.get("motto") or plan.get("cta", {}).get("text") or "").strip()[:34]
+    n = math.ceil(outro_seconds(cfg) * fps)
+    return {
+        "id": "outro", "component": "sequences/GraphicScene", "duration": round(n / fps, 4), "narration": None,
+        "sfx": [{k: c[k] for k in ("src", "atSecond", "volume")} for c in cues],
+        "props": {"layout": "opus", "words": [], "fadeOutFrames": 12, "times": {"heading": 0.1, "mock": 0, "items": [], "chips": 0},
+                  "opus": {"id": "logo-lockup-outro", "props": {"name": name, "mark": mark, "src": logo["src"], "motto": motto}, "colorProps": ["ink", "accent"],
+                           "warp": [[0, 0], [max(1, n - 14), LOCKUP_FRAMES - 1]], "full": True}},
+    }
+
+
 def build_manifest(plan: dict, built: list[dict], cfg: dict, look: dict | None = None) -> dict:
     v = cfg["video"]
     fps = v["fps"]
@@ -84,6 +104,12 @@ def build_manifest(plan: dict, built: list[dict], cfg: dict, look: dict | None =
     used_sfx: set = set()
     stems = sfx_stems()
     outro_cues = [{"type": "pop", "atSecond": 0.35, "volume": 0.5}] if outro and "pop" in kinds_available(stems) else []
+    from . import pixel_plan
+    for i, fx_px in pixel_plan.plan([sc.get("beat") for sc in plan["scenes"]], [b["narration_seconds"] + v["tail_seconds"] for b in built], [b.get("words") or [] for b in built], [bool(b.get("graphic")) for b in built], cfg, str(plan.get("title", ""))).items():
+        built[i]["fx"] = list(built[i].get("fx") or []) + [fx_px]
+        if "pop" in kinds_available(sfx_stems()):
+            built[i]["sfx"] = list(built[i].get("sfx") or []) + [{"type": "pop", "atSecond": fx_px["atSecond"], "volume": 0.45}]      # the overlay lands with a sound
+        # pixel overlays (pixelfx): confetti on the CTA, coins on a payoff, a poof on a fix
     assign_files([b["sfx"] for b in built] + [outro_cues], stems, seed=str(plan.get("title", "")))      # a different file per cue, none more than 3 times in the reel
     from . import sfxcustom
     sfxcustom.add(built)                      # every animation-style effect plays one of your own sounds (compulsory)
@@ -139,13 +165,17 @@ def build_manifest(plan: dict, built: list[dict], cfg: dict, look: dict | None =
             "props": props,
         })
     if outro:                                              # always end on your logo animation, never on whatever stock clip was left
-        secs = float((cfg.get("look") or {}).get("outro_seconds", 1.8))
-        scenes.append({
-            "id": "outro", "component": "sequences/GraphicScene", "duration": round(math.ceil(secs * fps) / fps, 4), "narration": None,
-            "sfx": [{k: c[k] for k in ("src", "atSecond", "volume")} for c in outro_cues],
-            "props": {"layout": "logo", "words": [], "logo": outro["src"], "cta": plan.get("cta", {}).get("text", ""), "fadeOutFrames": 12,
-                      "times": {"heading": 0.1, "mock": 0, "items": [], "chips": 0}},
-        })
+        look_cfg = cfg.get("look") or {}
+        if look_cfg.get("outro_style", "lockup") == "lockup":
+            scenes.append(lockup_outro(outro, plan, cfg, fps, outro_cues))
+        else:
+            secs = outro_seconds(cfg)
+            scenes.append({
+                "id": "outro", "component": "sequences/GraphicScene", "duration": round(math.ceil(secs * fps) / fps, 4), "narration": None,
+                "sfx": [{k: c[k] for k in ("src", "atSecond", "volume")} for c in outro_cues],
+                "props": {"layout": "logo", "words": [], "logo": outro["src"], "cta": plan.get("cta", {}).get("text", ""), "fadeOutFrames": 12,
+                          "times": {"heading": 0.1, "mock": 0, "items": [], "chips": 0}},
+            })
         used_sfx |= {c["file"] for c in outro_cues}
     _stage_sfx(used_sfx)
     total = sum(s["duration"] for s in scenes)

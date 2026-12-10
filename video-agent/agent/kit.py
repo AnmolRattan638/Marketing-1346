@@ -14,7 +14,6 @@ Nothing is invented: every text comes from the planner's graphic (heading, items
 from __future__ import annotations
 
 import hashlib
-import json
 import random
 import re
 

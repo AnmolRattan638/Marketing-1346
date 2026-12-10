@@ -177,10 +177,16 @@ OWN_NUMBER = re.compile(r"\b(hamar[ie]|humar[ie]|hamare|humare|mer[ie]|mere|our|
 EXAMPLE_BEATS = ("pain", "fix", "payoff", "recap", "rehook")      # never poke (our first-hand proof stays cited) and never cta
 
 
+def is_flagged(b) -> bool:
+    """The model may return "example": "false" (the schema line shows a string); only a real true / "true" counts, never any non-empty string."""
+    v = b.get("example")
+    return v is True or (isinstance(v, str) and v.strip().lower() in ("true", "yes", "1"))
+
+
 def example_ok(b) -> bool:
     """True when this beat is a legitimate EXAMPLE beat: flagged, hypothetical wording, no 'our/my' claim, and not a proof or cta beat."""
     line = str(b.get("line") or "")
-    return bool(b.get("example")) and b.get("beat") in EXAMPLE_BEATS and bool(EXAMPLE_CUE.search(line)) and not OWN_NUMBER.search(line)
+    return is_flagged(b) and b.get("beat") in EXAMPLE_BEATS and bool(EXAMPLE_CUE.search(line)) and not OWN_NUMBER.search(line)
 
 
 EXAMPLE_RULE = '''
@@ -304,11 +310,11 @@ def problems(script, sheet, style, focus=None):
         allowed |= _nums(capabilities(focus))                  # '24x7' / '24 hours' is a listed capability of the service, so it is backed
         stray = _nums(COUNT.sub(" ", line + " " + str(b.get("screen") or ""))) - allowed
         # the hook may use an invented number: its only job is to stop the scroll (it is noted in `notes`); every other beat needs a cited fact
-        if b.get("example") and not example_ok(b):
+        if is_flagged(b) and not example_ok(b):
             out.append(f"{b.get('beat')}: an \"example\" beat needs a hypothetical cue (maan lo / socho / jaise), no 'hamari/our/my' claim, and cannot be the poke or cta")
         if stray and b is not (beats[0] if beats else None) and not example_ok(b):
             out.append(f"{b.get('beat')}: number(s) {sorted(stray)} not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)")
-    if sum(1 for b in beats if b.get("example")) > 2:
+    if sum(1 for b in beats if is_flagged(b)) > 2:
         out.append("at most two example beats")
     out += budget_problems(beats)
     out += pronounce.problems(script, sheet.get("keyword"), (focus or {}).get("dm_keyword"))      # words the voice would say wrong: rejected here, so the writer fixes them before the voice ever sees them
@@ -554,12 +560,14 @@ def repair_beats(script, per, style, ask, focus, sheet, voice="", strict=False):
         return script, False
     facts = {f["id"]: f for f in sheet.get("facts", [])}
     ctx = [{"beat": n, "line": have[n].get("line"), "fixed": n not in targets} for n in style["beats"] if n in have]
+    ex_keep = [n for n in targets if is_flagged(have[n])]
     prompt = (f"Service: {focus.get('name')}. A short-video script was rejected. Rewrite ONLY the beat(s) {targets}; all other beats stay exactly as they are and are shown for context.\n"
               f"SCRIPT: {json.dumps(ctx, ensure_ascii=False)}\n"
               "WHAT IS WRONG (fix exactly these and nothing else):\n" + "\n".join(f"- {n}: " + " | ".join(per[n]) for n in targets) + "\n"
               f"RULES: Hinglish in Roman letters; every sentence COMPLETE with its verb and helper (karte hain, chhod dete hain), never ending on ki/ke/se/mein/aur/kyunki or a bare verb; drop a detail rather than grammar; a body beat is {WORDS[0]}-{WORDS[1]} words, the hook {HOOK_WORDS[0]}-{HOOK_WORDS[1]}, the cta {CTA_WORDS[0]}-{CTA_WORDS[1]} words; the cta asks for the ONE keyword "
               f"{sheet.get('keyword') or ''} and says what they get; every digit must come from a cited fact id (or be 24x7); capabilities you may state: {capabilities(focus)}. Never promise a result.\n"
               + ("STRICT MODE (earlier rewrites were still rejected): the line may ONLY restate what the cited fact says, in plain Hinglish, as a description of how things are. No prediction (no rahega/hoga/badhega), no outcome, no claim beyond the fact's own words.\n" if strict else "") +
+              (f"EXAMPLE beat(s) {ex_keep}: keep it a hypothetical. The line must still say maan lo / socho / jaise, may keep its invented round figures, and must not say hamari / our / my or claim any result of our service.\n" if ex_keep else "") +
               f"VERIFIED FACTS: {json.dumps(list(facts.values()), ensure_ascii=False)}\nVOICE: {voice[:500]}\n{scriptlessons.prompt_block(4)}"
               'Return JSON {"beats": [{"beat": "<name>", "line": "spoken", "screen": "<=8 words", "visual": "what is shown", "emotion": "warm", "steps": ["fix only: 2-3 strings of at most 7 words each, in the order the line says them"], "facts": ["ids"]}]} with ONLY the rewritten beats.')
     try:

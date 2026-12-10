@@ -16,9 +16,18 @@ _W = re.compile(r"\W+")
 EXAMPLE_CUE = re.compile(r"\b(maan\s?lo|maano|man\s?lo|example|for example|jaise|suppose|imagine|socho|farz\s?karo)\b", re.I)      # same cue the scriptwriter demands (src/agents/scriptwriter.py)
 
 
+OWN_NUMBER = re.compile(r"\b(hamar[ie]|humar[ie]|hamare|humare|mer[ie]|mere|our|my|we|maine|humne|hamne)\b", re.I)      # same list as the scriptwriter: no claim about us
+EXAMPLE_BEATS = ("pain", "fix", "payoff", "recap", "rehook")
+
+
+def _flag(v) -> bool:
+    return v is True or (isinstance(v, str) and v.strip().lower() in ("true", "yes", "1"))      # "example": "false" must not count
+
+
 def is_example(b: dict) -> bool:
     """An EXAMPLE beat: the scriptwriter flagged it and the line itself is worded as a hypothetical. Its figures explain a situation (never our results) and are tagged EXAMPLE on screen."""
-    return bool(b.get("example")) and b.get("beat") not in ("poke", "cta") and bool(EXAMPLE_CUE.search(str(b.get("line") or "")))
+    line = str(b.get("line") or "")
+    return _flag(b.get("example")) and b.get("beat") in EXAMPLE_BEATS and bool(EXAMPLE_CUE.search(line)) and not OWN_NUMBER.search(line)
 
 
 def load(path: str | None = None, today: str | None = None) -> dict | None:
@@ -159,9 +168,11 @@ def enforce_words(plan: dict, master: dict) -> dict:
         scenes.append({**s, "narration": lines[b]})
     # nothing the planner adds may carry a claim: a stat/quote overlay or chip only survives when its number is in a verified fact
     examples = {b["beat"] for b in master["beats"] if is_example(b)}
-    ok = _digits(" ".join(f"{f.get('claim', '')} {f.get('figure') or ''}" for f in master.get("facts", [])) + " " + " ".join(b["line"] for b in master["beats"] if b["beat"] in examples))
+    ok_facts = _digits(" ".join(f"{f.get('claim', '')} {f.get('figure') or ''}" for f in master.get("facts", [])))
+    ex_digits = {b["beat"]: _digits(b["line"]) for b in master["beats"] if b["beat"] in examples}      # an example's figures are good for ITS OWN scene only, never as a stat or chip elsewhere
     emo = {b["beat"]: b.get("emotion") for b in master["beats"]}
     for s in scenes:
+        ok = ok_facts | ex_digits.get(s.get("beat"), set())
         s["emotion"] = emo.get(s.get("beat")) or "calm"
         s["fx"] = [f for f in (s.get("fx") or []) if f.get("type") != "quote" and (f.get("type") != "stat" or (f.get("value") is not None and _digits(str(f.get("value"))) <= ok and ok))]
         g = s.get("graphic")

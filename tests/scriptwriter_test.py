@@ -243,3 +243,12 @@ assert any("example" in p for p in sw.problems({"beats": pk["beats"]}, sheet, st
 three = copy.deepcopy(ex); [three["beats"][i].update(example=True) for i in (0, 1, 3)]
 assert any("at most two" in p for p in sw.problems({"beats": three["beats"]}, sheet, style))
 print("example beats OK")
+
+# the model may answer "example": "false" (the schema line is a string): that is NOT a flagged beat
+sf = copy.deepcopy(ex); sf["beats"][2]["example"] = "false"
+assert not sw.example_ok(sf["beats"][2]) and any("not backed" in p for p in sw.problems({"beats": sf["beats"]}, sheet, style))
+sf["beats"][2]["example"] = "true"
+assert sw.example_ok(sf["beats"][2])
+fl = copy.deepcopy(ex); [b.update(example="false") for b in fl["beats"]]
+assert not any("at most two" in p for p in sw.problems({"beats": fl["beats"]}, sheet, style))
+print("example flag is string-safe")

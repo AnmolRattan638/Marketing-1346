@@ -20,7 +20,24 @@ const Solid: React.FC<{ kind: (typeof KINDS)[number]; size: number }> = ({ kind,
   }
 };
 
-export const Depth3D: React.FC<{ count?: number }> = ({ count = 13 }) => {
+// Software WebGL is not always there (Chrome 137+ headless shells refuse the SwiftShader fallback unless asked): without a context three.js throws and the whole render aborts,
+// so the backdrop checks first and, when WebGL is missing, draws nothing: the plain gradient behind it carries the scene.
+let webgl: boolean | null = null;
+const hasWebGL = (): boolean => {
+  if (webgl === null) {
+    try {
+      const c = document.createElement("canvas");
+      webgl = !!(c.getContext("webgl2") || c.getContext("webgl"));
+    } catch {
+      webgl = false;
+    }
+  }
+  return webgl;
+};
+
+export const Depth3D: React.FC<{ count?: number }> = (props) => (hasWebGL() ? <Depth3DScene {...props} /> : null);
+
+const Depth3DScene: React.FC<{ count?: number }> = ({ count = 13 }) => {
   const frame = useCurrentFrame();
   const { width, height, fps } = useVideoConfig();
   const t = frame / fps;

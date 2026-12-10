@@ -1,5 +1,5 @@
-- Rotate hook styles: lead with contrast or question (highest hint scores), avoid overusing top3/comparison
-- Stop repeating "Top 3" and "vs" framings; they've appeared 5+ times in two weeks
-- First 3 seconds of reels must stop the scroll: open with a visible problem or blunt observation, no logo/name intro
-- Every post reads like a developer noting a real pattern, never a pitch; no guarantees, no demos, no invented stats
-- Bio must be fixed: remove niches, Himachal mention, Rs 1499/24 hrs, and free site check (only allowed in website posts)
+- Hook: use contrast or question (top3 earns 0% for animated ads); rotate styles
+- Format: reels only (images earn 0%); first 3 seconds must stop scroll
+- Content: show developer at work (desk-glow style 1.35x); no client claims, no demos
+- Avoid: single niche, timeframes, guaranteed results, free audits/samples
+- Offer only: pay after approval + short DM conversation

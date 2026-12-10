@@ -355,5 +355,12 @@
     "topic": "A morning of scrolling Google Maps vs. a morning of billable hours.",
     "hook_style": "comparison",
     "status": "published"
+  },
+  {
+    "date": "2026-12-10",
+    "service": "animated_ads",
+    "topic": "The invisibility of a static image to a fast-scrolling thumb vs. the 'brake' effect of AI motion.",
+    "hook_style": "curiosity",
+    "status": "rejected"
   }
 ]

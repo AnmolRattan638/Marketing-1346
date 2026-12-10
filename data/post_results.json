@@ -193,13 +193,7 @@
         }
       },
       "latest": {
-        "impressions": 178,
-        "reach": 87,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0
+        "impressions": 141
       }
     },
     "2026-10-15|bluesky": {
@@ -3167,9 +3161,9 @@
         }
       },
       "latest": {
-        "impressions": 2,
-        "reach": 1,
-        "views": 2,
+        "impressions": 7,
+        "reach": 2,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3264,9 +3258,9 @@
         }
       },
       "latest": {
-        "impressions": 3,
-        "reach": 1,
-        "views": 3,
+        "impressions": 7,
+        "reach": 2,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3361,9 +3355,9 @@
         }
       },
       "latest": {
-        "impressions": 8,
-        "reach": 3,
-        "views": 8,
+        "impressions": 13,
+        "reach": 4,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3458,9 +3452,9 @@
         }
       },
       "latest": {
-        "impressions": 8,
-        "reach": 3,
-        "views": 8,
+        "impressions": 11,
+        "reach": 4,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3718,9 +3712,9 @@
         }
       },
       "latest": {
-        "impressions": 4,
-        "reach": 2,
-        "views": 4,
+        "impressions": 6,
+        "reach": 3,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3796,9 +3790,9 @@
         }
       },
       "latest": {
-        "impressions": 5,
+        "impressions": 7,
         "reach": 3,
-        "views": 5,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3841,5 +3835,5 @@
       }
     }
   },
-  "updated_at": "2026-12-09T11:26:07+00:00"
+  "updated_at": "2026-12-10T03:04:35+00:00"
 }

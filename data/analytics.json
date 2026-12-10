@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 29,
-        "reach": 25,
-        "views": 29,
+        "impressions": 145,
+        "reach": 134,
+        "views": 145,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 58.3,
-        "avg_watch_s": 5.183,
+        "skip_rate": 82.1,
+        "avg_watch_s": 2.882,
         "duration_s": 49
       },
       "matched": null
@@ -101,7 +101,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 55.6,
-        "avg_watch_s": 7.572,
+        "avg_watch_s": 6.61,
         "duration_s": 42
       },
       "matched": null
@@ -125,7 +125,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 92.1,
-        "avg_watch_s": 1.831,
+        "avg_watch_s": 1.825,
         "duration_s": 41
       },
       "matched": null
@@ -139,9 +139,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 5,
+        "impressions": 7,
         "reach": 3,
-        "views": 5,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -207,7 +207,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 82.4,
-        "avg_watch_s": 1.921,
+        "avg_watch_s": 1.886,
         "duration_s": 46
       },
       "matched": null
@@ -231,7 +231,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 95.7,
-        "avg_watch_s": 2.375,
+        "avg_watch_s": 2.358,
         "duration_s": 38
       },
       "matched": null
@@ -245,9 +245,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
-        "reach": 2,
-        "views": 4,
+        "impressions": 6,
+        "reach": 3,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -491,9 +491,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 8,
-        "reach": 3,
-        "views": 8,
+        "impressions": 11,
+        "reach": 4,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -549,9 +549,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 8,
-        "reach": 3,
-        "views": 8,
+        "impressions": 13,
+        "reach": 4,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -631,16 +631,16 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 139,
-        "reach": 135,
-        "views": 139,
+        "impressions": 140,
+        "reach": 136,
+        "views": 140,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 93.2,
+        "skip_rate": 93.3,
         "avg_watch_s": 1.668,
         "duration_s": 32
       },
@@ -655,9 +655,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 3,
-        "reach": 1,
-        "views": 3,
+        "impressions": 7,
+        "reach": 2,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -713,9 +713,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
-        "reach": 1,
-        "views": 2,
+        "impressions": 7,
+        "reach": 2,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3017,35 +3017,6 @@
         "hook_style": "Myth Bust",
         "topic": "The 'Missing Website' Trust Gap"
       }
-    },
-    {
-      "platform": "linkedin",
-      "id": "urn:li:share:7514709732507512833",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7514709732507512833/",
-      "published_at": "2026-10-10T15:33:37.687Z",
-      "text": "Google Maps gets you discovered, but a missing website loses trust.\n\nBrowsing homestays across Himachal, I noticed a repeating issue: great Google ratings, but ",
-      "format": "text",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 178,
-        "reach": 87,
-        "views": null,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-10",
-        "service": "website",
-        "hook_style": "Myth Bust",
-        "topic": "The 'Missing Website' Trust Gap"
-      }
     }
   ],
   "accounts": {
@@ -3072,7 +3043,7 @@
     "linkedin": {
       "source": "zernio",
       "ok": true,
-      "note": null
+      "note": "connected through Zernio but no posts found (LinkedIn only reports posts published through Zernio; the owner's own LinkedIn numbers are in the manual stats)"
     },
     "bluesky": {
       "source": "bluesky",
@@ -3553,9 +3524,17 @@
         "linkedin": 83,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-10",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 83,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-09T11:26:05+00:00"
+  "updated_at": "2026-12-10T03:04:33+00:00"
 }

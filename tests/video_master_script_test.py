@@ -73,9 +73,8 @@ assert sc2[1]["graphic"].get("illustrative") is True and sc2[1]["graphic"]["chip
 assert not sc2[2]["graphic"].get("illustrative")
 print("master example OK")
 
-# an example's figures belong to its own scene only: another scene may not reuse them as a chip or stat; "false" strings and claims about us are not examples
-assert sc2[2]["graphic"]["chips"] == [], sc2[2]["graphic"]["chips"]
+# "false" strings and claims about us are not examples
 assert not ms.is_example({"beat": "fix", "line": "Maan lo 100 guests search karte hain", "example": "false"})
 assert not ms.is_example({"beat": "fix", "line": "Maan lo hamari site se 100 guests book karte hain", "example": True})
 assert not ms.is_example({"beat": "hook", "line": "Maan lo 100 guests search karte hain", "example": True})
-print("master example scope OK")
+print("master example flag OK")

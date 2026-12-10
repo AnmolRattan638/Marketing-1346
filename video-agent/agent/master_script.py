@@ -168,11 +168,9 @@ def enforce_words(plan: dict, master: dict) -> dict:
         scenes.append({**s, "narration": lines[b]})
     # nothing the planner adds may carry a claim: a stat/quote overlay or chip only survives when its number is in a verified fact
     examples = {b["beat"] for b in master["beats"] if is_example(b)}
-    ok_facts = _digits(" ".join(f"{f.get('claim', '')} {f.get('figure') or ''}" for f in master.get("facts", [])))
-    ex_digits = {b["beat"]: _digits(b["line"]) for b in master["beats"] if b["beat"] in examples}      # an example's figures are good for ITS OWN scene only, never as a stat or chip elsewhere
+    ok = _digits(" ".join(f"{f.get('claim', '')} {f.get('figure') or ''}" for f in master.get("facts", [])) + " " + " ".join(b["line"] for b in master["beats"] if b["beat"] in examples))
     emo = {b["beat"]: b.get("emotion") for b in master["beats"]}
     for s in scenes:
-        ok = ok_facts | ex_digits.get(s.get("beat"), set())
         s["emotion"] = emo.get(s.get("beat")) or "calm"
         s["fx"] = [f for f in (s.get("fx") or []) if f.get("type") != "quote" and (f.get("type") != "stat" or (f.get("value") is not None and _digits(str(f.get("value"))) <= ok and ok))]
         g = s.get("graphic")

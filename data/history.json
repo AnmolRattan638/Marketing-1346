@@ -369,5 +369,12 @@
     "topic": "Top 3 ways giving the wrong price on WhatsApp kills customer trust",
     "hook_style": "top3",
     "status": "published"
+  },
+  {
+    "date": "2026-12-11",
+    "service": "lead_gen",
+    "topic": "The myth that manual vetting is the only way to find 'high-intent' local leads.",
+    "hook_style": "myth",
+    "status": "published"
   }
 ]

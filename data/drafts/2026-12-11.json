@@ -2,7 +2,7 @@
   "id": "2026-12-11-1b5a76",
   "date": "2026-12-11",
   "created_at": "2026-12-11T06:21:20+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "lead_gen",
   "topic": "The myth that manual vetting is the only way to find 'high-intent' local leads.",
   "idea_id": null,
@@ -687,5 +687,19 @@
         "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199993, Re"
       }
     ]
+  },
+  "results": {
+    "instagram": {
+      "ok": true,
+      "detail": "zernio: posted 6b1b9d6d72cc89e91be404c2 (6 slides)"
+    },
+    "linkedin": {
+      "ok": true,
+      "detail": "buffer: sent to Buffer 6b1b9da7661563a3c28bd209 (due 2026-12-11T06:52:23.750Z)"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "bluesky-direct: at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4eslfihrd2e (4 slides)"
+    }
   }
 }

@@ -2,6 +2,170 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18475026289186917",
+      "url": "https://www.instagram.com/p/DgzINM1iBbP/",
+      "published_at": "2026-12-11T06:52:29.000Z",
+      "text": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦: 𝗠𝗔𝗣 𝗦𝗖𝗥𝗢𝗟𝗟 𝗢𝗥 𝗦𝗛𝗘𝗘𝗧 𝗥𝗘𝗔𝗗𝗬 𝗧𝗢 𝗖𝗔𝗟𝗟\n\n→ Google Maps se contacts nikalne mein billable ghante barbaad hote hain. 🙂\n→ 𝗚𝗢𝗢𝗚𝗟𝗘 𝗣𝗟𝗔𝗖𝗘𝗦 se mile contacts, re",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-11",
+        "service": "lead_gen",
+        "hook_style": "myth",
+        "topic": "The myth that manual vetting is the only way to find 'high-intent' local leads."
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4eslfihrd2e",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4eslfihrd2e",
+      "published_at": "2026-12-11T06:52:25.281560+00:00",
+      "text": "Freelancers spend billable hours scrolling Google Maps instead of pitching. A daily sheet of local businesses with contacts, reviews and website notes lets you ",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-11",
+        "service": "lead_gen",
+        "hook_style": "myth",
+        "topic": "The myth that manual vetting is the only way to find 'high-intent' local leads."
+      }
+    },
+    {
+      "platform": "instagram",
+      "id": "18116852147604907",
+      "url": "https://www.instagram.com/stories/ardesignstech/4049432933336472894",
+      "published_at": "2026-12-11T00:47:22.000Z",
+      "text": "",
+      "format": "video",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1,
+        "reach": null,
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18039797765854390",
+      "url": "https://www.instagram.com/reel/DgyeLpMyI9Z/",
+      "published_at": "2026-12-11T00:47:17.000Z",
+      "text": "EK CAFE SIRF STATIC PHOTO DIKHATA HAI, RAAT AATH BAJE CUSTOMERS KAM AATE HAIN, AAPKO LAGTA HAI AISA CHAL SAKTA HAI?\n\n→ Maine cafe ko WhatsApp se message kiya, 2",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 9,
+        "reach": 5,
+        "views": 9,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 80,
+        "avg_watch_s": 3.784,
+        "duration_s": 44
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18166454371498780",
+      "url": "https://www.instagram.com/p/Dgyd_ExAjCh/",
+      "published_at": "2026-12-11T00:43:34.000Z",
+      "text": "𝗞𝗬𝗔 𝗔𝗔𝗣 𝗞𝗘 𝗚𝗥𝗔𝗛𝗔𝗞 𝗔𝗟𝗔𝗚 𝗣𝗥𝗜𝗖𝗘𝗦 𝗗𝗘𝗞𝗛 𝗥𝗔𝗛𝗘 𝗛𝗔𝗜𝗡?\n→ Owner manually reply karta, price har chat me alag hota. 📱\n→ Bot ek single source se price leta, hamesha same ho",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-10",
+        "service": "chatbot",
+        "hook_style": "top3",
+        "topic": "Top 3 ways giving the wrong price on WhatsApp kills customer trust"
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4e5xp6ihl2l",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4e5xp6ihl2l",
+      "published_at": "2026-12-11T00:43:30.214889+00:00",
+      "text": "𝗣𝗥𝗜𝗖𝗘 𝗠𝗜𝗦𝗠𝗔𝗧𝗖𝗛 𝗢𝗡 𝗖𝗛𝗔𝗧 𝗩𝗦 𝗖𝗢𝗨𝗡𝗧𝗘𝗥 𝗖𝗢𝗦𝗧𝗦 𝗧𝗥𝗨𝗦𝗧\n→ manual replies give varied prices each time.\n→ a bot pulls a single price source, always same.\n𝗖𝗛𝗔𝗧𝗕𝗢𝗧 𝗖𝗢𝗡𝗦𝗜𝗦𝗧𝗘𝗡",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-10",
+        "service": "chatbot",
+        "hook_style": "top3",
+        "topic": "Top 3 ways giving the wrong price on WhatsApp kills customer trust"
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18140385773503257",
       "url": "https://www.instagram.com/reel/DgsKR6izGZi/",
       "published_at": "2026-12-08T14:00:29.000Z",
@@ -3031,7 +3195,7 @@
     "bluesky": {
       "followers": 1,
       "following": 2,
-      "posts": 49
+      "posts": 51
     }
   },
   "coverage": {
@@ -3532,9 +3696,17 @@
         "linkedin": 85,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-11",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 85,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-10T22:46:50+00:00"
+  "updated_at": "2026-12-11T15:09:01+00:00"
 }

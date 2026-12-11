@@ -15,6 +15,15 @@ def _wav_to_mp3(wav: Path, mp3: Path) -> None:
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ac", "1", "-b:a", "128k", mp3])
 
 
+def _speed_up(mp3: Path, speed: float) -> None:
+    """The whole narration (every engine, pauses included) played `speed` times faster, pitch kept (ffmpeg atempo). Set by config `voice_speed`; 1.0 = off."""
+    if abs(speed - 1.0) < 0.01:
+        return
+    fast = mp3.with_name(mp3.stem + "_fast.mp3")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-filter:a", f"atempo={speed:.3f}", "-ac", "1", "-b:a", "128k", fast])
+    fast.replace(mp3)
+
+
 def reference_clip() -> Path | None:
     """Your own voice sample. It is never committed (the repo is public): the workflow decodes the secret VOICE_REF_B64 to a file, or set VOICE_REF to a path."""
     path = os.environ.get("VOICE_REF")
@@ -116,6 +125,8 @@ def synth(text: str, mp3: Path, cfg: dict, offline: bool, emotion: str | None = 
         try:
             ENGINES[name](text, mp3, vcfg, emotion, beat) if name == "sarvam" else ENGINES[name](text, mp3, vcfg)
             if mp3.exists() and mp3.stat().st_size > 0:
+                if name != "silent":
+                    _speed_up(mp3, float(cfg.get("voice_speed", 1.0)))
                 return media_duration(mp3)
         except Exception as e:
             last_err = e

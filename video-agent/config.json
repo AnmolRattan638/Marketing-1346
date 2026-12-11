@@ -1,6 +1,7 @@
 {
   "language": "en",
   "voice_engine": "sarvam",
+  "voice_speed": 1.25,
   "voices": {
     "en": {
       "kokoro": {

@@ -90,15 +90,6 @@ const Board: React.FC<{ words: HookWord[]; emphasis: string[]; notifs: string[];
   const sinceLast = last ? t - last.start : 99;
   return (
     <AbsoluteFill>
-      {variant === "slam" ? (
-        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
-          {words.map((w, k) => {
-            if (t < w.start) return null;
-            const grow = Math.min(1, (t - w.start) * 8), y = LOGO_SAFE_TOP + 40 + (k % 4) * 215, fromLeft = k % 2 === 0;
-            return <rect key={k} x={fromLeft ? -40 : 1120 - 1160 * grow} y={y} width={1160 * grow} height={k % 3 === 0 ? 26 : 10} fill={THEME.accent} opacity={0.55} transform={`rotate(-8 540 ${y})`} />;
-          })}
-        </svg>
-      ) : null}
       {variant === "proof" && proof ? (
         <div style={{ position: "absolute", left: 80, top: LOGO_SAFE_TOP - 10, transform: "scale(0.9)", transformOrigin: "50% 0" }}>
           <ProofShot at={0.05} items={[proof.tag, proof.src, String(proof.ratio)]} times={[0.9]} />

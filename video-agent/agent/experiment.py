@@ -2,7 +2,7 @@
 
     proof   the real WhatsApp screenshot full-size with the orbit on frame 1, he appears on the twist
     phone   the breaking phone
-    slam    gold bars, no phone
+    slam    no phone, words only
     zig     one word per line, an arrow at him
 
 The arm rotates per reel (the arm after the last one in state/experiments.json; if that file is gone the day number picks). Force one with the REEL_HOOK_ARM env var or config.json -> experiment.arm.

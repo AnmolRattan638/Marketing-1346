@@ -1,0 +1,199 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Maine 5 businesses ko WhatsApp kiya. 4 ne reply nahi diya. Kya aapke saath hota hai?",
+    "hooks": [
+      {
+        "text": "This might surprise you, a cafe misses three WhatsApp leads each week.",
+        "score": 11.2,
+        "formula": "surprise"
+      }
+    ],
+    "hook_formula": "surprise",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maine 5 businesses ko WhatsApp kiya. 4 ne reply nahi diya. Kya aapke saath hota hai?",
+        "screen": "5 businesses, 4 no reply",
+        "visual": "Text showing 5 messaged businesses and 4 silent ones",
+        "emotion": "warm",
+        "steps": [
+          "Maine 5 businesses ko WhatsApp kiya",
+          "4 ne reply nahi diya",
+          "Kya aapke saath hota hai"
+        ],
+        "facts": [],
+        "proof": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine gym ko message kiya. 23 November tak reply nahi aaya.",
+        "screen": "Gym, no reply since November",
+        "visual": "Screenshot of unanswered WhatsApp message to gym",
+        "emotion": "warm",
+        "steps": [
+          "Maine gym ko message kiya",
+          "23 November tak reply nahi aaya"
+        ],
+        "facts": [],
+        "proof": [
+          "gym"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Pehla simple hai. Teesra sabse zyada miss hota hai?",
+        "screen": "Pehla simple, teesra miss",
+        "visual": "Three steps on screen, third highlighted",
+        "emotion": "warm",
+        "steps": [
+          "Pehla simple hai",
+          "Teesra sabse zyada miss hota hai"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "LocalSignal se roz Excel sheet milti hai. Ismein business contact hota hai.",
+        "screen": "Roz Excel sheet milti hai",
+        "visual": "Excel sheet with business names and contacts",
+        "emotion": "warm",
+        "steps": [
+          "LocalSignal se roz Excel sheet milti hai",
+          "Ismein business contact hota hai"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "82% professionals cold message delete kar dete hain. Outreach kaam nahi karega.",
+        "screen": "82% delete cold messages",
+        "visual": "Stat: 82% professionals delete cold outreach",
+        "emotion": "warm",
+        "steps": [
+          "82% professionals cold message delete",
+          "Outreach kaam nahi karega"
+        ],
+        "facts": [
+          "f4"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Yahi wajah hai. Gym har roz lead lose karta hai.",
+        "screen": "Gym loses lead daily",
+        "visual": "Gym losing one lead every day",
+        "emotion": "warm",
+        "steps": [
+          "Yahi wajah hai",
+          "Gym har roz lead lose karta hai"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS likho. Main checklist DM karunga. Top prospects choose kar sakte hain. The full breakdown is in today's carousel.",
+        "screen": "Comment LEADS for checklist",
+        "visual": "Comment LEADS to get checklist DM",
+        "emotion": "warm",
+        "steps": [
+          "Comment LEADS likho",
+          "Main checklist DM karunga",
+          "Top prospects choose kar sakte hain"
+        ],
+        "facts": []
+      }
+    ],
+    "cta": "Comment LEADS likho. Main checklist DM karunga. Top prospects choose kar sakte hain. The full breakdown is in today's carousel.",
+    "linkedin_english": "Many local businesses never get a reply to their WhatsApp outreach. Using a daily Excel sheet of pre‑qualified leads ensures you only message prospects who are ready to engage. Comment LEADS and I'll DM you a quick checklist to start targeting the right local businesses.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "offer"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Messaging people who never opted in is the biggest mistake in WhatsApp marketing for Indian businesses.",
+        "figure": null,
+        "source": "tinyepic.in",
+        "title": "WhatsApp Marketing For Indian Businesses: A Practical Guide For 2026",
+        "url": "https://www.tinyepic.in/blog/whatsapp-marketing-for-indian-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Sending bulk WhatsApp messages from a normal number often leads to blocks and can cause the business line to be banned.",
+        "figure": null,
+        "source": "optiscaleadvisors.com",
+        "title": "Lead Generation Activities That Won't Help You Get Customers OptiScale Advisors",
+        "url": "https://optiscaleadvisors.com/blog/lead-generation-activities-that-wont-help/",
+        "date": "2026-06-09",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "SMS is one-directional, which often prevents customers from replying and kills the conversation when interest is highest.",
+        "figure": null,
+        "source": "payperwa.com",
+        "title": "WhatsApp vs SMS for Business in India (2026): Cost & ROI",
+        "url": "https://payperwa.com/blog/whatsapp-vs-sms-for-business-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "82% of professionals delete or skim‑and‑delete cold outreach messages.",
+        "figure": "82%",
+        "source": "firmable.ai",
+        "title": "The cold outreach pulse report - Firmable",
+        "url": "https://firmable.ai/resources/blog/the-cold-outreach-pulse-report/",
+        "date": "2026-08-19",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "61% of professionals prefer to do initial evaluation without talking to sales.",
+        "figure": "61%",
+        "source": "smarte.pro",
+        "title": "B2B Prospecting Statistics The 2026 Industry Report by SMARTe",
+        "url": "https://www.smarte.pro/blog/b2b-prospecting-statistics",
+        "date": "2026-03-18",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "58% of professionals have already narrowed to 2–3 vendors before contacting any of them.",
+        "figure": "58%",
+        "source": "smarte.pro",
+        "title": "B2B Prospecting Statistics The 2026 Industry Report by SMARTe",
+        "url": "https://www.smarte.pro/blog/b2b-prospecting-statistics",
+        "date": "2026-03-18",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "82% of professionals would accept a meeting from a cold call if the context is relevant.",
+        "figure": "82%",
+        "source": "smarte.pro",
+        "title": "B2B Prospecting Statistics The 2026 Industry Report by SMARTe",
+        "url": "https://www.smarte.pro/blog/b2b-prospecting-statistics",
+        "date": "2026-03-18",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "topic": "Why do you spend all day messaging people who aren't actually looking for your service?",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "carousel_tease": true,
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): loops: the rehook must name the count ('three things') and promise the last one, so the list is an open loop",
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    ]
+  },
+  "service": "lead_gen",
+  "slot": "2"
+}

@@ -104,8 +104,8 @@ def pick_look(seed: str, cfg: dict) -> dict:
     look = {**preset, "palette": palette_mode(preset["mode"], base)}
     if lc.get("palettes", True):                           # the ten six-colour palettes replace the brand-derived colour modes
         look["palette_name"], look["palette"] = palettes.pick(cfg, n)
-    if not lc.get("static_background", True):              # no backdrop at all: the elements carry the screen (avatar off)
-        look.update(bg="depth3d" if lc.get("depth_3d", True) else "none", signature=False, vignette=min(look["vignette"], 0.2))      # 3D solids drifting at different depths (template/src/graphics/Depth3D.tsx)
+    if not lc.get("static_background", True):              # animated 2D backdrop (the preset's own pattern: aurora, waves, rays, shapes, orbs...), never 3D; the elements carry the screen
+        look.update(signature=False, vignette=min(look["vignette"], 0.2))
     try:
         STATE.parent.mkdir(exist_ok=True)
         STATE.write_text(json.dumps({"n": n, "preset": preset["name"]}))

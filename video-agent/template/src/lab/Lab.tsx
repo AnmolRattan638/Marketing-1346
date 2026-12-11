@@ -30,12 +30,10 @@ export const KIT_DEMOS: Record<string, KitSpec> = {
 };
 const opusComp: React.FC<{ id: string; palette?: Record<string, string> }> = ({ id, palette }) => { applyTheme(palette as any, { bg: "none", signature: false, vignette: 0.2 }); const k = (opusKnow as any[]).find((m) => m.id === id); return <OpusScene id={id} colorProps={k?.colorProps || []} />; };
 const opusSceneComp: React.FC<{ opus: any; illustrative?: boolean; palette?: Record<string, string> }> = ({ opus, illustrative, palette }) => { applyTheme(palette as any, { bg: "none", signature: false, vignette: 0.2 }); return <GraphicScene layout="opus" words={[]} times={{ heading: 0, mock: 0, items: [], chips: 0 }} opus={opus} illustrative={illustrative} showProgress={false} />; };
-const depthComp: React.FC<{ palette?: Record<string, string> }> = ({ palette }) => { applyTheme(palette as any, { bg: "depth3d", signature: false, vignette: 0.2 }); return <Background />; };
 const pixelComp: React.FC<{ id: string }> = ({ id }) => { applyTheme(undefined as any, { bg: "none", signature: false, vignette: 0.2 }); return <><Background /><PixelFx effect={id} /></>; };
 export const LabRoot: React.FC = () => (
   <>
     {PIXEL_IDS.map((id) => <Composition key={"pixel-" + id} id={"pixel-" + id} component={pixelComp as any} durationInFrames={120} fps={30} width={1080} height={1920} defaultProps={{ id }} />)}
-    <Composition id="bg-depth" component={depthComp as any} durationInFrames={300} fps={30} width={1080} height={1920} />
     <Composition id="opus-scene" component={opusSceneComp as any} durationInFrames={270} fps={30} width={1080} height={1920} defaultProps={{ opus: { id: "myth-vs-fact", props: {}, colorProps: [] } }} />
     {Object.entries(OPUS).map(([id, def]) => (
       <Composition key={"opus-" + id} id={"opus-" + id} component={opusComp as any} durationInFrames={def.durationInFrames} fps={30} width={1080} height={1920} defaultProps={{ id }} />

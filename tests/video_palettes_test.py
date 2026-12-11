@@ -20,9 +20,7 @@ assert P.pick({"looks": {"palette": "Amethyst"}}, 3)[0] == "Amethyst"
 # the look carries the palette and the background is off by default
 look = looks.pick_look("2026-12-08|topic", cfg)
 assert look["palette_name"] in seen and look["palette"]["accent"] in [c for _, cs in P.PALETTES for c in cs]
-assert look["bg"] == "depth3d" and look["signature"] is False and look["vignette"] <= 0.2      # the static backdrop is off: a 3D one takes its place
-c1 = json.loads(json.dumps(cfg)); c1["looks"]["depth_3d"] = False
-assert looks.pick_look("2026-12-08|topic", c1)["bg"] == "none"                                 # ... unless 3D is switched off too
+assert look["bg"] not in ("depth3d", "none") and look["signature"] is False and look["vignette"] <= 0.2      # the static backdrop is off: an animated 2D pattern takes its place, never 3D
 c2 = json.loads(json.dumps(cfg)); c2["looks"]["static_background"] = True; c2["looks"]["palettes"] = False
 l2 = looks.pick_look("2026-12-08|topic", c2); assert l2["bg"] != "none" and "palette_name" not in l2
 # the template honours it

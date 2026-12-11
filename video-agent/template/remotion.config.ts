@@ -17,4 +17,4 @@ Config.overrideWebpackConfig((c) => {
   const toWarp = new webpack.NormalModuleReplacementPlugin(/^remotion$/, (r: any) => { if (/[\\/]src[\\/]opus[\\/]/.test(r.context || "")) r.request = warp; });
   return { ...c, plugins: [...(c.plugins || []), new webpack.NormalModuleReplacementPlugin(/^@remotion\/google-fonts\/.*/, stub), toWarp] };
 });
-Config.setChromiumOpenGlRenderer("swangle");      // the 3D backdrop (src/graphics/Depth3D.tsx) needs WebGL: swangle = SwiftShader on ANGLE, explicit, so a GPU-less CI runner with a new headless shell still gets a software WebGL context; Depth3D skips itself if there is none
+Config.setChromiumOpenGlRenderer("swangle");      // software GL on a GPU-less CI runner (kept: harmless, and a few effects may use WebGL)

@@ -1,5 +1,5 @@
-- Hook style: rotate to **contrast** (1.44x, n=4) and **question** (1.34x, n=12); avoid top3 (overused) and comparison (low retention).
-- Topics: stop repeating "manual research vs sheet" and "static vs animated" comparisons; they're exhausted. Address the top problems: inconsistent info given to customers, repeated basic questions, lack of budget.
-- Format: reels only (images earn 0% of reels per reach). First 3 seconds must show a relatable pain point visually — no talking head intros.
-- Voice: write as a developer sharing real work, never an ad. No demos, samples, guarantees, or niche/region claims.
-- CTA: only "pay after approval" or "DM for honest advice on fit."
+- Hook style: rotate to **contrast** or **question** (contrast 1.44x, question 1.34x in learning loop; top3 fails in live data).
+- Avoid repeating "Top 3" phrasing and static notebook vs Excel comparisons — already used twice this week.
+- Posts must read as a developer showing real work, never an ad; no demos, samples, or niche targeting.
+- Reels: front-load motion or a blunt question in frame 1 to cut 70% skip rate; keep under 15s.
+- Lead-gen posts: address freelancers/agencies/any service seller, not web developers; describe sheet only as Google Places leads with contacts, reviews, website flag.

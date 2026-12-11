@@ -1,0 +1,691 @@
+{
+  "id": "2026-12-11-1b5a76",
+  "date": "2026-12-11",
+  "created_at": "2026-12-11T06:21:20+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "The myth that manual vetting is the only way to find 'high-intent' local leads.",
+  "idea_id": null,
+  "problem_id": "manual-lead-searching-exhaustion",
+  "angle_type": "mistake",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "hook_style",
+    "problem_id": "manual-lead-searching-exhaustion",
+    "angle_type": "mistake",
+    "hook_style": "myth"
+  },
+  "hooks": [
+    {
+      "style": "myth",
+      "text": "Freelancers, stop scrolling Google Maps. Start pitching ready-made leads."
+    },
+    {
+      "style": "comparison",
+      "text": "Freelancers: Google Maps hunting vs ready lead sheet—choose speed, not scrolling."
+    },
+    {
+      "style": "curiosity",
+      "text": "Freelancers: Tired of wasting billable hours searching leads manually?"
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "myth",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Indian B2B firms receive about 35‑40 WhatsApp leads each day, but only 25‑30% are qualified within 24 hours, resulting in a 45% loss of potential conversions.",
+        "figure": "35‑40 leads daily; 25‑30% qualified; 45%",
+        "source": "blog.kraya-ai.com",
+        "title": "AI Lead Qualification vs Manual: Which Saves More Deals? Kraya",
+        "url": "https://blog.kraya-ai.com/ai-lead-qualification-vs-manual",
+        "date": "2026-03-13",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Verified leads convert 3‑5 times better than unverified leads.",
+        "figure": "3‑5×",
+        "source": "rivavya.com",
+        "title": "What Are Verified Leads? Why They Convert Better",
+        "url": "https://www.rivavya.com/blogs/what-are-verified-leads-complete-guide.html",
+        "date": "2026-07-09",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Approximately 46% of all Google searches have local intent, and shoppers typically compare just two or three options before choosing.",
+        "figure": "46%",
+        "source": "iugale.com",
+        "title": "Local SEO: Why Being Visible Isn't Being Found",
+        "url": "https://iugale.com/blog/local-seo-visibility-vs-being-found",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "In 2024, assembling a 10,000‑prospect list by buying data cost ₹8–15 L and produced a 60% bounce rate, while hiring a junior SDR for three months still did not deliver quality leads.",
+        "figure": "₹8–15L; 60% bounce",
+        "source": "digitalpatron.in",
+        "title": "AI-Powered Lead Scraping at Scale: Grok + XReacher Tool Stack",
+        "url": "https://digitalpatron.in/blog/ai-powered-lead-scraping-scale-grok-xreacher-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Unverified leads contain 22‑35% fake or invalid entries, reducing overall lead quality.",
+        "figure": "22‑35%",
+        "source": "rivavya.com",
+        "title": "What Are Verified Leads? Why They Convert Better",
+        "url": "https://www.rivavya.com/blogs/what-are-verified-leads-complete-guide.html",
+        "date": "2026-07-09",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A founder using AI tools like Grok can scrape 20,000 verified leads in just 3 hours.",
+        "figure": "20,000 leads; 3 hours",
+        "source": "digitalpatron.in",
+        "title": "AI-Powered Lead Scraping at Scale: Grok + XReacher Tool Stack",
+        "url": "https://digitalpatron.in/blog/ai-powered-lead-scraping-scale-grok-xreacher-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      }
+    ],
+    "dropped": 2,
+    "topic": "The myth that manual vetting is the only way to find 'high-intent' local leads."
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦: 𝗠𝗔𝗣 𝗦𝗖𝗥𝗢𝗟𝗟 𝗢𝗥 𝗦𝗛𝗘𝗘𝗧 𝗥𝗘𝗔𝗗𝗬 𝗧𝗢 𝗖𝗔𝗟𝗟\n\n→ Google Maps se contacts nikalne mein billable ghante barbaad hote hain. 🙂\n→ 𝗚𝗢𝗢𝗚𝗟𝗘 𝗣𝗟𝗔𝗖𝗘𝗦 se mile contacts, reviews aur website note ek 𝗦𝗛𝗘𝗘𝗧 mein.\n→ Subah uthte hi pitching shuru karein, whatever you sell.\n\nComment 𝗟𝗘𝗔𝗗𝗦 aur main DM mein sheet ka detail aur aapke liye best approach discuss karunga.\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "My AI voice once read “24x7” as “24 x 7” instead of twenty four by seven.\n\nI run a content system that writes my scripts, makes short videos with an AI voice, and posts them every day after I approve. The voice misreads words and symbols unless I fix them first.\n\nLooking into it, I found more words and symbols the voice got wrong. Prices ran into the next word. “4K” read as “4 thousand”. “show/hide” turned into nonsense.\n\nI built a pronunciation list. Every script is now checked for words the voice would say wrong before it is recorded.\n\nI build websites for hotels, cafes and small businesses, and can connect them to a real booking engine for stays, plus AI chatbots and lead generation tools, and I am open to freelance projects, collaborations and partnerships.\n\nWhat small fix has saved you the most time?",
+    "bluesky": "Freelancers spend billable hours scrolling Google Maps instead of pitching. A daily sheet of local businesses with contacts, reviews and website notes lets you start calling each morning, whatever you sell. DM LEADS to discuss how it works. #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "I don't quote a price until I know what you want customers to do - call, WhatsApp, book, or fill a form. For lead sheets, let's move to WhatsApp and I'll explain how it works for your service. What do you sell?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Yes, whatever you sell - marketing, design, video, SEO, ads, web, software, photography, accounting, consulting, coaching. The sheet lists local businesses from Google Places with contacts, reviews and website checks. What's your service?"
+    },
+    {
+      "if_they_say": "I'll think about it",
+      "reply": "Of course. I'll send a one-page summary of what the sheet includes and how to use it. Is the hesitation budget, timing, or whether it will fit your service?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with an amber screen showing a Google Maps view dotted with gold pin icons, hands on the trackpad. the laptop fills the upper two‑thirds, shot from a high eye‑level angle, leaving a lower 40 % for headline. a tungsten lamp on the right casts amber key light across the keyboard, while a blue rim light outlines the laptop edges. a dark walnut desk holds a black ceramic mug and a green succulent; a blurred wall with faint shelving recedes behind. navy base with gold accent, feeling focused. 85 mm lens at f/1.8, shallow depth of field keeps the laptop sharp while the desk and background melt into bokeh, highlighting brushed‑metal edges and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-11.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "mistake",
+      "style": "bold",
+      "headline": "Manual vetting is a costly mistake",
+      "highlight": [
+        "costly mistake"
+      ],
+      "sub": "Google Places leads with contacts, reviews, and website flags.",
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "desk-glow"
+  },
+  "carousel": {
+    "flavor": "contrarian",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-11.jpg",
+      "data/media/2026-12-11-s2.jpg",
+      "data/media/2026-12-11-s3.jpg",
+      "data/media/2026-12-11-s4.jpg",
+      "data/media/2026-12-11-s5.jpg",
+      "data/media/2026-12-11-s6.jpg"
+    ],
+    "alts": [
+      "Freelancers, stop scrolling Google Maps. Start pitching ready-made leads.",
+      "Slide 2 of 6: Hunting leads steals time from client work.. You scroll maps, check websites, and note reviews before you can send one message. That is time lost.",
+      "Slide 3 of 6: A lead list is only useful if it is ready.. Finding names is easy. Checking contacts, reviews, and websites for every business takes time every week.",
+      "Slide 4 of 6: Get a daily sheet of pre-qualified local businesses.. Local businesses found through Google Places with contact details, review counts, and website checks, including newly opened ones. Use it to pitch each morning.",
+      "Slide 5 of 6: Open the sheet, pick businesses, send your message.. Contacts and flags are already checked, so you focus on client work.",
+      "Slide 6 of 6: Comment LEADS. Comment LEADS and I will send a one-page checklist to your DM: how to pick 20 local businesses worth contacting first and what to say in your first message."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Freelancers, stop scrolling Google Maps. Start pitching ready-made leads.",
+        "body": "Manual vetting eats time. A ready list means you pitch sooner."
+      },
+      {
+        "role": "problem",
+        "headline": "Hunting leads steals time from client work.",
+        "body": "You scroll maps, check websites, and note reviews before you can send one message. That is time lost."
+      },
+      {
+        "role": "problem",
+        "headline": "A lead list is only useful if it is ready.",
+        "body": "Finding names is easy. Checking contacts, reviews, and websites for every business takes time every week."
+      },
+      {
+        "role": "solution",
+        "headline": "Get a daily sheet of pre-qualified local businesses.",
+        "body": "Local businesses found through Google Places with contact details, review counts, and website checks, including newly opened ones. Use it to pitch each morning."
+      },
+      {
+        "role": "solution",
+        "headline": "Open the sheet, pick businesses, send your message.",
+        "body": "Contacts and flags are already checked, so you focus on client work."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment LEADS",
+        "body": "Comment LEADS and I will send a one-page checklist to your DM: how to pick 20 local businesses worth contacting first and what to say in your first message."
+      }
+    ],
+    "scene_prompts": {
+      "2": "A person seen from behind works at a dark matte desk, hands on a matte-black laptop with a softly glowing dark screen, surrounded by printed maps, printouts, sticky notes, and a notebook filled with handwritten lead lists. The subject and clutter fill the upper 55% of the frame, while the lower 45% remains calm, dark, and empty. Warm tungsten desk lamp casts a golden pool from the side, creating a warm gold rim light on the shoulders and laptop edges. A dark desk surface stretches forward, and evening darkness fills the blurred background. Deep charcoal, midnight blue, and warm gold palette, focused yet drained mood. 85mm lens at f/1.8, shallow depth of field, sharp focus on hands and screen, soft bokeh behind, tactile brushed metal. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "A person seen from behind sits in the upper 55 percent at a dark matte desk, hands sorting a brass rotary card index overflowing with small cards that spill forward, beside a matte-black laptop with a softly glowing dark screen, angle slightly above, lower 45 percent calm dark soft-focus lower area. Warm tungsten lamp from the side, amber light, warm gold rim on shoulders, deep charcoal shadows. Foreground scattered cards, midground person and laptop, background dark room with fine dust and glossy desk reflections. Deep charcoal and warm gold palette, warm gold single accent, quiet absorbed mood. 85mm at f/1.8, shallow depth of field, sharp hands and card edges, soft bokeh, tactile brushed metal, matte paper, glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "A person seen from behind in a charcoal sweater, hands resting on a dark walnut desk beside a matte-black tablet glowing warm gold with clean rows and tiny dots. Subject in upper 55%, calm soft-focus dark space across lower 45%. A warm tungsten key light from the left pools at 2800 Kelvin, a warm-gold rim light traces the shoulders and tablet edge, deep shadows fall away. Foreground holds a black ceramic mug and closed notebook with pen on walnut; midground shows the person and tablet; background has a dark matte wall with subtle haze and soft reflections. Deep charcoal, walnut brown, matte black, one warm gold accent; calm, organised, relieved. 85mm lens at f/1.8, shallow depth of field, brushed metal, glass reflections, dust motes in light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A person seen from behind in silhouette, relaxed shoulders, hands on a matte-black laptop with a softly glowing dark screen on a dark desk, one warm gold selection dot pulsing above the keyboard and a steady gold glow at the screen's edge. Subject fills the upper 55%, eye level above, calm soft-focus space across the lower 45% for copy. A tungsten lamp from the left casts an amber pool, warm gold rim light traces the shoulders, shadows fall right. Foreground shows the dark desk surface, midground holds the laptop and glowing gold indicators, background fades into dark soft-focus haze with gentle desk reflections. Deep charcoal, warm amber and warm gold accent, quiet relieved organised mood. 85mm at f/1.8, shallow depth of field, brushed metal, glass reflection, dust motes in light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "pitch",
+  "linkedin_topic": "24x7",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "The Instagram draft offered a free one-page checklist, which violates the rule that only a conversation via DM is allowed as a free offer; no other free resources (checklists, samples, audits) are permitted."
+    ],
+    "revised": {
+      "instagram": "**FREELANCERS: MAP SCROLL OR SHEET READY TO CALL**\n\n→ Google Maps se contacts nikalne mein billable ghante barbaad hote hain. 🙂\n→ **GOOGLE PLACES** se mile contacts, reviews aur website note ek **SHEET** mein.\n→ Subah uthte hi pitching shuru karein, whatever you sell.\n\nComment **LEADS** aur main DM mein sheet ka detail aur aapke liye best approach discuss karunga.\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "Freelancers spend billable hours scrolling Google Maps instead of pitching. A daily sheet of local businesses with contacts, reviews and website notes lets you start calling each morning, whatever you sell. DM LEADS to discuss how it works. #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "The Best Local SEO Agencies for Small Businesses That Actually Move the Needle",
+      "url": "https://www.thirdmarblemarketing.com/the-best-local-seo-agencies-for-small-businesses-that-actually-move-the-needle",
+      "domain": "thirdmarblemarketing.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "AI Lead Qualification vs Manual: Which Saves More Deals? Kraya",
+      "url": "https://blog.kraya-ai.com/ai-lead-qualification-vs-manual",
+      "domain": "blog.kraya-ai.com",
+      "date": "2026-03-13",
+      "provider": "exa"
+    },
+    {
+      "title": "Local SEO: Why Being Visible Isn't Being Found",
+      "url": "https://iugale.com/blog/local-seo-visibility-vs-being-found",
+      "domain": "iugale.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "What Are Verified Leads? Why They Convert Better",
+      "url": "https://www.rivavya.com/blogs/what-are-verified-leads-complete-guide.html",
+      "domain": "rivavya.com",
+      "date": "2026-07-09",
+      "provider": "exa"
+    },
+    {
+      "title": "Most Marketers Are Trying to Win Search the Wrong Way. LinkedIn Data Points to the Fix",
+      "url": "https://www.inc.com/nicole-ramirez/most-marketers-are-trying-to-win-search-the-wrong-way-linkedin-data-points-to-the-fix/91388124",
+      "domain": "inc.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "AI Lead Qualification for Small Businesses: What to Automate",
+      "url": "https://prateeksha.com/blog/ai-lead-qualification-small-business",
+      "domain": "prateeksha.com",
+      "date": "2026-12-06",
+      "provider": "exa"
+    },
+    {
+      "title": "AI-Powered Lead Scraping at Scale: Grok + XReacher Tool Stack",
+      "url": "https://digitalpatron.in/blog/ai-powered-lead-scraping-scale-grok-xreacher-2026",
+      "domain": "digitalpatron.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "The State of Local Business Lead Generation: 2025 Research",
+      "url": "https://www.booked24x7.com/blog/state-of-local-business-lead-generation-2025/",
+      "domain": "booked24x7.com",
+      "date": "2026-06-23",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "kept",
+        "ai_before": 5.0,
+        "ai_after": 5.0,
+        "reason": "already reads human to the Critic"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 11.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 339.0,
+        "reach_p50": 672.0,
+        "reach_p90": 1414.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 2.5,
+          "curiosity": 2.0,
+          "educational": 1.0,
+          "novelty": 3.5,
+          "controversy": 1.0,
+          "emotional_intensity": 10,
+          "relatability": 2.3,
+          "practical_value": 1.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 351,
+            "share": 3,
+            "reply": 2,
+            "like": 2
+          },
+          "engagement_rate": 0.0196,
+          "by_role": {
+            "public": {
+              "n": 7,
+              "avg_sentiment": 0.609,
+              "share_rate": 0.429
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.022,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 2.9
+          },
+          {
+            "title": "Make it more 'that's so me'",
+            "lift_pct": 2.3
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 1.9
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "heuristic"
+      },
+      "linkedin": {
+        "score": 10.6,
+        "breakout_probability": 0.0,
+        "reach_p10": 296.0,
+        "reach_p50": 597.0,
+        "reach_p90": 1252.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 6.0,
+          "educational": 1.0,
+          "novelty": 3.0,
+          "controversy": 8.0,
+          "emotional_intensity": 2.0,
+          "relatability": 3.3,
+          "practical_value": 1.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 368,
+            "share": 2,
+            "reply": 3,
+            "like": 2
+          },
+          "engagement_rate": 0.0187,
+          "by_role": {
+            "public": {
+              "n": 7,
+              "avg_sentiment": 0.577,
+              "share_rate": 0.286
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 2.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 21,
+          "reach_fraction": 0.036,
+          "r_effective": 0.79,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "heuristic"
+      },
+      "bluesky": {
+        "score": 9.8,
+        "breakout_probability": 0.0,
+        "reach_p10": 184.0,
+        "reach_p50": 385.0,
+        "reach_p90": 820.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 2.0,
+          "educational": 1.0,
+          "novelty": 4.0,
+          "controversy": 1.0,
+          "emotional_intensity": 2.8,
+          "relatability": 2.9,
+          "practical_value": 1.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 364,
+            "share": 2,
+            "like": 1
+          },
+          "engagement_rate": 0.0082,
+          "by_role": {
+            "public": {
+              "n": 3,
+              "avg_sentiment": 0.74,
+              "share_rate": 0.667
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0135,
+          "r_effective": 0.4667,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "heuristic"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "comparison",
+          "p_beats_chosen": 0.07,
+          "lift_pct": -2.3,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "curiosity",
+          "p_beats_chosen": 0.51,
+          "lift_pct": 0.2,
+          "decisive": false
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Strengthen hook line with a curiosity gap (e.g., 'FREELANCERS: YOUR MAP SCROLL IS LEAKING LEADS') and specify what 'website note' includes in second arrow",
+      "linkedin: Rewrite fully: CAPITAL hook, plain sentences, DM line with keyword, 5 national hashtags; share a dev insight about lead gen or chatbots instead of AI voice",
+      "bluesky: Capitalize first line as hook, add 5 national hashtags, ensure under 260 chars"
+    ],
+    "before": {
+      "instagram": 11.1,
+      "linkedin": 10.6,
+      "bluesky": 10.0
+    },
+    "after": {
+      "instagram": 11.0,
+      "linkedin": 10.6,
+      "bluesky": 9.8
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED google:gemini-3.8-flash (HTTP 429)",
+      "FAILED google:gemini-3.7-flash (HTTP 429)",
+      "FAILED gemini: all its models"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 192775, Re"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 12.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 396, Requ"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 362, Requ"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7985, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 33.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8513, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 34.1,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 19234, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 176930, Re"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9612, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.8,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7991, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 190118, Re"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7993, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9340, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "429",
+        "seconds": 5.5,
+        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4996, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9897, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199993, Re"
+      }
+    ]
+  }
+}

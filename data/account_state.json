@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "stage": "brand new under 100 followers",
   "followers": 6,
-  "summary": "All platforms under 100 followers. Instagram engagement near zero (median 0, last 9 posts zero engagement). Reels lose 70% viewers in first 3 seconds. LinkedIn has 0 posts in 30 days per live data. Bio violates brand rules: niche/region targeting, promised timeframe, unauthorized free offer.",
-  "guidance": "- Hook style: rotate to **contrast** (1.44x, n=4) and **question** (1.34x, n=12); avoid top3 (overused) and comparison (low retention).\n- Topics: stop repeating \"manual research vs sheet\" and \"static vs animated\" comparisons; they're exhausted. Address the top problems: inconsistent info given to customers, repeated basic questions, lack of budget.\n- Format: reels only (images earn 0% of reels per reach). First 3 seconds must show a relatable pain point visually — no talking head intros.\n- Voice: write as a developer sharing real work, never an ad. No demos, samples, guarantees, or niche/region claims.\n- CTA: only \"pay after approval\" or \"DM for honest advice on fit.\"",
+  "summary": "Weakest area: Instagram Reel hooks lose 70% viewers in first 3 seconds; top3 hook style earns 0% of question style. Bio violates brand rules: names niches (hotels, cafes, gyms, homestays), region (Himachal), promises 24hr delivery, offers free site check outside website posts.",
+  "guidance": "- Hook style: rotate to **contrast** or **question** (contrast 1.44x, question 1.34x in learning loop; top3 fails in live data).\n- Avoid repeating \"Top 3\" phrasing and static notebook vs Excel comparisons — already used twice this week.\n- Posts must read as a developer showing real work, never an ad; no demos, samples, or niche targeting.\n- Reels: front-load motion or a blunt question in frame 1 to cut 70% skip rate; keep under 15s.\n- Lead-gen posts: address freelancers/agencies/any service seller, not web developers; describe sheet only as Google Places leads with contacts, reviews, website flag.",
   "instructions": {
-    "research": "Find 3 real Indian small-business scenarios (different industries, cities) where inconsistent pricing/timings on WhatsApp cause confusion — e.g., a Jaipur coaching centre, a Kochi salon, a Bhopal gym. Note the exact questions customers repeat.",
-    "analysis": "From the 9 chatbot posts published, list which hook styles were used and their engagement (even if zero). Identify the one untested high-signal style (contrast) and confirm no post has used a pure contrast hook for chatbot yet.",
-    "writer": "Write a contrast hook post for chatbot: show two short WhatsApp threads side-by-side — one where the owner gives different prices/timings to different customers, another where a single source of truth keeps it consistent. No business names, no demo offer. End with \"Pay after approval. DM if this fits.\"",
-    "image": "Create a split-screen carousel slide: left side shows 3 chat bubbles with conflicting prices (₹2,500 / ₹3,000 / ₹2,000) labeled \"Memory\". Right side shows one clean card with price ₹2,500 labeled \"Single source\". Use desk-glow style (1.35x). No logos, no brand colors.",
-    "video": "Skip video today. Reel skip rate 70% means hook fails. Fix static creative first."
+    "research": "Find 3 recent LinkedIn posts by Indian freelancers/agencies complaining about empty pipelines — note their language for hook inspiration.",
+    "analysis": "Compare the two published lead-gen posts (2026-12-01, 2026-12-06, 2026-12-08) for hook style and engagement; pick the better performer's structure.",
+    "writer": "Write a contrast hook: 'Scrolling Maps for leads vs. a filtered sheet ready to call.' Keep under 130 chars, no niche, no guarantees, end with 'DM if this fits.'",
+    "image": "Create a split-screen graphic: left side blurred Maps screen, right side clean spreadsheet rows — no logos, no demo data, generic column headers only.",
+    "video": "Skip video today; static image carousel performs better for lead-gen per service data (lead_gen 1.38x median)."
   },
   "manual_tips": [
-    "Update Instagram bio to: \"AI chatbots, animated ads, lead sheets & websites for small businesses across India. Pay after approval. DM for honest advice.\" (Removes niche, region, timeframe, unauthorized free offer.)",
-    "Comment on 5 posts by Indian freelancers/agencies discussing lead generation or client communication struggles — add a genuine insight, no self-promo.",
-    "Reply to every story mention or tag from collaborators (editorxyz_official, shiven_xyz) with a relevant question about their workflow, not a pitch."
+    "Update Instagram bio to: 'Websites, AI chatbots, animated ads & lead sheets for small businesses across India. Pay after approval. DM for honest advice.'",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition — no self-promo, just perspective.",
+    "Send 3 personal DMs to connections who recently posted about pipeline struggles: ask how they prospect now, listen, offer nothing."
   ],
   "weak_signals": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "8 posts in 7 days and followers changed by -1"
+      "detail": "7 posts in 7 days and followers changed by -2"
     },
     {
       "id": "high_skip_rate",
@@ -56,11 +56,6 @@
       "id": "zero_engagement_streak",
       "platform": "bluesky",
       "detail": "the last 10 settled posts got zero likes, comments, shares and saves"
-    },
-    {
-      "id": "follower_stall",
-      "platform": "bluesky",
-      "detail": "3 posts in 7 days and followers changed by +0"
     }
   ]
 }

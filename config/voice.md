@@ -75,10 +75,10 @@ Avoid generic hooks like "I build stunning websites".
 - Hashtags: broad only (#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia).
 
 ## Calls to action (one per post)
-- Keyword DMs that start a conversation, never a free deliverable: "DM 'BOT' and tell me what your customers ask most. I'll tell you honestly if a chatbot is worth it for you." / "DM 'ADS' and tell me what you sell. I'll tell you what kind of ad would suit it." / "DM 'LEADS' for a 1-minute explanation of the lead sheet." / "Comment your business type and I'll reply with one idea." Website posts only: "DM 'SITE' and I'll look at yours and tell you 3 things to fix."
+- Keyword DMs that start a conversation, never a free deliverable: "DM 'CHATBOT' and tell me what your customers ask most. I'll tell you honestly if a chatbot is worth it for you." / "DM 'ADS' and tell me what you sell. I'll tell you what kind of ad would suit it." / "DM 'LEADS' for a 1-minute explanation of the lead sheet." / "Comment your business type and I'll reply with one idea." Website posts only: "DM 'WEBSITE' and I'll look at yours and tell you 3 things to fix."
 - Ask for a DM or comment, not a call. Owners prefer WhatsApp/DM first.
 - Occasionally end with a question instead of an ask.
-- Pay-after-approval can be the closing line: "DM 'SITE'. You pay only after you approve the work." Don't add other terms (no discounts, guarantees or refunds).
+- Pay-after-approval can be the closing line: "DM 'WEBSITE'. You pay only after you approve the work." Don't add other terms (no discounts, guarantees or refunds).
 - Don't ask for a call straight away. Don't send long cold messages.
 
 ## DM reply playbook (use for reply drafts)

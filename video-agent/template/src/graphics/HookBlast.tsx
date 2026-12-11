@@ -16,12 +16,12 @@ const clean = (w: string) => w.replace(/[.,!?;:]+$/g, "");
 
 // the biggest font size at which ALL the hook's words still fit in the area above the notifications (greedy line wrap, uppercase Montserrat Black ~0.66 em per letter)
 const fitSize = (words: HookWord[], emph: string[], variant?: string): number => {
-  const W = 800, H = 400;      // the lane above his head: anything lower would be hidden behind the hood
+  const W = 900, H = 820;      // the middle of the screen: 5-6 words, as big as they will go
   if (variant === "zig") {                                    // one word per line: the longest word must fit the width and all the lines the height
     const longest = Math.max(...words.map((w) => clean(w.text).length), 3);
     return Math.max(48, Math.min(150, Math.floor(W / (0.66 * longest + 0.4)), Math.floor(H / (words.length * 1.12))));
   }
-  for (const size of [190, 164, 144, 126, 110, 98, 88, 78, 68, 60, 52]) {
+  for (const size of [250, 220, 196, 174, 154, 136, 120, 106, 94, 84, 74, 64, 56, 52]) {
     let lines = 1, x = 0;
     for (const w of words) {
       const s = size * (isHeavy(w.text, emph) ? 1.1 : 1);
@@ -32,6 +32,40 @@ const fitSize = (words: HookWord[], emph: string[], variant?: string): number =>
     if (lines * size * 1.1 <= H) return size;
   }
   return 52;
+};
+
+// THE HEADLINE: the hook is spoken in full, but the screen shows only the 5-6 words that carry it, HUGE across the middle of the frame (a 17-word sentence at 60 px reads as a paragraph).
+// `headline` is the script's own on-screen text; each of its words appears when the matching spoken word starts. Without one, the best 6-word stretch of the first sentence is used.
+const STOPW = new Set("a an the i we you your my is are was of to in on at for and or but ko ne se ka ki ke hai hain ho kya aap aapke aapka maine main mein me par pe aur ya bhi to toh nahi ek".split(" "));
+export const MAX_HEADLINE = 6;
+const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}%₹]/gu, "");
+export const headlineWords = (words: HookWord[], headline: string | undefined, emph: string[], max = MAX_HEADLINE): HookWord[] => {
+  if (words.length === 0) return [];
+  const want = (headline || "").split(/\s+/).map((x) => x.trim()).filter(Boolean).slice(0, max);
+  if (want.length >= 2) {
+    const used = new Set<number>();
+    let prev = words[0].start - 0.2;
+    return want.map((tok) => {
+      const j = words.findIndex((w, k) => !used.has(k) && norm(w.text) === norm(tok));
+      if (j >= 0) { used.add(j); prev = words[j].start; return { text: tok, start: words[j].start, end: words[j].end }; }
+      prev += 0.22;
+      return { text: tok, start: prev, end: prev + 0.2 };
+    });
+  }
+  if (words.length <= max) return words;
+  let stop = words.findIndex((w, k) => k >= 2 && /[.!?]$/.test(w.text));
+  stop = stop < 0 ? Math.min(words.length, 12) : stop + 1;
+  const pool = words.slice(0, Math.max(stop, max));
+  let best = 0, bestScore = -1e9;
+  for (let s = 0; s + max <= pool.length; s++) {
+    let sc = 0;
+    for (let k = s; k < s + max; k++) {
+      const w = pool[k];
+      sc += (isHeavy(w.text, emph) ? 3 : 0) + (norm(w.text).length >= 6 ? 1 : 0) - (STOPW.has(norm(w.text)) ? 2 : 0) - (k === s && STOPW.has(norm(w.text)) ? 2 : 0) - (k === s + max - 1 && STOPW.has(norm(w.text)) ? 2 : 0);
+    }
+    if (sc > bestScore) { bestScore = sc; best = s; }
+  }
+  return pool.slice(best, best + max);
 };
 
 const cracks = (n: number) => Array.from({ length: n }, (_, k) => {
@@ -85,7 +119,7 @@ const Board: React.FC<{ words: HookWord[]; emphasis: string[]; notifs: string[];
         })}
       </svg> : null}
       {/* the words: each one slams in, the line builds up */}
-      <div style={{ position: "absolute", left: 130, right: 130, top: variant === "proof" ? 1330 : LOGO_SAFE_TOP + 100, display: "flex", flexWrap: variant === "zig" ? "nowrap" : "wrap", flexDirection: variant === "zig" ? "column" : "row", justifyContent: "center", alignContent: "flex-start", alignItems: variant === "zig" ? undefined : undefined, gap: `${size * 0.04}px ${size * 0.18}px` }}>
+      <div style={{ position: "absolute", left: 90, right: 90, ...(variant === "proof" ? { top: 1330 } : { top: LOGO_SAFE_TOP + 140, height: 900 }), display: "flex", flexWrap: variant === "zig" ? "nowrap" : "wrap", flexDirection: variant === "zig" ? "column" : "row", justifyContent: "center", alignContent: variant === "proof" ? "flex-start" : "center", alignItems: variant === "zig" ? undefined : undefined, gap: `${size * 0.04}px ${size * 0.18}px` }}>
         {shown.map((w, i) => {
           const age = t - w.start, heavy = isHeavy(w.text, emphasis), newest = w === last;
           const slam = Math.max(0, 1 - age * 11);                              // 1 -> 0 over ~0.09 s
@@ -112,7 +146,8 @@ const Board: React.FC<{ words: HookWord[]; emphasis: string[]; notifs: string[];
   );
 };
 
-export const HookBlast: React.FC<{ words: HookWord[]; emphasis?: string[]; spec?: HookSpec; duration: number }> = ({ words, emphasis = [], spec, duration }) => {
+export const HookBlast: React.FC<{ words: HookWord[]; emphasis?: string[]; spec?: HookSpec; duration: number; headline?: string }> = ({ words: spoken, emphasis = [], spec, duration, headline }) => {
+  const words = React.useMemo(() => headlineWords(spoken, headline, emphasis), [spoken, headline, emphasis]);
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;

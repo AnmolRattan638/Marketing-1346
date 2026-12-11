@@ -35,6 +35,13 @@ REHOOK_HOW = (" rehook = ONE short open-loop line between the problem and the fi
 for _s in STYLES:                                  # every style holds the answer back once: hook -> problem -> rehook -> answer
     _s["beats"].insert(_s["beats"].index("fix"), "rehook")
     _s["how"] += REHOOK_HOW
+STYLES.append({"id": "product-walkthrough", "name": "Product walkthrough", "beats": ["pain", "poke", "fix", "payoff", "recap", "cta"],
+               "how": "PRODUCT WALKTHROUGH (used for a service that is a product: the viewer must leave knowing what it is, who it is for, how to start and what they get): pain = the HOOK, one plain English statement of the situation; "
+                      "poke = YOUR OWN first-hand proof that adds the CONSEQUENCE (never the hook's sentence again); rehook = the wish as a question, then 'Kaise? Step by step batata hoon' (it never names the product yet); "
+                      "fix = WHAT the product is and WHO it is for, in your own words ('X mera personal software hai, jo maine ... ke liye banaya hai'); payoff = HOW TO START, the 2-3 concrete steps the viewer does, in order (list them in `steps`); "
+                      "recap = WHAT THEY GET: exactly what the product delivers, nothing beyond the walkthrough facts; cta."})
+_s = STYLES[-1]
+_s["beats"].insert(_s["beats"].index("fix"), "rehook")
 BY_ID = {s["id"]: s for s in STYLES}
 ONLY_STYLE = "counted-list"      # one structure while it is being tested (14 reels that went viral: promise, counted items, ask); None = rotate through every style again
 SYS = ("You write short vertical-video scripts for a solo web and AI developer in India talking to small-business owners. Plain, specific, spoken. "
@@ -311,6 +318,7 @@ def problems(script, sheet, style, focus=None):
     if sum(1 for b in beats if b.get("example")) > 2:
         out.append("at most two example beats")
     out += budget_problems(beats)
+    out += repeat_problems(beats) + dangling_problems(beats) + never_say_problems(beats, sheet, focus) + walkthrough_problems(beats, focus)
     out += pronounce.problems(script, sheet.get("keyword"), (focus or {}).get("dm_keyword"))      # words the voice would say wrong: rejected here, so the writer fixes them before the voice ever sees them
     if beats and BAD_OPEN.search(str(beats[0].get("line") or "")):
         out.append("opens with a greeting/intro")
@@ -333,11 +341,11 @@ def problems(script, sheet, style, focus=None):
     for b in beats:
         if b.get("facts") and PROMISE.search(str(b.get("line") or "")):
             out.append(f"{b.get('beat')}: turns a statistic into a promise ({PROMISE.search(str(b.get('line'))).group(0)!r}); say only what the fact says")
-    fix = next((b for b in beats if b.get("beat") == "fix"), None)
+    fix = next((b for b in beats if b.get("beat") == ("payoff" if style.get("id") == "product-walkthrough" else "fix")), None)
     if fix is not None:
         steps = [str(x).strip() for x in (fix.get("steps") or []) if str(x).strip()]
         if not 2 <= len(steps) <= 3 or any(len(x.split()) > 7 for x in steps):
-            out.append("fix: needs 2-3 concrete steps (each 7 words max) in `steps`, and the spoken line must walk through them")
+            out.append(f"{fix.get('beat')}: needs 2-3 concrete steps (each 7 words max) in `steps`, and the spoken line must walk through them")
     out += structure_problems(beats)
     out += proof_facts.problems([str(b.get('line') or '') for b in beats])
     out += proof_facts.required(beats)
@@ -347,14 +355,109 @@ def problems(script, sheet, style, focus=None):
         kw = str(sheet.get("keyword") or "").upper()
         if kw and kw not in text.upper().split() and kw not in re.sub(r"[^A-Za-z ]", " ", text.upper()).split():
             out.append(f"cta: must contain the keyword {kw}")
-        if not DELIVERABLE.search(text):
+        if text != standard_cta(focus) and not DELIVERABLE.search(text):
             out.append("cta: must say what the viewer gets (how the setup works step by step, or honest advice on whether it fits; never a demo or sample)")
     for b in beats:
         if b.get("emotion") not in EMOTIONS:
             b["emotion"] = DEFAULT_EMOTION.get(b.get("beat"), "calm")
-    if "payoff" in names and not any(b.get("facts") for b in beats if b.get("beat") == "payoff") and "before-after" != style["id"]:
+    if "payoff" in names and not any(b.get("facts") for b in beats if b.get("beat") == "payoff") and style["id"] not in ("before-after", "product-walkthrough"):
         out.append("payoff needs a cited verified fact")
     return out
+
+
+# ---- what a viewer hears once, with no screen: no beat repeats another, no line points at a list nobody named, no fact argues against the offer ----
+STOP = frozenset("maine maine humne hamne main mein me mera meri mere ko ne se ka ki ke hai hain hota hoti hote tha thi the ho kya aap aapke aapka aapki aapko ye yeh wo woh is us isme ismein usme "
+                 "par pe aur ya bhi to toh nahi nahin na ek koi kuch sab saath tak ab phir jab agar lekin kyunki isliye the and the a an of to in is for it that this on at you your i we".split())
+SAME = {"whatsapp": "message", "messages": "message", "msg": "message", "dm": "message", "businesses": "business", "dukaan": "business", "leads": "lead", "customers": "customer", "clients": "client"}
+REPEAT_MIN, REPEAT_RATIO = 3, 0.4
+
+
+def _content(line: str) -> set[str]:
+    out = set()
+    for w in re.findall(r"[a-zA-Z\u0900-\u097F']+", str(line or "").lower()):
+        w = SAME.get(w, w)
+        if w in STOP or len(w) < 3:
+            continue
+        out.add(SAME.get(w.rstrip("s"), w.rstrip("s")) if len(w) > 4 else w)
+    return out
+
+
+def repeat_problems(beats) -> list[str]:
+    """A beat that says what the previous one already said (hook: 'maine 5 businesses ko WhatsApp kiya, 4 ne reply nahi diya'; next beat: 'maine gym ko message kiya, reply nahi aaya')."""
+    out, prev = [], None
+    for b in beats:
+        name = b.get("beat")
+        if name in ("recap", "cta") or (name == "rehook" and prev is None):
+            prev = None
+            continue
+        cur = _content(b.get("line"))
+        if prev is not None and cur:
+            shared = cur & prev[1]
+            if len(shared) >= REPEAT_MIN and len(shared) / min(len(cur), len(prev[1])) >= REPEAT_RATIO:
+                out.append(f"{name}: repeats the {prev[0]} beat (same words: {', '.join(sorted(shared))[:60]}); the hook already said that, so this beat must add something NEW: a different fact, the consequence, a number from the proof")
+        prev = (name, cur)
+    return out
+
+
+ORDINAL = re.compile(r"\b(pehla|pehli|doosra|doosri|dusra|dusri|teesra|teesri|tisra|tisri|chautha|chauthi|aakhri|first one|second one|third one|last one)\b", re.I)
+LIST_NOUN = re.compile(r"\b(cheez|cheezein|cheezen|step|steps|tarika|tarike|tareeke|wajah|wajahein|kaaran|galti|galtiyan|mistake|mistakes|reason|reasons|things|ways|points?|rule|rules|baatein|tip|tips)\b", re.I)
+
+
+def dangling_problems(beats) -> list[str]:
+    """'Pehla simple hai. Teesra sabse zyada miss hota hai?': first WHAT? A SENTENCE that starts on a numbered item must name the thing in that same sentence
+    ('teesri galti sabse zyada log karte hain'). An ordinal inside a sentence ('kyunki pehla jawab trust banata hai') is ordinary speech and is left alone."""
+    out = []
+    for b in beats:
+        for sent in re.split(r"(?<=[.!?\u2026])\s+", str(b.get("line") or "").strip()):
+            m = ORDINAL.match(sent.strip())
+            if m and not LIST_NOUN.search(sent):
+                out.append(f"{b.get('beat')}: dangling reference ({m.group(0)!r}): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal")
+                break
+    return out
+
+
+def never_say_problems(beats, sheet, focus) -> list[str]:
+    """A line or a cited fact that argues against the service being sold (the 82% 'professionals delete cold messages' payoff in a lead-generation reel): rejected."""
+    pats = [re.compile(x, re.I) for x in (focus or {}).get("never_say") or []]
+    if not pats:
+        return []
+    facts = {f["id"]: f for f in sheet.get("facts", [])}
+    out = []
+    for b in beats:
+        text = str(b.get("line") or "") + " " + str(b.get("screen") or "") + " " + " ".join(str(facts[i]["claim"]) for i in b.get("facts") or [] if i in facts)
+        for rx in pats:
+            m = rx.search(text)
+            if m:
+                out.append(f"{b.get('beat')}: argues against the service being sold ({m.group(0)[:40]!r}); the fact or line must support the offer or show the pain it solves, so pick a different fact or no figure")
+                break
+    return out
+
+
+def walkthrough_problems(beats, focus) -> list[str]:
+    """A product reel must say what the product is, who it is for, how to start and what it delivers: every item of the service's `walkthrough.must_cover`, and enough of the sheet's contents."""
+    w = (focus or {}).get("walkthrough")
+    if not w:
+        return []
+    text = " ".join(str(b.get("line") or "") for b in beats if b.get("beat") in ("rehook", "fix", "payoff", "recap"))
+    out = [f"fix: the walkthrough is missing {c['what']}; say it in plain words in the rehook, fix, payoff or recap line" for c in w.get("must_cover") or [] if not re.search(c["rx"], text, re.I)]
+    have = sum(1 for rx in w.get("sheet_rx") or [] if re.search(rx, text, re.I))
+    if w.get("sheet_rx") and have < int(w.get("sheet_min", 3)):
+        out.append(f"recap: say what the product delivers (at least {w.get('sheet_min', 3)} of: {', '.join(w.get('sheet_has') or [])}); nothing beyond those")
+    return out
+
+
+def standard_cta(focus) -> str:
+    kw = str((focus or {}).get("dm_keyword") or "").strip()
+    return f"Comment {kw} and I'll set you up personally." if kw else ""
+
+
+def set_cta(script, focus) -> None:
+    """The ask is one fixed line for every service, written by code so the model can never drift from it."""
+    beats = script.get("beats") or []
+    line = standard_cta(focus)
+    if line and beats and beats[-1].get("beat") == "cta":
+        beats[-1]["line"] = line
+        script["cta"] = line
 
 
 OPEN_LOOP_WORDS = re.compile(r"\b(teesra|teesri|tisra|aakhri|sabse|asli|wahi|ek cheez|ek step|ek tarika|raaz|pata hai|jaante|kaun|kaise|kyun|kya |par |lekin|ruko|sunna|dekho|zyada log|bohot kam|kam log)\b|\?|\u2026|\.\.\.", re.I)
@@ -362,13 +465,14 @@ LOOP_END = re.compile(r"(\?|\u2026|\.\.\.|:)\s*$")
 
 
 TEASE = "The full breakdown is in today's carousel."
+TEASE_ON = False      # the ask is ONE line ("Comment LEADS and I'll set you up personally."); no second sentence pointing at the carousel
 
 
 def tease_carousel(script) -> bool:
     """Reel 1 of the day shares its script with the carousel posted the same day, so its CTA points there: the comment is still the ONE ask, the carousel is only where the full answer lives
     (saves and profile visits). Added by code, not by the model, and only when it fits the CTA budget. Not for reel 2 (no carousel) or with CAROUSEL=0."""
     beats = script.get("beats") or []
-    if not beats or beats[-1].get("beat") != "cta" or not config.CAROUSEL or (os.getenv("REEL_SLOT") or "1") != "1":
+    if not TEASE_ON or not beats or beats[-1].get("beat") != "cta" or not config.CAROUSEL or (os.getenv("REEL_SLOT") or "1") != "1":
         return False
     line = str(beats[-1].get("line") or "")
     if "carousel" in line.lower():
@@ -589,10 +693,10 @@ def derive_steps(line: str) -> list[str]:
     return parts if len(parts) >= 2 else []
 
 
-def normalize_steps(script):
+def normalize_steps(script, style=None):
     """The fix beat's `steps` is display text only. When the model left it missing or too long, build it from the beat's own spoken clauses (nothing new is invented)
     instead of spending a rewrite round on it."""
-    fix = next((b for b in script.get("beats") or [] if b.get("beat") == "fix"), None)
+    fix = next((b for b in script.get("beats") or [] if b.get("beat") == ("payoff" if (style or {}).get("id") == "product-walkthrough" else "fix")), None)
     if fix is None:
         return script
     steps = [str(x).strip() for x in (fix.get("steps") or []) if str(x).strip()]
@@ -603,7 +707,8 @@ def normalize_steps(script):
 
 def check_all(script, sheet, style, focus, ask):
     """Every check in order; the cheap deterministic ones first, model passes only when those are clean."""
-    normalize_steps(script)
+    normalize_steps(script, style)
+    set_cta(script, focus)
     tease_carousel(script)
     for b in script.get("beats") or []:
         if b.get("line"):
@@ -669,8 +774,33 @@ def series_block(series) -> str:
             "the mistake people make right after the fix, or what to check next. Prefer verified facts reel 1 did not cite (it cited " + json.dumps(series.get("facts_used", [])) + "). Part 2 stands alone too: a viewer who missed reel 1 must still understand it.\n")
 
 
+WRITING_RULES = '''
+HARD WRITING RULES (a viewer hears every line once and cannot rewind; scripts that broke these were rejected):
+1. NO REPEATS: each beat adds something the viewer has not heard. The hook states the situation ONCE. The next beat must NOT say it again in other words ("Maine 5 businesses ko WhatsApp kiya, 4 ne reply nahi diya" and then "Maine gym ko message kiya, reply nahi aaya" is one idea twice). It goes deeper: the consequence, the exact proof, the reason.
+2. NO DANGLING WORDS: never write "Pehla simple hai. Teesra sabse zyada miss hota hai." (first WHAT? third WHAT?). Any "pehla / doosra / teesra / aakhri" must sit in a line that names the thing ("teen galtiyan hain... teesri galti sabse zyada log karte hain").
+3. BUILD UP THE SOLUTION in order: the wish ("Kya ho agar ..."), the question ("Kaise?"), what the product is and who it is for, the steps to start, what they get. Never name a product the viewer has not been told about, and never jump from the problem straight to "X se roz ... milta hai".
+4. EVERY FACT SUPPORTS THE OFFER: a cited fact must show the pain our service solves or the value of it. Never cite a fact that says the whole approach does not work (for lead generation: no "cold messages get deleted / outreach does not work").
+5. THE ASK is fixed by code: "Comment {KEYWORD} and I'll set you up personally." Write the cta beat as exactly that and add nothing about carousels, checklists or DMs.
+'''.replace("{KEYWORD}", "<KEYWORD>")
+
+
+def walkthrough_block(focus, style) -> str:
+    w = (focus or {}).get("walkthrough")
+    if not w:
+        return ""
+    return ("\nPRODUCT WALKTHROUGH FACTS (true, from the owner; this is the ONLY thing you may say about how the product works, never add a feature, price or result): "
+            f"{w['what']}. Who it is for: freelancers and agencies that sell to local businesses. How to start: {', then '.join(w['steps'])}. "
+            f"What each sheet row contains: {', '.join(w['sheet_has'])}.\n"
+            "Shape (use YOUR words, in everyday Hinglish, 1-2 short sentences per beat): rehook = 'Kya ho agar aapko har din ... ki sheet mile? Kaise? Step by step batata hoon.' "
+            f"fix = '{w['name']} mera personal software hai, jo maine specifically freelancers aur agencies ke liye design kiya hai.' "
+            "payoff = 'Aapko bas website par jana hai, signup karna hai, aur apni profession aur client type likhna hai.' (put the 3 steps in `steps`) "
+            "recap = what the sheet contains (name, address, phone, website if any, pitch angle, social page links) and that it saves the hours of searching. Do not promise how many leads or sales.\n")
+
+
 def run(sheet, focus, style, ask=None, voice=None, max_tries=4, repair_rounds=3, series=None):
     sheet = {**sheet, "keyword": sheet.get("keyword") or focus.get("dm_keyword") or ""}
+    if focus.get("walkthrough"):
+        style = BY_ID["product-walkthrough"]                  # a product reel explains the product: what it is, who for, how to start, what you get
     """-> master script dict. Raises ValueError if no valid script after max_tries (caller's stage() reports it)."""
     ask = ask or llm.primary
     voice = voice if voice is not None else config.voice()
@@ -704,7 +834,7 @@ source is named in words when a figure is spoken; no invented clients, results o
 and cut filler. Also give 5 alternative first lines using 5 different hook formulas (question, number, myth, scene, bold claim).
 Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken", "screen": "<=8 words on screen", "visual": "what is shown", "emotion": "empathetic", "steps": ["only for the fix beat"], "facts": ["f1"], "example": "true only for an EXAMPLE beat"}}], "cta": "the one ask", "linkedin_english": "2-3 plain English sentences of the same idea"}}
 {hooks_mod.block(str(focus.get('id') or focus.get('name') or ''), datetime.date.fromisoformat(str(today)[:10]), int(os.getenv('REEL_SLOT') or 1) - 1)}
-{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{COUNTED if style['id'] == 'counted-list' else ''}{EXAMPLE_RULE}{fixes}"""
+{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{COUNTED if style['id'] == 'counted-list' else ''}{EXAMPLE_RULE}{WRITING_RULES}{walkthrough_block(focus, style)}{fixes}"""
         data = llm.ask_json(ask, prompt, SYS)
         if not isinstance(data, dict):
             continue

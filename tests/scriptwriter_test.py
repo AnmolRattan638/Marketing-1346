@@ -144,7 +144,7 @@ def ask(p, s="", **k):
 out = sw.run(sheet, {"name": "Chatbot", "dm_keyword": "BOT"}, style, ask=ask, voice="v")
 assert out["beats"][3]["line"] == fixed["line"], "the failing beat was rewritten"
 assert [b["line"] for i, b in enumerate(out["beats"][:-1]) if i != 3] == [b["line"] for i, b in enumerate(bad["beats"][:-1]) if i != 3], "every other beat is untouched"
-assert out["beats"][-1]["line"].startswith(bad["beats"][-1]["line"].rstrip(". ")), "the cta only gains the carousel pointer"
+assert out["beats"][-1]["line"] == "Comment BOT and I'll set you up personally." == out["cta"], "the ask is the one fixed line, set by code"
 assert sum("Rewrite ONLY the beat" in c for c in calls) == 1 and sum("Write ONE script" in c for c in calls) == 1, "one draft + one targeted repair, no full regeneration"
 blk = SL.prompt_block()
 assert "Every digit must come from a cited fact" in blk and "rejected 1x before" in blk and "Never stop early" in blk
@@ -205,7 +205,8 @@ def ask_p(p, s="", **k):
 out_p = sw.run(sheet, focus_p, style, ask=ask_p, voice="v")
 assert out_p["beats"][2]["line"] == fixed_fix["line"], "the failing beat was rewritten"
 tease = " The full breakdown is in today's carousel."
-assert [b["line"].replace(tease, "") for i, b in enumerate(out_p["beats"]) if i != 2] == [b["line"] for i, b in enumerate(bad_p["beats"]) if i != 2], "every other beat untouched (bar the carousel pointer)"
+assert [b["line"] for i, b in enumerate(out_p["beats"][:-1]) if i != 2] == [b["line"] for i, b in enumerate(bad_p["beats"][:-1]) if i != 2], "every other beat untouched"
+assert out_p["beats"][-1]["line"] == "Comment BOT and I'll set you up personally.", "the ask is the one fixed line"
 lessons = SL.load()
 assert lessons["pronounce-caps"]["count"] == 1 and "SERP" in lessons["pronounce-caps"]["recent"][-1]["mistake"] and lessons["pronounce-caps"]["recent"][-1]["on"], lessons
 assert "2BHK" in lessons["pronounce-glued"]["recent"][-1]["mistake"], lessons

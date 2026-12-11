@@ -9,7 +9,7 @@ plan = {"scenes": [{"beat": "pain", "narration": "Raat 11 baje customer ne Whats
 assert viral.stop_check(plan)                                  # no heading yet
 viral.stop_fix(plan, master)
 g = plan["scenes"][0]["graphic"]
-assert g["layout"] == "hook" and g["heading"] == "Raat 11 baje reply kaun" and viral.stop_check(plan) == [], viral.stop_check(plan)
+assert g["layout"] == "hook" and g["heading"] == "Raat 11 baje reply kaun dega" and viral.stop_check(plan) == [], viral.stop_check(plan)
 weak = {"scenes": [{"narration": "Aaj hum baat karenge ek bahut zaroori topic ke baare mein jo sab ke liye important hai aur sabko jaanna chahiye hamesha", "graphic": {"layout": "step", "heading": "x"}}]}
 assert len(viral.stop_check(weak)) >= 3
 r = viral.forecast(plan, master)

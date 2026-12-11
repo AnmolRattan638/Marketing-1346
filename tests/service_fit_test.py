@@ -71,7 +71,7 @@ llm.gemma = lambda p, s="", **k: chat_json
 spec = cards.make_spec(drifted, seo, "")
 assert spec["style"] == "bold" and spec["chat"] == [] and spec["cta"] == 'Comment "BLOG"', spec
 spec = cards.make_spec(drifted, bot, "")
-assert spec["style"] == "chat" and len(spec["chat"]) == 1 and spec["cta"] == 'Comment "BOT"'
+assert spec["style"] == "chat" and len(spec["chat"]) == 1 and spec["cta"] == 'Comment "CHATBOT"'
 
 # ---- 4. the accent colour: set for the render, always restored, and really used by the designed chat card
 default = cards.ACCENT

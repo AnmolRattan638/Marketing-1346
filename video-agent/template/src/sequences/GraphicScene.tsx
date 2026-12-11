@@ -136,7 +136,7 @@ const GraphicScene: React.FC<GraphicSceneProps> = ({
   } else if (layout === "tiles") {
     body = <HookTiles title={heading} sub={kicker} tiles={items} times={times.items} />;
   } else if (layout === "hook") {
-    body = <HookBlast words={words} emphasis={emphasis as any} spec={hook} duration={durationInFrames / fps} />;
+    body = <HookBlast words={words} emphasis={emphasis as any} spec={hook} duration={durationInFrames / fps} headline={heading} />;
   } else if (layout === "chat" && chat) {
     body = <PhoneChat spec={chat} at={Math.max(0.2, times.heading)} />;
   } else if (layout === "site" && site) {

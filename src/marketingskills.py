@@ -145,7 +145,7 @@ def other_keywords(focus):
     mine = cta_for(focus)["keyword"]
     if not mine:
         return set()
-    return {c["keyword"] for c in brief()["ctas"].values() if c["keyword"] != mine} | {s for s in ("SITE", "BOT", "ADS", "LEADS", "SCRIPT", "BLOG") if s != mine}
+    return {c["keyword"] for c in brief()["ctas"].values() if c["keyword"] != mine} | {s for s in ("SITE", "WEBSITE", "BOT", "CHATBOT", "ADS", "LEADS", "SCRIPT", "BLOG") if s != mine}
 
 
 def text_problems(text: str, focus: dict, where: str = "text", hook: bool = False) -> list[str]:

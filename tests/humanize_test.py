@@ -11,7 +11,7 @@ focus = next(s for s in json.load(open(REPO / "config/services.json"))["services
 HOOK = "Most customers message at night and nobody answers."
 P1 = "A shop owner in Pune told me she loses a few chats every evening because she is busy with real customers. By the time she checks WhatsApp the person has already messaged someone else."
 P2 = "A simple chatbot answers the first question, collects the name and asks when to call back, so the conversation does not go cold while she is at the counter."
-CTA = "Comment BOT and I will send you the setup steps."
+CTA = "Comment CHATBOT and I will send you the setup steps."
 TAGS = "#chatbot #smallbusiness"
 ORIG = "\n\n".join([HOOK, P1, P2, CTA, TAGS])
 GOOD = ("She loses chats every evening. Real customers keep her busy, and when she finally opens WhatsApp in Pune the other person has long since messaged someone else.\n\n"
@@ -69,7 +69,7 @@ new, rep = h.humanize_text(ORIG, "instagram", focus, time.time() + 60)
 assert rep["status"] == "humanized" and (rep["ai_before"], rep["ai_after"]) == (80.0, 12.0)
 assert new == sep.join([HOOK, GOOD, CTA, TAGS]) and new.startswith(HOOK) and CTA in new and new.endswith(TAGS)
 body, retries, target, system = sent[0]
-assert body == P1 + sep + P2 and HOOK not in body and "BOT" not in body and "#chatbot" not in body, "the hook, the CTA and the hashtags were not sent"
+assert body == P1 + sep + P2 and HOOK not in body and "CHATBOT" not in body and "#chatbot" not in body, "the hook, the CTA and the hashtags were not sent"
 assert retries == 1 and target == 15.0 and "HOUSE RULES" in system and orig_sys in system, "the package's own rules plus ours"
 assert pm.get_humanizer_system_prompt() == orig_sys, "the package is restored exactly after the call"
 
@@ -163,6 +163,6 @@ assert seen[0][1] == "Bearer limited" and any(s[1] == "Bearer good" for s in see
 assert all(s[0] == "https://api.groq.com/openai/v1/chat/completions" and s[2] == h.DEFAULT_MODEL for s in seen)
 writer = next(s for s in seen if "investigative journalist" in s[3])
 assert "HOUSE RULES" in writer[3] and "HUMAN STYLOMETRIC FLOW" in writer[3], "the real Writer prompt = the package's own rules + ours"
-assert "A shop owner in Pune" in writer[4] and "BOT" not in writer[4] and HOOK not in writer[4] and "#chatbot" not in writer[4], "and only the body was sent"
+assert "A shop owner in Pune" in writer[4] and "CHATBOT" not in writer[4] and HOOK not in writer[4] and "#chatbot" not in writer[4], "and only the body was sent"
 assert pm.get_humanizer_system_prompt() == orig_sys and hashlib.sha256((REPO / "third_party/open-humanizer/open_humanizer/pipeline.py").read_bytes()).hexdigest() == VENDOR_SHA
 print("humanize test passed: vendored repo intact, body-only, 12 kinds of damage rejected, key rotation, fail-open everywhere, real pipeline + SDK over a fake Groq endpoint")

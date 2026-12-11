@@ -90,7 +90,7 @@
   ],
   "ctas": {
     "website": {
-      "keyword": "SITE",
+      "keyword": "WEBSITE",
       "gets": "a one-page checklist: 10 things a customer judges your website on, with an honest note on whether you need a new one",
       "terms": [
         "website",
@@ -108,7 +108,7 @@
       ]
     },
     "chatbot": {
-      "keyword": "BOT",
+      "keyword": "CHATBOT",
       "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
       "terms": [
         "chatbot",

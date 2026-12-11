@@ -34,14 +34,15 @@ def stop_check(plan: dict, master: dict | None = None) -> list[str]:
 
 
 def stop_fix(plan: dict, master: dict | None = None) -> dict:
-    """Scene 1 becomes a punch slide with the hook headline (the script's own `screen` words)."""
+    """Scene 1 becomes the hook slide. The hook is spoken in full, but the SCREEN shows only a 5-6 word headline, huge across the middle of the frame: the script's own `screen` words
+    (<= 6), else the planner's heading, else the slide picks the best 6-word stretch of what is spoken (template/src/graphics/HookBlast.tsx)."""
     scenes = plan.get("scenes") or []
     if not scenes:
         return plan
-    hook = " ".join(str(((master or {}).get("beats") or [{}])[0].get("screen") or "").split()[:5])
+    hook = " ".join(str(((master or {}).get("beats") or [{}])[0].get("screen") or "").split()[:6])
     g = scenes[0].get("graphic") if isinstance(scenes[0].get("graphic"), dict) else {}
-    head = " ".join(str(g.get("heading") or hook or "").split()[:5])
-    scenes[0]["graphic"] = {**g, "layout": "hook", "heading": head[:30]}          # HARDCODED: every reel opens with the breaking-phone hook
+    head = " ".join(str(hook or g.get("heading") or "").split()[:6])
+    scenes[0]["graphic"] = {**g, "layout": "hook", "heading": head[:60]}          # HARDCODED: every reel opens with the hook slide
     return plan
 
 

@@ -60,6 +60,7 @@ print("structure labels ok")
 os.environ.pop("REEL_SLOT", None)
 cta = lambda t: {"beats": [{"beat": "pain", "line": "x"}, {"beat": "cta", "line": t}]}
 s = cta("Comment BOT likho, main aapko setup ke steps DM kar dunga")
+sw.TEASE_ON = True      # off in production (the ask is one line); the mechanism itself is still tested
 assert sw.tease_carousel(s) and s["beats"][-1]["line"].endswith("The full breakdown is in today's carousel.") and s["carousel_tease"] and "." in s["beats"][-1]["line"][:-1]
 assert len(s["beats"][-1]["line"].split()) <= sw.CTA_WORDS[1]
 assert s["beats"][-1]["line"].lower().count("comment") == 1, "still one ask"

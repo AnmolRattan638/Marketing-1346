@@ -241,7 +241,7 @@ def render(spec, path):
 
 
 # ----------------------------------------------------------------- the words
-CTA_BY_SERVICE = {"chatbot": "BOT", "animated_ads": "ADS", "lead_gen": "LEADS", "website": "SITE",
+CTA_BY_SERVICE = {"chatbot": "CHATBOT", "animated_ads": "ADS", "lead_gen": "LEADS", "website": "WEBSITE",
                   "reel_scripts": "SCRIPT", "seo_blogs": "BLOG"}
 
 

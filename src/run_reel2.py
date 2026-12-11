@@ -7,7 +7,7 @@ import sys
 
 import requests
 
-from . import config, ideas, verticals, web_research, browser_research, tg
+from . import config, ideas, reel_plan, verticals, web_research, browser_research, tg
 from .agents import analysis, factsheet, research, scriptwriter
 from .run_daily import WARNINGS, ensure_fit, pick_focus, stage, today
 
@@ -66,6 +66,19 @@ def main():
     path = config.DATA / "master" / f"{today}-{SLOT}.json"
     if path.exists() and not force:
         print(f"Second reel script for {today} already exists; nothing to do.")
+        return 0
+    brand, history = config.services(), config.history()
+    fixed = reel_plan.get(today, 2)                              # config/reel_plan.json: a hand-written script for today's second reel (None = write one as usual)
+    if fixed:
+        master = fixed["master_script"]
+        focus = next((x for x in brand["services"] if x["id"] == fixed["service"]), brand["services"][0])
+        config.save_json(path, {"master_script": master, "service": focus["id"], "slot": SLOT})
+        if os.getenv("GITHUB_ACTIONS") == "true":
+            subprocess.run(["bash", "scripts/commit_state.sh", f"master: {today}-{SLOT}"], cwd=config.ROOT, timeout=300)
+        if not start_video(master, focus):
+            tg.send(f"Reel 2 plan script ({fixed['id']}) is saved but the video could not be started automatically. Run 'Daily video' with slot 2.")
+            return 1
+        print(f"reel 2 started from the reel plan: {fixed['id']} ({fixed['hook_type']})")
         return 0
     brand, history = config.services(), config.history()
     first_id, first_topic = first_reel(today)

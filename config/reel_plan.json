@@ -1,0 +1,831 @@
+{
+ "_about": "Fixed 5-day reel plan (2 reels a day). src/reel_plan.py gives the script for today's date and slot to the Daily draft (slot 1) and the Second reel (slot 2) workflows INSTEAD of writing one; the reels use these scripts word for word. Date = the runner's date (UTC), same as the draft date. Edit a script here to change it; delete a day to go back to automatic scripts for it. Source of the ideas: video-agent/test_scripts/hook_test_batch1.md.",
+ "days": {
+  "2026-12-12": [
+   {
+    "id": "A1",
+    "hook_type": "myth-flip",
+    "service": "website",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Aap sochte ho Instagram page kaafi hai? Asal mein, wo kiraye ki gali hai.",
+     "hooks": [
+      {
+       "text": "Aap sochte ho Instagram page kaafi hai? Asal mein, wo kiraye ki gali hai.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment SITE and I will tell you what your business needs.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "SITE",
+      "gets": "a 3-point check of your Google result and your website",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Aap sochte ho Instagram page kaafi hai? Asal mein, wo kiraye ki gali hai.",
+       "screen": "Instagram = gali",
+       "visual": "Narrow rented lane with an insta shop sign, a main road behind it",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Customer aapke salon ka naam Google karta hai. Result mein sirf Instagram aata hai. Na price, na address.",
+       "screen": "Google: sirf Instagram",
+       "visual": "Google search for a salon name showing only an Instagram link",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Ek minute hisaab lagao. Ye paisa kahan ja raha hai?",
+       "screen": "Ek minute hisaab",
+       "visual": "Calculator and a rupee note slipping away",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Maan lo ek salon ko Google se har mahine chhe naye customer milte, har ek pandrah sau rupaye ka.",
+       "screen": "EXAMPLE: 6 customer",
+       "visual": "Six customer icons next to a rupee tag of 1500",
+       "emotion": "warm",
+       "facts": [],
+       "example": true
+      },
+      {
+       "beat": "payoff",
+       "line": "Jaise, chhe guna pandrah sau yaani nau hazaar har mahine. Saal ka lagbhag ek lakh aath hazaar. Page se ye customer nahi aate.",
+       "screen": "Rs 9,000 har mahine",
+       "visual": "Counter rising to nine thousand rupees, then a yearly total",
+       "emotion": "excited",
+       "facts": [],
+       "example": true
+      },
+      {
+       "beat": "cta",
+       "line": "Comment SITE and I will tell you what your business needs.",
+       "screen": "Comment SITE",
+       "visual": "Comment box with the word SITE",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "A1"
+    }
+   },
+   {
+    "id": "B1",
+    "hook_type": "hypothetical",
+    "service": "chatbot",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Socho aapki dukaan ka manager phone hi nahi uthata.",
+     "hooks": [
+      {
+       "text": "Socho aapki dukaan ka manager phone hi nahi uthata.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment BOT and I will check the three questions your customers ask most.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "BOT",
+      "gets": "a check of the three questions your customers ask most",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Socho aapki dukaan ka manager phone hi nahi uthata.",
+       "screen": "Manager phone nahi uthata",
+       "visual": "A shop owner staring at a ringing phone nobody answers",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Customer poochta hai, timing kya hai? Koi jawab nahi. Price kya hai? Phir bhi chup.",
+       "screen": "Timing? Price? Chup.",
+       "visual": "Chat bubbles with questions and no replies",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Customer chala gaya. Lekin galti manager ki nahi hai.",
+       "screen": "Galti kiski?",
+       "visual": "Customer walking out of a shop door",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Ye aapki website ya WhatsApp ho sakti hai, jisme timing, price aur address likha hi nahi.",
+       "screen": "Timing, price, address nahi",
+       "visual": "A website missing timing, price and address fields",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Timing",
+        "Price",
+        "Address"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Jo website har sawaal ka jawab khud de, wo raat ke gyarah baje bhi kaam karti hai.",
+       "screen": "Raat ko bhi kaam",
+       "visual": "Phone answering a customer at night automatically",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment BOT and I will check the three questions your customers ask most.",
+       "screen": "Comment BOT",
+       "visual": "Comment box with the word BOT",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "chatbot",
+     "fixed_plan": "B1"
+    }
+   }
+  ],
+  "2026-12-13": [
+   {
+    "id": "C1",
+    "hook_type": "instruction",
+    "service": "website",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+     "hooks": [
+      {
+       "text": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment ROAD and I will check your Google result.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "ROAD",
+      "gets": "a check of your Google result and the three things to fix",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+       "screen": "Google pe naam likhein",
+       "visual": "Search bar typing a cafe name",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Kya mila? Sirf Instagram, ya kuch bhi nahi? Ab cafe dehradun likhein. Competitor pehle dikhta hai?",
+       "screen": "Kya mila?",
+       "visual": "Search results showing a competitor first",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Instagram pe dukaan gali mein hoti hai. Main road pe aane ke liye sirf teen cheezein chahiye.",
+       "screen": "Gali vs main road",
+       "visual": "Narrow lane versus a main road with a shop",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Naam, price aur WhatsApp ka button. Bas itna.",
+       "screen": "Naam, price, WhatsApp",
+       "visual": "Three items checked off on a phone screen",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Naam",
+        "Price",
+        "WhatsApp ka button"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Website ke saath dukaan main road pe aa jati hai, jahan customer khud aata hai.",
+       "screen": "Main road pe dukaan",
+       "visual": "Shop on a busy main road with customers arriving",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment ROAD and I will check your Google result.",
+       "screen": "Comment ROAD",
+       "visual": "Comment box with the word ROAD",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "C1"
+    }
+   },
+   {
+    "id": "D1",
+    "hook_type": "failure-with-number",
+    "service": "website",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Maan lo ek dukaan ne das hazaar rupaye ke ads chalaye. Click aaye, order zero.",
+     "hooks": [
+      {
+       "text": "Maan lo ek dukaan ne das hazaar rupaye ke ads chalaye. Click aaye, order zero.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment AD and I will check your page before you spend on ads.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "AD",
+      "gets": "a check of your page before you spend on ads",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Maan lo ek dukaan ne das hazaar rupaye ke ads chalaye. Click aaye, order zero.",
+       "screen": "EXAMPLE: 10,000 ads, 0 order",
+       "visual": "Ad spend counter at ten thousand and an order counter at zero",
+       "emotion": "warm",
+       "facts": [],
+       "example": true
+      },
+      {
+       "beat": "poke",
+       "line": "Problem ad mein nahi thi. Problem landing page mein thi.",
+       "screen": "Problem page mein",
+       "visual": "Ad on the left, a broken landing page on the right",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Customer website pe aaya, aur ek minute mein wapas chala gaya. Kyun?",
+       "screen": "Ek minute mein wapas",
+       "visual": "Customer arriving then leaving a page quickly",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Price dikha hi nahi. Order button chhupa hua tha. Mobile pe page toota hua tha.",
+       "screen": "Price, button, mobile",
+       "visual": "A broken mobile page with a hidden order button and no price",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Price dikha hi nahi",
+        "Order button chhupa hua",
+        "Mobile pe page toota hua"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Pehle website theek karo. Phir ad pe paisa lagao.",
+       "screen": "Pehle website, phir ad",
+       "visual": "Fixed website then an ad pointing to it",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment AD and I will check your page before you spend on ads.",
+       "screen": "Comment AD",
+       "visual": "Comment box with the word AD",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "D1"
+    }
+   }
+  ],
+  "2026-12-14": [
+   {
+    "id": "E1",
+    "hook_type": "open-loop",
+    "service": "website",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+     "hooks": [
+      {
+       "text": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment LINE and I will write that line for your business.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "LINE",
+      "gets": "the one line your cafe website needs, written for you",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+       "screen": "Wo ek line",
+       "visual": "A cafe website with one line highlighted and hidden",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Aap soch rahe ho, design? Speed? Rang? Nahi.",
+       "screen": "Design? Speed? Rang?",
+       "visual": "Three guesses crossed out one by one",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Pehle ye sochiye. Customer ko paanch second mein kya samajhna hai?",
+       "screen": "Paanch second",
+       "visual": "A five second timer over a phone screen",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Aap kya bechte ho. Kahan. Kitne mein. Bas yehi teen cheezein.",
+       "screen": "Kya, kahan, kitne mein",
+       "visual": "Three labels: what, where, how much",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Aap kya bechte ho",
+        "Kahan",
+        "Kitne mein"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Wo line aisi hoti hai: Dehradun mein cafe, do sau pachas se shuru, WhatsApp karein. Aap end tak ruke, kyunki jawab nahi mila tha. Customer ke saath ulta hota hai.",
+       "screen": "Dehradun cafe, 250 se, WhatsApp",
+       "visual": "The finished line shown on a cafe website header",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment LINE and I will write that line for your business.",
+       "screen": "Comment LINE",
+       "visual": "Comment box with the word LINE",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "E1"
+    }
+   },
+   {
+    "id": "A2",
+    "hook_type": "myth-flip",
+    "service": "website",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Aap sochte ho abhi cafe chhota hai, website baad mein? Asal mein, website se hi business bada hota hai.",
+     "hooks": [
+      {
+       "text": "Aap sochte ho abhi cafe chhota hai, website baad mein? Asal mein, website se hi business bada hota hai.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment START and I will tell you which of the three to build first.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "START",
+      "gets": "which of the three to build first for your cafe",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Aap sochte ho abhi cafe chhota hai, website baad mein? Asal mein, website se hi business bada hota hai.",
+       "screen": "Website baad mein?",
+       "visual": "A small cafe counter with a to-do list, website unchecked",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Aaj kisi ne Google pe dehradun cafe search kiya. Aapka naam nahi aaya.",
+       "screen": "Aapka naam nahi aaya",
+       "visual": "Google search for dehradun cafe, results without the cafe",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Bada hone ka wait mat karo. Shuru karne ke liye badi website nahi chahiye, bas teen cheezein.",
+       "screen": "Sirf teen cheezein",
+       "visual": "Three empty numbered slots appearing",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Pehli cheez, menu aur price ek jagah, saaf. Doosri, WhatsApp pe order ka ek click.",
+       "screen": "Menu + price, WhatsApp",
+       "visual": "Phone showing a clean menu and a WhatsApp order button",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Menu aur price ek jagah, saaf",
+        "WhatsApp pe order ka ek click"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Teesri cheez, asli photos aur asli reviews. Isse customer ko bharosa aata hai.",
+       "screen": "Asli photos, asli reviews",
+       "visual": "Phone showing real photos and five-star reviews",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment START and I will tell you which of the three to build first.",
+       "screen": "Comment START",
+       "visual": "Comment box with the word START",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "A2"
+    }
+   }
+  ],
+  "2026-12-15": [
+   {
+    "id": "B2",
+    "hook_type": "hypothetical",
+    "service": "website",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+     "hooks": [
+      {
+       "text": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment COACHING and I will list what can be automated in your institute.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "COACHING",
+      "gets": "a list of what can be automated in your institute",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+       "screen": "Chaar kaam khud",
+       "visual": "A coaching institute website with four task icons",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Admission form bhara, aur turant WhatsApp pe confirmation chala gaya.",
+       "screen": "Form -> WhatsApp",
+       "visual": "WhatsApp confirmation message appearing right after a form",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Aur ye to sirf pehla kaam hai. Doosra kaam parents ko sabse pasand aata hai.",
+       "screen": "Doosra kaam?",
+       "visual": "A second task icon half revealed",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Fee reminder apne aap jata hai, receipt ke saath. Batch ka time badla, to ek click mein sab parents ko message.",
+       "screen": "Fee reminder, batch notice",
+       "visual": "Fee reminder and a notice sent to all parents in one click",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Fee reminder aur receipt apne aap",
+        "Batch badla, ek click mein sab parents ko message"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Website sirf dikhane ke liye nahi, kaam karne ke liye hoti hai.",
+       "screen": "Dikhane nahi, kaam karne",
+       "visual": "Website hub connected to admission, fees, notice and attendance",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment COACHING and I will list what can be automated in your institute.",
+       "screen": "Comment COACHING",
+       "visual": "Comment box with the word COACHING",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "B2"
+    }
+   },
+   {
+    "id": "C2",
+    "hook_type": "instruction",
+    "service": "website",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Ek kaam karein. Apni dukaan ke Instagram bio ka link kholkar dekhein.",
+     "hooks": [
+      {
+       "text": "Ek kaam karein. Apni dukaan ke Instagram bio ka link kholkar dekhein.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment BIO and I will give you three fixes for your link.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "BIO",
+      "gets": "three fixes for your Instagram bio link",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Ek kaam karein. Apni dukaan ke Instagram bio ka link kholkar dekhein.",
+       "screen": "Bio ka link kholein",
+       "visual": "Instagram profile with the bio link being tapped",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Mobile pe saaf dikhta hai? Price dikhta hai? Ya customer ko DM karna padta hai?",
+       "screen": "Saaf? Price? DM?",
+       "visual": "Phone screen with a cluttered link page",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Har extra step pe customer ka ek hissa chala jata hai. To link mein kya hona chahiye?",
+       "screen": "Har step pe customer jata",
+       "visual": "Funnel losing people at each step",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Link seedha products aur price pe jaye. Wahan se ek click mein WhatsApp order.",
+       "screen": "Products + price -> WhatsApp",
+       "visual": "Link opening a clean products page with a WhatsApp button",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Link seedha products aur price pe",
+        "Ek click mein WhatsApp order"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Customer ko sochna nahi padta, isliye order ho jata hai.",
+       "screen": "Sochna nahi, order",
+       "visual": "Customer tapping order with a checkmark",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment BIO and I will give you three fixes for your link.",
+       "screen": "Comment BIO",
+       "visual": "Comment box with the word BIO",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "C2"
+    }
+   }
+  ],
+  "2026-12-16": [
+   {
+    "id": "D2",
+    "hook_type": "failure-with-number",
+    "service": "seo_blogs",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Maan lo ek cafe ne website banwayi, bees hazaar lage, aur enquiry zero.",
+     "hooks": [
+      {
+       "text": "Maan lo ek cafe ne website banwayi, bees hazaar lage, aur enquiry zero.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment GOOGLE and I will check where your cafe shows up.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "GOOGLE",
+      "gets": "a check of where your cafe shows up on Google",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Maan lo ek cafe ne website banwayi, bees hazaar lage, aur enquiry zero.",
+       "screen": "EXAMPLE: 20,000 website, 0 enquiry",
+       "visual": "Website cost counter at twenty thousand and enquiries at zero",
+       "emotion": "warm",
+       "facts": [],
+       "example": true
+      },
+      {
+       "beat": "poke",
+       "line": "Website sundar thi. Lekin Google pe aati hi nahi thi.",
+       "screen": "Sundar, par Google pe nahi",
+       "visual": "A beautiful website that is missing in Google results",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Title aur description khaali the. Customer dhoondh nahi paya, to dekh bhi nahi paya.",
+       "screen": "Khaali title, khaali description",
+       "visual": "Search result with an empty title and description",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Har page ka apna title, apna description, aur shehar ka naam. Ye teen cheezein Google ko batati hain aap kaun ho.",
+       "screen": "Title, description, shehar",
+       "visual": "Search result with a filled title, description and city name",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Har page ka apna title",
+        "Apna description",
+        "Shehar ka naam"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Sundar website aur dhoondhi ja sakne wali website, dono chahiye.",
+       "screen": "Sundar + dhoondhi ja sake",
+       "visual": "Beautiful website now ranking in Google results",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment GOOGLE and I will check where your cafe shows up.",
+       "screen": "Comment GOOGLE",
+       "visual": "Comment box with the word GOOGLE",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "seo_blogs",
+     "fixed_plan": "D2"
+    }
+   },
+   {
+    "id": "E2",
+    "hook_type": "open-loop",
+    "service": "seo_blogs",
+    "master_script": {
+     "style": "fixed-plan",
+     "hook": "Customer aapke cafe ko Google karta hai. Pehla result kya aata hai? Jawab end mein.",
+     "hooks": [
+      {
+       "text": "Customer aapke cafe ko Google karta hai. Pehla result kya aata hai? Jawab end mein.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment FIRST and I will check your first Google result.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "FIRST",
+      "gets": "a check of your first Google result",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Customer aapke cafe ko Google karta hai. Pehla result kya aata hai? Jawab end mein.",
+       "screen": "Pehla result kya?",
+       "visual": "Search results with the first result blurred out",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Shayad aapka Instagram. Ya competitor. Ya kuch bhi nahi.",
+       "screen": "Instagram? Competitor? Kuch nahi?",
+       "visual": "Three possible first results shown one after the other",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Teeno mein ek hi cheez fix karni hai. Pehle ye dekho ki customer ko kya milna chahiye.",
+       "screen": "Ek cheez fix",
+       "visual": "A single fix icon over three results",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Pehla result aapka apna page hona chahiye, jisme price, address aur WhatsApp ho.",
+       "screen": "Apna page: price, address, WhatsApp",
+       "visual": "Own page as the top Google result with price, address and WhatsApp",
+       "emotion": "warm",
+       "facts": [],
+       "steps": [
+        "Apna page pehle aaye",
+        "Price aur address",
+        "WhatsApp"
+       ]
+      },
+      {
+       "beat": "payoff",
+       "line": "Jawab ye hai: pehla result wohi ho jo aap chahte ho. Baaki sab uske baad.",
+       "screen": "Pehla result aapka",
+       "visual": "Own cafe page highlighted as number one",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment FIRST and I will check your first Google result.",
+       "screen": "Comment FIRST",
+       "visual": "Comment box with the word FIRST",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "seo_blogs",
+     "fixed_plan": "E2"
+    }
+   }
+  ]
+ }
+}

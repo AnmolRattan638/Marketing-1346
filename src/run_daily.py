@@ -3,10 +3,11 @@ import datetime as dt
 import os, secrets, subprocess
 import sys, traceback
 import requests
-from . import linkedin_story, marketingskills, analytics, browser_research, captions, carousel, config, diagrams, formats, humanize, ideas, learning, llm, structure, tg, virality, web_research
+from . import linkedin_story, marketingskills, reel_plan, analytics, browser_research, captions, carousel, config, diagrams, formats, humanize, ideas, learning, llm, structure, tg, virality, web_research
 from .agents import analysis, carousel as carousel_agent, factcheck, factsheet, fit as fit_agent, image, scriptwriter, linkedin_writer, problems as problems_agent, research, strategist, video, writer
 
 today = dt.date.today().isoformat()
+FIXED_REEL: list = []       # the reel-plan entry for today, when there is one (src/reel_plan.py)
 WARNINGS = []
 
 
@@ -79,6 +80,8 @@ def hand_off_to_video(master, focus) -> bool:
     Saves the script to the repo, then starts the video workflow. Only inside GitHub Actions; any failure just means the old path (start after the draft) runs. -> True if started."""
     token = os.getenv("GITHUB_TOKEN")
     if not master or os.getenv("GITHUB_ACTIONS") != "true" or not token:
+        return False
+    if FIXED_REEL and master is not FIXED_REEL[0]["master_script"]:      # the plan's script is already the reel: the pipeline's own script must not overwrite it
         return False
     try:
         (config.DATA / "master").mkdir(parents=True, exist_ok=True)
@@ -202,6 +205,12 @@ def main():
     exp = None
     car, car_data = None, None
     focus = pick_focus(brand, history)
+    fixed = reel_plan.get(today, 1)                          # config/reel_plan.json: a hand-written script for today's first reel (None = the pipeline writes its own)
+    if fixed:
+        FIXED_REEL.append(fixed)
+        reel_focus = next((s for s in brand["services"] if s["id"] == fixed["service"]), focus)      # only the reel follows the plan's service; the carousel and captions keep today's rotation
+        print(f"reel plan: reel 1 today is {fixed['id']} ({fixed['hook_type']}), written script is not used for the video")
+        hand_off_to_video(fixed["master_script"], reel_focus)   # starts the video now, and reel 2 right behind it
     ig_mode = "manual_reel" if dt.date.today().weekday() in brand.get("instagram", {}).get("manual_reel_weekdays", [2]) else "auto_image"
     try:
         li_fmt = formats.linkedin_format(today)        # text only by default (LINKEDIN_FORMAT=image / alternate changes it)
@@ -333,7 +342,7 @@ def main():
              "experiment": {k: exp.get(k) for k in ("mode", "variable", "problem_id", "angle_type", "hook_style")} if followed else None,
              "hooks": plan["hooks"], "chosen_hook": plan.get("chosen_hook", 0),
              "hook_style": plan["hooks"][plan.get("chosen_hook", 0)].get("style"),
-             "fact_sheet": sheet if sheet.get("facts") else None, "master_script": master, "script_style": (master or {}).get("style"), "structure": structure.describe(master) or None,
+             "fact_sheet": sheet if sheet.get("facts") else None, "master_script": FIXED_REEL[0]["master_script"] if FIXED_REEL else master, "script_style": (FIXED_REEL[0]["master_script"] if FIXED_REEL else master or {}).get("style"), "structure": structure.describe(master) or None,
              "posts": {k: posts[k] for k in config.PLATFORMS}, "replies": posts.get("replies", []),
              "image": img, "carousel": car_data, "instagram_mode": ig_mode, "linkedin_format": li_fmt, "linkedin_mode": (LI.get("res") or {}).get("mode"), "linkedin_topic": (LI.get("res") or {}).get("topic"), "video": vid, "factcheck": fc, "sources": web_research.sources_for_draft(ev), "humanizer": hz, "ad_score": rv.get("ad_score"), "virality": vir_after or None, "virality_review": vsum,
              "llm": {"answered": list(dict.fromkeys(llm.LOG)), "failures": llm.FAILURES[:20]}}

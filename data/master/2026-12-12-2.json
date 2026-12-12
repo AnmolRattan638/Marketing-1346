@@ -1,0 +1,81 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Socho aapki dukaan ka manager phone hi nahi uthata.",
+    "hooks": [
+      {
+        "text": "Socho aapki dukaan ka manager phone hi nahi uthata.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment CHATBOT and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "CHATBOT",
+      "gets": "a check of the three questions your customers ask most",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Socho aapki dukaan ka manager phone hi nahi uthata.",
+        "screen": "Manager phone nahi uthata",
+        "visual": "A shop owner staring at a ringing phone nobody answers",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Customer poochta hai, timing kya hai? Koi jawab nahi. Price kya hai? Phir bhi chup.",
+        "screen": "Timing? Price? Chup.",
+        "visual": "Chat bubbles with questions and no replies",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Customer chala gaya. Lekin galti manager ki nahi hai.",
+        "screen": "Galti kiski?",
+        "visual": "Customer walking out of a shop door",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Ye aapki website ya WhatsApp ho sakti hai, jisme timing, price aur address likha hi nahi.",
+        "screen": "Timing, price, address nahi",
+        "visual": "A website missing timing, price and address fields",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Timing",
+          "Price",
+          "Address"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Jo website har sawaal ka jawab khud de, wo raat ke gyarah baje bhi kaam karti hai.",
+        "screen": "Raat ko bhi kaam",
+        "visual": "Phone answering a customer at night automatically",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment CHATBOT and I'll set you up personally.",
+        "screen": "Comment CHATBOT",
+        "visual": "Comment box with the word CHATBOT",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "chatbot",
+    "fixed_plan": "B1"
+  },
+  "service": "chatbot",
+  "slot": "2"
+}

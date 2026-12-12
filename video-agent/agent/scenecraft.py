@@ -30,8 +30,8 @@ IN = ("pop", "slide-up", "slide-down", "slide-left", "slide-right", "drop", "spi
 LOOPS = ("float", "pulse", "shake", "spin-slow", "flow-right", "flow-left", "flow-up", "flow-down")
 ATTRS = {"x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2", "points", "d", "fill", "stroke", "stroke-width", "stroke-linecap",
          "stroke-linejoin", "stroke-dasharray", "opacity", "fill-opacity", "stroke-opacity", "transform", "font-size", "font-weight", "text-anchor", "letter-spacing",
-         "href", "data-in", "data-at", "data-loop", "data-delay", "data-box", "viewBox", "xmlns"}
-NUMERIC = {"x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2", "stroke-width", "opacity", "fill-opacity", "stroke-opacity", "font-size", "letter-spacing"}
+         "href", "data-in", "data-at", "data-loop", "data-delay", "data-z", "data-box", "viewBox", "xmlns"}
+NUMERIC = {"data-z", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2", "stroke-width", "opacity", "fill-opacity", "stroke-opacity", "font-size", "letter-spacing"}
 HEX = re.compile(r"^#[0-9a-fA-F]{3,8}$")
 BAD_VALUE = re.compile(r"url\(|javascript|expression|data:|<|&", re.I)
 TRANSFORM = re.compile(r"^(?:\s*(?:translate|rotate|scale)\([-\d\s.,]+\)\s*)+$")
@@ -345,6 +345,8 @@ HOW IT IS BUILT
 - Reply with ONE svg per line. Every direct child of <svg> is a <g> = one thing that appears (3 to {MAX_GROUPS} of them).
 - Each <g> has data-in = how it enters: {', '.join(IN)}; and data-at = ONE word of the spoken line (written exactly as spoken) when it should appear. The first <g> is
   the setting (ground, wall, table), it appears at once.
+- DEPTH: the picture is shown in real 3D. Every <g> is its own layer: the setting (ground, wall) sits at the back, the hero object at the front, and every object is given thickness
+  and a soft shadow automatically while the camera sways. Think in depth: put the ground / backdrop first, the main thing last. Optional data-z (-150 back .. 200 front) overrides.
 - Optional data-loop keeps it alive: {', '.join(LOOPS)} (flow-* repeats a coin/arrow travelling 260 px; give several copies a data-delay of 0.5).
 - Allowed tags only: g, rect, circle, ellipse, line, polyline, polygon, path, text, use. No filters, gradients, images, styles, scripts.
 - Colours: fill='$accent' (brand gold/green), $text, $muted, $card, $edge, $ink, $hot, $bad (red), $good (green), $white, none; or #hex for sign colours.

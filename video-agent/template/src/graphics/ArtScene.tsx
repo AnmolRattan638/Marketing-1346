@@ -30,6 +30,8 @@ const HYPHEN: Record<string, string> = {
 const PLAIN = new Set(["x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2", "points", "d", "fill", "stroke", "opacity", "transform", "href"]);
 
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const EXTRUDE = 11;           // copies behind each element: its thickness
+const EXTRUDE_STEP = 6;       // px between two copies
 const easeOut = (p: number) => 1 - Math.pow(1 - clamp(p), 3);
 
 // parts the director may place: <use href="#shop" x="" y="" width="" height="" fill="$accent"/>. Each is drawn in a 100 x 100 box.
@@ -157,22 +159,47 @@ const Panel: React.FC<{ panel: ArtPanel; idx: number; t: number; fps: number }> 
   }
   const groups = Array.from(root.children).filter((c) => c.tagName.toLowerCase() === "g");
   const loose = Array.from(root.children).filter((c) => c.tagName.toLowerCase() !== "g");
-  return (
-    <svg width={ART_W} height={ART_H} viewBox={`0 0 ${ART_W} ${ART_H}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible", opacity: fadeIn * fadeOut }}>
+  // REAL depth, no WebGL: every element of the picture is its own layer in a CSS 3D space (translateZ by its place in the story, or data-z), each layer is stacked
+  // DEPTH times behind itself in a darker shade (an extruded, solid-looking object), and the whole stage sways in perspective so the parallax shows.
+  const n = Math.max(1, groups.length);
+  const sway = Math.sin(t * 1.25) * 11, tilt = 9 + Math.cos(t * 0.9) * 3;
+  const layerStyle = (z: number, k: number): React.CSSProperties => ({
+    position: "absolute", left: 0, top: 0, overflow: "visible", opacity: fadeIn * fadeOut,
+    transform: `translateZ(${z - k * EXTRUDE_STEP}px)`,
+    filter: k === 0 ? "drop-shadow(0px 22px 22px rgba(0,0,0,0.42))" : `brightness(${Math.max(0.28, 0.62 - k * 0.04)}) saturate(1.1)`,
+  });
+  const layers: React.ReactNode[] = [];
+  groups.forEach((g, i) => {
+    const at = Math.max(0, (panel.at[i] ?? panel.start) - panel.start);
+    const st = groupStyle(g, local - at, fps, Math.round((local - at) * fps));
+    if (st.opacity <= 0.001) return;
+    const draw = (g.getAttribute("data-in") || "") === "draw";
+    const zAttr = Number(g.getAttribute("data-z"));
+    const z = Number.isFinite(zAttr) && g.hasAttribute("data-z") ? clamp(zAttr, -150, 200) : (n > 1 ? (i / (n - 1)) * 170 - 70 : 0);
+    const isText = g.querySelector("text") && !g.querySelector("rect,circle,ellipse,path,polygon,use,polyline,line");
+    const depth = isText || draw ? 2 : EXTRUDE;
+    const body = (
       <g transform={fit || undefined}><g style={{ transformBox: "fill-box", transformOrigin: "50% 50%", transform: `scale(${push})` }}>
-        {loose.map((c, i) => toReact(c, { tokens, draw: false, key: `p${idx}l${i}` }, i))}
-        {groups.map((g, i) => {
-          const at = Math.max(0, (panel.at[i] ?? panel.start) - panel.start);
-          const st = groupStyle(g, local - at, fps, Math.round((local - at) * fps));
-          const draw = (g.getAttribute("data-in") || "") === "draw";
-          return (
-            <g key={`g${i}`} style={{ opacity: st.opacity, transform: st.transform, transformBox: "fill-box", transformOrigin: "50% 50%", ["--dash" as any]: st.dash }}>
-              {toReact(g, { tokens, draw, key: `p${idx}g${i}` }, i)}
-            </g>
-          );
-        })}
+        <g style={{ opacity: st.opacity, transform: st.transform, transformBox: "fill-box", transformOrigin: "50% 50%", ["--dash" as any]: st.dash }}>
+          {toReact(g, { tokens, draw, key: `p${idx}g${i}` }, i)}
+        </g>
       </g></g>
-    </svg>
+    );
+    for (let k = depth; k >= 0; k--) {
+      layers.push(<svg key={`g${i}k${k}`} width={ART_W} height={ART_H} viewBox={`0 0 ${ART_W} ${ART_H}`} style={layerStyle(z, k)}>{body}</svg>);
+    }
+  });
+  return (
+    <div style={{ position: "absolute", left: 0, top: 0, width: ART_W, height: ART_H, perspective: 1500, perspectiveOrigin: "50% 42%" }}>
+      <div style={{ position: "absolute", left: 0, top: 0, width: ART_W, height: ART_H, transformStyle: "preserve-3d", transform: `rotateX(${tilt}deg) rotateY(${sway}deg)` }}>
+        {loose.map((c, i) => (
+          <svg key={`l${i}`} width={ART_W} height={ART_H} viewBox={`0 0 ${ART_W} ${ART_H}`} style={layerStyle(-90, 0)}>
+            <g transform={fit || undefined}>{toReact(c, { tokens, draw: false, key: `p${idx}l${i}` }, i)}</g>
+          </svg>
+        ))}
+        {layers}
+      </div>
+    </div>
   );
 };
 

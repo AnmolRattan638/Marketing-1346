@@ -39,7 +39,7 @@ const fitSize = (words: HookWord[], emph: string[], variant?: string): number =>
 const STOPW = new Set("a an the i we you your my is are was of to in on at for and or but ko ne se ka ki ke hai hain ho kya aap aapke aapka maine main mein me par pe aur ya bhi to toh nahi ek".split(" "));
 export const MAX_HEADLINE = 6;
 const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}%₹]/gu, "");
-export const headlineWords = (words: HookWord[], headline: string | undefined, emph: string[], max = MAX_HEADLINE): HookWord[] => {
+const headlinePick = (words: HookWord[], headline: string | undefined, emph: string[], max = MAX_HEADLINE): HookWord[] => {
   if (words.length === 0) return [];
   const want = (headline || "").split(/\s+/).map((x) => x.trim()).filter(Boolean).slice(0, max);
   if (want.length >= 2) {
@@ -67,6 +67,11 @@ export const headlineWords = (words: HookWord[], headline: string | undefined, e
   }
   return pool.slice(best, best + max);
 };
+
+// The headline is on screen from the first frames: its words slam in 0.09 s apart from the start of the scene, NOT at the moment each one is spoken
+// (a late word in the sentence used to leave a single word on screen for seconds while the rest of the hook was already being said).
+export const headlineWords = (words: HookWord[], headline: string | undefined, emph: string[], max = MAX_HEADLINE): HookWord[] =>
+  headlinePick(words, headline, emph, max).map((w, i) => ({ ...w, start: i * 0.09, end: i * 0.09 + 0.3 }));
 
 const cracks = (n: number) => Array.from({ length: n }, (_, k) => {
   const ang = (k / n) * Math.PI * 2 + rnd(k) * 0.7;

@@ -147,11 +147,19 @@ const Panel: React.FC<{ panel: ArtPanel; idx: number; t: number; fps: number }> 
   const len = Math.max(0.3, panel.end - panel.start);
   const fadeIn = clamp(local / 0.16), fadeOut = clamp((len - local) / 0.14 + 0.0);
   const push = 1 + 0.035 * clamp(local / len);                         // a slow push-in keeps a held picture alive
+  // fit: the drawing is scaled to fill the canvas and centred, however small the director drew it (box = its measured extent)
+  const bx = (root.getAttribute("data-box") || "").split(" ").map(Number);
+  let fit = "";
+  if (bx.length === 4 && bx.every((v) => Number.isFinite(v)) && bx[2] - bx[0] > 20 && bx[3] - bx[1] > 20) {
+    const bw = bx[2] - bx[0], bh = bx[3] - bx[1];
+    const s = clamp(Math.min(940 / bw, 860 / bh), 0.7, 3.2);
+    fit = `translate(${ART_W / 2} ${ART_H / 2 - 20}) scale(${s}) translate(${-(bx[0] + bw / 2)} ${-(bx[1] + bh / 2)})`;
+  }
   const groups = Array.from(root.children).filter((c) => c.tagName.toLowerCase() === "g");
   const loose = Array.from(root.children).filter((c) => c.tagName.toLowerCase() !== "g");
   return (
     <svg width={ART_W} height={ART_H} viewBox={`0 0 ${ART_W} ${ART_H}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible", opacity: fadeIn * fadeOut }}>
-      <g style={{ transformBox: "fill-box", transformOrigin: "50% 50%", transform: `scale(${push})` }}>
+      <g transform={fit || undefined}><g style={{ transformBox: "fill-box", transformOrigin: "50% 50%", transform: `scale(${push})` }}>
         {loose.map((c, i) => toReact(c, { tokens, draw: false, key: `p${idx}l${i}` }, i))}
         {groups.map((g, i) => {
           const at = Math.max(0, (panel.at[i] ?? panel.start) - panel.start);
@@ -163,7 +171,7 @@ const Panel: React.FC<{ panel: ArtPanel; idx: number; t: number; fps: number }> 
             </g>
           );
         })}
-      </g>
+      </g></g>
     </svg>
   );
 };

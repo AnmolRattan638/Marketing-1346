@@ -5,6 +5,7 @@ A proof may only claim what the screenshot shows: sent on a date, delivered, no 
 from __future__ import annotations
 
 import json
+import re
 import shutil
 from datetime import date, datetime
 
@@ -40,6 +41,17 @@ def pick(seed: str = "", today: date | None = None) -> str | None:
     """The id of a usable proof (image present, check recent), rotating by seed; None when there is none."""
     ok = [p["id"] for p in _load() if p.get("id") and entry(p["id"], today)]
     return ok[sum(map(ord, seed)) % len(ok)] if ok else None
+
+
+SENT = re.compile(r"\b(message|msg|whatsapp|dm)\w*", re.I)
+SILENT = re.compile(r"(reply|jawab|response)\s+(nahi|nhi|nai|nahin)|no\s+reply|koi\s+(reply|jawab)|reply\s+nahi\s+aaya|seen\s+(kar|par)|ignore", re.I)
+
+
+def relevant(narrations: list[str]) -> bool:
+    """The real WhatsApp screenshots prove ONE angle only: "I messaged businesses and nobody replied". A reel about anything else (search results, Instagram, prices...)
+    must not show them. True when the script itself tells that story (a message that was sent AND no reply)."""
+    s = " ".join(str(n) for n in narrations)
+    return bool(SENT.search(s) and SILENT.search(s))
 
 
 def _d(s: str) -> str:

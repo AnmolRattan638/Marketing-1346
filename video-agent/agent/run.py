@@ -137,7 +137,15 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
         from . import effects_rule as _er, proof as _pf
         _cited = next(((b.get("beat"), str(b["proof"][0])) for b in (master or {}).get("beats", []) if b.get("proof")), (None, None))
         _pid = _cited[1] if _pf.entry(_cited[1] or "") else _pf.pick(f"{date.today().isoformat()}|{topic}")
-        _pn = _er.place_proof([v[1] for v in voiced], _cited[0], _pid)         # before the before/after and demo scenes are chosen: they keep away from it
+        proof_ok = bool(_cited[1]) or _pf.relevant([v[1].get("narration", "") for v in voiced])      # the WhatsApp screenshots belong to ONE angle (messaged, no reply), not to every reel
+        if not proof_ok:
+            for v in voiced:
+                if _er.is_proof(v[1]):
+                    v[1]["graphic"] = None
+                    log("proof: removed a WhatsApp proof card the plan added: this script is not about messaged businesses that never replied")
+            if arm == "proof":
+                arm = "phone"
+        _pn = _er.place_proof([v[1] for v in voiced], _cited[0], _pid) if proof_ok else None         # before the before/after and demo scenes are chosen: they keep away from it
         if _pn:
             log(f"proof: {_pn}")
         ba = scenarios.target_index(voiced)
@@ -151,7 +159,7 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
             voiced[dm][1]["graphic"] = {"layout": "title", "heading": "Dekho kaise"}
         from . import effects_rule      # compulsory: several different animation styles in every reel
         from . import proof as _proof
-        _note = effects_rule.ensure_proof([v[1] for v in voiced], _proof.pick(f"{date.today().isoformat()}|{topic}"))      # compulsory: one real proof in every reel
+        _note = effects_rule.ensure_proof([v[1] for v in voiced], _proof.pick(f"{date.today().isoformat()}|{topic}")) if proof_ok else None      # one real proof, only when the script tells that story
         if _note:
             log(f"proof: {_note}")
         for note in effects_rule.enforce([v[1] for v in voiced], {i for i in (ba, dm) if i is not None} | effects_rule.proof_indices([v[1] for v in voiced]), f"{date.today().isoformat()}|{topic}"):

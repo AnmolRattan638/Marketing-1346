@@ -26,6 +26,7 @@ const fitSize = (words: HookWord[], emph: string[], variant?: string): number =>
     for (const w of words) {
       const s = size * (isHeavy(w.text, emph) ? 1.1 : 1);
       const wd = clean(w.text).length * 0.72 * s + s * 0.2;
+      if (wd > W) lines += 99;                                // a single word wider than the area (INSTAGRAM at 250 px) never fits: try a smaller size
       if (x + wd > W && x > 0) { lines++; x = 0; }
       x += wd;
     }

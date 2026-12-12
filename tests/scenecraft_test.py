@@ -107,7 +107,7 @@ assert seen == [[0, 1, 2], [3, 4, 5], [6]] and len(out) == 7, (seen, len(out))
 mk = lambda layout, **kw: {"layout": layout, **kw}                          # noqa: E731
 assert not sc.eligible(0, 6, mk("title")) and not sc.eligible(5, 6, mk("title"))        # hook slide and CTA keep their look
 assert not sc.eligible(2, 6, mk("hook")) and not sc.eligible(2, 6, mk("tpl")) and not sc.eligible(2, 6, mk("ba"))
-assert not sc.eligible(2, 6, mk("step", mock={"type": "proof"})) and not sc.eligible(2, 6, None)
+assert not sc.eligible(2, 6, mk("step", mock={"type": "proof"})) and sc.eligible(2, 6, None) and not sc.eligible(0, 6, None) and not sc.eligible(5, 6, None)      # a scene with no graphic (footage / empty) is drawn too
 assert sc.eligible(2, 6, mk("title")) and sc.eligible(3, 6, mk("kit")) and sc.eligible(1, 6, mk("strike"))
 
 def fake_all(messages, cfg):
@@ -125,6 +125,12 @@ assert [d["scene"] for d in done] == ["s2", "s4", "s5"], done                   
 assert graphics["s2"]["layout"] == "art" and len(graphics["s2"]["art"]["panels"]) == 2 and graphics["s2"]["mock"] is None
 assert graphics["s1"]["layout"] == "title" and graphics["s3"]["layout"] == "step" and graphics["s6"]["layout"] == "title"
 assert all(c["atSecond"] < 3.9 for c in graphics["s2"]["sfx"]) and graphics["s2"]["sfx"][0]["type"] == "whoosh"
+nog = {k: v for k, v in graphics.items() if k != "s4"}
+sc.apply(nog, voiced, {"scenecraft": {"enabled": True}}, {}, "", fake_all)
+assert nog["s4"]["layout"] == "art"                                          # s4 had no graphic at all: it got its pictures
+assert sc.apply({}, voiced, {"scenecraft": {"enabled": True, "replace_footage": False}}, {}, "", fake_all) == []
+svg2, _ = sc.clean_svg(GALI)
+assert "data-box=" in svg2                                                   # the renderer scales the drawing to fill the canvas
 off = sc.apply({"s2": {"layout": "title"}}, voiced, {"scenecraft": {"enabled": False}}, {}, "", fake_all)
 assert off == []
 print("scenecraft ok")

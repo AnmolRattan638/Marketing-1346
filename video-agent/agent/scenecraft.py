@@ -30,7 +30,7 @@ IN = ("pop", "slide-up", "slide-down", "slide-left", "slide-right", "drop", "spi
 LOOPS = ("float", "pulse", "shake", "spin-slow", "flow-right", "flow-left", "flow-up", "flow-down")
 ATTRS = {"x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2", "points", "d", "fill", "stroke", "stroke-width", "stroke-linecap",
          "stroke-linejoin", "stroke-dasharray", "opacity", "fill-opacity", "stroke-opacity", "transform", "font-size", "font-weight", "text-anchor", "letter-spacing",
-         "href", "data-in", "data-at", "data-loop", "data-delay", "viewBox", "xmlns"}
+         "href", "data-in", "data-at", "data-loop", "data-delay", "data-box", "viewBox", "xmlns"}
 NUMERIC = {"x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2", "stroke-width", "opacity", "fill-opacity", "stroke-opacity", "font-size", "letter-spacing"}
 HEX = re.compile(r"^#[0-9a-fA-F]{3,8}$")
 BAD_VALUE = re.compile(r"url\(|javascript|expression|data:|<|&", re.I)
@@ -120,6 +120,42 @@ def _bounds_ok(el: ET.Element, tag: str) -> str | None:
     return None
 
 
+def _box_of(el: ET.Element, tag: str) -> tuple[float, float, float, float] | None:
+    """The bounding box of one untransformed element, as far as it can be known (paths: only absolute M/L/H/V/C/Z numbers). None = unknown."""
+    a = el.attrib
+    f = lambda k, d=0.0: (_num(a.get(k, "")) if a.get(k) not in (None, "") else d)      # noqa: E731
+    try:
+        if tag in ("rect", "use"):
+            w = f("width", 100.0) or 0
+            h = f("height", w) or 0
+            return (f("x"), f("y"), f("x") + w, f("y") + h)
+        if tag == "circle":
+            return (f("cx") - f("r"), f("cy") - f("r"), f("cx") + f("r"), f("cy") + f("r"))
+        if tag == "ellipse":
+            return (f("cx") - f("rx"), f("cy") - f("ry"), f("cx") + f("rx"), f("cy") + f("ry"))
+        if tag == "line":
+            return (min(f("x1"), f("x2")), min(f("y1"), f("y2")), max(f("x1"), f("x2")), max(f("y1"), f("y2")))
+        if tag == "text":
+            fs = f("font-size", 40.0) or 40.0
+            w = len((el.text or "").strip()) * fs * 0.62
+            x = f("x")
+            anchor = a.get("text-anchor", "start")
+            x0 = x - (w / 2 if anchor == "middle" else w if anchor == "end" else 0)
+            return (x0, f("y") - fs * 0.85, x0 + w, f("y") + fs * 0.2)
+        if tag in ("polygon", "polyline", "path"):
+            raw = a.get("points" if tag != "path" else "d", "")
+            if tag == "path" and re.search(r"[a-ln-uw-z]", raw):                     # relative commands / arcs: not worth guessing
+                return None
+            nums = [float(v) for v in re.findall(r"-?\d+(?:\.\d+)?", raw)]
+            if len(nums) < 4:
+                return None
+            xs, ys = nums[0::2], nums[1::2]
+            return (min(xs), min(ys), max(xs), max(ys))
+    except (TypeError, ValueError):
+        return None
+    return None
+
+
 def _text_ok(el: ET.Element) -> str | None:
     s = (el.text or "").strip()
     if not s or len(s) > MAX_TEXT_CHARS:
@@ -156,6 +192,7 @@ def clean_svg(svg: str, line_words: list[dict] | None = None) -> tuple[str | Non
     count = [0]
     texts = [0]
     shapes = [0]
+    boxes: list[tuple[float, float, float, float]] = []
 
     def walk(el: ET.Element, depth: int, transformed: bool) -> ET.Element | None:
         tag = _local(el.tag)
@@ -209,6 +246,10 @@ def clean_svg(svg: str, line_words: list[dict] | None = None) -> tuple[str | Non
             bad = _bounds_ok(el, tag)
             if bad:
                 problems.append(bad)
+        if not now_transformed and tag not in ("g", "svg"):
+            b = _box_of(el, tag)
+            if b and None not in b:
+                boxes.append(b)
         if tag != "text":
             for c in el:
                 if _local(c.tag) == "svg":
@@ -224,6 +265,8 @@ def clean_svg(svg: str, line_words: list[dict] | None = None) -> tuple[str | Non
         return None, problems or ["unusable svg"]
     clean.set("xmlns", "http://www.w3.org/2000/svg")
     clean.set("viewBox", f"0 0 {W} {H}")
+    if boxes:                                                   # the renderer scales the drawing to fill the canvas, centred, however small the model drew it
+        clean.set("data-box", " ".join(str(round(v)) for v in (min(b[0] for b in boxes), min(b[1] for b in boxes), max(b[2] for b in boxes), max(b[3] for b in boxes))))
     loose = [c for c in clean if c.tag != "g"]
     if loose:                                                  # shapes outside a group still draw: they become one group that fades in with the picture
         grp = ET.Element("g")
@@ -401,8 +444,10 @@ KEEP_LAYOUTS = ("hook", "logo", "ba", "chat", "site", "tpl", "opus", "avatar", "
 def eligible(idx: int, n: int, gp: dict | None) -> bool:
     """Every middle scene whose picture is not a real proof, a device / template scene or a motion the user already likes. The hook (slide 1) and the call to action
     (last scene: the typed comment box + the confetti) keep their own look."""
-    if not gp or idx == 0 or idx == n - 1:
+    if idx == 0 or idx == n - 1:
         return False
+    if not gp:
+        return True                                              # a scene with no graphic would be footage (or an empty screen with captions): it gets its pictures too
     if gp.get("layout") in KEEP_LAYOUTS:
         return False
     if ((gp.get("mock") or {}).get("type")) in ("proof", "chat", "maps", "gauge", "follow", "browser", "terminal", "comment", "file"):
@@ -413,12 +458,16 @@ def eligible(idx: int, n: int, gp: dict | None) -> bool:
 def apply(graphics: dict, voiced: list, cfg: dict, plan: dict, service: str = "", call=None) -> list[dict]:
     """Replace the picture of every eligible scene by the director's per-line pictures, in place. Returns [{scene, panels}]. A scene whose lines all fail keeps its graphic."""
     sc_cfg = cfg.get("scenecraft") or {}
-    if not sc_cfg.get("enabled", True) or not graphics:
+    if not sc_cfg.get("enabled", True):
         return []
     done: list[dict] = []
     n = len(voiced)
     for idx, (sid, sc, seconds, _mp3, words) in enumerate(voiced):
         gp = graphics.get(sid)
+        if gp is None and not sc_cfg.get("replace_footage", True):
+            continue
+        if gp is None:
+            gp = {}
         if len(done) >= int(sc_cfg.get("max_scenes", 6)) or not eligible(idx, n, gp):
             continue
         lines = split_lines(words, seconds)
@@ -432,6 +481,7 @@ def apply(graphics: dict, voiced: list, cfg: dict, plan: dict, service: str = ""
         for k, p in enumerate(panels):
             cues.append({"type": "pop" if k else "whoosh", "atSecond": round(p["start"] + 0.05, 3), "volume": 0.45})
             cues += [{"type": "click", "atSecond": round(t + 0.02, 3), "volume": 0.2} for t in p["at"][1:3]]
+        graphics[sid] = gp
         gp.clear()
         gp.update({"layout": "art", "art": {"panels": [{k: p[k] for k in ("start", "end", "svg", "at")} for p in panels]}, "step": "", "kicker": "", "heading": "",
                    "heading2": "", "illustrative": False, "ghost": "", "chips": [], "items": [], "mock": None,

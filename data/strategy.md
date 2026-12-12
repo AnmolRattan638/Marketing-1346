@@ -1,5 +1,5 @@
-- Hook style: rotate to **contrast** or **question** (contrast 1.44x, question 1.34x in learning loop; top3 fails in live data).
-- Avoid repeating "Top 3" phrasing and static notebook vs Excel comparisons — already used twice this week.
-- Posts must read as a developer showing real work, never an ad; no demos, samples, or niche targeting.
-- Reels: front-load motion or a blunt question in frame 1 to cut 70% skip rate; keep under 15s.
-- Lead-gen posts: address freelancers/agencies/any service seller, not web developers; describe sheet only as Google Places leads with contacts, reviews, website flag.
+- Rotate to **contrast** or **question** hooks (highest hinted multipliers); pause **top3** and **comparison** (overused, low signal).
+- Website posts: show *one* real mobile pain point (e.g., "Customer taps 'Call' → number wrong") without promising fixes.
+- Never mention Himachal, 24 hrs, or free checks in captions/bio.
+- Carousel: try **myth-bust** or **bold-slow-reveal** formats (hinted >1.5x).
+- Post reads like a dev sharing a field note, not an ad. No demo offers, no niche language.

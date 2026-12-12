@@ -110,6 +110,9 @@ def prepare(texts: list[str], cfg: dict) -> None:
 ENGINES = {"sarvam": _sarvam, "chatterbox": _chatterbox, "kokoro": _kokoro, "edge": _edge, "silent": _silent}
 
 
+_STATE = {"sarvam_ok": 0, "dead": False}      # per process (one reel per run)
+
+
 def synth(text: str, mp3: Path, cfg: dict, offline: bool, emotion: str | None = None, beat: str | None = None) -> float:
     """Write narration to mp3 and return its length in seconds."""
     vcfg = cfg["voices"][cfg.get("voice_language") or cfg["language"]]
@@ -120,15 +123,27 @@ def synth(text: str, mp3: Path, cfg: dict, offline: bool, emotion: str | None = 
     order = [cfg["voice_engine"]] if cfg["voice_engine"] == "sarvam" and cfg.get("voice_single", True) else ([cfg["voice_engine"], "edge"] if cfg["voice_engine"] == "sarvam" else [cfg["voice_engine"], "kokoro", "edge"])
     if offline:
         order = ["silent"]
+    elif cfg["voice_engine"] == "sarvam" and _STATE["dead"]:
+        order = ["edge"]
+        from . import speech_text
+        text = speech_text.clean(text)
     last_err = None
     for name in dict.fromkeys(order):
         try:
             ENGINES[name](text, mp3, vcfg, emotion, beat) if name == "sarvam" else ENGINES[name](text, mp3, vcfg)
             if mp3.exists() and mp3.stat().st_size > 0:
+                if name == "sarvam":
+                    _STATE["sarvam_ok"] += 1
                 if name != "silent":
                     _speed_up(mp3, float(cfg.get("voice_speed", 1.0)))
                 return media_duration(mp3)
         except Exception as e:
             last_err = e
             log(f"voice engine '{name}' failed: {e}")
+            if name == "sarvam" and "out of credit" in str(e) and _STATE["sarvam_ok"] == 0 and not _STATE["dead"]:
+                # Sarvam has no credit and has not spoken a single scene yet: read the WHOLE reel with one free voice (Edge) rather than lose the day's post.
+                # Once a Sarvam scene exists the run still fails, because two voices in one reel is worse than no reel.
+                _STATE["dead"] = True
+                log("voice: Sarvam is out of credit, this whole reel uses the Edge voice instead (top up Sarvam to get the usual voice back)")
+                return synth(text, mp3, cfg, offline, emotion, beat)
     raise RuntimeError(f"all voice engines failed, last error: {last_err}")

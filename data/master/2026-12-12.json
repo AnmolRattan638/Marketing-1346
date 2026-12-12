@@ -1,0 +1,77 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Aap sochte ho Instagram page kaafi hai? Asal mein, wo kiraye ki gali hai.",
+    "hooks": [
+      {
+        "text": "Aap sochte ho Instagram page kaafi hai? Asal mein, wo kiraye ki gali hai.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a 3-point check of your Google result and your website",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Aap sochte ho Instagram page kaafi hai? Asal mein, wo kiraye ki gali hai.",
+        "screen": "Instagram = gali",
+        "visual": "Narrow rented lane with an insta shop sign, a main road behind it",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Customer aapke salon ka naam Google karta hai. Result mein sirf Instagram aata hai. Na price, na address.",
+        "screen": "Google: sirf Instagram",
+        "visual": "Google search for a salon name showing only an Instagram link",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Ek minute hisaab lagao. Ye paisa kahan ja raha hai?",
+        "screen": "Ek minute hisaab",
+        "visual": "Calculator and a rupee note slipping away",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Maan lo ek salon ko Google se har mahine chhe naye customer milte, har ek pandrah sau rupaye ka.",
+        "screen": "EXAMPLE: 6 customer",
+        "visual": "Six customer icons next to a rupee tag of 1500",
+        "emotion": "warm",
+        "facts": [],
+        "example": true
+      },
+      {
+        "beat": "payoff",
+        "line": "Jaise, chhe guna pandrah sau yaani nau hazaar har mahine. Saal ka lagbhag ek lakh aath hazaar. Page se ye customer nahi aate.",
+        "screen": "Rs 9,000 har mahine",
+        "visual": "Counter rising to nine thousand rupees, then a yearly total",
+        "emotion": "excited",
+        "facts": [],
+        "example": true
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "Comment box with the word WEBSITE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "A1"
+  },
+  "service": "website"
+}

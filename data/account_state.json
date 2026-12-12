@@ -1,20 +1,20 @@
 {
   "date": "2026-12-12",
   "stage": "brand new under 100 followers",
-  "followers": 6,
-  "summary": "Near-zero engagement despite 41 IG posts/30 days; 71% reel skip rate in 3s. Bio violates rules: niches to Himachal hotels/cafes/gyms, promises '24 hrs', offers free site check globally. Lead gen & chatbot posts hint at better reach; contrast & question hooks lead weakly.",
-  "guidance": "- Rotate to **contrast** or **question** hooks (highest hinted multipliers); pause **top3** and **comparison** (overused, low signal).\n- Website posts: show *one* real mobile pain point (e.g., \"Customer taps 'Call' → number wrong\") without promising fixes.\n- Never mention Himachal, 24 hrs, or free checks in captions/bio.\n- Carousel: try **myth-bust** or **bold-slow-reveal** formats (hinted >1.5x).\n- Post reads like a dev sharing a field note, not an ad. No demo offers, no niche language.",
+  "followers": 5,
+  "summary": "All platforms under 100 followers; Instagram lost 3 followers in 7 days, median engagement 0, reels lose 71% viewers in first 3 seconds. Bio violates brand rules: names specific niches (hotels, cafes, gyms, homestays), region (Himachal), promises 24hr delivery, and offers permanent free site check.",
+  "guidance": "- Hook style to try: **contrast** (1.44x median, n=4) or **question** (1.34x, n=12) — rotate, don't repeat top3/comparison used heavily last week\n- Avoid: repeating \"Top 3\" (two rejected this week), comparison hooks used 4× in 10 days, any niche-specific language\n- Reminder: posts must read like a developer showing real work, never an ad; no demos, no invented timeframes, no guaranteed results\n- First 3 seconds must stop the scroll: open with a relatable pain point (e.g., \"Customer asks price on WhatsApp → you reply manually → 10 messages later they still don't know\") not a promise",
   "instructions": {
-    "research": "Find 3 common mobile-site breakages Indian SMBs face (broken tap-to-call, missing WhatsApp click, slow load on 4G) — cite public sources only.",
-    "analysis": "Compare last 5 website-topic posts: which hook style (question/comparison/curiosity) got any saves/shares? Note exact phrasing.",
-    "writer": "Draft one website post: contrast hook (\"WhatsApp chat opens in 1 tap → your site opens a broken 'Contact' page\"), 2-sentence body, ends with \"Pay after you approve. DM if you want a quick 3-point look.\" No niche, no region, no timeframe.",
-    "image": "Create a single static carousel slide: split screen — left: phone showing broken mobile form; right: clean tap-to-WhatsApp button. Text overlay: \"Same business. One works on mobile.\" Style: desk-glow or silhouette.",
-    "video": "Skip reel today. If forced: 5s hook — screen recording of thumb failing to tap a tiny 'Call' link, then cut to clean WhatsApp button. No narration, caption only."
+    "research": "Find 2-3 real Indian small-business websites (any industry) that bury pricing/contact info behind WhatsApp chats; screenshot the friction points for reference only — do not name the businesses.",
+    "analysis": "Compare the rejected contrast hook (\"night replying vs night relaxing\") with the published comparison hook (\"10 WhatsApp messages vs mobile data test\"). Note: comparison got pending, contrast got rejected. Use contrast but make the pain concrete, not lifestyle.",
+    "writer": "Write a contrast post: left side = business owner typing same price/timing replies on WhatsApp at 10 PM; right side = same owner reading a book while the website answers automatically. No niche names. End with: \"Pay after you approve the site. DM for a quick chat on whether a site fits your business.\"",
+    "image": "Split-screen graphic: left — phone screen with 5+ WhatsApp bubbles asking \"Price?\", \"Timings?\", \"Address?\"; right — clean mobile site screen showing price, hours, map, CTA. Dark mode, code-editor accent. No logos, no brand names.",
+    "video": "Skip video today. Reel skip rate 71% means hook fails. Static image carousel performs better for website topic (learning loop: carousel 0% of reel but n=1; focus on getting the hook right first)."
   },
   "manual_tips": [
-    "Update IG bio to: \"Websites for small businesses across India. Pay after approval. DM for a quick 3-point site check.\" Remove niches, region, price, timeframe, free-offer language.",
-    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition (not web dev specific) — ask one genuine question per comment.",
-    "Reply to every story reaction/poll from followers with a short personal note (not a pitch) to nudge DM opens."
+    "Update Instagram bio to: \"Websites for small businesses across India. Pay after approval. DM for honest advice.\" (removes niches, region, timeframe, permanent free offer)",
+    "Comment on 5 posts by Indian freelancers/agencies discussing client acquisition — add value, don't pitch.",
+    "Reply to any story mentions or tags from the last 7 days; keep it conversational."
   ],
   "weak_signals": [
     {
@@ -25,12 +25,12 @@
     {
       "id": "zero_engagement_streak",
       "platform": "instagram",
-      "detail": "the last 12 settled posts got zero likes, comments, shares and saves"
+      "detail": "the last 13 settled posts got zero likes, comments, shares and saves"
     },
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "9 posts in 7 days and followers changed by -2"
+      "detail": "9 posts in 7 days and followers changed by -3"
     },
     {
       "id": "high_skip_rate",
@@ -40,22 +40,22 @@
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'animated_ads' earns 0% of what 'chatbot' earns per person reached"
+      "detail": "by service, 'chatbot' earns 0% of what 'lead_gen' earns per person reached"
     },
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'top3' earns 0% of what 'question' earns per person reached"
+      "detail": "by hook style, 'top3' earns 0% of what 'comparison' earns per person reached"
     },
     {
       "id": "weak_format",
       "platform": "instagram",
-      "detail": "by format, 'image' earns 0% of what 'reel' earns per person reached"
+      "detail": "by format, 'carousel' earns 0% of what 'reel' earns per person reached"
     },
     {
       "id": "zero_engagement_streak",
       "platform": "bluesky",
-      "detail": "the last 11 settled posts got zero likes, comments, shares and saves"
+      "detail": "the last 12 settled posts got zero likes, comments, shares and saves"
     },
     {
       "id": "follower_stall",

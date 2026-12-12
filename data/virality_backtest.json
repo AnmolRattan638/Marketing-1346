@@ -4,10 +4,10 @@
       "n": 39,
       "spearman": 0.58,
       "p_value": 0.0,
-      "score_spread": 13.4,
+      "score_spread": 13.3,
       "llm_scored": 26,
       "median_actual_reach": 4.0,
-      "median_predicted_reach": 694.0,
+      "median_predicted_reach": 690.0,
       "reach_ratio": 0.006,
       "verdict": "some signal"
     },
@@ -15,11 +15,11 @@
       "n": 3,
       "spearman": -0.87,
       "p_value": 0.33,
-      "score_spread": 0.4,
+      "score_spread": 0.3,
       "llm_scored": 0,
       "median_actual_reach": 57.0,
-      "median_predicted_reach": 589.0,
-      "reach_ratio": 0.097,
+      "median_predicted_reach": 581.0,
+      "reach_ratio": 0.098,
       "verdict": "too early"
     }
   },

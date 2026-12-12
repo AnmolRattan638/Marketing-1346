@@ -1,5 +1,4 @@
-- Rotate to **contrast** or **question** hooks (highest hinted multipliers); pause **top3** and **comparison** (overused, low signal).
-- Website posts: show *one* real mobile pain point (e.g., "Customer taps 'Call' → number wrong") without promising fixes.
-- Never mention Himachal, 24 hrs, or free checks in captions/bio.
-- Carousel: try **myth-bust** or **bold-slow-reveal** formats (hinted >1.5x).
-- Post reads like a dev sharing a field note, not an ad. No demo offers, no niche language.
+- Hook style to try: **contrast** (1.44x median, n=4) or **question** (1.34x, n=12) — rotate, don't repeat top3/comparison used heavily last week
+- Avoid: repeating "Top 3" (two rejected this week), comparison hooks used 4× in 10 days, any niche-specific language
+- Reminder: posts must read like a developer showing real work, never an ad; no demos, no invented timeframes, no guaranteed results
+- First 3 seconds must stop the scroll: open with a relatable pain point (e.g., "Customer asks price on WhatsApp → you reply manually → 10 messages later they still don't know") not a promise

@@ -1,10 +1,10 @@
 {
-  "id": "2026-12-12-5a8f65",
+  "id": "2026-12-12-0bfe74",
   "date": "2026-12-12",
-  "created_at": "2026-12-12T06:18:27+00:00",
-  "status": "rejected",
+  "created_at": "2026-12-12T17:35:41+00:00",
+  "status": "pending",
   "service": "website",
-  "topic": "The difference between a night spent replying to 'Price please?' on WhatsApp vs. a night spent actually relaxing.",
+  "topic": "One owner is digging through old WhatsApp chats to find a price they quoted yesterday, while another just points to a single link.",
   "idea_id": null,
   "problem_id": "repeatedly-answering-the-same-basic-ques",
   "angle_type": "story",
@@ -18,15 +18,15 @@
   "hooks": [
     {
       "style": "contrast",
-      "text": "Before: answering ‘Price please?’ on WhatsApp all night. After: a quiet evening."
+      "text": "Before: digging old chats. After: one link solves it."
     },
     {
       "style": "question",
-      "text": "Small business owners: tired of typing rates? One link could answer."
+      "text": "Tired of typing the same rates to every new WhatsApp inquiry?"
     },
     {
       "style": "mistake",
-      "text": "Shop owners: stop the mistake of missing a simple pricing page."
+      "text": "Mistake: relying on chat for price info—costs minutes, loses sales."
     }
   ],
   "chosen_hook": 0,
@@ -35,88 +35,88 @@
     "ok": true,
     "facts": [
       {
-        "claim": "A free away message on WhatsApp costs nothing",
-        "figure": null,
-        "source": "eravue.com",
-        "title": "WhatsApp Enquiries After Hours: What to Do at Night Eravue",
-        "url": "https://eravue.com/blog/whatsapp-enquiries-after-hours-india",
-        "date": "2026-11-17",
+        "claim": "Meta charges roughly ₹0.78 to ₹0.88 per marketing template message in India.",
+        "figure": "₹0.78‑₹0.88",
+        "source": "gogultamilselvan.in",
+        "title": "WhatsApp Business API pricing in India: what a small business actually pays Gogul Tamilselvan — Freelance Web Developer",
+        "url": "https://gogultamilselvan.in/blog/whatsapp-business-api-pricing-india",
+        "date": null,
         "verdict": "verified",
         "id": "f1"
       },
       {
-        "claim": "Setting up a free away message takes about ten minutes",
-        "figure": "ten minutes",
-        "source": "eravue.com",
-        "title": "WhatsApp Enquiries After Hours: What to Do at Night Eravue",
-        "url": "https://eravue.com/blog/whatsapp-enquiries-after-hours-india",
-        "date": "2026-11-17",
+        "claim": "Meta charges about ₹0.115 per utility or authentication template message in India.",
+        "figure": "₹0.115",
+        "source": "gogultamilselvan.in",
+        "title": "WhatsApp Business API pricing in India: what a small business actually pays Gogul Tamilselvan — Freelance Web Developer",
+        "url": "https://gogultamilselvan.in/blog/whatsapp-business-api-pricing-india",
+        "date": null,
         "verdict": "verified",
         "id": "f2"
       },
       {
-        "claim": "The away message schedule functions only if business hours are entered in the business profile",
-        "figure": null,
-        "source": "eravue.com",
-        "title": "WhatsApp Enquiries After Hours: What to Do at Night Eravue",
-        "url": "https://eravue.com/blog/whatsapp-enquiries-after-hours-india",
-        "date": "2026-11-17",
+        "claim": "Business Solution Providers add a monthly platform fee of about ₹1,500 to ₹3,500.",
+        "figure": "₹1,500‑₹3,500 per month",
+        "source": "gogultamilselvan.in",
+        "title": "WhatsApp Business API pricing in India: what a small business actually pays Gogul Tamilselvan — Freelance Web Developer",
+        "url": "https://gogultamilselvan.in/blog/whatsapp-business-api-pricing-india",
+        "date": null,
         "verdict": "verified",
         "id": "f3"
       },
       {
-        "claim": "If a buyer messages three businesses at 9 PM, they are likely to choose the one that replies first",
-        "figure": null,
-        "source": "eravue.com",
-        "title": "WhatsApp Enquiries After Hours: What to Do at Night Eravue",
-        "url": "https://eravue.com/blog/whatsapp-enquiries-after-hours-india",
-        "date": "2026-11-17",
+        "claim": "The free WhatsApp Business app can handle up to roughly 200 incoming chats per month without needing the API.",
+        "figure": "≈200 chats per month",
+        "source": "gogultamilselvan.in",
+        "title": "WhatsApp Business API pricing in India: what a small business actually pays Gogul Tamilselvan — Freelance Web Developer",
+        "url": "https://gogultamilselvan.in/blog/whatsapp-business-api-pricing-india",
+        "date": null,
         "verdict": "verified",
         "id": "f4"
       },
       {
-        "claim": "A WhatsApp enquiry sent at night stays pending, and the customer usually contacts another business",
-        "figure": null,
-        "source": "eravue.com",
-        "title": "WhatsApp Enquiries After Hours: What to Do at Night Eravue",
-        "url": "https://eravue.com/blog/whatsapp-enquiries-after-hours-india",
-        "date": "2026-11-17",
+        "claim": "Employees lose about 4.5 hours a week hunting for information they have already seen, according to a 2025 survey.",
+        "figure": "4.5 hours per week",
+        "source": "baseworks.in",
+        "title": "The answer is somewhere in the chat",
+        "url": "https://www.baseworks.in/insights/the-answer-is-somewhere-in-the-chat",
+        "date": "2026-10-14",
         "verdict": "verified",
         "id": "f5"
       },
       {
-        "claim": "Keeping WhatsApp notifications on overnight creates persistent sleep fragmentation",
-        "figure": null,
-        "source": "one17.in",
-        "title": "How to Answer Customer WhatsApp Messages 24/7 Without Losing Your Sleep One17 Technologies",
-        "url": "https://one17.in/blog/how-to-answer-customer-whatsapp-messages-24-7",
+        "claim": "Around 1.5 crore Indian businesses use WhatsApp Business, and 91% of online adults in India chat with a business each week.",
+        "figure": "1.5 crore businesses; 91% of online adul",
+        "source": "baseworks.in",
+        "title": "The answer is somewhere in the chat",
+        "url": "https://www.baseworks.in/insights/the-answer-is-somewhere-in-the-chat",
         "date": "2026-10-14",
         "verdict": "verified",
         "id": "f6"
       },
       {
-        "claim": "Waking up repeatedly to check phone messages harms cognitive focus the following day",
+        "claim": "The WhatsApp Business app is free, with no subscription fee or per‑message charge.",
         "figure": null,
-        "source": "one17.in",
-        "title": "How to Answer Customer WhatsApp Messages 24/7 Without Losing Your Sleep One17 Technologies",
-        "url": "https://one17.in/blog/how-to-answer-customer-whatsapp-messages-24-7",
-        "date": "2026-10-14",
+        "source": "reputoo.com",
+        "title": "WhatsApp Business Charges per Message (2026 India Rates) Reputoo",
+        "url": "https://www.reputoo.com/whatsapp-business-charges",
+        "date": null,
         "verdict": "verified",
         "id": "f7"
       },
       {
-        "claim": "Nearly three in four Gen Z adults have lost sleep due to unanswered messages",
-        "figure": "Nearly 3 in 4",
-        "source": "sellcell.com",
-        "title": "Left on Read: Nearly 3 in 4 Gen Z Adults Have Lost Sleep Over Unanswered Messages, New Study Finds",
-        "url": "https://www.sellcell.com/blog/gen-z-left-on-read-sleep-study/",
-        "date": "2026-10-29",
+        "claim": "42.5% of closed‑won deals close within 24 hours of the buyer first opening the proposal.",
+        "figure": "42.5%",
+        "source": "baseworks.in",
+        "title": "Your quote is a WhatsApp message. That is the problem.",
+        "url": "https://www.baseworks.in/insights/your-quote-is-a-whatsapp-message",
+        "date": "2026-10-18",
         "verdict": "verified",
         "id": "f8"
       }
     ],
     "dropped": 0,
-    "topic": "The difference between a night spent replying to 'Price please?' on WhatsApp vs. a night spent actually relaxing."
+    "topic": "One owner is digging through old WhatsApp chats to find a price they quoted yesterday, while another just points to a single link."
   },
   "master_script": {
     "style": "fixed-plan",
@@ -195,26 +195,26 @@
   "script_style": "fixed-plan",
   "structure": null,
   "posts": {
-    "instagram": "𝗣𝗘𝗛𝗟𝗘: 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 𝗣𝗘 '𝗣𝗥𝗜𝗖𝗘 𝗣𝗟𝗘𝗔𝗦𝗘?' 𝗥𝗔𝗔𝗧 𝗕𝗛𝗔𝗥. 𝗕𝗔𝗔𝗗: 𝗦𝗨𝗞𝗢𝗢𝗡 𝗞𝗜 𝗦𝗛𝗔𝗔𝗠.\n\n→ Har customer ko wahi rate list baar‑baar type karni padti hai.\n→ Mobile page par saaf rates hone se sawaal kam ho sakte hain.\n\n𝗥𝗔𝗧𝗘𝗦 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 𝗠𝗢𝗕𝗜𝗟𝗘 𝗪𝗘𝗕𝗦𝗜𝗧𝗘\n\nComment 𝗪𝗘𝗕𝗦𝗜𝗧𝗘 and I’ll DM you a quick look at your site with 3 things you could improve. Pay after you approve. 💬\n\n#SmallBusinessIndia #WebsiteForBusiness #IndiaSmallBusiness #WhatsAppBusiness #MobileFirst",
-    "linkedin": "Before I send a message to a business, I make sure the contact is actually real.\n\nI use my lead finder, which is a tool that finds local businesses, verifies each lead in several steps and writes a pitch angle for it.\n\nI check that a lead is real before I message it. For every contact, I verify that the listing is open, the phone number works, the website is live and the email domain receives mail.\n\nDoing this before reaching out keeps the entire process simple and reliable. It ensures I only spend time on genuine leads. If a listing is closed or a domain cannot receive mail, I do not message it.\n\nWhich other checks do you rely on before you reach out?",
-    "bluesky": "Still typing the same price list on WhatsApp every night? A simple mobile page with your rates can help customers find answers while you sleep. DM WEBSITE if you want a quick look at your site. 💬 #SmallBusinessIndia"
+    "instagram": "AAP PURANE WHATSAPP CHATS KHOJTE HAIN RATES KE LIYE?\n→ Har baar same PRICE type karna, 10 baje raat bhi. 📱\n→ Ek WEBSITE par saara detail, ek LINK sabke liye.\n→ Customer khud dekh le, time bachane mein madad milti hai.\nComment 𝗪𝗘𝗕𝗦𝗜𝗧𝗘, main aapke DM mein honest advice dunga ki website aapke business ke liye fit hai ya nahi. 🙂\n\n#SmallBusinessIndia #WebsiteForBusiness #SmallBusiness #IndiaBusiness",
+    "linkedin": "My content system rejects its own scripts whenever they break a rule.\n\nI run an automated content system that writes short videos, reads them out in an AI voice, and posts them every day. It handles the full drafting pipeline on schedule.\n\nWhen a script breaks a guideline, the system stops and rejects it. Each rejection is saved as a lesson with the exact mistake: what was written, where, and why it failed.\n\nThe next attempt reads that lesson, and if a run fails, it starts again by itself. It keeps iterating until the script meets every standard.\n\nLetting the system self-correct from its own failure logs has made the entire process dependable. How do you handle quality checks in your own pipelines?",
+    "bluesky": "Do you dig old chats when customers ask prices? Typing the same rate again at 10 PM is tiring. One website link shows your services and pricing to anyone who asks. No digging. DM WEBSITE if you want a quick chat about whether a site fits your business. 📱"
   },
   "replies": [
     {
       "if_they_say": "how much?",
-      "reply": "Thanks for asking. I build fast, mobile-first websites for small businesses across India. Packages start at INR 1,499 and go up to INR 3,599, with domain setup at INR 800. Before I quote, I need to know: what do you want customers to do on your site—call, WhatsApp, book, or fill a form? You pay only after you approve the work."
+      "reply": "Hi, thanks for messaging. I build fast, mobile-first websites for small businesses. Quick question: what do you want customers to do on your site—call, WhatsApp, or fill a form? Packages start at INR 1,499 and go up to INR 3,599, plus INR 800 for domain setup. You pay only after approving the work. Want to tell me about your business?"
     },
     {
       "if_they_say": "do you do this for my kind of business?",
-      "reply": "Hi, thanks for messaging. I build simple websites for small businesses anywhere in India—shops, cafes, clinics, salons, coaching centres—so customers can see rates and contact you with one tap. What kind of business do you run, and what do people keep asking you on WhatsApp?"
+      "reply": "Hi, I work with small businesses anywhere in India—shops, cafes, clinics, salons, coaching centres. What do you do, and what do customers keep asking you on WhatsApp?"
     },
     {
-      "if_they_say": "can I see a demo or sample?",
-      "reply": "I don’t share preview links or test versions, but I can explain exactly how a mobile-first site with WhatsApp and call buttons works for your business. Tell me what your customers ask most, and I’ll tell you honestly if a website is worth it for you."
+      "if_they_say": "can you show me a demo?",
+      "reply": "Hi, I don't share demos or samples. I can explain how a simple site works for your business. What do you sell, and what's the one question customers ask you most?"
     }
   ],
   "image": {
-    "prompt": "A matte‑black smartphone with brushed‑metal frame rests in the upper two‑thirds of a light wooden desk, its glass screen glowing blue with endless chat bubbles of price‑request messages; the view is from an angle, leaving a 40 % space below for headline. A desk lamp to the side casts light, while a blue rim light outlines the phone, forming shadows. A white ceramic mug with a wisp of steam sits beside the phone, an analog clock reads 2 AM, and faint window glow adds depth. Wood tones with a blue accent convey late‑night fatigue versus calm. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the phone razor‑sharp, highlighting brushed metal, glass reflections and dust particles illuminated. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "prompt": "A matte‑black smartphone with brushed‑metal frame and glass front lies on an oak counter, its soft‑blue screen glowing as a hand scrolls through WhatsApp chat bubbles; the phone fills the upper two‑thirds of the frame, shot from eye level slightly above, leaving a calm lower 40 % for overlay text. Daylight pours from a left‑hand window, casting gentle shadows and a cool blue rim from the screen. In front, a white ceramic mug and a potted succulent add texture; the blurred background shows faint shelving and window glow. The palette mixes wood, matte black and white with a soft‑blue accent, feeling focused and quiet. Captured with an 85 mm lens at f/1.8, shallow depth of field keeps the phone crisp, highlighting brushed‑metal texture, glass reflections and wood grain. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
     "path": "data/media/2026-12-12.jpg",
     "engine": "visual:cloudflare",
     "style": "visual",
@@ -223,11 +223,11 @@
       "problem_id": "repeatedly-answering-the-same-basic-ques",
       "angle_type": "story",
       "style": "bold",
-      "headline": "Replying to 'Price please?' until 2 AM.",
+      "headline": "Same price, new WhatsApp chat.",
       "highlight": [
-        "until 2 AM"
+        "price"
       ],
-      "sub": "No time to actually relax.",
+      "sub": "Sale slips away.",
       "chat": [],
       "cta": "Comment \"WEBSITE\"",
       "tag": "FOR EVERY SMALL BUSINESS"
@@ -240,30 +240,27 @@
   "carousel": {
     "flavor": "before-after-example",
     "fact_id": null,
-    "checked": false,
+    "checked": true,
     "paths": [
       "data/media/2026-12-12.jpg",
       "data/media/2026-12-12-s2.jpg",
       "data/media/2026-12-12-s3.jpg",
       "data/media/2026-12-12-s4.jpg",
       "data/media/2026-12-12-s5.jpg",
-      "data/media/2026-12-12-s6.jpg",
-      "data/media/2026-12-12-s7.jpg"
+      "data/media/2026-12-12-s6.jpg"
     ],
     "alts": [
-      "Before: answering ‘Price please?’ on WhatsApp all night. After: a quiet evening.",
-      "Slide 2 of 7: Nightly price chase. Every price question pulls you back to the phone, hour after hour, until you finally fall asleep.",
-      "Slide 3 of 7: Wrong contact, lost sale. A customer taps ‘Call’ on a wrong number, gets frustrated and walks away.",
-      "Slide 4 of 7: One page, all rates. A single mobile‑first web page lists every service price clearly, answering any query instantly.",
-      "Slide 5 of 7: Simple setup, no tech. You give me the rates, I place them on the page. No coding or maintenance needed from you.",
-      "Slide 6 of 7: Evenings back to you. The site works while you sleep, freeing evenings for rest, family or planning.",
-      "Slide 7 of 7: Comment WEBSITE. Drop the word below and I’ll DM you a checklist of what customers look for on a site."
+      "Before: digging old chats. After: one link solves it.",
+      "Slide 2 of 6: Problem: Quote lost in chat history. Example: Owner scrolls through many messages to find yesterday’s quote.",
+      "Slide 3 of 6: Result: Lost time and angry customers. Each delay adds waiting time, customers get impatient and sometimes walk away.",
+      "Slide 4 of 6: Solution: One link with all prices. A mobile‑first site shows a clear price page; share the link, no scrolling needed.",
+      "Slide 5 of 6: How it works. Build a simple site, add a static price page, share the URL. Customers see the price instantly.",
+      "Slide 6 of 6: Comment WEBSITE. Comment below and I’ll DM you a one‑page checklist that shows what visitors look for on a website and if yours needs an update."
     ],
     "roles": [
       "hook",
       "problem",
       "problem",
-      "solution",
       "solution",
       "solution",
       "cta"
@@ -272,125 +269,118 @@
       0,
       1,
       3,
-      6
+      5
     ],
     "slides": [
       {
         "role": "hook",
-        "headline": "Before: answering ‘Price please?’ on WhatsApp all night. After: a quiet evening.",
-        "body": "No more late‑night typing."
+        "headline": "Before: digging old chats. After: one link solves it.",
+        "body": "Scrolling for quotes vs. a single page that answers the question."
       },
       {
         "role": "problem",
-        "headline": "Nightly price chase",
-        "body": "Every price question pulls you back to the phone, hour after hour, until you finally fall asleep."
+        "headline": "Problem: Quote lost in chat history",
+        "body": "Example: Owner scrolls through many messages to find yesterday’s quote."
       },
       {
         "role": "problem",
-        "headline": "Wrong contact, lost sale",
-        "body": "A customer taps ‘Call’ on a wrong number, gets frustrated and walks away."
+        "headline": "Result: Lost time and angry customers",
+        "body": "Each delay adds waiting time, customers get impatient and sometimes walk away."
       },
       {
         "role": "solution",
-        "headline": "One page, all rates",
-        "body": "A single mobile‑first web page lists every service price clearly, answering any query instantly."
+        "headline": "Solution: One link with all prices",
+        "body": "A mobile‑first site shows a clear price page; share the link, no scrolling needed."
       },
       {
         "role": "solution",
-        "headline": "Simple setup, no tech",
-        "body": "You give me the rates, I place them on the page. No coding or maintenance needed from you."
-      },
-      {
-        "role": "solution",
-        "headline": "Evenings back to you",
-        "body": "The site works while you sleep, freeing evenings for rest, family or planning."
+        "headline": "How it works",
+        "body": "Build a simple site, add a static price page, share the URL. Customers see the price instantly."
       },
       {
         "role": "cta",
         "headline": "Comment WEBSITE",
-        "body": "Drop the word below and I’ll DM you a checklist of what customers look for on a site."
+        "body": "Comment below and I’ll DM you a one‑page checklist that shows what visitors look for on a website and if yours needs an update."
       }
     ],
     "scene_prompts": {
-      "2": "Matte‑black smartphone with blue glow rests in a pair of hands, thumb scrolling through a cascade of floating price icons, glass catching a faint rim of light; phone occupies the upper 55% of frame, angled downward. Behind it, sleek laptop with dark interface and white ceramic mug sit on metal desk, surfaces reflecting amber. Cool blue key light from phone highlights hands and casts soft shadows, while amber fill from lamp adds depth. Background is charcoal wall with blurred bokeh and dust motes sparkling in blue glow. Lower 45% remains calm and dark, a space for a text overlay. Palette of charcoal, slate and soft blue accent conveys late‑night focus; shot with an 85mm lens at f/1.8, shallow depth of field renders metal grain and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
-      "3": "A silhouette seen from behind, shoulders and hands gripping a matte-black smartphone with a cracked screen and glowing interface, one thumb pressing a call button while crumpled paper balls gather at the wrist, the subject fills the upper 55% at eye level above, leaving the lower 45% calm and dark, natural window daylight keys the scene with a rim light on the shoulders and a soft blue glow from the phone, a light wooden desk holds a white ceramic mug beside the device, blurred paper scraps fill the midground against a minimal room, calm neutral tones with one soft blue accent, frustration, 85mm lens at f/1.8, shallow depth of field, brushed wood grain and dust motes in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
-      "4": "A matte-black laptop with a dark glowing interface rests on a light wooden desk, while a right hand lifts a sleek aluminum tablet whose glass shows a glowing single‑page UI of cards. Laptop and tablet occupy the upper 55% of frame, shot from eye level, leaving lower 45% for text. Daylight streams from a left window, casting shadows, and a rim light outlines the tablet UI and highlights the laptop edges. Desk reveals wood grain and a dust mote catches light; devices sit in midground, and background blurs into a window. Neutral wood and matte black dominate, accented by a soft‑blue glow evoking relief, organization, confidence. Captured with an 85mm lens at f/1.8, shallow depth of field shows brushed metal edges and glass reflections in detail, area fades into bokeh. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
-      "5": "slender natural‑skin hands placing a crisp white paper rate card with a matte finish onto a brushed‑aluminum laptop, its dark surface lit by a soft blue glowing interface. hands and laptop fill the upper 55% of the frame, seen from an eye‑level view, while the lower 45% stays calm and blurred for text. warm daylight from a left window casts gentle shadows; a blue rim light outlines the screen and hand edges. a light wooden desk with grain supports the scene, and a neutral wall recedes into a smooth blur. warm greys and wood tones with a soft blue accent, feeling calm and confident. 85mm lens at f/1.8, shallow depth of field highlighting brushed metal, smooth paper, and wood grain. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
-      "6": "a matte‑black laptop with brushed‑aluminum chassis and a softly glowing screen, relaxed hands resting on the keys; laptop and hands fill the upper half, seen from an elevated eye level, leaving a calm dark lower area; warm daylight from a left window casts amber shadows, while a soft‑blue rim from a moon‑shaped night lamp outlines the laptop; a light wooden desk supports the laptop and the glowing moon lamp, with a blurred evening sky visible through the window; muted neutrals highlighted by a soft‑blue accent, conveying calm and organized relief; 85 mm lens at f/1.8, shallow depth of field keeps the laptop and hands sharp, showing brushed metal, wood grain, and dust motes in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+      "2": "a matte‑black smartphone with a soft‑blue glowing chat interface, two fingertips scrolling through overlapping chat bubbles, the newest bubble highlighted while older ones fade, hinting at a missing quote. the phone fills the upper 55% of the frame, seen from a high angle, leaving a dark lower 45% for overlay. amber daylight streams from a left window, softened by a blue rim light outlining the device, casting shadows. a light wooden desk holds an open notebook with a pen and a reflection; a blurred window view fills the background. warm wood and gray palette with a soft‑blue accent, evoking frustration. 85mm lens at f/1.8, depth of field reveals metal phone edges, wood grain, dust motes in light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "Matte-black laptop with a dark glossy surface and a soft‑blue loading spinner glows on its screen while hands hover over the keyboard, fingers poised to click; the laptop occupies the upper 55 % of the frame, viewed from eye level, leaving the lower 45 % a calm, unobstructed area. Warm daylight streams from a left‑hand window, providing a key light across the scene and a blue rim around the hands, while shadows fall behind the device. The setup rests on a wooden desk and an hourglass paused midway sits beside the laptop, a cue of lost time. A palette of warm wood, slate gray and soft‑blue accent adds tension. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the laptop and hourglass sharp while the window blurs into bokeh. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a matte‑black laptop with a dark, faintly glowing interface rests on a light wooden desk; its screen shows a soft‑blue holographic link icon hovering above a minimalist price‑tag silhouette, while relaxed hands rest on the desk edge. the laptop occupies the upper 55% of the frame, shot from an eye level, leaving a calm lower 45% for text. warm natural daylight streams from a left window, casting gentle shadows, with a cool rim glow around the link icon. the desk surface, a brushed‑steel pen, and a blurred window view beyond. neutral warm‑gray and wood tones with a single soft‑blue accent, conveying organized relief. 85 mm lens at f/1.8, shallow depth of field highlights laptop edges and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "On a light wooden desk, a matte‑black laptop with a blue glow rests under hands on its brushed‑metal keyboard; above it a semi‑transparent wireframe of a website layout hovers, its price block highlighted in blue, suggesting a price page. The laptop fills the upper 55 % of the frame, shot at eye level, while the lower 45 % stays calm and dark for a text overlay. Daylight streams from a window (5600 K), casting shadows and a rim light around the screen with glass reflections. A white mug and a plant sit in the foreground, and a diffused window view with city haze adds depth. The palette mixes greige, taupe, and soft‑blue accent, evoking calm relief. Captured with an 85 mm lens at f/1.8, shallow depth of field keeps the laptop and wireframe crisp. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
     },
     "picture_errors": []
   },
   "instagram_mode": "auto_image",
   "linkedin_format": "text",
-  "linkedin_mode": "question",
-  "linkedin_topic": "verify-leads",
+  "linkedin_mode": "story",
+  "linkedin_topic": "rejects-itself",
   "video": {},
   "factcheck": {
     "ok": false,
     "issues": [
-      "Instagram post used an absolute outcome claim 'sawaal kam ho jaate' – softened to 'sawaal kam ho sakte hain'.",
-      "Instagram post offered a free checklist (audit) not allowed – changed to a free quick look with 3 improvement points."
+      "Instagram post offers a free checklist in DM, which is a free audit not permitted (only free quick look with 3 fixes allowed)."
     ],
     "revised": {
-      "instagram": "**PEHLE: WHATSAPP PE 'PRICE PLEASE?' RAAT BHAR. BAAD: SUKOON KI SHAAM.**\n\n→ Har customer ko wahi rate list baar‑baar type karni padti hai.\n→ Mobile page par saaf rates hone se sawaal kam ho sakte hain.\n\n**RATES** **WHATSAPP** **MOBILE** **WEBSITE**\n\nComment **WEBSITE** and I’ll DM you a quick look at your site with 3 things you could improve. Pay after you approve. 💬\n\n#SmallBusinessIndia #WebsiteForBusiness #IndiaSmallBusiness #WhatsAppBusiness #MobileFirst",
-      "bluesky": "Still typing the same price list on WhatsApp every night? A simple mobile page with your rates can help customers find answers while you sleep. DM WEBSITE if you want a quick look at your site. 💬 #SmallBusinessIndia"
+      "instagram": "**AAP PURANE WHATSAPP CHATS KHOJTE HAIN RATES KE LIYE?\n→ Har baar same PRICE type karna, 10 baje raat bhi. 📱\n→ Ek WEBSITE par saara detail, ek LINK sabke liye.\n→ Customer khud dekh le, time bachane mein madad milti hai.\nComment **WEBSITE**, main aapke DM mein honest advice dunga ki website aapke business ke liye fit hai ya nahi. 🙂\n\n#SmallBusinessIndia #WebsiteForBusiness #SmallBusiness #IndiaBusiness**",
+      "bluesky": "Do you dig old chats when customers ask prices? Typing the same rate again at 10 PM is tiring. One website link shows your services and pricing to anyone who asks. No digging. DM WEBSITE if you want a quick chat about whether a site fits your business. 📱"
     }
   },
   "sources": [
     {
-      "title": "WhatsApp",
-      "url": "https://tavily.com/knowledge/company/1sPw42GqnpEX",
-      "domain": "tavily.com",
+      "title": "WhatsApp Business API pricing in India: what a small business actually pays Gogul Tamilselvan — Freelance Web Developer",
+      "url": "https://gogultamilselvan.in/blog/whatsapp-business-api-pricing-india",
+      "domain": "gogultamilselvan.in",
       "date": "",
       "provider": "tavily"
     },
     {
-      "title": "Medium",
-      "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
-      "domain": "medium.com",
-      "date": "2026-01-21",
-      "provider": "exa"
-    },
-    {
-      "title": "Love Horoscope Today, December 12, 2026: Capricorn May Attract Attention, Taurus May Consider Future Plans; Read Predictions for All 12...",
-      "url": "https://m.economictimes.com/astrology/love-horoscope/love-horoscope-today-december-12-2026-capricorn-may-attract-attention-taurus-may-consider-future-plans-read-predictions-for-all-12-zodiac-signs/articleshow/136647125.cms",
-      "domain": "m.economictimes.com",
-      "date": "",
-      "provider": "tavily"
-    },
-    {
-      "title": "WhatsApp Enquiries After Hours: What to Do at Night Eravue",
-      "url": "https://eravue.com/blog/whatsapp-enquiries-after-hours-india",
-      "domain": "eravue.com",
-      "date": "2026-11-17",
-      "provider": "exa"
-    },
-    {
-      "title": "approved-projects.pdf",
-      "url": "http://www.rss.hku.hk/HREC/approved-projects.pdf",
-      "domain": "rss.hku.hk",
-      "date": "",
-      "provider": "tavily"
-    },
-    {
-      "title": "How to Answer Customer WhatsApp Messages 24/7 Without Losing Your Sleep One17 Technologies",
-      "url": "https://one17.in/blog/how-to-answer-customer-whatsapp-messages-24-7",
-      "domain": "one17.in",
+      "title": "The answer is somewhere in the chat",
+      "url": "https://www.baseworks.in/insights/the-answer-is-somewhere-in-the-chat",
+      "domain": "baseworks.in",
       "date": "2026-10-14",
       "provider": "exa"
     },
     {
-      "title": "Work, Disconnection and Time Away in an Always-On World Discover Africa",
-      "url": "https://www.discoverafrica.com/blog/work-disconnection-time-off-trends/",
-      "domain": "discoverafrica.com",
-      "date": "2026-06-22",
+      "title": "WhatsApp Business Charges per Message (2026 India Rates) Reputoo",
+      "url": "https://www.reputoo.com/whatsapp-business-charges",
+      "domain": "reputoo.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Your quote is a WhatsApp message. That is the problem.",
+      "url": "https://www.baseworks.in/insights/your-quote-is-a-whatsapp-message",
+      "domain": "baseworks.in",
+      "date": "2026-10-18",
       "provider": "exa"
     },
     {
-      "title": "Left on Read: Nearly 3 in 4 Gen Z Adults Have Lost Sleep Over Unanswered Messages, New Study Finds",
-      "url": "https://www.sellcell.com/blog/gen-z-left-on-read-sleep-study/",
-      "domain": "sellcell.com",
-      "date": "2026-10-29",
+      "title": "Best WhatsApp CRM for Small Business India 2026 Nofeck",
+      "url": "https://nofeck.in/best-whatsapp-crm-for-indian-smbs",
+      "domain": "nofeck.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Replace WhatsApp order lists with a B2B catalogue · Slaby",
+      "url": "https://www.slaby.in/blog/replace-whatsapp-order-lists-b2b",
+      "domain": "slaby.in",
+      "date": "2026-10-18",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Statistics 2026: Sourced Users, Business, Pricing",
+      "url": "https://www.whatsgrowai.com/blog/whatsapp-marketing-statistics-2026",
+      "domain": "whatsgrowai.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "We Asked 40 SME Owners What Runs Their Operations. 26 Said WhatsApp FicAition",
+      "url": "https://ficaition.com/blog/26-of-40-sme-owners-run-on-whatsapp",
+      "domain": "ficaition.com",
+      "date": "2026-06-10",
       "provider": "exa"
     }
   ],
@@ -407,27 +397,27 @@
       }
     }
   },
-  "ad_score": 8,
+  "ad_score": 5,
   "virality": {
     "version": 2,
     "platforms": {
       "instagram": {
         "score": 0.0,
         "breakout_probability": 0.0,
-        "reach_p10": 370.0,
-        "reach_p50": 749.0,
-        "reach_p90": 1674.0,
-        "risk": "low",
+        "reach_p10": 363.0,
+        "reach_p50": 724.0,
+        "reach_p90": 1635.0,
+        "risk": "medium",
         "risk_issues": [
-          "{'category': 'language/culture', 'severity': 'low', 'description': 'The content mixes Hindi phrases (e.g., \"PEHLE\", \"RAA",
-          "{'category': 'class', 'severity': 'low', 'description': 'The copy assumes all small businesses have reliable mobile inte",
-          "{'category': 'culture', 'severity': 'low', 'description': 'The phrase \"RAAT BHAR\" (working all night) reinforces a stere"
+          "{'category': 'language_exclusion', 'severity': 'medium', 'description': 'The content is written entirely in Hindi, which",
+          "{'category': 'class_bias', 'severity': 'medium', 'description': 'The messaging implies that businesses still using Whats",
+          "{'category': 'age_bias', 'severity': 'low', 'description': 'The post assumes all business owners are comfortable with di"
         ],
         "dims": {
-          "humor": 4.0,
-          "curiosity": 5.0,
-          "educational": 4.0,
-          "novelty": 3.0,
+          "humor": 2.0,
+          "curiosity": 4.0,
+          "educational": 7.0,
+          "novelty": 2.0,
           "controversy": 0,
           "emotional_intensity": 2.0,
           "relatability": 6.0,
@@ -449,42 +439,42 @@
         ],
         "agents": {
           "totals": {
-            "ignore": 348,
-            "share": 6,
-            "reply": 6,
+            "ignore": 345,
+            "share": 3,
+            "reply": 4,
             "like": 4
           },
-          "engagement_rate": 0.044,
+          "engagement_rate": 0.0309,
           "by_role": {
             "public": {
-              "n": 16,
-              "avg_sentiment": 0.558,
-              "share_rate": 0.375
+              "n": 11,
+              "avg_sentiment": 0.548,
+              "share_rate": 0.273
             }
           },
-          "cascade_size": 7,
-          "r_effective": 2.25,
+          "cascade_size": 4,
+          "r_effective": 3.0,
           "discourse_tension": 0.0
         },
         "network": {
-          "cascade_size": 34,
-          "reach_fraction": 0.0475,
-          "r_effective": 0.8833,
+          "cascade_size": 18,
+          "reach_fraction": 0.03,
+          "r_effective": 0.7533,
           "polarization": 0.48,
           "echo_chamber": 0.071
         },
         "levers": [
           {
-            "title": "Raise the emotional stakes",
-            "lift_pct": 4.3
-          },
-          {
             "title": "Make it feel fresher",
-            "lift_pct": 3.8
+            "lift_pct": 4.8
           },
           {
-            "title": "Open a stronger curiosity gap",
-            "lift_pct": 3.1
+            "title": "Teach one concrete thing",
+            "lift_pct": 4.5
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 4.1
           }
         ],
         "edits": [
@@ -500,22 +490,22 @@
         "scorer": "llm"
       },
       "linkedin": {
-        "score": 11.7,
+        "score": 10.9,
         "breakout_probability": 0.0,
-        "reach_p10": 289.0,
-        "reach_p50": 586.0,
-        "reach_p90": 1196.0,
+        "reach_p10": 324.0,
+        "reach_p50": 642.0,
+        "reach_p90": 1427.0,
         "risk": "none",
         "risk_issues": [],
         "dims": {
           "humor": 0,
-          "curiosity": 4.0,
-          "educational": 5.0,
-          "novelty": 2.0,
+          "curiosity": 5.0,
+          "educational": 7.0,
+          "novelty": 5.0,
           "controversy": 0,
           "emotional_intensity": 0,
           "relatability": 4.0,
-          "practical_value": 6.0
+          "practical_value": 7.0
         },
         "tips": [
           {
@@ -537,28 +527,28 @@
         ],
         "agents": {
           "totals": {
-            "ignore": 373,
-            "share": 2,
-            "like": 1,
-            "dislike": 1
+            "ignore": 351,
+            "share": 3,
+            "reply": 2,
+            "like": 1
           },
-          "engagement_rate": 0.0106,
+          "engagement_rate": 0.0168,
           "by_role": {
             "public": {
-              "n": 4,
-              "avg_sentiment": 0.42,
+              "n": 6,
+              "avg_sentiment": 0.652,
               "share_rate": 0.5
             }
           },
-          "cascade_size": 3,
+          "cascade_size": 4,
           "r_effective": 1.0,
           "discourse_tension": 0.0
         },
         "network": {
-          "cascade_size": 6,
-          "reach_fraction": 0.0065,
-          "r_effective": 0.2,
-          "polarization": 0.481,
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
           "echo_chamber": 0.07
         },
         "levers": [],
@@ -568,33 +558,29 @@
       "bluesky": {
         "score": 0.0,
         "breakout_probability": 0.0,
-        "reach_p10": 233.0,
-        "reach_p50": 504.0,
-        "reach_p90": 1135.0,
-        "risk": "medium",
+        "reach_p10": 213.0,
+        "reach_p50": 444.0,
+        "reach_p90": 950.0,
+        "risk": "low",
         "risk_issues": [
-          "{'category': 'tone-deafness', 'severity': 'medium', 'description': 'The opening question \"Still typing the same price li",
-          "{'category': 'class', 'severity': 'low', 'description': 'The copy assumes the audience works long hours and relies on Wh",
-          "{'category': 'disability', 'severity': 'low', 'description': 'The suggestion to create a mobile page does not mention ac"
+          "{'category': 'age', 'severity': 'low', 'description': 'The phrase \"Do you dig old chats\" uses slang \"dig\" which may be u",
+          "{'category': 'culture', 'severity': 'low', 'description': 'Use of informal slang \"dig\" may not align with professional t",
+          "{'category': 'class', 'severity': 'low', 'description': 'The content assumes the audience has internet access and can DM"
         ],
         "dims": {
-          "humor": 4.0,
-          "curiosity": 5.0,
-          "educational": 7.0,
-          "novelty": 3.0,
+          "humor": 3.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
           "controversy": 0,
           "emotional_intensity": 2.0,
-          "relatability": 6.0,
-          "practical_value": 8.0
+          "relatability": 5.0,
+          "practical_value": 6.0
         },
         "tips": [
           {
             "title": "Sharpen the first line",
             "impact": "high"
-          },
-          {
-            "title": "Add one concrete detail",
-            "impact": "medium"
           },
           {
             "title": "Conversation starter",
@@ -607,29 +593,29 @@
         ],
         "agents": {
           "totals": {
-            "ignore": 352,
-            "share": 7,
-            "reply": 6,
-            "like": 5
+            "ignore": 348,
+            "share": 3,
+            "like": 2,
+            "reply": 3
           },
-          "engagement_rate": 0.0486,
+          "engagement_rate": 0.0225,
           "by_role": {
             "public": {
-              "n": 18,
-              "avg_sentiment": 0.676,
-              "share_rate": 0.389
+              "n": 8,
+              "avg_sentiment": 0.486,
+              "share_rate": 0.375
             }
           },
-          "cascade_size": 8,
-          "r_effective": 1.5625,
+          "cascade_size": 4,
+          "r_effective": 1.25,
           "discourse_tension": 0.0
         },
         "network": {
-          "cascade_size": 43,
-          "reach_fraction": 0.0645,
-          "r_effective": 0.9645,
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
           "polarization": 0.48,
-          "echo_chamber": 0.071
+          "echo_chamber": 0.07
         },
         "levers": [],
         "edits": [],
@@ -642,14 +628,14 @@
         {
           "hook": 1,
           "style": "question",
-          "p_beats_chosen": 0.96,
-          "lift_pct": 7.1,
+          "p_beats_chosen": 0.94,
+          "lift_pct": 3.8,
           "decisive": true
         },
         {
           "hook": 2,
           "style": "mistake",
-          "p_beats_chosen": 0.52,
+          "p_beats_chosen": 0.5,
           "lift_pct": 0.0,
           "decisive": false
         }
@@ -662,96 +648,153 @@
   "virality_review": {
     "rewrote": true,
     "reasons": [
-      "it read like an ad",
       "the virality report named weak spots"
     ],
     "changes": [
-      "instagram: Rewrite in Roman‑script Hinglish with a single capital hook line, keep -> lines and DM keyword WEBSITE.",
-      "linkedin: Open with 'Freelancers' or 'Anyone selling a service', describe lead sheet (Google Places, contact details, review counts, website checks, newly opened), add DM line with keyword LEADS, add broad hashtags #FreelanceIndia #Freelanc",
-      "bluesky: Replace first line with a question hook (e.g., 'Still typing the same price list for 20+ WhatsApp queries each night?'), add concrete detail, keep under 260 chars and DM WEBSITE."
+      "instagram: Replace hook with question 'DO YOU DIG OLD CHATS WHEN CUSTOMERS ASK RATES?'; soften 'customer leaves' line; change 'Comment WEBSITE' to 'DM WEBSITE'; add one concrete example line (e.g., cafe, clinic, salon).",
+      "linkedin: Rewrite as website service post: CAPITAL hook about rate pages, -> lines showing developer work, DM WEBSITE keyword, pay-after-approval mention, no personal system talk.",
+      "bluesky: Open with question hook 'Do you dig old chats when customers ask prices?'; keep DM WEBSITE line; ensure under 260 chars."
     ],
     "before": {
       "instagram": 0.0,
-      "linkedin": 11.8,
-      "bluesky": 10.3
+      "linkedin": 10.7,
+      "bluesky": 0.0
     },
     "after": {
       "instagram": 0.0,
-      "linkedin": 11.7,
+      "linkedin": 10.9,
       "bluesky": 0.0
     }
   },
   "llm": {
     "answered": [
       "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "google:gemma-4-31b-it",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
       "groq.com:openai/gpt-oss-120b",
       "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
       "FAILED groq: all its models",
       "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
       "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
-      "google:gemini-3.8-flash"
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "google:gemini-3.7-flash",
+      "FAILED google:gemma-4-26b-a4b-it (HTTP 503)",
+      "FAILED gemma: all its models"
     ],
     "failures": [
       {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 4.8,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
         "model": "groq.com:openai/gpt-oss-120b",
         "status": "413",
         "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8573, please reduce your message size and try again. Need more tokens? Upgrad"
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8483, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.8,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8718, please reduce your message size and try again. Need more tokens? Upgrad"
       },
       {
         "model": "groq.com:openai/gpt-oss-120b",
         "status": "429",
-        "seconds": 0.1,
-        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199751, Re"
-      },
-      {
-        "model": "groq.com:openai/gpt-oss-120b",
-        "status": "413",
-        "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10369, please reduce your message size and try again. Need more tokens? Upgra"
-      },
-      {
-        "model": "groq.com:openai/gpt-oss-120b",
-        "status": "413",
-        "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8693, please reduce your message size and try again. Need more tokens? Upgrad"
-      },
-      {
-        "model": "groq.com:openai/gpt-oss-120b",
-        "status": "413",
-        "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8671, please reduce your message size and try again. Need more tokens? Upgrad"
+        "seconds": 34.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7980, Req"
       },
       {
         "model": "groq.com:openai/gpt-oss-120b",
         "status": "429",
-        "seconds": 0.1,
-        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4487, Req"
+        "seconds": 33.9,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7980, Req"
       },
       {
         "model": "groq.com:openai/gpt-oss-120b",
         "status": "429",
-        "seconds": 0.1,
-        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7084, Req"
+        "seconds": 33.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7972, Req"
       },
       {
         "model": "groq.com:openai/gpt-oss-120b",
         "status": "429",
-        "seconds": 0.0,
-        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5730, Req"
-      },
-      {
-        "model": "groq.com:openai/gpt-oss-120b",
-        "status": "413",
-        "seconds": 18.7,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8367, please reduce your message size and try again. Need more tokens? Upgrad"
-      },
-      {
-        "model": "groq.com:openai/gpt-oss-120b",
-        "status": "413",
         "seconds": 33.6,
-        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 17064, please reduce your message size and try again. Need more tokens? Upgra"
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7983, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10439, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.9,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8839, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3617, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7957, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7509, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3481, Req"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 7.6,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8078, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 38.5,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 4.5,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7985, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199971, Re"
       }
     ]
   }

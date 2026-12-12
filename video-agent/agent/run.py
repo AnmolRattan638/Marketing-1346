@@ -25,6 +25,7 @@ from .caption_zones import zones_for
 from .brand import load_palette
 from . import templates as tpl_lib
 from . import kit as kit_lib
+from . import scenecraft as scenecraft_lib
 from . import opus as opus_lib
 from .looks import pick_look, pick_transition
 from .graphics import fallback_graphic, repair_graphic, resolve_graphic
@@ -181,6 +182,7 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
             tpl_lib.apply(graphics, [(sid, sc, sec + tail, mp3, w) for sid, sc, sec, mp3, w in voiced], cfg, f"{date.today().isoformat()}|{topic}", look.get("variant"), service)
             opus_lib.apply(graphics, [(sid, sc, sec + tail, mp3, w) for sid, sc, sec, mp3, w in voiced], cfg, f"{date.today().isoformat()}|{topic}")      # the scenes whose words fit an Opus motion
             kit_lib.apply(graphics, [(sid, sc, sec + tail, mp3, w) for sid, sc, sec, mp3, w in voiced], cfg, f"{date.today().isoformat()}|{topic}")      # the scenes no template took: heading + elements from the element kit
+            scenecraft_lib.apply(graphics, [(sid, sc, sec + tail, mp3, w) for sid, sc, sec, mp3, w in voiced], cfg, plan, service)      # a picture drawn per spoken line, on the spot: replaces the ready-made layouts of the middle scenes
         footage_scenes = [(sid, sc, sec + tail) for sid, sc, sec, _, _ in voiced if sid not in graphics]
         if editor and footage_scenes:   # the whole reel is planned at once so the hybrid rules apply to the reel, not to each scene
             editor.prepare(footage_scenes, WORK / "footage", {sid: words for sid, _, _, _, words in voiced})      # cuts are snapped to the spoken words

@@ -6,7 +6,8 @@ os.environ.update(BUFFER_API_KEY='x', ZERNIO_API_KEY='y')
 import tempfile as _tf, pathlib as _pl
 from src import scriptlessons as _sl
 _sl.STATE = _pl.Path(_tf.mkdtemp()) / "script_lessons.json"   # SAFE_LESSONS: a test never writes into the real data/script_lessons.json
-from src import config, llm, tg
+from src import config, llm, tg, reel_plan
+reel_plan.get = lambda *a, **k: None      # the fixed 5-day plan must not replace the script this test hands in (it would, on 12-16 Dec)
 
 tmp = pathlib.Path(tempfile.mkdtemp())
 for n in ("drafts", "media"):

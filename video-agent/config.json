@@ -224,6 +224,10 @@
   },
   "opus": {"enabled": true, "max_per_video": 2, "extras": {"underline": 1, "impact": 1}},
   "pixelfx": {"enabled": true, "max_per_video": 3},
+  "scenecraft": {
+    "enabled": true,
+    "max_scenes": 6
+  },
   "kit": {
     "enabled": true,
     "max_per_video": 4

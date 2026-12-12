@@ -1,3 +1,4 @@
+import { ArtScene, ArtSpec } from "../graphics/ArtScene";
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { CaptionWord } from "../components/Captions";
@@ -24,13 +25,14 @@ import { HookBlast, HookSpec } from "../graphics/HookBlast";
 import { AvatarPanel, AvatarSpec } from "../graphics/AvatarPanel";
 
 export interface GraphicSceneProps {
-  layout: "title" | "step" | "strike" | "punch" | "logo" | "tpl" | "kit" | "opus" | "ba" | "chat" | "site" | "hook" | "avatar" | "numeral" | "inverse" | "tiles";
+  layout: "title" | "step" | "strike" | "punch" | "logo" | "tpl" | "kit" | "art" | "opus" | "ba" | "chat" | "site" | "hook" | "avatar" | "numeral" | "inverse" | "tiles";
   avatar?: AvatarSpec; // layout "avatar": the masked character in the lower screen, heading above (agent/avatar.py)
   hook?: HookSpec; // layout "hook": the breaking-phone opening (agent/scenarios.py HOOK_NOTIFS), hardcoded for scene 1
   chat?: ChatSpec; // layout "chat": a phone with a customer / chatbot conversation (agent/scenarios.py)
   site?: SiteSpec; // layout "site": a browser with a website, a cursor click and an enquiry notification
   ba?: BeforeAfterSpec; // layout "ba": before (no website / no marketing) vs after (website + chatbot), agent/scenarios.py
   opus?: { id: string; props: Record<string, unknown>; colorProps: string[]; warp?: number[][]; full?: boolean }; // layout "opus": an imported Opus motion filled from the script (agent/opus.py)
+  art?: ArtSpec; // layout "art": one AI-drawn picture per spoken line (agent/scenecraft.py)
   kit?: KitSpec; // layout "kit": a scene built from the element kit (agent/kit.py)
   tpl?: TemplateSpec; // layout "tpl": one of the imported animation templates (agent/templates.py picks it)
   words: CaptionWord[];
@@ -60,7 +62,7 @@ export interface GraphicSceneProps {
 // A motion-graphic scene: no footage, the layout draws the picture and every element lands on its spoken word (times come from agent/graphics.py).
 // Own palette and own captions; the layouts are inspired by explainer reels (step badge + heading + mock-up card, struck-through list, punch slide).
 const GraphicScene: React.FC<GraphicSceneProps> = ({
-  layout, tpl, kit, opus, illustrative, ba, chat, site, hook, avatar, words, step, kicker, heading = "", heading2, ghost, chips = [], items = [], mock, times, logo, cta,
+  layout, tpl, kit, art, opus, illustrative, ba, chat, site, hook, avatar, words, step, kicker, heading = "", heading2, ghost, chips = [], items = [], mock, times, logo, cta,
   emphasis = [], pulses = [], fx = [], transitionIn = "settle", captionStyle, grain = 0, progress, showProgress = true, fadeOutFrames = 0,
 }) => {
   const stage = React.useContext(StageContext);
@@ -143,6 +145,8 @@ const GraphicScene: React.FC<GraphicSceneProps> = ({
     body = <BrowserSite spec={site} at={Math.max(0.2, times.heading)} />;
   } else if (layout === "ba" && ba) {
     body = <BeforeAfterBoard spec={ba} at={Math.max(0.2, times.heading)} />;
+  } else if (layout === "art" && art) {
+    body = <ArtScene spec={art} />;
   } else if (layout === "kit" && kit) {
     body = <KitScene spec={kit} />;
   } else if (layout === "opus" && opus) {

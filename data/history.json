@@ -376,5 +376,12 @@
     "topic": "The myth that manual vetting is the only way to find 'high-intent' local leads.",
     "hook_style": "myth",
     "status": "published"
+  },
+  {
+    "date": "2026-12-12",
+    "service": "website",
+    "topic": "The difference between a night spent replying to 'Price please?' on WhatsApp vs. a night spent actually relaxing.",
+    "hook_style": "contrast",
+    "status": "rejected"
   }
 ]

@@ -1,0 +1,82 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Maan lo ek dukaan ne das hazaar rupaye ke ads chalaye. Click aaye, order zero.",
+    "hooks": [
+      {
+        "text": "Maan lo ek dukaan ne das hazaar rupaye ke ads chalaye. Click aaye, order zero.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment AD and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "AD",
+      "gets": "a check of your page before you spend on ads",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maan lo ek dukaan ne das hazaar rupaye ke ads chalaye. Click aaye, order zero.",
+        "screen": "EXAMPLE: 10,000 ads, 0 order",
+        "visual": "Ad spend counter at ten thousand and an order counter at zero",
+        "emotion": "warm",
+        "facts": [],
+        "example": true
+      },
+      {
+        "beat": "poke",
+        "line": "Problem ad mein nahi thi. Problem landing page mein thi.",
+        "screen": "Problem page mein",
+        "visual": "Ad on the left, a broken landing page on the right",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Customer website pe aaya, aur ek minute mein wapas chala gaya. Kyun?",
+        "screen": "Ek minute mein wapas",
+        "visual": "Customer arriving then leaving a page quickly",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Price dikha hi nahi. Order button chhupa hua tha. Mobile pe page toota hua tha.",
+        "screen": "Price, button, mobile",
+        "visual": "A broken mobile page with a hidden order button and no price",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Price dikha hi nahi",
+          "Order button chhupa hua",
+          "Mobile pe page toota hua"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Pehle website theek karo. Phir ad pe paisa lagao.",
+        "screen": "Pehle website, phir ad",
+        "visual": "Fixed website then an ad pointing to it",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment AD and I'll set you up personally.",
+        "screen": "Comment AD",
+        "visual": "Comment box with the word AD",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "D1"
+  },
+  "service": "website",
+  "slot": "2"
+}

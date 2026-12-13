@@ -1,4 +1,4 @@
-- Hook style to try: **contrast** (1.44x median, n=4) or **question** (1.34x, n=12) — rotate, don't repeat top3/comparison used heavily last week
-- Avoid: repeating "Top 3" (two rejected this week), comparison hooks used 4× in 10 days, any niche-specific language
-- Reminder: posts must read like a developer showing real work, never an ad; no demos, no invented timeframes, no guaranteed results
-- First 3 seconds must stop the scroll: open with a relatable pain point (e.g., "Customer asks price on WhatsApp → you reply manually → 10 messages later they still don't know") not a promise
+- Hook: rotate to **contrast** (1.44x) or **question** (1.34x); stop using top3 (0% for chatbot) and carousel (0% vs reel).
+- Avoid: niche-specific examples (homestays, cafes), timeframes ("24 hrs"), "free check" language, any demo/sample language.
+- Format: reels only for now; first 3 seconds must show a relatable pain (repeated WhatsApp questions, wrong price quoted) without branding.
+- Voice: developer sharing a real observation, not selling. End every post with "DM me" for a short conversation or pay-after-approval.

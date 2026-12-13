@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "stage": "brand new under 100 followers",
   "followers": 5,
-  "summary": "All platforms under 100 followers; Instagram lost 3 followers in 7 days, median engagement 0, reels lose 71% viewers in first 3 seconds. Bio violates brand rules: names specific niches (hotels, cafes, gyms, homestays), region (Himachal), promises 24hr delivery, and offers permanent free site check.",
-  "guidance": "- Hook style to try: **contrast** (1.44x median, n=4) or **question** (1.34x, n=12) — rotate, don't repeat top3/comparison used heavily last week\n- Avoid: repeating \"Top 3\" (two rejected this week), comparison hooks used 4× in 10 days, any niche-specific language\n- Reminder: posts must read like a developer showing real work, never an ad; no demos, no invented timeframes, no guaranteed results\n- First 3 seconds must stop the scroll: open with a relatable pain point (e.g., \"Customer asks price on WhatsApp → you reply manually → 10 messages later they still don't know\") not a promise",
+  "summary": "Instagram at 5 followers and declining despite 40 posts/30 days; last 13 posts zero engagement, reels lose 71% in first 3s. LinkedIn growing but zero posts. Bio violates brand rules: niches, region, timeframe, and unauthorized free offer.",
+  "guidance": "- Hook: rotate to **contrast** (1.44x) or **question** (1.34x); stop using top3 (0% for chatbot) and carousel (0% vs reel).\n- Avoid: niche-specific examples (homestays, cafes), timeframes (\"24 hrs\"), \"free check\" language, any demo/sample language.\n- Format: reels only for now; first 3 seconds must show a relatable pain (repeated WhatsApp questions, wrong price quoted) without branding.\n- Voice: developer sharing a real observation, not selling. End every post with \"DM me\" for a short conversation or pay-after-approval.",
   "instructions": {
-    "research": "Find 2-3 real Indian small-business websites (any industry) that bury pricing/contact info behind WhatsApp chats; screenshot the friction points for reference only — do not name the businesses.",
-    "analysis": "Compare the rejected contrast hook (\"night replying vs night relaxing\") with the published comparison hook (\"10 WhatsApp messages vs mobile data test\"). Note: comparison got pending, contrast got rejected. Use contrast but make the pain concrete, not lifestyle.",
-    "writer": "Write a contrast post: left side = business owner typing same price/timing replies on WhatsApp at 10 PM; right side = same owner reading a book while the website answers automatically. No niche names. End with: \"Pay after you approve the site. DM for a quick chat on whether a site fits your business.\"",
-    "image": "Split-screen graphic: left — phone screen with 5+ WhatsApp bubbles asking \"Price?\", \"Timings?\", \"Address?\"; right — clean mobile site screen showing price, hours, map, CTA. Dark mode, code-editor accent. No logos, no brand names.",
-    "video": "Skip video today. Reel skip rate 71% means hook fails. Static image carousel performs better for website topic (learning loop: carousel 0% of reel but n=1; focus on getting the hook right first)."
+    "research": "Find 3 real Indian small-business WhatsApp screenshots (public) showing repeated basic questions (price, timing, menu) — no client data, just public examples.",
+    "analysis": "Compare skip-rate patterns: the 71% drop happens before any value appears. Map the first 3 seconds of top 3 reels vs. the 3 chatbot posts that got 0 engagement.",
+    "writer": "Write one Hinglish reel script (40-50s) opening with a 3-second visual: phone screen showing 5 identical \"Rate kya hai?\" chats. Middle: show how a chatbot replies instantly with correct info. Close: \"Pay after you approve. DM to discuss.\" No niche, no demo offer.",
+    "image": "Create a single static backup frame: split screen — left: cluttered WhatsApp with repeated questions; right: clean chat card with one accurate reply. Text overlay: \"Same answer, every time.\" No logos, no brand colors.",
+    "video": "Shoot the reel vertically: 0-3s screen recording of the 5-question stack (blur names), 3-10s typing indicator then bot reply, 10-40s quick cuts of different business types (shop, clinic, gym) getting correct answers, 40-50s text card with offer. No face, no voiceover."
   },
   "manual_tips": [
-    "Update Instagram bio to: \"Websites for small businesses across India. Pay after approval. DM for honest advice.\" (removes niches, region, timeframe, permanent free offer)",
-    "Comment on 5 posts by Indian freelancers/agencies discussing client acquisition — add value, don't pitch.",
-    "Reply to any story mentions or tags from the last 7 days; keep it conversational."
+    "Update Instagram bio to: \"Websites, AI chatbots & animated ads for small businesses across India. Pay after approval. DM for honest advice.\"",
+    "Comment thoughtfully on 5 posts from Indian freelancers/agencies discussing lead-gen or client communication pain points — no self-promo.",
+    "Reply to every story mention or tag within 2 hours; keep replies helpful, not salesy."
   ],
   "weak_signals": [
     {

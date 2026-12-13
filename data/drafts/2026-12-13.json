@@ -1,0 +1,782 @@
+{
+  "id": "2026-12-13-4292e9",
+  "date": "2026-12-13",
+  "created_at": "2026-12-13T04:55:00+00:00",
+  "status": "pending",
+  "service": "chatbot",
+  "topic": "The customer who gets their questions answered at 11 PM and stays interested vs. the customer who messages a competitor because you were asleep.",
+  "idea_id": null,
+  "problem_id": "missing-enquiries-during-non-business-ho",
+  "angle_type": "comparison",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "missing-enquiries-during-non-business-ho",
+    "angle_type": null,
+    "hook_style": "contrast"
+  },
+  "hooks": [
+    {
+      "style": "contrast",
+      "text": "Here is how AI chatbot works"
+    },
+    {
+      "style": "question",
+      "text": "Ever wonder why night messages vanish without a reply?"
+    },
+    {
+      "style": "myth",
+      "text": "Myth: Bots sound robotic. Fact: AI chats feel human."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "contrast",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Customers who message at 11 PM and receive no reply may turn to a competitor by the next morning, resulting in a lost sale.",
+        "figure": null,
+        "source": "codude.io",
+        "title": "WhatsApp Business Auto Reply Tamil: Setup Guide for SMBs CoDude Blog",
+        "url": "https://codude.io/blog/whatsapp-business-auto-reply-tamil-setup-guide-for-smbs",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "If a message sits unread until the seller wakes up, the buyer’s late‑night impulse can cool and they may have already switched to a competitor who answered at 10:42 PM.",
+        "figure": "10:42 PM",
+        "source": "replyji.in",
+        "title": "Do AI Chatbots Actually Work for Instagram and WhatsApp Selling? An Honest 2026 Guide Replyji",
+        "url": "https://replyji.in/blog/automation/do-ai-chatbots-work-for-instagram-selling",
+        "date": "2026-05-27",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Reply speed is the single biggest leak in Instagram and WhatsApp selling.",
+        "figure": null,
+        "source": "replyji.in",
+        "title": "Do AI Chatbots Actually Work for Instagram and WhatsApp Selling? An Honest 2026 Guide Replyji",
+        "url": "https://replyji.in/blog/automation/do-ai-chatbots-work-for-instagram-selling",
+        "date": "2026-05-27",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Answering inquiries instantly, within seconds, stops customers from turning to competitors and improves retention.",
+        "figure": null,
+        "source": "kipps.ai",
+        "title": "What Is Customer Retention? Strategies That Work for...",
+        "url": "https://www.kipps.ai/blog/what-is-customer-retention-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "38% of customer conversations happen after 6 PM, when most businesses are closed.",
+        "figure": "38%",
+        "source": "chatmaxima.com",
+        "title": "When Do Customers Actually Message? We Analysed 100,000+ Conversations to Find Out - ChatMaxima Blog",
+        "url": "https://chatmaxima.com/blog/when-do-customers-actually-message-we-analysed-100000-conversations-to-find-out/",
+        "date": "2025-12-15",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "The late‑evening to midnight window is the highest‑intent period for buyers, who are more deliberate at that time.",
+        "figure": null,
+        "source": "replyji.in",
+        "title": "Why You're Losing Instagram and WhatsApp Sales at Night, and How to Capture Them Replyji",
+        "url": "https://replyji.in/blog/growth/losing-instagram-sales-at-night",
+        "date": "2026-05-15",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "There is an eight‑to‑ten‑hour gap between a buyer’s night‑time question and the seller’s morning reply, causing lost sales.",
+        "figure": "eight‑to‑ten‑hour",
+        "source": "replyji.in",
+        "title": "Why You're Losing Instagram and WhatsApp Sales at Night, and How to Capture Them Replyji",
+        "url": "https://replyji.in/blog/growth/losing-instagram-sales-at-night",
+        "date": "2026-05-15",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "dropped": 1,
+    "topic": "The customer who gets their questions answered at 11 PM and stays interested vs. the customer who messages a competitor because you were asleep."
+  },
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+    "hooks": [
+      {
+        "text": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment ROAD and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "ROAD",
+      "gets": "a check of your Google result and the three things to fix",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+        "screen": "Google pe naam likhein",
+        "visual": "Search bar typing a cafe name",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Kya mila? Sirf Instagram, ya kuch bhi nahi? Ab cafe dehradun likhein. Competitor pehle dikhta hai?",
+        "screen": "Kya mila?",
+        "visual": "Search results showing a competitor first",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Instagram pe dukaan gali mein hoti hai. Main road pe aane ke liye sirf teen cheezein chahiye.",
+        "screen": "Gali vs main road",
+        "visual": "Narrow lane versus a main road with a shop",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Naam, price aur WhatsApp ka button. Bas itna.",
+        "screen": "Naam, price, WhatsApp",
+        "visual": "Three items checked off on a phone screen",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Naam",
+          "Price",
+          "WhatsApp ka button"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Website ke saath dukaan main road pe aa jati hai, jahan customer khud aata hai.",
+        "screen": "Main road pe dukaan",
+        "visual": "Shop on a busy main road with customers arriving",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ROAD and I'll set you up personally.",
+        "screen": "Comment ROAD",
+        "visual": "Comment box with the word ROAD",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "C1"
+  },
+  "script_style": "fixed-plan",
+  "structure": null,
+  "posts": {
+    "instagram": "𝗥𝗔𝗔𝗧 𝗞𝗢 𝗔𝗔𝗣 𝗦𝗢 𝗥𝗔𝗛𝗘 𝗛𝗔𝗜𝗡, 𝗚𝗥𝗔𝗛𝗔𝗞 𝗡𝗔𝗛𝗜\n→ 11 baje WhatsApp pe \"rate kya hai?\" 📱\n→ Chatbot jawab deta hai, naam number bhi le leta hai 🙂\n→ Sab enquiry ek jagah save hoti hai, lead loss kam ho sakta hai\n\n𝗝𝗔𝗪𝗔𝗕 𝗘𝗡𝗤𝗨𝗜𝗥𝗬 𝗦𝗔𝗩𝗘\n\nComment 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 aur main aapke DM mein aapke business ke liye best solution discuss karunga.\n\n#SmallBusinessIndia #WhatsAppBusiness #ChatbotIndia #SmallBiz #IndiaBusiness",
+    "linkedin": "I verify that a business is actually real before I send a single message.\n\nReaching out to inactive listings or invalid contact details leads nowhere. When contact info is broken, messages bounce and time gets wasted on both sides. Taking time to validate the basics before making contact keeps the work direct and deliberate.\n\nMy standard check is simple. I confirm that the listing is open. I test that the phone number works. I check that the website is live, and I ensure the email domain receives mail properly.\n\nDoing this upfront filters out closed locations, defunct sites, and abandoned mailboxes. It ensures that every conversation starts with an active business that can actually receive communication.\n\nWhich other checks do builders rely on before they reach out?",
+    "bluesky": "A customer messages at 11 pm asking the price. If no one replies, they may turn to a competitor. I build chatbots that answer common questions and store enquiries, helping you capture more leads while you sleep. DM CHATBOT to discuss. #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build AI chatbots that answer customer questions and save enquiries on WhatsApp, website and DMs. Quick question: what do you want customers to do when they message you, call, WhatsApp, book, or fill a form? Pricing is INR 2,999 or INR 4,999 plus INR 299/month maintenance, and you pay only after you approve the work. Prefer a short WhatsApp chat or details here?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for messaging. I help small businesses answer customer questions automatically so no enquiry is missed after hours. Quick question: is your main problem getting enquiries, replying to them at night, or keeping track of leads?"
+    },
+    {
+      "if_they_say": "I'll think about it",
+      "reply": "Of course. I can send a one-page summary: what's included, timeline, and price range. Is the hesitation budget, timing, or whether a chatbot will actually bring enquiries? If it's budget, we can start small and expand later. You pay only after you approve the work."
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black smartphone with brushed‑aluminum frame, glass front glowing electric‑cyan chat notification; phone rests on a dark wood nightstand in the upper two‑thirds, shot from an elevated eye‑level view, leaving a soft‑focus lower area for headline; cool cyan key light from left, warm amber bedside lamp casts gentle shadows, subtle rim light outlines device; charcoal blanket drapes foreground, potted succulent mid‑ground, premium deep‑navy wall with faint city lights and light haze; deep navy and charcoal palette with electric cyan accent, calm and attentive; 85mm lens at f/1.8, shallow depth of field blurs lower area, polished brushed metal and glass reflections catch fine dust motes. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-13.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "missing-enquiries-during-non-business-ho",
+      "angle_type": "contrast",
+      "style": "chat",
+      "headline": "Answered at midnight or lost to a competitor",
+      "highlight": [
+        "lost to a competitor"
+      ],
+      "sub": "They won't wait until morning.",
+      "chat": [
+        {
+          "side": "left",
+          "text": "Hi, is this still available?",
+          "time": "11:12 PM"
+        },
+        {
+          "side": "left",
+          "text": "Hello?",
+          "time": "11:40 PM"
+        },
+        {
+          "side": "left",
+          "text": "Found it elsewhere. Thanks.",
+          "time": "12:05 AM"
+        }
+      ],
+      "cta": "Comment \"CHATBOT\"",
+      "tag": "FOR EVERY SMALL BUSINESS",
+      "chat_overlay": true
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "glass-ui"
+  },
+  "carousel": {
+    "flavor": "how-it-works",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-13.jpg",
+      "data/media/2026-12-13-s2.jpg",
+      "data/media/2026-12-13-s3.jpg",
+      "data/media/2026-12-13-s4.jpg",
+      "data/media/2026-12-13-s5.jpg",
+      "data/media/2026-12-13-s6.jpg",
+      "data/media/2026-12-13-s7.jpg",
+      "data/media/2026-12-13-s8.jpg"
+    ],
+    "alts": [
+      "Here is how AI chatbot works",
+      "Slide 2 of 8: Late‑night messages stay unread, customers shift to rivals. A buyer asks at 11 PM, you’re offline, the chat stays silent. The buying mood fades and they message a competitor who replies instantly.",
+      "Slide 3 of 8: Repeated morning queries waste time and cause price mix‑ups. When the night messages pile up, you answer the same questions again in the morning, risking wrong prices and losing the chance to close the sale quickly.",
+      "Slide 4 of 8: Step 1: Connect the bot to your messaging channel. Link your WhatsApp or Instagram business account, and the chatbot begins listening to incoming messages 24 / 7.",
+      "Slide 5 of 8: Step 2: AI reads the query and replies instantly. Using natural‑language processing, the bot understands price, availability or timing questions and sends a human‑like answer within seconds.",
+      "Slide 6 of 8: Chatbot flow at a glance. Customer → Message → AI detects intent → Instant reply → Lead captured → You receive notification to follow up.",
+      "Slide 7 of 8: how AI chatbot development works. Comment CHATBOT to get the checklist.",
+      "Slide 8 of 8: Comment CHATBOT. I’ll DM you a one‑page checklist of 10 questions your bot should answer, so you can see if it fits your business."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "diagram",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Here is how AI chatbot works",
+        "body": "Your customers get instant replies, even when you sleep."
+      },
+      {
+        "role": "problem",
+        "headline": "Late‑night messages stay unread, customers shift to rivals",
+        "body": "A buyer asks at 11 PM, you’re offline, the chat stays silent. The buying mood fades and they message a competitor who replies instantly."
+      },
+      {
+        "role": "problem",
+        "headline": "Repeated morning queries waste time and cause price mix‑ups",
+        "body": "When the night messages pile up, you answer the same questions again in the morning, risking wrong prices and losing the chance to close the sale quickly."
+      },
+      {
+        "role": "solution",
+        "headline": "Step 1: Connect the bot to your messaging channel",
+        "body": "Link your WhatsApp or Instagram business account, and the chatbot begins listening to incoming messages 24 / 7."
+      },
+      {
+        "role": "solution",
+        "headline": "Step 2: AI reads the query and replies instantly",
+        "body": "Using natural‑language processing, the bot understands price, availability or timing questions and sends a human‑like answer within seconds."
+      },
+      {
+        "role": "solution",
+        "headline": "Chatbot flow at a glance",
+        "body": "Customer → Message → AI detects intent → Instant reply → Lead captured → You receive notification to follow up."
+      },
+      {
+        "role": "diagram",
+        "headline": "How AI chatbot development works",
+        "body": ""
+      },
+      {
+        "role": "cta",
+        "headline": "Comment CHATBOT",
+        "body": "I’ll DM you a one‑page checklist of 10 questions your bot should answer, so you can see if it fits your business."
+      }
+    ],
+    "scene_prompts": {
+      "2": "A matte‑black smartphone with a thin electric‑cyan edge glow rests on a dark walnut desk, two hands seen from behind hover over its screen sending a late‑night message; the phone occupies the upper 55% of the frame, leaving a dark lower area for overlay. Cool key light from the left casts a soft cyan rim on the hands, while warm amber fill adds shadows. Brushed‑steel desk strip, ceramic mug, and notes add texture; floating glass cards with cyan outlines hover, one pulsing cyan chat bubble suggesting a rival’s reply. Navy wall with neon cyan strip, blurred city lights, dust catching rim light. Palette: navy, charcoal, steel, accent cyan; mood: urgency. 85mm lens at f/1.8, depth of field keeps phone and hands sharp, background blurs, highlighting metal and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "A matte‑black tablet in the upper half glows with electric cyan as a right hand with brushed‑metal cuff lifts three translucent holographic price tags that hover and overlap, hinting at repeated queries; the hand sits just above eye level, filling the top 55% while the bottom 45% remains a calm dark space for overlay. Cool white key light from top‑left casts shadows and a cyan rim on the tags, with a neon rim outlining a navy backdrop. Foreground a charcoal desk reflects faint light; midground floating glass‑like interface cards with bars and an electric cyan floor reflection. Palette navy, charcoal, electric cyan yields a focused efficient mood. Shot with an 85mm lens at f/1.8, shallow depth of field renders crisp hand and tag details, fine dust catching the glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "An matte‑black smartphone occupies the upper 55% of the frame, its screen emitting an electric‑cyan pulse that extends as a thin line to a floating glass chat‑bubble card; a hand seen from behind taps phone’s side, fingers pale. The composition places the device and hand at eye level, leaving a dark area below for text. A left‑front key light bathes the phone in 5600 K light, while a cyan rim outlines the floating card and creates subtle shadows. The scene rests on a charcoal desk against a navy backdrop with a haze. Palette: navy, charcoal, electric cyan accent, feeling calm and organized. Shot with an 85 mm lens at f/1.8, depth of field keeps the phone sharp, the glass card and background in bokeh, with metal surfaces showing reflections in the glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "An ultra‑sleek matte‑black tablet rests in relaxed hands, its thin glass screen glowing with a soft electric‑cyan holographic reply bubble; the tablet fills the upper 55 % of the frame, seen from a slightly elevated eye‑level angle, while the lower 45 % stays calm and dark for a text overlay. Cool key light from the left front casts a subtle cyan rim around the hands and tablet, with soft shadows fading behind. A brushed‑metal desk reflects faint light; behind, floating glass‑like interface cards hover, their blank bars and glowing line icons suggesting AI processing against a deep navy wall with a faint neon strip. Palette: deep navy with electric‑cyan accent, evoking relief and organized confidence. Shot with an 85 mm lens at f/1.8, shallow depth of field renders tactile glass and metal textures. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "Two hands lift a glass card edged in electric cyan, the card showing faint line icons of a user, message, AI brain, reply, lead capture and notification, resting on a matte black surface; the hands and nearest card fill the upper 55 % of the frame, seen from an eye‑level angle, leaving the lower 45 % as a dark area; key light at 5600 K bathes the scene, rim‑lighting each floating card with cyan and casting shadows; foreground a steel desk with glossy reflection, midground an arc of floating glass cards linked by thin cyan lines, background navy with haze; palette navy, charcoal, steel with cyan accent conveys calm confidence; shot with an 85 mm lens at f/1.8, shallow depth of field keeps the hands and nearest card sharp, glass glistening, metal tactile. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "question",
+  "linkedin_topic": "verify-leads",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Absolute outcome claim 'koi lead nahi khohti' in Instagram post",
+      "Offering a free checklist in Instagram post, which is not allowed",
+      "Absolute outcome claim 'nothing is missed while you sleep' in Bluesky post"
+    ],
+    "revised": {
+      "instagram": "**RAAT KO AAP SO RAHE HAIN, GRAHAK NAHI**\n→ 11 baje WhatsApp pe \"rate kya hai?\" 📱\n→ Chatbot jawab deta hai, naam number bhi le leta hai 🙂\n→ Sab enquiry ek jagah save hoti hai, lead loss kam ho sakta hai\n\n**JAWAB ENQUIRY SAVE**\n\nComment **CHATBOT** aur main aapke DM mein aapke business ke liye best solution discuss karunga.\n\n#SmallBusinessIndia #WhatsAppBusiness #ChatbotIndia #SmallBiz #IndiaBusiness",
+      "bluesky": "A customer messages at 11 pm asking the price. If no one replies, they may turn to a competitor. I build chatbots that answer common questions and store enquiries, helping you capture more leads while you sleep. DM CHATBOT to discuss. #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "WhatsApp Business Auto Reply Tamil: Setup Guide for SMBs CoDude Blog",
+      "url": "https://codude.io/blog/whatsapp-business-auto-reply-tamil-setup-guide-for-smbs",
+      "domain": "codude.io",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Do AI Chatbots Actually Work for Instagram and WhatsApp Selling? An Honest 2026 Guide Replyji",
+      "url": "https://replyji.in/blog/automation/do-ai-chatbots-work-for-instagram-selling",
+      "domain": "replyji.in",
+      "date": "2026-05-27",
+      "provider": "exa"
+    },
+    {
+      "title": "What Is Customer Retention? Strategies That Work for...",
+      "url": "https://www.kipps.ai/blog/what-is-customer-retention-guide",
+      "domain": "kipps.ai",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Why You're Losing Instagram and WhatsApp Sales at Night, and How to Capture Them Replyji",
+      "url": "https://replyji.in/blog/growth/losing-instagram-sales-at-night",
+      "domain": "replyji.in",
+      "date": "2026-05-15",
+      "provider": "exa"
+    },
+    {
+      "title": "How Businesses Lose Sales by Missing Customer Messages — and How to Fix It Thikaa",
+      "url": "https://thikaa.com/blog/missed-customer-messages?lang=en",
+      "domain": "thikaa.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "11 pm leads lost on WhatsApp OptimalAgents.ai",
+      "url": "https://optimalagents.ai/blog/11-pm-leads-why-small-businesses-lose-customers-on-whatsapp",
+      "domain": "optimalagents.ai",
+      "date": "2026-12-04",
+      "provider": "exa"
+    },
+    {
+      "title": "Business Messaging Statistics 2026: 30+ Data-Driven Insights That Prove Customers Prefer Chat Over Calls - ChatMaxima Blog",
+      "url": "https://chatmaxima.com/blog/business-messaging-statistics-2026",
+      "domain": "chatmaxima.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "When Do Customers Actually Message? We Analysed 100,000+ Conversations to Find Out - ChatMaxima Blog",
+      "url": "https://chatmaxima.com/blog/when-do-customers-actually-message-we-analysed-100000-conversations-to-find-out/",
+      "domain": "chatmaxima.com",
+      "date": "2025-12-15",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 4,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 362.0,
+        "reach_p50": 719.0,
+        "reach_p90": 1557.0,
+        "risk": "high",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'medium', 'description': 'The copy is written primarily in Hindi, which may aliena",
+          "{'category': 'tone-deafness', 'severity': 'high', 'description': \"The message states that the chatbot collects a user's "
+        ],
+        "dims": {
+          "humor": 4.0,
+          "curiosity": 5.0,
+          "educational": 4.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 5.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 345,
+            "share": 4,
+            "reply": 2,
+            "like": 3
+          },
+          "engagement_rate": 0.0254,
+          "by_role": {
+            "public": {
+              "n": 9,
+              "avg_sentiment": 0.561,
+              "share_rate": 0.444
+            }
+          },
+          "cascade_size": 5,
+          "r_effective": 1.6667,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 21,
+          "reach_fraction": 0.0345,
+          "r_effective": 0.9083,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.7
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.7
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.7
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 6.3,
+        "breakout_probability": 0.0,
+        "reach_p10": 293.0,
+        "reach_p50": 580.0,
+        "reach_p90": 1223.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'low', 'description': \"The term 'builders' may be perceived as exclusive to a spec"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 7.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 3.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 364,
+            "share": 2,
+            "like": 1,
+            "dislike": 1
+          },
+          "engagement_rate": 0.0109,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.42,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.3,
+        "breakout_probability": 0.0,
+        "reach_p10": 207.0,
+        "reach_p50": 425.0,
+        "reach_p90": 914.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 7.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 370,
+            "share": 1,
+            "like": 1,
+            "reply": 1
+          },
+          "engagement_rate": 0.008,
+          "by_role": {
+            "public": {
+              "n": 3,
+              "avg_sentiment": 0.823,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "question",
+          "p_beats_chosen": 0.02,
+          "lift_pct": -8.1,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "myth",
+          "p_beats_chosen": 0.85,
+          "lift_pct": 3.3,
+          "decisive": true
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace the free checklist offer with a DM CHATBOT short-conversation call-to-action (e.g., 'DM CHATBOT for a quick chat')",
+      "linkedin: Open with 'Freelancers, Agencies, Anyone selling a service' instead of addressing 'builders'",
+      "linkedin: Add a DM line with a keyword (e.g., 'DM LEADS to discuss') and include broad hashtags #FreelanceIndia #LeadGeneration #GetClients #SmallBusinessIndia",
+      "linkedin: Rewrite the first line as a capital hook that states the verification benefit"
+    ],
+    "before": {
+      "instagram": 1.9,
+      "linkedin": 11.3,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 6.3,
+      "bluesky": 10.3
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "google:gemini-3.8-flash"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4929, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 886, Requ"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8198, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8218, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8283, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3550, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3125, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3285, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7956, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.8,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7981, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9625, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4615, Req"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+    "hooks": [
+      {
+        "text": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment ROAD and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "ROAD",
+      "gets": "a check of your Google result and the three things to fix",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek kaam karein. Abhi Google pe apne cafe ka naam likhein.",
+        "screen": "Google pe naam likhein",
+        "visual": "Search bar typing a cafe name",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Kya mila? Sirf Instagram, ya kuch bhi nahi? Ab cafe dehradun likhein. Competitor pehle dikhta hai?",
+        "screen": "Kya mila?",
+        "visual": "Search results showing a competitor first",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Instagram pe dukaan gali mein hoti hai. Main road pe aane ke liye sirf teen cheezein chahiye.",
+        "screen": "Gali vs main road",
+        "visual": "Narrow lane versus a main road with a shop",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Naam, price aur WhatsApp ka button. Bas itna.",
+        "screen": "Naam, price, WhatsApp",
+        "visual": "Three items checked off on a phone screen",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Naam",
+          "Price",
+          "WhatsApp ka button"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Website ke saath dukaan main road pe aa jati hai, jahan customer khud aata hai.",
+        "screen": "Main road pe dukaan",
+        "visual": "Shop on a busy main road with customers arriving",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ROAD and I'll set you up personally.",
+        "screen": "Comment ROAD",
+        "visual": "Comment box with the word ROAD",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "C1"
+  },
+  "service": "website"
+}

@@ -383,5 +383,12 @@
     "topic": "The difference between a night spent replying to 'Price please?' on WhatsApp vs. a night spent actually relaxing.",
     "hook_style": "contrast",
     "status": "rejected"
+  },
+  {
+    "date": "2026-12-12",
+    "service": "website",
+    "topic": "One owner is digging through old WhatsApp chats to find a price they quoted yesterday, while another just points to a single link.",
+    "hook_style": "contrast",
+    "status": "published"
   }
 ]

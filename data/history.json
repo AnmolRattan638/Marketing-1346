@@ -390,5 +390,12 @@
     "topic": "One owner is digging through old WhatsApp chats to find a price they quoted yesterday, while another just points to a single link.",
     "hook_style": "contrast",
     "status": "published"
+  },
+  {
+    "date": "2026-12-13",
+    "service": "chatbot",
+    "topic": "The customer who gets their questions answered at 11 PM and stays interested vs. the customer who messages a competitor because you were asleep.",
+    "hook_style": "contrast",
+    "status": "published"
   }
 ]

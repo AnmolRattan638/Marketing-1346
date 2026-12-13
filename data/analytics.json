@@ -1,6 +1,107 @@
 {
   "posts": [
     {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4jkudpgvi2s",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4jkudpgvi2s",
+      "published_at": "2026-12-13T04:17:34.659712+00:00",
+      "text": "Do you dig old chats when customers ask prices? Typing the same rate again at 10 PM is tiring. One website link shows your services and pricing to anyone who as",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-12",
+        "service": "website",
+        "hook_style": "contrast",
+        "topic": "One owner is digging through old WhatsApp chats to find a price they quoted yesterday, while another just points to a single link."
+      }
+    },
+    {
+      "platform": "instagram",
+      "id": "18122956357788485",
+      "url": "https://www.instagram.com/stories/ardesignstech/4050661045132555186",
+      "published_at": "2026-12-12T17:27:24.000Z",
+      "text": "",
+      "format": "video",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1,
+        "reach": null,
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "17884024854632959",
+      "url": "https://www.instagram.com/reel/Dg21GmxJuwC/",
+      "published_at": "2026-12-12T17:27:21.000Z",
+      "text": "AAP SOCHTE HO INSTAGRAM PAGE KAAFI HAI? ASAL MEIN, WO KIRAYE KI GALI HAI.\n\n→ Customer aapke salon ka naam Google karta hai. Result mein sirf Instagram aata hai.",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 32,
+        "reach": 34,
+        "views": 32,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 93.8,
+        "avg_watch_s": 2.371,
+        "duration_s": 35
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18666876760047729",
+      "url": "https://www.instagram.com/reel/Dg14tJtBYkJ/",
+      "published_at": "2026-12-12T08:39:02.000Z",
+      "text": "AAP SOCHTE HO INSTAGRAM PAGE KAAFI HAI? ASAL MEIN, WO KIRAYE KI GALI HAI.\n\n→ Customer aapke salon ka naam Google karta hai. Result mein sirf Instagram aata hai.",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 141,
+        "reach": 122,
+        "views": 141,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 82.2,
+        "avg_watch_s": 2.86,
+        "duration_s": 35
+      },
+      "matched": null
+    },
+    {
       "platform": "instagram",
       "id": "18475026289186917",
       "url": "https://www.instagram.com/p/DgzINM1iBbP/",
@@ -101,7 +202,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 88.9,
-        "avg_watch_s": 6.078,
+        "avg_watch_s": 5.65,
         "duration_s": 44
       },
       "matched": null
@@ -3123,35 +3224,6 @@
         "hook_style": "question",
         "topic": "Your customers ask the same 5 questions every day. Your phone doesn't."
       }
-    },
-    {
-      "platform": "bluesky",
-      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3mxjss7vrzj2i",
-      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3mxjss7vrzj2i",
-      "published_at": "2026-10-10T15:33:38.747010+00:00",
-      "text": "A Google Maps listing gets a homestay noticed, but without a website link, guests hesitate and move on. Built a clean mobile demo concept with a direct WhatsApp",
-      "format": "text",
-      "source": "bluesky",
-      "metrics": {
-        "impressions": null,
-        "reach": null,
-        "views": null,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": null,
-        "clicks": null,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-10",
-        "service": "website",
-        "hook_style": "Myth Bust",
-        "topic": "The 'Missing Website' Trust Gap"
-      }
     }
   ],
   "accounts": {
@@ -3166,7 +3238,7 @@
     "bluesky": {
       "followers": 1,
       "following": 2,
-      "posts": 51
+      "posts": 52
     }
   },
   "coverage": {
@@ -3683,9 +3755,17 @@
         "linkedin": 87,
         "bluesky": 1
       }
+    },
+    {
+      "date": "2026-12-13",
+      "followers": {
+        "instagram": 5,
+        "linkedin": 87,
+        "bluesky": 1
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-12T09:37:07+00:00"
+  "updated_at": "2026-12-13T04:28:45+00:00"
 }

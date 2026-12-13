@@ -3949,7 +3949,85 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-12-10|instagram": {
+      "date": "2026-12-10",
+      "platform": "instagram",
+      "service": "chatbot",
+      "problem_id": "inconsistent-information-given-to-custom",
+      "angle_type": null,
+      "hook_style": "top3",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "network",
+      "carousel_flavor": "self-test-signs",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-11T00:43:34.000Z",
+      "url": "https://www.instagram.com/p/Dgyd_ExAjCh/",
+      "snap": {
+        "48h": {
+          "age_h": 51.8,
+          "source": "zernio",
+          "impressions": 2,
+          "reach": 1,
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 2,
+        "reach": 1,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-10|bluesky": {
+      "date": "2026-12-10",
+      "platform": "bluesky",
+      "service": "chatbot",
+      "problem_id": "inconsistent-information-given-to-custom",
+      "angle_type": null,
+      "hook_style": "top3",
+      "format": "text",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "network",
+      "carousel_flavor": "self-test-signs",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-11T00:43:30.214889+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4e5xp6ihl2l",
+      "snap": {
+        "48h": {
+          "age_h": 51.8,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-12-11T15:09:04+00:00"
+  "updated_at": "2026-12-13T04:28:48+00:00"
 }

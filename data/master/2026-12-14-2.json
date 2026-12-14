@@ -1,0 +1,80 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Aap sochte ho abhi cafe chhota hai, website baad mein? Asal mein, website se hi business bada hota hai.",
+    "hooks": [
+      {
+        "text": "Aap sochte ho abhi cafe chhota hai, website baad mein? Asal mein, website se hi business bada hota hai.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment START and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "START",
+      "gets": "which of the three to build first for your cafe",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Aap sochte ho abhi cafe chhota hai, website baad mein? Asal mein, website se hi business bada hota hai.",
+        "screen": "Website baad mein?",
+        "visual": "A small cafe counter with a to-do list, website unchecked",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Aaj kisi ne Google pe dehradun cafe search kiya. Aapka naam nahi aaya.",
+        "screen": "Aapka naam nahi aaya",
+        "visual": "Google search for dehradun cafe, results without the cafe",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Bada hone ka wait mat karo. Shuru karne ke liye badi website nahi chahiye, bas teen cheezein.",
+        "screen": "Sirf teen cheezein",
+        "visual": "Three empty numbered slots appearing",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehli cheez, menu aur price ek jagah, saaf. Doosri, WhatsApp pe order ka ek click.",
+        "screen": "Menu + price, WhatsApp",
+        "visual": "Phone showing a clean menu and a WhatsApp order button",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Menu aur price ek jagah, saaf",
+          "WhatsApp pe order ka ek click"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Teesri cheez, asli photos aur asli reviews. Isse customer ko bharosa aata hai.",
+        "screen": "Asli photos, asli reviews",
+        "visual": "Phone showing real photos and five-star reviews",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment START and I'll set you up personally.",
+        "screen": "Comment START",
+        "visual": "Comment box with the word START",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "A2"
+  },
+  "service": "website",
+  "slot": "2"
+}

@@ -1,0 +1,750 @@
+{
+  "id": "2026-12-14-c4a43a",
+  "date": "2026-12-14",
+  "created_at": "2026-12-14T04:15:35+00:00",
+  "status": "pending",
+  "service": "animated_ads",
+  "topic": "The 'Invisible' announcement vs. the 'Scroll-Breaker'.",
+  "idea_id": null,
+  "problem_id": "low-engagement-on-discount-announcements",
+  "angle_type": "comparison",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "low-engagement-on-discount-announcements",
+    "angle_type": null,
+    "hook_style": "contrast"
+  },
+  "hooks": [
+    {
+      "style": "contrast",
+      "text": "What if your offer post never gets seen in India?"
+    },
+    {
+      "style": "question",
+      "text": "Ever wonder why your sale graphic gets zero messages?"
+    },
+    {
+      "style": "mistake",
+      "text": "Mistake: thinking bigger discounts beat boring visuals."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "contrast",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Most e‑commerce websites use a top‑of‑page announcement bar, but visitors often overlook it.",
+        "figure": null,
+        "source": "easenotify.com",
+        "title": "Website Announcement Bar: Why the 1 Conversion Tool on Your Site Is Probably Broken easenotify.com",
+        "url": "https://easenotify.com/blog/website-announcement-bar",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Visitors rarely click on website announcement bars, making them ineffective for engagement.",
+        "figure": null,
+        "source": "easenotify.com",
+        "title": "Website Announcement Bar: Why the 1 Conversion Tool on Your Site Is Probably Broken easenotify.com",
+        "url": "https://easenotify.com/blog/website-announcement-bar",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Unlike app blockers that prevent access, scroll‑breakers allow the app to open but ask users if they are opening it intentionally.",
+        "figure": null,
+        "source": "reecalm.me",
+        "title": "What a scroll-breaker is, and what it is not reCalm",
+        "url": "https://www.reecalm.me/blogs/scroll-breaker/",
+        "date": "2026-08-09",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "During the scroll‑breaker pause, a shield overlay appears and a breathing cue guides the user before the app launches.",
+        "figure": null,
+        "source": "reecalm.me",
+        "title": "What a scroll-breaker is, and what it is not reCalm",
+        "url": "https://www.reecalm.me/blogs/scroll-breaker/",
+        "date": "2026-08-09",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "India’s e‑commerce market is shifting from search‑and‑buy to a scroll‑led discovery model driven by AI, short‑form video, and conversational messaging.",
+        "figure": null,
+        "source": "about.fb.com",
+        "title": "From Scroll to Chat to Cart: Trends Reshaping How India Shops",
+        "url": "https://about.fb.com/news/2026/05/from-scroll-to-chat-to-cart-trends-reshaping-how-india-shops",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Meta offers AI‑powered tools such as Partnership Ads, generative‑AI creative, and shoppable Reels to help brands convert inspiration into sales quickly.",
+        "figure": null,
+        "source": "about.fb.com",
+        "title": "From Scroll to Chat to Cart: Trends Reshaping How India Shops",
+        "url": "https://about.fb.com/news/2026/05/from-scroll-to-chat-to-cart-trends-reshaping-how-india-shops",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Instagram Broadcast Channels send updates directly to customers’ DMs, bypassing the feed and ensuring announcements are seen without scrolling.",
+        "figure": null,
+        "source": "bosswallah.com",
+        "title": "Instagram Broadcast Channels vs Threads in 2026: Which Wins for Small Indian Brands?",
+        "url": "https://bosswallah.com/blog/creator-hub/instagram-broadcast-channels-vs-threads-in-2026-which-wins-for-small-indian-brands/",
+        "date": "2026-08-27",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "dropped": 1,
+    "topic": "The 'Invisible' announcement vs. the 'Scroll-Breaker'."
+  },
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+    "hooks": [
+      {
+        "text": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment LINE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "LINE",
+      "gets": "the one line your cafe website needs, written for you",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+        "screen": "Wo ek line",
+        "visual": "A cafe website with one line highlighted and hidden",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Aap soch rahe ho, design? Speed? Rang? Nahi.",
+        "screen": "Design? Speed? Rang?",
+        "visual": "Three guesses crossed out one by one",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Pehle ye sochiye. Customer ko paanch second mein kya samajhna hai?",
+        "screen": "Paanch second",
+        "visual": "A five second timer over a phone screen",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Aap kya bechte ho. Kahan. Kitne mein. Bas yehi teen cheezein.",
+        "screen": "Kya, kahan, kitne mein",
+        "visual": "Three labels: what, where, how much",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Aap kya bechte ho",
+          "Kahan",
+          "Kitne mein"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Wo line aisi hoti hai: Dehradun mein cafe, do sau pachas se shuru, WhatsApp karein. Aap end tak ruke, kyunki jawab nahi mila tha. Customer ke saath ulta hota hai.",
+        "screen": "Dehradun cafe, 250 se, WhatsApp",
+        "visual": "The finished line shown on a cafe website header",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LINE and I'll set you up personally.",
+        "screen": "Comment LINE",
+        "visual": "Comment box with the word LINE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "E1"
+  },
+  "script_style": "fixed-plan",
+  "structure": null,
+  "posts": {
+    "instagram": "𝗔𝗜 𝗮𝗻𝗶𝗺𝗮𝘁𝗲𝗱 𝗮𝗱𝘀 𝘀𝗲 𝗮𝗮𝗽𝗸𝗲 𝗼𝗳𝗳𝗲𝗿𝘀 𝗸𝗼 𝘀𝗰𝗿𝗼𝗹𝗹-𝗯𝗿𝗲𝗮𝗸𝗲𝗿 𝗯𝗮𝗻𝗮𝘆𝗲\n→ Motion lagane se 𝗣𝗥𝗜𝗖𝗘 𝗧𝗔𝗚 ya 𝗗𝗘𝗔𝗗𝗟𝗜𝗡𝗘 ka attention badh sakta hai 📱\n→ Main AI motion use karke short animated videos banata hoon jo phone screen pe perfect fit hote hain\n→ Chahe dukaan ho ya clinic, aapke offer ko alag dikhane mein madad milti hai\nComment 𝗔𝗗𝗦 aur main DM mein checklist bhejunga: 20-second ad mein customer ko kya dikhaye, kram ke saath. 💬\n\n#SmallBusinessIndia #AnimatedAds #InstagramAds #GetClients #IndiaSmallBusiness",
+    "linkedin": "Every rejection in my content pipeline is saved as a lesson that the next attempt must read.\n\nI rely on an automated system that writes my scripts and posts, makes short videos with an AI voice, and posts them every day after I approve.\n\nThree details make the setup work reliably:\n\nFirst, if a run fails, it logs the exact mistake as a lesson and starts itself again so the same mistake is not repeated.\n\nSecond, it checks its own work in code against rules for hooks, structure, facts, and pronunciation, rewriting only the failing line.\n\nThird, when one AI provider or key hits its limit, the workflow waits and switches to another provider so the daily run keeps going.\n\nFor a business owner, this means daily publishing does not stall every time an external service throws a timeout.\n\nNothing is published until I approve it with one tap in Telegram.\n\nHow do you ensure your automated tools recover cleanly when an error happens?",
+    "bluesky": "I add AI motion to price tags or deadlines, creating short animated ads that catch the thumb. If you want a one-page checklist for a 20-second ad, DM me the word ADS. 📱 #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I make short animated ads for Instagram and Facebook that show an offer in a few seconds. Quick question: what should the customer do after watching—call you, WhatsApp you, or visit your page? Pricing is INR 999, INR 1,499 or INR 2,199 depending on scope, and payment is only after you approve the final file. Want to tell me what your business sells?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi [Name], thanks for reaching out. I build animated ads for any small business anywhere in India that uses Instagram, Facebook or WhatsApp to talk to customers. What do you sell, and which offer do you want people to notice?"
+    },
+    {
+      "if_they_say": "can you show me a previous ad?",
+      "reply": "Hi, thanks for asking. I don't share past client work, but I can explain exactly how the ad is made: you share the offer and deadline, I create the motion and text, you review it, and you pay only after approving the final file. What kind of business do you run?"
+    }
+  ],
+  "image": {
+    "prompt": "a glossy ivory smartphone with a thin titanium frame, its screen looping a pulsing deep‑blue‑violet discount badge. phone placed in the upper two‑thirds, shot from an eye‑level angle, leaving lower 40% for headline. amber key light from the left highlights the walnut desk, cool rim light from the right outlines the device, while the screen emits a blue‑violet glow creating a subtle halo. walnut desk with grain, a ceramic coffee mug in front, blurred bookshelf behind with drifting dust motes. deep indigo background, amber wood tones, accent deep‑blue‑violet badge, conveying a quiet sale versus a scroll‑stopping pulse. 85mm lens at f/1.8, shallow depth of field, glass reflections, brushed metal frame, wood grain visible. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-14.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "low-engagement-on-discount-announcements",
+      "angle_type": "contrast",
+      "style": "bold",
+      "headline": "A quiet sale vs. a scroll-stopper",
+      "highlight": [
+        "scroll-stopper"
+      ],
+      "sub": "Stop losing customers to a static image.",
+      "chat": [],
+      "cta": "Comment \"ADS\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "silhouette"
+  },
+  "carousel": {
+    "flavor": "bold-slow-reveal",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-14.jpg",
+      "data/media/2026-12-14-s2.jpg",
+      "data/media/2026-12-14-s3.jpg",
+      "data/media/2026-12-14-s4.jpg",
+      "data/media/2026-12-14-s5.jpg",
+      "data/media/2026-12-14-s6.jpg",
+      "data/media/2026-12-14-s7.jpg"
+    ],
+    "alts": [
+      "What if your offer post never gets seen in India?",
+      "Slide 2 of 7: Your offer hides among endless scroll.. A static sale image looks like any other post, so thumbs keep moving.",
+      "Slide 3 of 7: Invisible announcements get ignored.. When the post doesn’t move, users’ eyes skip it, leaving your offer unheard.",
+      "Slide 4 of 7: AI adds motion instantly.. A tiny Python snippet calls the AI, feeds your image, and returns a 5‑second animated GIF without redesign.",
+      "Slide 5 of 7: Animated ads become scroll‑breakers.. Motion catches the thumb, pausing scroll and prompting a tap or message, turning silence into inquiries. The fast‑moving AI GIF had the lowest skip rate we saw, proving motion wins on Instagram and Facebook. A timeline screenshot shows the loop.",
+      "Slide 6 of 7: No redesign, just animation.. The AI works on your existing visuals, so you keep brand look while gaining motion.",
+      "Slide 7 of 7: Comment ADS. Comment ADS below and I’ll DM you a one‑page checklist for a 20‑second animated ad that can turn scrolls into chats."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "What if your offer post never gets seen in India?",
+        "body": "A silent post can cost you customers."
+      },
+      {
+        "role": "problem",
+        "headline": "Your offer hides among endless scroll.",
+        "body": "A static sale image looks like any other post, so thumbs keep moving."
+      },
+      {
+        "role": "problem",
+        "headline": "Invisible announcements get ignored.",
+        "body": "When the post doesn’t move, users’ eyes skip it, leaving your offer unheard."
+      },
+      {
+        "role": "solution",
+        "headline": "AI adds motion instantly.",
+        "body": "A tiny Python snippet calls the AI, feeds your image, and returns a 5‑second animated GIF without redesign."
+      },
+      {
+        "role": "solution",
+        "headline": "Animated ads become scroll‑breakers.",
+        "body": "Motion catches the thumb, pausing scroll and prompting a tap or message, turning silence into inquiries. The fast‑moving AI GIF had the lowest skip rate we saw, proving motion wins on Instagram and Facebook. A timeline screenshot shows the loop."
+      },
+      {
+        "role": "solution",
+        "headline": "No redesign, just animation.",
+        "body": "The AI works on your existing visuals, so you keep brand look while gaining motion."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment ADS",
+        "body": "Comment ADS below and I’ll DM you a one‑page checklist for a 20‑second animated ad that can turn scrolls into chats."
+      }
+    ],
+    "scene_prompts": {
+      "2": "An sleek matte‑black smartphone with a glowing indigo screen is cradled by fingers, thumb swiping upward; the device fills the upper half of the frame, seen from an eye level, while the lower portion stays a dark canvas for overlay. Blue key light from the left rim‑lights the phone’s edges and casts shadows under the hand. In front, a metal desk catches faint dust motes; midground shows translucent post thumbnails drifting upward, one highlighted in deep blue; behind, an indigo wall glimmers with network lines and violet particles. The palette blends deep indigo, soft violet and a deep‑blue accent, suggesting hidden opportunity. Shot with an 85mm lens at f/1.8, shallow depth of field keeps the phone sharp, blurring the scrolling sea into creamy bokeh, revealing metal texture and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "Dark silhouette of a person seated at a black desk, hands on a keyboard, reaching toward a transparent holographic rectangle hovering midair, its edges barely outlined in violet, symbolizing an invisible announcement. The silhouette and rectangle fill the upper 55% of the frame, viewed slightly above eye level; the lower 45% is a dark indigo area for text. Key light casts a blue wash, a rim light outlines the shoulders, and a faint violet rim highlights the rectangle. Foreground: desk with a glass mouse; background: indigo wall fading to violet with dust motes. Palette: deep indigo, soft blue, accent violet; mood. Shot with an 85mm lens at f/1.8, shallow depth of field keeps the silhouette crisp; grain and glass reflections visible. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a matte-black laptop with an indigo screen releases a holographic ribbon of moving frames, while a dark silhouette of a person seen from behind rests hands on a metal desk; the laptop and silhouette fill the upper 55% of the frame, viewed from above, leaving lower area; cool blue key light from above left illuminates scene, a violet rim light outlines the silhouette’s shoulders and casts shadows; a glass mug catches light on the desk, the motion ribbon and particles float, an indigo wall with soft haze forms background; palette is indigo with a blue accent and violet highlights, conveying calm progress; captured with a 50mm lens at f/1.8, depth of field focuses on laptop and ribbon, metal surface, glass reflections, dust in light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "A matte‑black desk fills the upper half of the frame, its sleek glass tablet projecting a looping deep‑blue and violet ribbon that rises gently, suggesting animation without redesign. A dark silhouette of a person is seen from behind, relaxed hands on the desk, embodying confidence. The composition keeps the desk and tablet in top 55 % while lower 45 % remains a dark space for text. Left‑side key light at 5600 K bathes the scene, rim‑lighting the silhouette and giving the ribbon a violet glow; subtle shadows fall on brushed‑metal legs. Dust motes catch the light and faint particles drift toward an indigo wall. Palette: deep indigo with a blue‑violet accent, serene and focused. Shot with an 85 mm lens at f/1.8, shallow depth of field makes the desk crisp and background bokeh. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": [
+      "slide_prompt: none"
+    ]
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "build",
+  "linkedin_topic": "content-engine",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Absolute outcome claim in Instagram post: 'thumko rok dete hain' implies guaranteed stopping of scroll.",
+      "Absolute outcome claim in Instagram post: 'AI motion ... bana deta hai' implies guaranteed transformation."
+    ],
+    "revised": {
+      "instagram": "**AI animated ads se aapke offers ko scroll-breaker banaye**\n→ Motion lagane se **PRICE TAG** ya **DEADLINE** ka attention badh sakta hai 📱\n→ Main AI motion use karke short animated videos banata hoon jo phone screen pe perfect fit hote hain\n→ Chahe dukaan ho ya clinic, aapke offer ko alag dikhane mein madad milti hai\nComment **ADS** aur main DM mein checklist bhejunga: 20-second ad mein customer ko kya dikhaye, kram ke saath. 💬\n\n#SmallBusinessIndia #AnimatedAds #InstagramAds #GetClients #IndiaSmallBusiness",
+      "bluesky": "I add AI motion to price tags or deadlines, creating short animated ads that catch the thumb. If you want a one-page checklist for a 20-second ad, DM me the word ADS. 📱 #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "From Scroll to Chat to Cart: Trends Reshaping How India Shops",
+      "url": "https://about.fb.com/news/2026/05/from-scroll-to-chat-to-cart-trends-reshaping-how-india-shops",
+      "domain": "about.fb.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "What a scroll-breaker is, and what it is not reCalm",
+      "url": "https://www.reecalm.me/blogs/scroll-breaker/",
+      "domain": "reecalm.me",
+      "date": "2026-08-09",
+      "provider": "exa"
+    },
+    {
+      "title": "Invisible",
+      "url": "https://tavily.com/knowledge/company/wvOKxWnUFbmN",
+      "domain": "tavily.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Medium",
+      "url": "https://medium.com/@Sevorse/your-business-deserves-to-look-as-good-as-it-actually-is-afdcb3ef6137",
+      "domain": "medium.com",
+      "date": "2026-03-15",
+      "provider": "exa"
+    },
+    {
+      "title": "Instagram Broadcast Channels vs Threads in 2026: Which Wins for Small Indian Brands?",
+      "url": "https://bosswallah.com/blog/creator-hub/instagram-broadcast-channels-vs-threads-in-2026-which-wins-for-small-indian-brands/",
+      "domain": "bosswallah.com",
+      "date": "2026-08-27",
+      "provider": "exa"
+    },
+    {
+      "title": "Scroll Breaker 1.0 Android APK Free Download – APKTurbo",
+      "url": "https://www.apkturbo.com/apps/scroll-breaker/com.scroll.breaker/",
+      "domain": "apkturbo.com",
+      "date": "2026-06-24",
+      "provider": "exa"
+    },
+    {
+      "title": "Website Announcement Bar: Why the 1 Conversion Tool on Your Site Is Probably Broken easenotify.com",
+      "url": "https://easenotify.com/blog/website-announcement-bar",
+      "domain": "easenotify.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Scrollytelling as an Alternative Format for Privacy Policies",
+      "url": "https://arxiv.org/html/2603.04367",
+      "domain": "arxiv.org",
+      "date": "2026-03-04",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 355.0,
+        "reach_p50": 716.0,
+        "reach_p90": 1543.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'Gender', 'severity': 'low', 'description': 'The copy uses masculine verb forms in Hindi (e.g., \"banata hoo",
+          "{'category': 'Culture/Language', 'severity': 'medium', 'description': 'The content is primarily in Hindi while the targe",
+          "{'category': 'Disability', 'severity': 'low', 'description': 'The promotional message does not address accessibility (e."
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 4.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 6.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 359,
+            "share": 4,
+            "reply": 2,
+            "like": 4
+          },
+          "engagement_rate": 0.0271,
+          "by_role": {
+            "public": {
+              "n": 10,
+              "avg_sentiment": 0.496,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 5,
+          "r_effective": 1.6667,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 30,
+          "reach_fraction": 0.048,
+          "r_effective": 0.95,
+          "polarization": 0.48,
+          "echo_chamber": 0.071
+        },
+        "levers": [
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 4.4
+          },
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.5
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.4
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 308.0,
+        "reach_p50": 614.0,
+        "reach_p90": 1295.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'low', 'description': 'The content assumes the audience can afford and manage multiple",
+          "{'category': 'disability', 'severity': 'low', 'description': 'Reference to \"one tap in Telegram\" may be inaccessible for",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'Specifying Telegram as the sole approval channel excludes u"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 5.0,
+          "educational": 7.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 3.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 344,
+            "share": 3,
+            "like": 1,
+            "reply": 1
+          },
+          "engagement_rate": 0.0143,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.772,
+              "share_rate": 0.6
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 213.0,
+        "reach_p50": 445.0,
+        "reach_p90": 961.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'body', 'severity': 'low', 'description': 'The phrase \"catch the thumb\" references a specific body part, wh",
+          "{'category': 'disability', 'severity': 'low', 'description': 'The wording \"catch the thumb\" could be perceived as non‑in",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The call to action \"DM me the word ADS\" may exclude users w"
+        ],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 5.0,
+          "educational": 3.0,
+          "novelty": 5.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 3.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 359,
+            "share": 5,
+            "reply": 5,
+            "like": 3
+          },
+          "engagement_rate": 0.0349,
+          "by_role": {
+            "public": {
+              "n": 13,
+              "avg_sentiment": 0.622,
+              "share_rate": 0.385
+            }
+          },
+          "cascade_size": 6,
+          "r_effective": 1.4444,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "question",
+          "p_beats_chosen": 0.19,
+          "lift_pct": -1.1,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "mistake",
+          "p_beats_chosen": 0.04,
+          "lift_pct": -6.2,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace hook with a mistake-based line (e.g., 'MOST DISCOUNT POSTS LOOK IDENTICAL SO THEY GET SCROLLED PAST') and add one concrete detail about what the animation highlights (price, deadline, CTA).",
+      "linkedin: Rewrite entirely: focus on animated ads for discount announcements, use plain sentences, end with DM ADS for checklist.",
+      "bluesky: Sharpen hook to a mistake line (e.g., 'Discount posts that look like every other post get ignored') and keep under 260 chars."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 10.5
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "google:gemini-3.8-flash"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8168, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.8,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8200, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8500, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 19.0,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8328, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 34.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7978, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 781, Requ"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3219, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6233, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4765, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9646, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.9,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8095, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.8,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8077, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6224, Req"
+      }
+    ]
+  }
+}

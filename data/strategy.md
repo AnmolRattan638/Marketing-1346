@@ -1,4 +1,5 @@
-- Hook: rotate to **contrast** (1.44x) or **question** (1.34x); stop using top3 (0% for chatbot) and carousel (0% vs reel).
-- Avoid: niche-specific examples (homestays, cafes), timeframes ("24 hrs"), "free check" language, any demo/sample language.
-- Format: reels only for now; first 3 seconds must show a relatable pain (repeated WhatsApp questions, wrong price quoted) without branding.
-- Voice: developer sharing a real observation, not selling. End every post with "DM me" for a short conversation or pay-after-approval.
+- Hook style to try next: **contrast** (1.44x) or **question** (1.34x) — rotate away from comparison/top3 which dominate recent posts.
+- Avoid: static-vs-animated ad comparisons (used 3× in 10 days), 'Top 3' lists (used 2×), and any niche-specific examples.
+- First 3 seconds must show motion or a visible problem — skip rate 73% means current hooks don't stop the scroll.
+- Posts must read like a developer sharing real work: show code snippets, timeline screenshots, or raw AI output frames, never polished promos.
+- Keep captions under 120 chars; put the 'pay after approval' offer in the first reply, not the caption.

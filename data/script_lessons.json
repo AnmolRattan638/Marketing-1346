@@ -80,13 +80,9 @@
   "rule": "the ask ... is not in offers_allowed; fix to use an allowed offer like ..."
  },
  "number-unbacked": {
-  "count": 127,
+  "count": 128,
   "rule": "Every digit must come from a cited fact; if no fact has the number, say it in words with no digit.",
   "recent": [
-   {
-    "on": "2026-12-11",
-    "mistake": "recap: number(s) ['4'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
-   },
    {
     "on": "2026-12-12",
     "mistake": "payoff: number(s) ['10'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
@@ -94,11 +90,15 @@
    {
     "on": "2026-12-13",
     "mistake": "fix: number(s) ['1'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+   },
+   {
+    "on": "2026-12-14",
+    "mistake": "rehook: number(s) ['3'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
    }
   ]
  },
  "abstract": {
-  "count": 37,
+  "count": 39,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -106,21 +106,21 @@
     "mistake": "poke: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-11",
+    "on": "2026-12-14",
     "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-11",
+    "on": "2026-12-14",
     "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 60,
+  "count": 61,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-13",
+    "on": "2026-12-14",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -144,13 +144,9 @@
   ]
  },
  "screen": {
-  "count": 45,
+  "count": 46,
   "rule": "`screen` text is a 2-6 word bold headline that works on mute; no full sentence.",
   "recent": [
-   {
-    "on": "2026-12-11",
-    "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 7)"
-   },
    {
     "on": "2026-12-12",
     "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 8)"
@@ -158,6 +154,10 @@
    {
     "on": "2026-12-13",
     "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 6)"
+   },
+   {
+    "on": "2026-12-14",
+    "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 7)"
    }
   ]
  },
@@ -234,11 +234,11 @@
   "rule": "line promises a result (time saved); rewrite to state capability, e.g., ..."
  },
  "other:payoff needs a cited verified fact": {
-  "count": 14,
+  "count": 15,
   "rule": "payoff needs a cited verified fact",
   "recent": [
    {
-    "on": "2026-12-11",
+    "on": "2026-12-14",
     "mistake": "payoff needs a cited verified fact"
    }
   ]
@@ -306,7 +306,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 79,
+  "count": 80,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -318,7 +318,7 @@
     "mistake": "recap: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    },
    {
-    "on": "2026-12-13",
+    "on": "2026-12-14",
     "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    }
   ]
@@ -396,20 +396,20 @@
   ]
  },
  "other:grammar: no verb before ..., write the f": {
-  "count": 66,
+  "count": 69,
   "rule": "grammar: no verb before ..., write the full clause (not a list of nouns): ...",
   "recent": [
    {
-    "on": "2026-12-11",
-    "mistake": "payoff: grammar: no verb before 'isliye', write the full clause (not a list of nouns): \"Verified leads 3‑5× better convert, isliye aapka outreach zy\""
+    "on": "2026-12-14",
+    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehla, shuru mein hi offer dikhayein, kyunki grahak jaldi sc\""
    },
    {
-    "on": "2026-12-12",
-    "mistake": "fix: grammar: no verb before 'taaki', write the full clause (not a list of nouns): \"WhatsApp button lagayein, taaki grahak ek tap par call kare.\""
+    "on": "2026-12-14",
+    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehla, ad ke pehle teen second mein offer dikhayein, kyunki \""
    },
    {
-    "on": "2026-12-12",
-    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehla, WhatsApp button lagayein, kyunki grahak ek tap par me\""
+    "on": "2026-12-14",
+    "mistake": "fix: grammar: no verb before 'kyunki', write the full clause (not a list of nouns): \"Pehli cheez: ad ke pehle teen second mein offer dikhayein, k\""
    }
   ]
  },
@@ -446,21 +446,21 @@
   ]
  },
  "other:loops: it must hold the answer back with": {
-  "count": 9,
+  "count": 10,
   "rule": "loops: it must hold the answer back with a question or a promise (..., ...), not state the fix",
   "recent": [
    {
-    "on": "2026-12-12",
+    "on": "2026-12-14",
     "mistake": "rehook: loops: it must hold the answer back with a question or a promise ('aur ye teesra step zyada log chhod dete hain', 'par asli wajah ye nahi hai'), not state the fix"
    }
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 47,
+  "count": 48,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
-    "on": "2026-12-13",
+    "on": "2026-12-14",
     "mistake": "poke: loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer; at least two of them"
    }
   ]
@@ -476,13 +476,9 @@
   ]
  },
  "ai-tell": {
-  "count": 14,
+  "count": 15,
   "rule": "No em dashes, 'it is not X, it is Y', 'No X, no Y' or stock phrases; state the point directly.",
   "recent": [
-   {
-    "on": "2026-11-26",
-    "mistake": "pain: no em dashes; use a full stop"
-   },
    {
     "on": "2026-12-08",
     "mistake": "poke: no em dashes; use a full stop"
@@ -490,6 +486,10 @@
    {
     "on": "2026-12-09",
     "mistake": "recap: negation list ('No X, no Y'); say what does happen"
+   },
+   {
+    "on": "2026-12-14",
+    "mistake": "pain: no em dashes; use a full stop"
    }
   ]
  },
@@ -584,11 +584,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 39,
+  "count": 40,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-13",
+    "on": "2026-12-14",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -1128,38 +1128,38 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 336,
+  "count": 346,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
-    "on": "2026-12-13",
-    "mistake": "recap: sentences: 'Sabse zyada log ye miss karte...' has 24 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-14",
+    "mistake": "payoff: sentences: 'Doosri cheez: ad mein ek clear...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-13",
-    "mistake": "poke: sentences: 'Maine 21 October ko ek cafe...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-14",
+    "mistake": "recap: sentences: 'Teesri cheez: ad mein sirf ek...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-13",
-    "mistake": "fix: sentences: 'Chatbot raat ko instantly jawab deta...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-14",
+    "mistake": "poke: sentences: 'Maine ek local cafe ko 21...' has 20 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 81,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (hai, hain, nahi, sakte); the body stays Hinglish",
+  "count": 83,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (lekin, nahi); the body stays Hinglish",
   "recent": [
    {
     "on": "2026-12-12",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapka, bhi, hai, karta); the body stays Hinglish"
-   },
-   {
-    "on": "2026-12-12",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, bhi, hai, ke); the body stays Hinglish"
-   },
-   {
-    "on": "2026-12-12",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hain, nahi, sakte); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-14",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hain, ka, lekin); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-14",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (lekin, nahi); the body stays Hinglish"
    }
   ]
  },
@@ -1244,11 +1244,11 @@
   ]
  },
  "other:the hook must be a statement with a stak": {
-  "count": 21,
+  "count": 22,
   "rule": "the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
   "recent": [
    {
-    "on": "2026-12-13",
+    "on": "2026-12-14",
     "mistake": "sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question"
    }
   ]
@@ -1360,20 +1360,20 @@
   ]
  },
  "other:dangling reference (...): the viewer has": {
-  "count": 14,
+  "count": 19,
   "rule": "dangling reference (...): the viewer has not heard what list this is. Name the thing in the same sentence (...), or drop the ordin",
   "recent": [
    {
-    "on": "2026-12-13",
-    "mistake": "fix: dangling reference ('Pehla'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
+    "on": "2026-12-14",
+    "mistake": "payoff: dangling reference ('Doosra'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    },
    {
-    "on": "2026-12-13",
-    "mistake": "rehook: dangling reference ('Teesri'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
-   },
-   {
-    "on": "2026-12-13",
+    "on": "2026-12-14",
     "mistake": "recap: dangling reference ('Teesri'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
+   },
+   {
+    "on": "2026-12-14",
+    "mistake": "fix: dangling reference ('Pehli'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    }
   ]
  },

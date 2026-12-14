@@ -397,5 +397,12 @@
     "topic": "The customer who gets their questions answered at 11 PM and stays interested vs. the customer who messages a competitor because you were asleep.",
     "hook_style": "contrast",
     "status": "published"
+  },
+  {
+    "date": "2026-12-14",
+    "service": "animated_ads",
+    "topic": "The 'Invisible' announcement vs. the 'Scroll-Breaker'.",
+    "hook_style": "contrast",
+    "status": "published"
   }
 ]

@@ -2,7 +2,7 @@
   "id": "2026-12-14-c4a43a",
   "date": "2026-12-14",
   "created_at": "2026-12-14T04:15:35+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "animated_ads",
   "topic": "The 'Invisible' announcement vs. the 'Scroll-Breaker'.",
   "idea_id": null,
@@ -746,5 +746,19 @@
         "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6224, Req"
       }
     ]
+  },
+  "results": {
+    "instagram": {
+      "ok": true,
+      "detail": "zernio: posted 6b1f9736f288cd4a69528669 (7 slides)"
+    },
+    "linkedin": {
+      "ok": true,
+      "detail": "buffer: sent to Buffer 6b1f9756cc218f1d97f28d2a (due 2026-12-14T07:14:30.099Z)"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "buffer: sent to Buffer 6b1f9758cc218f1d97f292df (due 2026-12-14T07:14:32.787Z) (4 slides)"
+    }
   }
 }

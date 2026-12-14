@@ -1,0 +1,80 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+    "hooks": [
+      {
+        "text": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment LINE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "LINE",
+      "gets": "the one line your cafe website needs, written for you",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Cafe ki website par ek line sabse zyada log chhodte hain. Main end mein bataunga.",
+        "screen": "Wo ek line",
+        "visual": "A cafe website with one line highlighted and hidden",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Aap soch rahe ho, design? Speed? Rang? Nahi.",
+        "screen": "Design? Speed? Rang?",
+        "visual": "Three guesses crossed out one by one",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Pehle ye sochiye. Customer ko paanch second mein kya samajhna hai?",
+        "screen": "Paanch second",
+        "visual": "A five second timer over a phone screen",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Aap kya bechte ho. Kahan. Kitne mein. Bas yehi teen cheezein.",
+        "screen": "Kya, kahan, kitne mein",
+        "visual": "Three labels: what, where, how much",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Aap kya bechte ho",
+          "Kahan",
+          "Kitne mein"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Wo line aisi hoti hai: Dehradun mein cafe, do sau pachas se shuru, WhatsApp karein. Aap end tak ruke, kyunki jawab nahi mila tha. Customer ke saath ulta hota hai.",
+        "screen": "Dehradun cafe, 250 se, WhatsApp",
+        "visual": "The finished line shown on a cafe website header",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LINE and I'll set you up personally.",
+        "screen": "Comment LINE",
+        "visual": "Comment box with the word LINE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "E1"
+  },
+  "service": "website"
+}

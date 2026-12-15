@@ -1,17 +1,46 @@
 {
   "posts": [
     {
-      "platform": "instagram",
-      "id": "18136892869773301",
-      "url": "https://www.instagram.com/reel/Dg7glXjBkKY/",
-      "published_at": "2026-12-14T13:00:01.000Z",
-      "text": "AAP SOCHTE HO ABHI CAFE CHHOTA HAI, WEBSITE BAAD MEIN? ASAL MEIN, WEBSITE SE HI BUSINESS BADA HOTA HAI.\n\n→ Aaj kisi ne Google pe dehradun cafe search kiya. Aapk",
-      "format": "reel",
-      "source": "zernio",
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4pksthcuy2u",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4pksthcuy2u",
+      "published_at": "2026-12-15T13:32:41.670138+00:00",
+      "text": "Freelancers and agencies, lose hours searching for local businesses? A daily sheet from Google Places: contact info, review counts, website checks, newly opened",
+      "format": "text",
+      "source": "bluesky",
       "metrics": {
         "impressions": null,
         "reach": null,
         "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-15",
+        "service": "lead_gen",
+        "hook_style": "contrast",
+        "topic": "The 'Search Dread' vs. 'The Instant Start'"
+      }
+    },
+    {
+      "platform": "instagram",
+      "id": "18003585717028916",
+      "url": "https://www.instagram.com/stories/ardesignstech/4052655510177188014",
+      "published_at": "2026-12-15T11:30:03.000Z",
+      "text": "",
+      "format": "video",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1,
+        "reach": null,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -20,6 +49,78 @@
         "reposts": null,
         "skip_rate": null,
         "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "17921755998516810",
+      "url": "https://www.instagram.com/reel/Dg96xrqpMAj/",
+      "published_at": "2026-12-15T11:30:00.000Z",
+      "text": "EK KAAM KAREIN. APNI DUKAAN KE INSTAGRAM BIO KA LINK KHOLKAR DEKHEIN.\n\n→ Mobile pe saaf dikhta hai? Price dikhta hai? Ya customer ko DM karna padta hai?\n→ Har e",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 13,
+        "reach": 7,
+        "views": 13,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 69.2,
+        "avg_watch_s": 1.912,
+        "duration_s": 29
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "17966563283997795",
+      "url": "https://www.instagram.com/reel/Dg9ESVAzmHW/",
+      "published_at": "2026-12-15T03:30:05.000Z",
+      "text": "CAFE KI WEBSITE PAR EK LINE SABSE ZYADA LOG CHHODTE HAIN. MAIN END MEIN BATAUNGA.\n\n→ Aap soch rahe ho, design? Speed? Rang? Nahi.\n→ Pehle ye sochiye. Customer k",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 113,
+        "reach": 98,
+        "views": 113,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 47.1,
+        "avg_watch_s": 5.888,
+        "duration_s": 33
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18136892869773301",
+      "url": "https://www.instagram.com/reel/Dg7glXjBkKY/",
+      "published_at": "2026-12-14T13:00:01.000Z",
+      "text": "AAP SOCHTE HO ABHI CAFE CHHOTA HAI, WEBSITE BAAD MEIN? ASAL MEIN, WEBSITE SE HI BUSINESS BADA HOTA HAI.\n\n→ Aaj kisi ne Google pe dehradun cafe search kiya. Aapk",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 55,
+        "reach": 49,
+        "views": 55,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 2,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 82.4,
+        "avg_watch_s": 4.259,
         "duration_s": 32
       },
       "matched": null
@@ -33,9 +134,9 @@
       "format": "video",
       "source": "zernio",
       "metrics": {
-        "impressions": null,
+        "impressions": 3,
         "reach": null,
-        "views": null,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -57,17 +158,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 1,
-        "reach": null,
-        "views": 1,
+        "impressions": 66,
+        "reach": 59,
+        "views": 66,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": 11.762,
+        "skip_rate": 78.7,
+        "avg_watch_s": 2.886,
         "duration_s": 28
       },
       "matched": null
@@ -81,9 +182,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 3,
+        "impressions": 4,
         "reach": 1,
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -139,9 +240,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
+        "impressions": 3,
         "reach": 2,
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -221,9 +322,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
+        "impressions": 3,
         "reach": 1,
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3349,79 +3450,21 @@
         "hook_style": "contrast",
         "topic": "WhatsApp DM replies vs a one-page site: the real time cost"
       }
-    },
-    {
-      "platform": "bluesky",
-      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3mxvq47mfbt2e",
-      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3mxvq47mfbt2e",
-      "published_at": "2026-10-15T09:17:29.670Z",
-      "text": "𝗦𝗧𝗢𝗣 𝗦𝗘𝗔𝗥𝗖𝗛𝗜𝗡𝗚 𝗙𝗢𝗥 𝗖𝗟𝗜𝗘𝗡𝗧𝗦 𝗠𝗔𝗡𝗨𝗔𝗟𝗟𝗬\n\n→ Check 𝗠𝗔𝗣 𝗟𝗜𝗦𝗧𝗜𝗡𝗚𝗦 with no website.\n→ Sites with missing phone numbers.\n→ Filtered into a daily 𝗦𝗣𝗥𝗘𝗔𝗗𝗦𝗛𝗘𝗘𝗧.\n\nDM 𝗟𝗘𝗔𝗗𝗦 to",
-      "format": "text",
-      "source": "bluesky",
-      "metrics": {
-        "impressions": null,
-        "reach": null,
-        "views": null,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": null,
-        "clicks": null,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-15",
-        "service": "lead_gen",
-        "hook_style": "top3",
-        "topic": "3 places to spot businesses that need your service"
-      }
-    },
-    {
-      "platform": "instagram",
-      "id": "18077188733727625",
-      "url": "https://www.instagram.com/p/Degne_wkaW0/",
-      "published_at": "2026-10-15T09:17:23.000Z",
-      "text": "𝟯 𝗝𝗔𝗚𝗔𝗛 𝗝𝗔𝗛𝗔𝗔𝗡 𝗖𝗟𝗜𝗘𝗡𝗧𝗦 𝗔𝗣𝗞𝗜 𝗦𝗘𝗥𝗩𝗜𝗖𝗘 𝗞𝗔 𝗪𝗔𝗜𝗧 𝗞𝗔𝗥 𝗥𝗔𝗛𝗘 𝗛𝗔𝗜𝗡\n\n→ 𝗚𝗢𝗢𝗚𝗟𝗘 𝗠𝗔𝗣𝗦 par bina website waale businesses check karo.\n\n→ Outdated sites jahan contact details a",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 319,
-        "reach": 127,
-        "views": 319,
-        "likes": 7,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-15",
-        "service": "lead_gen",
-        "hook_style": "top3",
-        "topic": "3 places to spot businesses that need your service"
-      }
     }
   ],
   "accounts": {
     "instagram": {
-      "followers": 5,
+      "followers": 6,
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 91,
+      "followers": 93,
       "username": "Anmol Rattan"
     },
     "bluesky": {
       "followers": 2,
       "following": 2,
-      "posts": 54
+      "posts": 55
     }
   },
   "coverage": {
@@ -3954,9 +3997,17 @@
         "linkedin": 91,
         "bluesky": 2
       }
+    },
+    {
+      "date": "2026-12-15",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 93,
+        "bluesky": 2
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-14T14:09:17+00:00"
+  "updated_at": "2026-12-15T13:57:43+00:00"
 }

@@ -3922,6 +3922,18 @@
           "shares": 0,
           "saves": 0,
           "clicks": 0
+        },
+        "7d": {
+          "age_h": 168.1,
+          "source": "zernio",
+          "impressions": 5,
+          "reach": 2,
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
         }
       },
       "latest": {
@@ -3957,6 +3969,13 @@
       "snap": {
         "48h": {
           "age_h": 56.9,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        "7d": {
+          "age_h": 168.1,
           "source": "bluesky",
           "likes": 0,
           "comments": 0,
@@ -4124,7 +4143,163 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-12-13|instagram": {
+      "date": "2026-12-13",
+      "platform": "instagram",
+      "service": "chatbot",
+      "problem_id": "missing-enquiries-during-non-business-ho",
+      "angle_type": "comparison",
+      "hook_style": "contrast",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "glass-ui",
+      "carousel_flavor": "how-it-works",
+      "slides": 8,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-13T06:47:47.000Z",
+      "url": "https://www.instagram.com/p/Dg4RQ73lx1o/",
+      "snap": {
+        "48h": {
+          "age_h": 55.2,
+          "source": "zernio",
+          "impressions": 3,
+          "reach": 2,
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 3,
+        "reach": 2,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-13|bluesky": {
+      "date": "2026-12-13",
+      "platform": "bluesky",
+      "service": "chatbot",
+      "problem_id": "missing-enquiries-during-non-business-ho",
+      "angle_type": "comparison",
+      "hook_style": "contrast",
+      "format": "text",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "glass-ui",
+      "carousel_flavor": "how-it-works",
+      "slides": 8,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-13T06:47:44.780927+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4jtatwvzw2y",
+      "snap": {
+        "48h": {
+          "age_h": 55.2,
+          "source": "bluesky",
+          "likes": 1,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    "2026-12-12|instagram": {
+      "date": "2026-12-12",
+      "platform": "instagram",
+      "service": "website",
+      "problem_id": "repeatedly-answering-the-same-basic-ques",
+      "angle_type": "story",
+      "hook_style": "contrast",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "angle_type",
+      "image_style": "bright-desk",
+      "carousel_flavor": "before-after-example",
+      "slides": 6,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-13T04:17:38.000Z",
+      "url": "https://www.instagram.com/p/Dg4AE4pCOxQ/",
+      "snap": {
+        "48h": {
+          "age_h": 57.7,
+          "source": "zernio",
+          "impressions": 3,
+          "reach": 1,
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 3,
+        "reach": 1,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-12|bluesky": {
+      "date": "2026-12-12",
+      "platform": "bluesky",
+      "service": "website",
+      "problem_id": "repeatedly-answering-the-same-basic-ques",
+      "angle_type": "story",
+      "hook_style": "contrast",
+      "format": "text",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "angle_type",
+      "image_style": "bright-desk",
+      "carousel_flavor": "before-after-example",
+      "slides": 6,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-13T04:17:34.659712+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4jkudpgvi2s",
+      "snap": {
+        "48h": {
+          "age_h": 57.7,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-12-13T21:40:40+00:00"
+  "updated_at": "2026-12-15T13:57:46+00:00"
 }

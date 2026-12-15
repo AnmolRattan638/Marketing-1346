@@ -2,7 +2,7 @@
   "id": "2026-12-15-f8eae4",
   "date": "2026-12-15",
   "created_at": "2026-12-15T10:36:25+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "lead_gen",
   "topic": "The 'Search Dread' vs. 'The Instant Start'",
   "idea_id": null,
@@ -735,5 +735,19 @@
         "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8548, please reduce your message size and try again. Need more tokens? Upgrad"
       }
     ]
+  },
+  "results": {
+    "instagram": {
+      "ok": true,
+      "detail": "zernio: posted 6b21413af0a14613c98ee22b (7 slides)"
+    },
+    "linkedin": {
+      "ok": true,
+      "detail": "buffer: sent to Buffer 6b21417813c3bb41bbb099af (due 2026-12-15T13:32:40.190Z)"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "bluesky-direct: at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4pksthcuy2u (4 slides)"
+    }
   }
 }

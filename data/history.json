@@ -404,5 +404,12 @@
     "topic": "The 'Invisible' announcement vs. the 'Scroll-Breaker'.",
     "hook_style": "contrast",
     "status": "published"
+  },
+  {
+    "date": "2026-12-15",
+    "service": "lead_gen",
+    "topic": "The 'Search Dread' vs. 'The Instant Start'",
+    "hook_style": "contrast",
+    "status": "published"
   }
 ]

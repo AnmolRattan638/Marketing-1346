@@ -84,6 +84,12 @@ jobs:
           pip install playwright==1.49.1 && python -m playwright install --with-deps chromium
           echo "BROWSER_RESEARCH=1" >> "$GITHUB_ENV"
 
+      - name: Refresh what I have built (GitHub facts for the LinkedIn showcase)
+        continue-on-error: true            # never blocks the day: without it the saved stats and the curated facts are used
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}    # read-only personal access token: the default token cannot see the other repositories (private ones need it)
+        run: python -m src.github_facts
+
       - name: Generate draft and send to Telegram
         id: gen
         env:

@@ -2,7 +2,10 @@
 
 This file decides WHAT today's LinkedIn post is (a true story, something I built, a real question, who I am, or, one post in five, a soft pitch of at most 30%) and whether a
 finished post is acceptable. The facts it may use live in config/about_me.json and nowhere else. The checks are plain code, so the rules hold even when the model forgets them:
-no DM or price or "pay after approval" language, no banned facts, no number that is not in the facts file, a curious hook, a sensible length."""
+no DM or price or "pay after approval" language, no banned facts, no number that is not in the facts file, a curious hook, a sensible length.
+
+SHOWCASE is the mode LinkedIn runs on when config/projects.json exists: every post opens with the same fixed line addressed to founders, CEOs and agencies, tells ONE project as a story and ends as an invitation. Each project has
+several story angles, so a project returns with a different story and different facts; the least recently told project goes next, and a repeat gate refuses a post that reuses a recent post's sentences or wording."""
 from __future__ import annotations
 
 import json
@@ -11,6 +14,8 @@ import re
 from . import captions, config
 
 FACTS_PATH = config.ROOT / "config" / "about_me.json"
+PROJECTS_PATH = config.ROOT / "config" / "projects.json"
+SHOWCASE = "showcase"
 MIN_WORDS, MAX_WORDS = 110, 250
 ROTATION = ("story", "build", "question")           # intro opens the series and returns rarely; pitch comes one post in five (see choose)
 
@@ -30,6 +35,10 @@ WEAK = re.compile(
     r"|\bI\s+(?:do not|don't)\s+want\s+to\s+assume\b|\bI\s+want\s+to\s+get\s+this\s+right\b|\bnot\s+sure\s+how\b|\bI\s+(?:am|'m)\s+(?:not|never)\s+(?:good|ready|confident)\b"
     r"|\bstill\s+(?:figuring|learning|working)\b|\bwent\s+cold\b|\bheard\s+nothing\s+back\b|\b(?:mostly|completely)\s+ignored\b|\bI\s+(?:lost|losing)\s+(?:leads|clients|deals)\b"
     r"|\bmy\s+(?:biggest\s+)?(?:mistake|weakness|failure)\b|\bI\s+(?:need|could use)\s+(?:advice|help|guidance)\b", re.I)
+INVITE = re.compile(r"\b(show you|walk you through|let me show|reach out|message me|get in touch|come and see|see it|talk it through|talk through|talk about|conversation|connect|happy to|glad to|would love|love to|invite|open to|my door|take a look|have a look|put it to work|put it to use)\b", re.I)
+SELL_HARD = re.compile(r"\b(hire me|looking for clients|my services|my packages|get a quote)\b", re.I)
+ANNOUNCE = re.compile(r"(?:^|[.?]\s+)(?:I(?:'ve| have)? (?:built|made|created|developed|designed|launched)|Today,? I(?:'m| am)?|I(?:'m| am) (?:excited|proud|showcasing|presenting))\b", re.I)
+STOP = frozenset("the a an and or but of to in on for with from at by as is are was were be been it its this that these those i my me we our you your they them he she not no so if then than too very can will just into out up down over under about after before when while which who what how all any each more most some such only also".split())
 NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
 HYPE = re.compile(r"\b(incredible|amazing|massive|insane|ultimate|unbelievable|revolutionary|world[- ]class|cutting[- ]edge|state[- ]of[- ]the[- ]art|unmatched|unparalleled|best[- ](?:in|ever)|the only|nobody else|no one else|number one|game[- ]chang\w+|next[- ]level|powerhouse)\b", re.I)
 
@@ -82,6 +91,110 @@ def topic_facts(fx: dict, topic_id: str) -> dict:
     return {"id": t["id"], "facts": t["facts"]}
 
 
+# ---- showcase: one project told as a story, rotated so nothing repeats --------------------------------------------------------------------------------
+def showcase(path=None) -> dict | None:
+    """config/projects.json, or None when it does not exist (LinkedIn then falls back to the older story / build / question rotation)."""
+    try:
+        doc = json.loads((path or PROJECTS_PATH).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return doc if doc.get("projects") and doc.get("opener") else None
+
+
+def choose_showcase(doc: dict, history: list[dict]) -> tuple[str, str]:
+    """-> ("showcase", "project:angle"). The project told longest ago goes next (never told = first) and tells its next angle it has not told in this cycle. Every project is told once before any is told again, and a project
+    returns with its next angle, so the same story is not heard twice until every angle of every project has been used."""
+    used = [h["topic"] for h in history if h.get("mode") == SHOWCASE and h.get("topic") and ":" in h["topic"]]
+    projects = doc["projects"]
+    since = lambda key, items: items[::-1].index(key) if key in items else 10**6          # posts since it was last used; never used = oldest
+    every = sum(len(p["angles"]) for p in projects)
+    told: set[str] = set()                                  # the angles told in the current cycle: once every angle of every project has been told, a new cycle starts
+    for u in used:
+        told.add(u)
+        if len(told) >= every:
+            told = set()
+    pids = [u.split(":", 1)[0] for u in used]
+    fresh = lambda p: [a for a in p["angles"] if f"{p['id']}:{a['id']}" not in told]
+    pr = max((p for p in projects if fresh(p)), key=lambda p: (since(p["id"], pids), -projects.index(p)))     # the project told longest ago that still has a story it has not told this cycle
+    return SHOWCASE, f"{pr['id']}:{fresh(pr)[0]['id']}"
+
+
+def plan(fx: dict, history: list[dict]) -> tuple[str, str]:
+    """Today's (mode, topic): a showcase of the next project when config/projects.json exists (and fx gets it, so the gate can see it), otherwise the older rotation."""
+    doc = showcase()
+    if doc:
+        fx["showcase"] = doc
+        return choose_showcase(doc, history)
+    return choose(fx, history[-12:])
+
+
+def showcase_view(doc: dict, topic: str, stats: dict | None = None) -> dict:
+    """What the writer may use for this post: the project's plain description, the facts of today's angle, the history sentence read from GitHub and the things it must not imply."""
+    from . import github_facts
+    pid, aid = topic.split(":", 1)
+    pr = next(p for p in doc["projects"] if p["id"] == pid)
+    an = next(a for a in pr["angles"] if a["id"] == aid)
+    by_id = {f["id"]: f for f in pr["facts"]}
+    stats = github_facts.load() if stats is None else stats
+    hist = github_facts.history_line(stats.get(github_facts._norm(pr.get("repo", ""))))
+    return {"project": pr["name"], "what": pr["what"], "story_angle": an["frame"], "facts": [by_id[i]["say"] for i in an["use"]], "history": hist, "invite_for": pr.get("invite_for", ""), "never_imply": pr.get("never_imply", []),
+            "_keys": [by_id[i]["keys"] for i in an["use"]]}
+
+
+def _words(text: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z']{4,}", text.lower()) if w not in STOP}
+
+
+def repeat_problems(text: str, opener: str, recent) -> list[str]:
+    """The repeat gate: a post is refused when it reuses a sentence of one of the last 14 posts, or when its wording is mostly the same as one of them (the fixed opener and the closing paragraph are not counted)."""
+    out = []
+    body = lambda s: "\n\n".join(p for p in re.split(r"\n\s*\n", (s or "").strip())[:-1] if p.strip() and p.strip() != opener)
+    sent = lambda s: {" ".join(re.findall(r"[a-z0-9']+", x.lower())) for x in re.split(r"(?<=[.?!])\s+|\n+", s) if len(x.split()) >= 6}
+    mine, mine_w = sent(body(text)), _words(body(text))
+    for old in list(recent)[-14:]:
+        if not old:
+            continue
+        same = mine & sent(body(old))
+        if same:
+            out.append(f"linkedin[repeat]: the sentence \"{sorted(same)[0][:70]}\" already appeared in a recent post; say it differently or use another fact")
+            break
+        ow = _words(body(old))
+        if mine_w and ow and len(mine_w & ow) / len(mine_w | ow) >= 0.5:
+            out.append("linkedin[repeat]: the wording is mostly the same as a recent post; tell a different part of the story with different words and different facts")
+            break
+    return out
+
+
+def showcase_problems(text: str, topic: str, fx: dict, paras: list[str]) -> list[str]:
+    """The showcase rules on top of the general ones: the fixed opener, a story and not an announcement, enough of the project's own facts, and an invitation at the end."""
+    doc = fx["showcase"]
+    out = []
+    first = text.splitlines()[0].strip() if text else ""
+    if first != doc["opener"]:
+        out.append(f"linkedin[opener]: the first line must be exactly: {doc['opener']}")
+    for para in paras[1:3]:
+        m = ANNOUNCE.search(para)
+        if m:
+            out.append(f"linkedin[story]: \"{m[0].strip(' .?')}\" announces the project. Tell it as a story: start inside the situation or the problem it began from, and let the project enter as the answer")
+            break
+    for m in SELL_HARD.finditer(text):
+        out.append(f"linkedin[pitchy]: \"{m[0]}\" is hire-me language; invite people to see it, talk it through or put it to use, and do not ask to be hired")
+        break
+    if not INVITE.search(paras[-1] if paras else ""):
+        out.append("linkedin[invite]: the last paragraph must be an invitation to founders, CEOs or agencies: invite them to see it, talk it through or put it to use (for example \"I would be glad to show you how it works\")")
+    view = showcase_view(doc, topic, fx.get("_stats"))
+    low = text.lower()
+    hit = [k for k in view["_keys"] if any(x.lower() in low for x in k)]
+    need = min(3, len(view["_keys"]))
+    if len(hit) < need:
+        out.append(f"linkedin[depth]: the post uses {len(hit)} of this project's facts; use at least {need} of them with their concrete detail, in your own words: " + " | ".join(f[:90] + "..." for f, k in zip(view["facts"], view["_keys"]) if k not in hit)[:700])
+    allowed = {x.replace(",", "") for x in NUMBER.findall(json.dumps({k: v for k, v in view.items() if k != "_keys"}, ensure_ascii=False))}
+    bad = sorted({x.replace(",", "") for x in NUMBER.findall(text)} - allowed)
+    if bad:
+        out.append(f"linkedin[numbers]: the number(s) {bad} are not in this project's facts; use only the numbers written there, exactly as written, or no number")
+    return out
+
+
 def _never(text: str, phrases) -> list[str]:
     out = []
     for ph in phrases:
@@ -128,7 +241,7 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None,
     for m in INSTAGRAM.finditer(text):
         out.append(f"linkedin[pitchy]: the post says \"{m[0]}\", a sales or Instagram phrase; LinkedIn posts here are personal. Remove it and say it in plain words")
         break
-    if mode != "pitch":
+    if mode not in ("pitch", SHOWCASE):
         for m in SELL.finditer(text):
             out.append(f"linkedin[pitchy]: \"{m[0]}\" sells; today is not a pitch day. Remove every offer and invitation to hire")
             break
@@ -143,6 +256,9 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None,
         if old and _alike(closing, _last_para(old)):
             out.append(f"linkedin[repeat]: the closing \"{closing[:70]}\" is almost the same as the closing of a recent post; end differently: the question, a specific closing thought, or a freshly worded invitation")
             break
+    if mode == SHOWCASE:
+        out += showcase_problems(text, topic or "", fx, paras)
+        out += repeat_problems(text, fx["showcase"]["opener"], recent)
     m = WEAK.search(text)
     if m:
         out.append(f"linkedin[weakness]: \"{m[0]}\" admits a weakness, doubt or failure in public, which hurts your reputation with prospects. Friendly does not mean self-critical: say what you decided and what you learned, from a position of experience. A mistake may be told only as something a system got wrong and you fixed")
@@ -160,9 +276,9 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None,
     if items and len(hit) < min(2, len(items)):         # everyone can say "I built a lead finder": a build post must say what is DIFFERENT about this one
         left = "; ".join(x["say"][:95] + "..." for x in items if x not in hit)
         out.append(f"linkedin[depth]: the post describes the tool in general terms. Lead with what is DIFFERENT about it: make at least 2 of these points in your own words, each with its concrete detail: {left}"[:900])
-    allowed = {x.replace(",", "") for x in NUMBER.findall(json.dumps(fx, ensure_ascii=False))}
+    allowed = {x.replace(",", "") for x in NUMBER.findall(json.dumps({k: v for k, v in fx.items() if k not in ("showcase", "_stats")}, ensure_ascii=False))}
     bad_nums = sorted({x.replace(",", "") for x in NUMBER.findall(text)} - allowed)
-    if bad_nums:
+    if bad_nums and mode != SHOWCASE:       # a showcase post is held to its own project's numbers instead (showcase_problems)
         out.append(f"linkedin[numbers]: the number(s) {bad_nums} are not in the facts file; use only numbers that are written there, or write no number")
     m = COUNT_CLAIM.search(text)
     if m:

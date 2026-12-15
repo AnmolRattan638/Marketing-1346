@@ -120,13 +120,13 @@ LI: dict = {}          # today's LinkedIn result: written once, so rewriting the
 
 
 def polish_linkedin(posts, focus, brand, li_fmt="text"):
-    """LinkedIn is its own post: a person talking (a true story, something I built, a real question, who I am, or one post in five a soft pitch of at most 30%), written by the LinkedIn writer
-    from config/about_me.json and checked by the gate in linkedin_story.py. It is never the Instagram caption made longer. If nothing passes the checks there is no LinkedIn post that day."""
+    """LinkedIn is its own post: a showcase of one real project told as a story and ended as an invitation (config/projects.json; without that file, the older rotation of a true story, something I built,
+    a real question, who I am or a soft pitch), written by the LinkedIn writer and checked by the gate in linkedin_story.py. It is never the Instagram caption made longer. If nothing passes the checks there is no LinkedIn post that day."""
     if "res" not in LI:
         def make():
-            fx, hist = linkedin_story.facts(), linkedin_story.recent()
-            mode, topic = linkedin_story.choose(fx, hist)
-            return linkedin_writer.run(mode, topic, fx, recent_posts=[h["post"] for h in hist], text_only=(li_fmt == "text"))
+            fx, hist = linkedin_story.facts(), linkedin_story.recent(60)
+            mode, topic = linkedin_story.plan(fx, hist)          # config/projects.json: a showcase of the next real project; without it the older rotation
+            return linkedin_writer.run(mode, topic, fx, recent_posts=[h["post"] for h in hist[-14:]], text_only=(li_fmt == "text"))
         LI["res"] = stage("linkedin_writer", make, fallback={"post": "", "mode": None, "topic": None, "problems": ["the LinkedIn writer was unavailable"]})
         if not LI["res"].get("post"):
             WARNINGS.append("LinkedIn: no post today, nothing passed the checks (" + "; ".join(LI["res"].get("problems") or [])[:300] + "). Nothing will be posted to LinkedIn.")

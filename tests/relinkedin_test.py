@@ -3,7 +3,8 @@ pending, leaves everything as it was when the writer cannot produce a safe post,
 import json, pathlib, stat, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 import yaml
-from src import config, process_approvals as pa, relinkedin, scriptlessons as SL, tg
+from src import config, process_approvals as pa, relinkedin, scriptlessons as SL, tg, linkedin_story
+linkedin_story.showcase = lambda *a, **k: None        # this test is about the redo mechanics, written for the older rotation; the showcase mode has its own test
 
 TMP = pathlib.Path(tempfile.mkdtemp())
 config.DRAFTS, config.DATA = TMP / "drafts", TMP

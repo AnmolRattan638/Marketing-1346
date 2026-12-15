@@ -1,0 +1,1384 @@
+{
+ "_help": "The ONLY facts the LinkedIn showcase posts may use. Each project has facts (said + keys for the gate), angles (a story frame and the facts it may use) and stats refreshed from GitHub by src/github_facts.py (commits and dates). Every post opens with the fixed opener, tells one project as a story and ends as an invitation. Edit freely; anything not written here is never claimed. No prices, no client names, no results.",
+ "opener": "Founders, CEOs and Creative Marketing Agencies, I have something to showcase to you.",
+ "projects": [
+  {
+   "id": "brand-lead-finder",
+   "name": "Brand Lead Finder",
+   "repo": "AnmolRattan638/Brand-lead-finder",
+   "what": "Brand Lead Finder is a tool that finds startups and founders who need branding design, scores each one, and finds a way to reach them.",
+   "invite_for": "creative and branding agencies that want to meet founders at the moment they need a brand",
+   "never_imply": [
+    "that anyone besides me uses it",
+    "that it logs in to any social site or buys contact data"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "sources",
+     "say": "It reads the public places where that need shows up: funding-news feeds from Entrackr, Inc42 and YourStory, hiring posts on Reddit, Product Hunt, and the public company lists of investors such as Sauce.vc, Fireside, Venture Catalysts, Blume, Peak XV and Kalaari.",
+     "keys": [
+      "funding",
+      "entrackr",
+      "inc42",
+      "reddit",
+      "product hunt",
+      "investor"
+     ]
+    },
+    {
+     "id": "score",
+     "say": "A language model reads each post and judges the real buying intent, the need, the timeline and any sign of budget. Every lead then gets a score from 0 to 100: 70 and above is HOT, 40 to 69 is WARM.",
+     "keys": [
+      "score",
+      "hot",
+      "warm",
+      "intent"
+     ]
+    },
+    {
+     "id": "hot",
+     "say": "Keyword rules alone can never mark a lead HOT. Only a buying intent confirmed by the model can.",
+     "keys": [
+      "keyword",
+      "only",
+      "never mark",
+      "confirmed"
+     ]
+    },
+    {
+     "id": "who",
+     "say": "A lead only counts if I know who it is and have a way to reach them. A LinkedIn post link already contains its author's profile, so the tool reads who it is from the link itself. A lead with no name and no contact is dropped.",
+     "keys": [
+      "who it is",
+      "dropped",
+      "no name",
+      "contact"
+     ]
+    },
+    {
+     "id": "quality",
+     "say": "Every lead is graded by how it can be reached: a phone number or email is strong, an Instagram or LinkedIn page is medium, and only the original post is weak.",
+     "keys": [
+      "strong",
+      "medium",
+      "weak"
+     ]
+    },
+    {
+     "id": "baseline",
+     "say": "Watched pages are checked on every run, and only newly added entries become leads. The first run just records a baseline, so I am not flooded with companies that were established long ago.",
+     "keys": [
+      "baseline",
+      "newly added",
+      "first run"
+     ]
+    },
+    {
+     "id": "trust",
+     "say": "It uses public data only: it respects robots.txt, never logs in, never solves captchas and never tries to get around a sign-up wall. Scraped text is treated as untrusted, fenced inside the prompt, and the model's answer is validated, so a malicious post can only change its own score.",
+     "keys": [
+      "robots",
+      "untrusted",
+      "public",
+      "captcha"
+     ]
+    },
+    {
+     "id": "daily",
+     "say": "It runs by itself every day at 09:00 IST on GitHub Actions and commits the fresh leads back to a private repository. The workflow refuses to run if the repository is public, because it commits lead data.",
+     "keys": [
+      "every day",
+      "09:00",
+      "private",
+      "refuses"
+     ]
+    },
+    {
+     "id": "incubators",
+     "say": "It also lists the incubators of Dehradun and Uttarakhand as referral partners, because incubators meet founders at the moment they need a brand.",
+     "keys": [
+      "incubator",
+      "referral",
+      "dehradun"
+     ]
+    },
+    {
+     "id": "size",
+     "say": "It is nearly 2,000 lines of Python.",
+     "keys": [
+      "2,000",
+      "lines of python"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "moment",
+     "frame": "The moment of need: a founder needs a brand at a very particular time; follow how the tool catches that moment.",
+     "use": [
+      "sources",
+      "baseline",
+      "incubators",
+      "size"
+     ]
+    },
+    {
+     "id": "refusal",
+     "frame": "The refusal: the tool will not keep a lead it cannot identify or reach, and will not call a lead hot on keywords.",
+     "use": [
+      "who",
+      "quality",
+      "score",
+      "hot"
+     ]
+    },
+    {
+     "id": "trustworthy",
+     "frame": "Built to be trusted: public data only, untrusted text fenced, and a schedule that refuses to run unsafely.",
+     "use": [
+      "trust",
+      "daily",
+      "baseline",
+      "score"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gifting-finder",
+   "name": "Corporate Gifting Lead Finder",
+   "repo": "AnmolRattan638/Gifting-Finder",
+   "what": "Corporate Gifting Lead Finder is a tool that finds companies likely to place bulk orders for branded gifts such as diaries, pens, bottles and laptop bags, and calls a lead VERIFIED only when it passes every hard check with evidence.",
+   "invite_for": "companies and agencies that sell to businesses and want leads they can trust before they call",
+   "never_imply": [
+    "that any company bought from a lead it found",
+    "any client or person's name"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "rule",
+     "say": "It was built on one rule: 10 solid leads beat 200 guesses.",
+     "keys": [
+      "10",
+      "200",
+      "guesses"
+     ]
+    },
+    {
+     "id": "gates",
+     "say": "A lead is VERIFIED only if 9 hard gates pass: Google lists the company as operational, it has its own working website, the company name really appears on that site, the page is not parked, the phone number is a well-formed Indian number, the company is reachable, a named person in HR, admin, marketing or procurement appears on its own pages, it is big enough, and an AI fit check passes.",
+     "keys": [
+      "9",
+      "gates",
+      "operational",
+      "parked",
+      "named person"
+     ]
+    },
+    {
+     "id": "quote",
+     "say": "The AI fit check must quote text that really exists on the company's page. A made-up quote is rejected.",
+     "keys": [
+      "quote",
+      "made-up",
+      "rejected"
+     ]
+    },
+    {
+     "id": "reach",
+     "say": "Reachable means an own-domain email whose domain really accepts mail, checked through DNS, or a phone number that Google and the website both show.",
+     "keys": [
+      "accepts mail",
+      "dns",
+      "reachable"
+     ]
+    },
+    {
+     "id": "phone",
+     "say": "A number is shown as a direct number only when it is printed right beside a person's name, with its source link and the exact text. Reception and switchboard numbers are kept apart and never shown as a person's number. Numbers are never guessed; if nothing is found the cell says Not found.",
+     "keys": [
+      "direct number",
+      "reception",
+      "never guessed",
+      "not found",
+      "beside"
+     ]
+    },
+    {
+     "id": "status",
+     "say": "Each lead ends as VERIFIED, REVIEW or REJECTED, and a rejected lead keeps the reason it was rejected.",
+     "keys": [
+      "verified",
+      "review",
+      "rejected"
+     ]
+    },
+    {
+     "id": "sheet",
+     "say": "Everything lands in one Excel sheet, one row per company, with the evidence trail of what each check found.",
+     "keys": [
+      "excel",
+      "one sheet",
+      "evidence"
+     ]
+    },
+    {
+     "id": "meaning",
+     "say": "VERIFIED means the evidence checks passed. It does not mean the person will buy, and the README says so plainly.",
+     "keys": [
+      "does not mean",
+      "will buy",
+      "plainly"
+     ]
+    },
+    {
+     "id": "run",
+     "say": "It runs on GitHub Actions, stops if its own offline self-tests fail, and remembers the companies it already delivered, so the next run returns new leads.",
+     "keys": [
+      "self-tests",
+      "remembers",
+      "new leads"
+     ]
+    },
+    {
+     "id": "size",
+     "say": "It is about 2,000 lines of Python.",
+     "keys": [
+      "2,000",
+      "lines of python"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "ten",
+     "frame": "Ten beat two hundred: a lead tool built to return fewer, better leads.",
+     "use": [
+      "rule",
+      "gates",
+      "quote",
+      "status"
+     ]
+    },
+    {
+     "id": "phone",
+     "frame": "The phone number it refuses to guess: what counts as a direct number and what does not.",
+     "use": [
+      "phone",
+      "reach",
+      "meaning",
+      "sheet"
+     ]
+    },
+    {
+     "id": "evidence",
+     "frame": "Everything carries evidence: the quote that must exist, the reason a lead was rejected, the self-test that stops a bad run.",
+     "use": [
+      "quote",
+      "status",
+      "run",
+      "meaning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aegis-pentest",
+   "name": "Aegis Pentest",
+   "repo": "AnmolRattan638/aegis-pentest",
+   "what": "Aegis Pentest is a local defensive verification pipeline: it checks my own code and my own localhost apps for security bugs, and confirms which findings are real.",
+   "invite_for": "founders and agencies shipping software who want the checking done by something other than the code's author",
+   "never_imply": [
+    "that it finds every bug",
+    "that it has audited anyone else's software"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "tools",
+     "say": "It stacks several checks: static analysis with Semgrep, tests with pytest and Hypothesis, mutation testing with mutmut, live-app checks of headers, CORS and unauthenticated access, and a map of every route and the auth rule that protects it.",
+     "keys": [
+      "semgrep",
+      "mutation",
+      "pytest",
+      "cors",
+      "route"
+     ]
+    },
+    {
+     "id": "bola",
+     "say": "It signs in as two different users and checks that user B cannot open user A's data, the classic broken-authorization bug known as BOLA.",
+     "keys": [
+      "two different users",
+      "bola",
+      "user b",
+      "user a"
+     ]
+    },
+    {
+     "id": "confirm",
+     "say": "A finding can be replayed by one fixed, hand-written probe that returns confirmed or not_reproduced, so a suspicion becomes either proven or dropped.",
+     "keys": [
+      "confirmed",
+      "not_reproduced",
+      "probe",
+      "proven"
+     ]
+    },
+    {
+     "id": "nollm",
+     "say": "No language model ever writes or chooses exploit code. It may at most supply the route or field name that a fixed probe uses, and a model's review is advisory, never executed on the host.",
+     "keys": [
+      "never writes",
+      "no language model",
+      "advisory",
+      "fixed"
+     ]
+    },
+    {
+     "id": "sandbox",
+     "say": "Everything is locked to localhost. The scanning worker runs in Docker with a read-only filesystem, every Linux capability dropped and the target code mounted read-only, and it works only on temporary copies.",
+     "keys": [
+      "localhost",
+      "docker",
+      "read-only",
+      "capability"
+     ]
+    },
+    {
+     "id": "review",
+     "say": "A second opinion comes from two local models run through Ollama, and it is labelled advisory.",
+     "keys": [
+      "ollama",
+      "two",
+      "second opinion"
+     ]
+    },
+    {
+     "id": "scope",
+     "say": "It never fuzzes or sends attack payloads. Even the optional Nuclei scanner is limited to non-intrusive templates, and the dos, fuzz, intrusive and bruteforce tags are rejected.",
+     "keys": [
+      "fuzz",
+      "nuclei",
+      "non-intrusive",
+      "payload"
+     ]
+    },
+    {
+     "id": "reverify",
+     "say": "Re-verify re-runs only the tools that found something and reports what is resolved, what remains and what is new.",
+     "keys": [
+      "re-verify",
+      "resolved",
+      "remains"
+     ]
+    },
+    {
+     "id": "size",
+     "say": "It is about 1,600 lines of Python with 7 automated workflows and a React dashboard.",
+     "keys": [
+      "1,600",
+      "7",
+      "workflows",
+      "react"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "proof",
+     "frame": "Proof, not suspicion: how a finding becomes confirmed or dropped.",
+     "use": [
+      "confirm",
+      "bola",
+      "tools",
+      "reverify"
+     ]
+    },
+    {
+     "id": "rule",
+     "frame": "The rule I set: no model writes the attack. What the pipeline is allowed to do and what is locked.",
+     "use": [
+      "nollm",
+      "sandbox",
+      "scope",
+      "review"
+     ]
+    },
+    {
+     "id": "walls",
+     "frame": "Two users, one wall: the broken-authorization bug and how the pipeline catches it.",
+     "use": [
+      "bola",
+      "tools",
+      "confirm",
+      "size"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aegis-assistant",
+   "name": "AEGIS",
+   "repo": "AnmolRattan638/Aegis",
+   "what": "AEGIS is a Jarvis-style AI assistant I built: a glowing 3D orb that you talk to by voice.",
+   "invite_for": "founders and agencies curious about voice interfaces and assistants with real access control",
+   "never_imply": [
+    "that anyone else uses it"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "voice",
+     "say": "You speak, Whisper transcribes it, an AI model answers and the answer is read back. The orb changes state when it is idle, listening, processing and speaking, and it distorts with the live loudness of your voice.",
+     "keys": [
+      "whisper",
+      "orb",
+      "listening",
+      "speaking",
+      "loudness"
+     ]
+    },
+    {
+     "id": "face",
+     "say": "You log in with your face: the browser turns the webcam image into a 128-number description of the face and compares it with the stored one, with a password as the fallback.",
+     "keys": [
+      "face",
+      "128",
+      "webcam",
+      "password"
+     ]
+    },
+    {
+     "id": "roles",
+     "say": "There are two roles. The owner can use voice, chat, web tasks and a bridge to external devices; a guest gets voice and chat only, and the powerful tools stay locked.",
+     "keys": [
+      "owner",
+      "guest",
+      "locked",
+      "roles"
+     ]
+    },
+    {
+     "id": "wake",
+     "say": "It wakes on a spoken wake word.",
+     "keys": [
+      "wake word"
+     ]
+    },
+    {
+     "id": "ui",
+     "say": "A collapsible shortcuts panel (shell, browser, call, files) shows a lock on anything a guest cannot use, and a transcript panel keeps the conversation.",
+     "keys": [
+      "shortcuts",
+      "lock",
+      "transcript"
+     ]
+    },
+    {
+     "id": "tech",
+     "say": "The orb is built with React Three Fiber, with bloom lighting and a field of sparkle particles.",
+     "keys": [
+      "react three fiber",
+      "bloom",
+      "particles"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "talk",
+     "frame": "Talking to a computer: what happens between your voice and the orb's answer.",
+     "use": [
+      "voice",
+      "ui",
+      "tech",
+      "wake"
+     ]
+    },
+    {
+     "id": "key",
+     "frame": "Your face as the key: who gets in, and what each person can touch.",
+     "use": [
+      "face",
+      "roles",
+      "wake",
+      "ui"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avatar-clips",
+   "name": "Presenter clip library",
+   "repo": "AnmolRattan638/Ai-avatar",
+   "what": "The presenter clip library is a set of silent video clips of a masked AI presenter who points, explains, counts and leans in, made so my video system can put a person on screen.",
+   "invite_for": "agencies and founders who make short video and want a presenter without a studio",
+   "never_imply": [
+    "that it is a real person",
+    "that it generates video live"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "library",
+     "say": "It holds 23 clips, all silent, 1080 by 1920 at 30 frames per second, vertical for reels.",
+     "keys": [
+      "23",
+      "1080",
+      "30",
+      "vertical"
+     ]
+    },
+    {
+     "id": "names",
+     "say": "Clips are named type_angle_take, so the video agent reads the gesture from the file name: explain, but, leanin, pointr, pointdown, count and idle.",
+     "keys": [
+      "type_angle_take",
+      "file name",
+      "gesture",
+      "explain"
+     ]
+    },
+    {
+     "id": "explain",
+     "say": "The explain gesture alone has 13 takes.",
+     "keys": [
+      "13",
+      "explain"
+     ]
+    },
+    {
+     "id": "alpha",
+     "say": "There are also 19 transparent-background versions, made to sit over a navy and gold backdrop.",
+     "keys": [
+      "19",
+      "transparent",
+      "navy",
+      "gold"
+     ]
+    },
+    {
+     "id": "poses",
+     "say": "For every clip I saved a first-frame and last-frame pose and a join map, so one clip can hand over to the next.",
+     "keys": [
+      "first",
+      "last",
+      "join",
+      "pose"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "person",
+     "frame": "A person on screen: why a short video needs a presenter and how this library is organised.",
+     "use": [
+      "library",
+      "names",
+      "explain",
+      "alpha"
+     ]
+    },
+    {
+     "id": "handover",
+     "frame": "The hand-over: how clips are joined and layered so the cut is not noticed.",
+     "use": [
+      "poses",
+      "alpha",
+      "names",
+      "library"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stackpilot",
+   "name": "StackPilot",
+   "repo": "AnmolRattan638/software-stack-guide",
+   "what": "StackPilot is a software review and comparison website I built, to help small businesses and creators pick the right tool across email marketing, CRM, AI productivity and course platforms.",
+   "invite_for": "founders and agencies who want a content site that keeps its own facts current",
+   "never_imply": [
+    "any traffic, revenue or ranking result",
+    "that any visitor has bought through it"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "pages",
+     "say": "It has category pages, review pages, A-versus-B comparison pages, best-for-this lists, a blog and an admin area.",
+     "keys": [
+      "category",
+      "comparison",
+      "review",
+      "admin"
+     ]
+    },
+    {
+     "id": "go",
+     "say": "Every affiliate link goes through one redirect route that tracks how often it is used and carries rel sponsored nofollow, and every review and comparison carries a clear affiliate disclosure.",
+     "keys": [
+      "redirect",
+      "tracks",
+      "sponsored",
+      "disclosure"
+     ]
+    },
+    {
+     "id": "commission",
+     "say": "Commission rates are stored internally and are never shown on public pages.",
+     "keys": [
+      "commission",
+      "internally",
+      "never shown"
+     ]
+    },
+    {
+     "id": "agent",
+     "say": "A weekly research agent checks vendor plans and affiliate terms. It searches with Exa and Tavily, a language model extracts each fact with an exact quote, and code verifies that the quote really exists on the page and compares two sources.",
+     "keys": [
+      "exa",
+      "tavily",
+      "exact quote",
+      "two sources",
+      "weekly"
+     ]
+    },
+    {
+     "id": "approve",
+     "say": "The agent never edits live pages itself. Its proposed changes wait in an admin queue, and Telegram sends me Approve and Reject buttons.",
+     "keys": [
+      "queue",
+      "telegram",
+      "approve",
+      "never edits"
+     ]
+    },
+    {
+     "id": "login",
+     "say": "The agent signs in as a dedicated admin user instead of using a master key, so the database's security rules still apply to it.",
+     "keys": [
+      "dedicated admin",
+      "master key",
+      "security rules"
+     ]
+    },
+    {
+     "id": "fallback",
+     "say": "When one language model hits a rate limit or is retired, the agent falls back across the other models by itself.",
+     "keys": [
+      "rate limit",
+      "falls back",
+      "retired"
+     ]
+    },
+    {
+     "id": "tech",
+     "say": "It is built with React and Supabase and published on Netlify.",
+     "keys": [
+      "react",
+      "supabase",
+      "netlify"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "self-checking",
+     "frame": "A review site that checks its own facts: the research agent, the exact quote, and the approval step.",
+     "use": [
+      "agent",
+      "approve",
+      "login",
+      "fallback"
+     ]
+    },
+    {
+     "id": "honest",
+     "frame": "An affiliate site that stays honest: one redirect, a disclosure on every page, and commissions kept off the page.",
+     "use": [
+      "go",
+      "commission",
+      "pages",
+      "tech"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lead-finder",
+   "name": "Lead Finder",
+   "repo": "AnmolRattan638/Lead-finder",
+   "what": "Lead Finder is a tool that finds local businesses that need a website, a chatbot or more customers, and checks each lead before I contact it.",
+   "invite_for": "agencies and founders who sell to local businesses and want leads that were checked before the first message",
+   "never_imply": [
+    "that other people or clients use it",
+    "that it logs in to any social site or buys contact data"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "funnel",
+     "say": "Every run follows three stages, collect, verify and shortlist, and ends with a funnel report that shows how many leads dropped out at each stage.",
+     "keys": [
+      "collect",
+      "verify",
+      "shortlist",
+      "funnel"
+     ]
+    },
+    {
+     "id": "screened",
+     "say": "It has screened more than 13,000 businesses.",
+     "keys": [
+      "13,000",
+      "screened"
+     ]
+    },
+    {
+     "id": "pitch",
+     "say": "I made it reconcile its pitch with verified facts: it no longer pitches a new website to a business that already has a live one, and it rejects new-outlet expansions.",
+     "keys": [
+      "already has",
+      "live",
+      "pitch",
+      "reconcile"
+     ]
+    },
+    {
+     "id": "small",
+     "say": "It excludes chains, international and big brands and government bodies, so the shortlist holds small local businesses only.",
+     "keys": [
+      "chains",
+      "government",
+      "small local"
+     ]
+    },
+    {
+     "id": "failover",
+     "say": "Search keys fail over by themselves: when one key runs out it moves to the next, with up to 7 keys for each search provider.",
+     "keys": [
+      "7",
+      "keys",
+      "fail over",
+      "next"
+     ]
+    },
+    {
+     "id": "asked",
+     "say": "It also reads public posts where someone explicitly asks for a website, a chatbot or lead generation, has an AI judge them, and puts them in a separate Inbound Requests sheet.",
+     "keys": [
+      "inbound",
+      "explicitly",
+      "asks for",
+      "public posts"
+     ]
+    },
+    {
+     "id": "evidence",
+     "say": "A lead can be marked HOT only on grounded evidence: a customer complaint quoted from a review, or the buyer's own words with a date.",
+     "keys": [
+      "hot",
+      "evidence",
+      "quoted",
+      "complaint"
+     ]
+    },
+    {
+     "id": "falsepos",
+     "say": "I cut the false positives by filtering out platform-only posts, sellers and tutorials, and by checking that a website's name really matches the business.",
+     "keys": [
+      "false positive",
+      "sellers",
+      "tutorials",
+      "matches"
+     ]
+    },
+    {
+     "id": "demos",
+     "say": "For a shortlisted business it can make a personalised sample site from one of 5 templates: cafe, fitness, lodging, luxury hotel and restaurant.",
+     "keys": [
+      "5",
+      "template",
+      "cafe",
+      "sample"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "pitch",
+     "frame": "The pitch that stopped lying: the day I made the tool check its own pitch against the facts.",
+     "use": [
+      "pitch",
+      "small",
+      "evidence",
+      "falsepos"
+     ]
+    },
+    {
+     "id": "funnel",
+     "frame": "A funnel, not a list: how thousands of businesses become a short, checked list.",
+     "use": [
+      "funnel",
+      "screened",
+      "failover",
+      "demos"
+     ]
+    },
+    {
+     "id": "asked-out-loud",
+     "frame": "Someone asked out loud: finding the people who publicly ask for a service.",
+     "use": [
+      "asked",
+      "evidence",
+      "demos",
+      "falsepos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "localsignal",
+   "name": "LocalSignal",
+   "repo": "AnmolRattan638/lead-gen",
+   "what": "LocalSignal is the platform version of my Lead Finder: someone says what they sell and where, and gets matching leads by email every day.",
+   "invite_for": "agencies that want a lead pipeline running for many accounts from one backend",
+   "never_imply": [
+    "that it has outside users or paying customers",
+    "that anyone pays for it"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "many",
+     "say": "One backend serves many clients: it runs once per client from that client's own settings (cities, business types, daily cap, email), and each client's data stays in separate files.",
+     "keys": [
+      "per client",
+      "own settings",
+      "separate files"
+     ]
+    },
+    {
+     "id": "suggest",
+     "say": "The client says what they sell in plain words and the AI suggests which types of business to target.",
+     "keys": [
+      "suggests",
+      "plain words"
+     ]
+    },
+    {
+     "id": "dash",
+     "say": "Clients sign up on a page, change their cities and business types in a settings dashboard, and get their leads as a spreadsheet by email every day.",
+     "keys": [
+      "dashboard",
+      "sign up",
+      "spreadsheet"
+     ]
+    },
+    {
+     "id": "business",
+     "say": "The business side is built in: a 30-day cycle, a renewal reminder before it ends, suspending a client in one step, and rate limits on sign-ups.",
+     "keys": [
+      "30-day",
+      "renewal",
+      "suspend",
+      "rate limit"
+     ]
+    },
+    {
+     "id": "keys",
+     "say": "Clients never see or touch the API keys or the billing. Those stay with me.",
+     "keys": [
+      "api keys",
+      "billing"
+     ]
+    },
+    {
+     "id": "serverless",
+     "say": "There is no server to maintain: the pages and 5 serverless functions run on Netlify, and the daily runs use GitHub Actions.",
+     "keys": [
+      "5",
+      "serverless",
+      "netlify",
+      "github actions"
+     ]
+    },
+    {
+     "id": "usage",
+     "say": "Usage is tracked per client per day, so every account runs inside its own limits.",
+     "keys": [
+      "per client",
+      "daily",
+      "limits"
+     ]
+    },
+    {
+     "id": "size",
+     "say": "It is about 2,000 lines of Python and JavaScript, plus about 1,500 lines of pages.",
+     "keys": [
+      "2,000",
+      "1,500",
+      "lines"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "tool-to-platform",
+     "frame": "From my own tool to a platform: what had to change when a tool becomes something others could use.",
+     "use": [
+      "many",
+      "suggest",
+      "dash",
+      "size"
+     ]
+    },
+    {
+     "id": "many-accounts",
+     "frame": "Many accounts, nobody watching: how one backend runs for each client alone.",
+     "use": [
+      "many",
+      "usage",
+      "business",
+      "serverless"
+     ]
+    },
+    {
+     "id": "hands-off",
+     "frame": "Hands off the keys: what stays with the builder and what the client controls.",
+     "use": [
+      "keys",
+      "business",
+      "serverless",
+      "dash"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seo-agent",
+   "name": "SEO agent",
+   "repo": "AnmolRattan638/ar-designs-site",
+   "what": "The SEO agent is a program that writes pages for my own website: every two weeks it finds a keyword, drafts a page and opens it for my approval.",
+   "invite_for": "founders and agencies who want content produced on a schedule without losing control of what goes live",
+   "never_imply": [
+    "any ranking, traffic or lead results"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "approval",
+     "say": "Nothing goes live without me: it opens a pull request with a preview link, merging publishes the page and closing it rejects it.",
+     "keys": [
+      "pull request",
+      "merge",
+      "preview",
+      "closing"
+     ]
+    },
+    {
+     "id": "facts",
+     "say": "Every draft is fact-checked against a facts file that is the sole source it may use for prices and claims. A draft with a price or delivery time that is not in the file is blocked.",
+     "keys": [
+      "facts file",
+      "blocked",
+      "sole source"
+     ]
+    },
+    {
+     "id": "passes",
+     "say": "Pages are written in several passes: research, an outline, one section at a time, then the frame. A page must pass quality gates for minimum words, sections and FAQ entries.",
+     "keys": [
+      "passes",
+      "outline",
+      "section",
+      "quality gates"
+     ]
+    },
+    {
+     "id": "keywords",
+     "say": "Keywords are scored, it mines the questions people really ask, and it formats pages so AI answer engines can quote them.",
+     "keys": [
+      "scored",
+      "questions",
+      "answer"
+     ]
+    },
+    {
+     "id": "gsc",
+     "say": "It reads the real search queries from Google Search Console without a key file, using Workload Identity Federation, so no secret sits in the repository.",
+     "keys": [
+      "search console",
+      "workload identity",
+      "no secret",
+      "key file"
+     ]
+    },
+    {
+     "id": "schedule",
+     "say": "It runs every Monday on GitHub Actions and skips itself unless 13 days have passed, so it publishes on a steady two-week rhythm.",
+     "keys": [
+      "monday",
+      "13",
+      "skips"
+     ]
+    },
+    {
+     "id": "indexnow",
+     "say": "After a page is approved it pings IndexNow, so search engines such as Bing hear about it quickly.",
+     "keys": [
+      "indexnow",
+      "bing"
+     ]
+    },
+    {
+     "id": "size",
+     "say": "It is about 1,300 lines of Python in 16 files.",
+     "keys": [
+      "1,300",
+      "16",
+      "files"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "control",
+     "frame": "Nothing goes live without me: the approval step and the facts file that stop it inventing.",
+     "use": [
+      "approval",
+      "facts",
+      "schedule",
+      "gsc"
+     ]
+    },
+    {
+     "id": "checklist",
+     "frame": "A writer with a checklist: the passes, the gates and the scored keywords behind each page.",
+     "use": [
+      "passes",
+      "keywords",
+      "facts",
+      "indexnow"
+     ]
+    },
+    {
+     "id": "quiet",
+     "frame": "No server, no secrets in the repo: how it runs on a schedule and reads real search data.",
+     "use": [
+      "schedule",
+      "gsc",
+      "approval",
+      "size"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sample-pages",
+   "name": "Personalised sample websites",
+   "repo": "AnmolRattan638/AR-Designs-Samples",
+   "what": "Personalised sample websites are one-page demo sites that Lead Finder builds for a specific local business, so the first message can carry a link to something made for them.",
+   "invite_for": "agencies and founders who want their first message to carry something real",
+   "never_imply": [
+    "that the sample pages are websites built for paying clients"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "count",
+     "say": "More than 6,000 sample pages have been generated.",
+     "keys": [
+      "6,000",
+      "sample pages"
+     ]
+    },
+    {
+     "id": "rating",
+     "say": "Each page uses the business's real Google rating and review count, so the first message can include a link to something made for that business.",
+     "keys": [
+      "rating",
+      "review count",
+      "made for"
+     ]
+    },
+    {
+     "id": "template",
+     "say": "The template is chosen from the business's Google place type: cafe, restaurant, fitness, lodging or luxury hotel.",
+     "keys": [
+      "template",
+      "place type",
+      "cafe",
+      "lodging"
+     ]
+    },
+    {
+     "id": "link",
+     "say": "Each page is published at its own public link, so the lead can open it on a phone straight away.",
+     "keys": [
+      "public link",
+      "phone",
+      "open it"
+     ]
+    },
+    {
+     "id": "repo",
+     "say": "The pages are published from a separate public repository on GitHub Pages, so every lead gets a link and the private lead list stays private.",
+     "keys": [
+      "github pages",
+      "private",
+      "separate"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "made-for-you",
+     "frame": "Made for you before you asked: a sample page as the first message.",
+     "use": [
+      "count",
+      "rating",
+      "template",
+      "link"
+     ]
+    },
+    {
+     "id": "private-public",
+     "frame": "Public pages, private list: how the demos are published without exposing the lead list.",
+     "use": [
+      "repo",
+      "link",
+      "count",
+      "template"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "content-system",
+   "name": "The content system",
+   "repo": "AnmolRattan638/Marketing-1346",
+   "what": "The content system is an automated system that runs my own marketing: it writes scripts and posts, makes short videos with an AI voice, and posts them every day after I approve.",
+   "invite_for": "founders and agencies who want a marketing pipeline with a human approval step",
+   "never_imply": [
+    "that it replaces human judgement or guarantees results"
+   ],
+   "stats": true,
+   "facts": [
+    {
+     "id": "whole",
+     "say": "It does the whole job: it writes the script, fact-checks it, writes the posts for Instagram, LinkedIn and Bluesky, and makes the reel with an AI voice, captions and sound effects.",
+     "keys": [
+      "whole job",
+      "reel",
+      "captions",
+      "sound effects"
+     ]
+    },
+    {
+     "id": "rejects",
+     "say": "It checks its own work in code: a script is rejected if the hook, the structure, the facts or the pronunciation break a rule, and only the failing line is rewritten.",
+     "keys": [
+      "rejected",
+      "rewritten",
+      "checks its own"
+     ]
+    },
+    {
+     "id": "lessons",
+     "say": "Every rejection is saved as a lesson with the exact mistake, and the next attempt reads it, so the same mistake is not repeated. If a run fails, it starts itself again after saving the lesson.",
+     "keys": [
+      "lesson",
+      "starts itself again",
+      "exact mistake"
+     ]
+    },
+    {
+     "id": "approve",
+     "say": "Nothing is published until I approve it with one tap in Telegram.",
+     "keys": [
+      "approve",
+      "one tap",
+      "telegram"
+     ]
+    },
+    {
+     "id": "pron",
+     "say": "Before any voice is recorded, every script is checked against a pronunciation list for words the voice would say wrong, such as 24x7, prices and 4K.",
+     "keys": [
+      "pronunciation",
+      "24x7",
+      "4k"
+     ]
+    },
+    {
+     "id": "hinglish",
+     "say": "The voice speaks Hinglish, made for Indian small business owners.",
+     "keys": [
+      "hinglish"
+     ]
+    },
+    {
+     "id": "providers",
+     "say": "It keeps working when a provider fails: when one AI provider or key hits its limit, it waits and then switches to another, so the daily run keeps going.",
+     "keys": [
+      "switches",
+      "provider",
+      "keeps going"
+     ]
+    },
+    {
+     "id": "draw",
+     "say": "For the videos, an AI draws one picture for every spoken line. A checker in code rejects a picture whose text is too small, whose shapes run off the screen or that has too many elements, and the line is drawn again.",
+     "keys": [
+      "draws",
+      "picture",
+      "every spoken line",
+      "rejects"
+     ]
+    },
+    {
+     "id": "size",
+     "say": "It is more than 17,000 lines of Python with 84 test files and 13 automated workflows.",
+     "keys": [
+      "17,000",
+      "84",
+      "13",
+      "test files"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "self-correcting",
+     "frame": "A system that corrects itself: rejections become lessons.",
+     "use": [
+      "rejects",
+      "lessons",
+      "pron",
+      "providers"
+     ]
+    },
+    {
+     "id": "one-tap",
+     "frame": "One tap from a published reel: what the system does before it asks for approval.",
+     "use": [
+      "whole",
+      "approve",
+      "pron",
+      "size"
+     ]
+    },
+    {
+     "id": "every-line",
+     "frame": "A picture for every spoken line: how the video agent draws and checks its own visuals.",
+     "use": [
+      "draw",
+      "rejects",
+      "whole",
+      "hinglish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "websites",
+   "name": "Websites with AI around them",
+   "repo": "",
+   "what": "I build websites for small businesses, hotels, cafes, gyms and homestays, and put an AI chatbot and lead tools around them.",
+   "invite_for": "hotels, homestays and agencies who want a site that takes the enquiry and the booking itself",
+   "never_imply": [
+    "that the booking engine will rank the site, bring bookings or raise sales",
+    "that any client uses the booking engine yet",
+    "a price, a delivery time or a free offer",
+    "any result: no number of clients, leads converted or sales"
+   ],
+   "stats": false,
+   "facts": [
+    {
+     "id": "one",
+     "say": "I build the website and the AI around it: an AI chatbot for enquiries, a Google Business Profile setup and lead tools, so the owner deals with one person instead of three vendors.",
+     "keys": [
+      "chatbot",
+      "google business",
+      "one person"
+     ]
+    },
+    {
+     "id": "samples",
+     "say": "I have made sample websites for a luxury resort, a cafe, a gym and a Himalayan homestay, so an owner can open one that looks like their own kind of business.",
+     "keys": [
+      "sample",
+      "resort",
+      "cafe",
+      "gym",
+      "homestay"
+     ]
+    },
+    {
+     "id": "homestay",
+     "say": "I built the website for a homestay in Dehradun. It was a paying client and they now have their own website.",
+     "keys": [
+      "homestay",
+      "dehradun",
+      "paying client"
+     ]
+    },
+    {
+     "id": "form",
+     "say": "Many hotel and homestay websites use an enquiry form and call it a booking system. A form only collects a request and someone has to confirm the booking by hand. A booking engine takes the booking itself, so the guest books at any hour without waiting for a reply.",
+     "keys": [
+      "enquiry form",
+      "booking engine",
+      "by hand",
+      "any hour"
+     ]
+    },
+    {
+     "id": "nobeds",
+     "say": "A real booking engine such as NoBeds takes the booking on the hotel's own website, and I can connect a site to one.",
+     "keys": [
+      "nobeds",
+      "booking engine",
+      "own website"
+     ]
+    },
+    {
+     "id": "approval",
+     "say": "My AI systems run in a chain (strategist, research, analysis, writer, fact-check) and nothing is published or sent without the owner's approval. They use public data only.",
+     "keys": [
+      "approval",
+      "fact-check",
+      "public data",
+      "chain"
+     ]
+    }
+   ],
+   "angles": [
+    {
+     "id": "form-vs-engine",
+     "frame": "A form is not a booking system: the difference an owner feels at midnight.",
+     "use": [
+      "form",
+      "nobeds",
+      "one",
+      "samples"
+     ]
+    },
+    {
+     "id": "one-person",
+     "frame": "One person instead of three vendors: what building the site and the AI together changes.",
+     "use": [
+      "one",
+      "homestay",
+      "approval",
+      "samples"
+     ]
+    }
+   ]
+  }
+ ]
+}

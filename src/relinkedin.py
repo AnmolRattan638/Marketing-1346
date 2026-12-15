@@ -42,9 +42,9 @@ def redo(ask=None, send=None) -> int:
     if reason:
         send(f"LinkedIn redo: {reason} Nothing was changed.")
         return NOT_PENDING
-    fx, hist = story.facts(), story.recent()
-    mode, topic = story.choose(fx, hist)
-    res = linkedin_writer.run(mode, topic, fx, ask=ask, recent_posts=[h["post"] for h in hist], text_only=(draft.get("linkedin_format", "text") == "text"))
+    fx, hist = story.facts(), story.recent(60)
+    mode, topic = story.plan(fx, hist)
+    res = linkedin_writer.run(mode, topic, fx, ask=ask, recent_posts=[h["post"] for h in hist[-14:]], text_only=(draft.get("linkedin_format", "text") == "text"))
     if not res["post"]:
         send("LinkedIn redo: the writer could not produce a post that passes the checks, so I changed nothing. Your earlier message and its buttons still work.\nWhat failed:\n- " + "\n- ".join(res["problems"])[:900])
         return 2

@@ -1,0 +1,79 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+    "hooks": [
+      {
+        "text": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment COACHING and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "COACHING",
+      "gets": "a list of what can be automated in your institute",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+        "screen": "Chaar kaam khud",
+        "visual": "A coaching institute website with four task icons",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Admission form bhara, aur turant WhatsApp pe confirmation chala gaya.",
+        "screen": "Form -> WhatsApp",
+        "visual": "WhatsApp confirmation message appearing right after a form",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Aur ye to sirf pehla kaam hai. Doosra kaam parents ko sabse pasand aata hai.",
+        "screen": "Doosra kaam?",
+        "visual": "A second task icon half revealed",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Fee reminder apne aap jata hai, receipt ke saath. Batch ka time badla, to ek click mein sab parents ko message.",
+        "screen": "Fee reminder, batch notice",
+        "visual": "Fee reminder and a notice sent to all parents in one click",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Fee reminder aur receipt apne aap",
+          "Batch badla, ek click mein sab parents ko message"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Website sirf dikhane ke liye nahi, kaam karne ke liye hoti hai.",
+        "screen": "Dikhane nahi, kaam karne",
+        "visual": "Website hub connected to admission, fees, notice and attendance",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment COACHING and I'll set you up personally.",
+        "screen": "Comment COACHING",
+        "visual": "Comment box with the word COACHING",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "B2"
+  },
+  "service": "website"
+}

@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "stage": "brand new under 100 followers",
   "followers": 5,
-  "summary": "Instagram posts 45 times in 30 days but loses followers (-3 in 7d) and gets zero engagement on last 16 posts; reels lose 73% viewers in first 3 seconds. Bio violates brand rules: names niches (hotels, cafes, gyms, homestays), region (Himachal), promises '24 hrs' delivery, and offers free site check permanently.",
-  "guidance": "- Hook style to try next: **contrast** (1.44x) or **question** (1.34x) — rotate away from comparison/top3 which dominate recent posts.\n- Avoid: static-vs-animated ad comparisons (used 3× in 10 days), 'Top 3' lists (used 2×), and any niche-specific examples.\n- First 3 seconds must show motion or a visible problem — skip rate 73% means current hooks don't stop the scroll.\n- Posts must read like a developer sharing real work: show code snippets, timeline screenshots, or raw AI output frames, never polished promos.\n- Keep captions under 120 chars; put the 'pay after approval' offer in the first reply, not the caption.",
+  "summary": "Instagram at 5 followers (-1 in 7d) with 49 posts/30d but median engagement 0 and 73% reel skip rate in first 3s. LinkedIn growing (91 followers) but 0 posts/30d. Bio violates rules: niche/region targeting and free offer outside website posts. Lead gen posts outperform (1.33x).",
+  "guidance": "- Hook: rotate to **question** or **comparison** (lead gen wins); avoid contrast until n≥3\n- Format: prioritize **reels** over carousels (carousels earn 0% of reels per reach)\n- Topic: stop repeating \"manual vs sheet\" comparison; lead gen audience is freelancers/agencies needing clients, not web devs\n- Tone: show developer's real work, never ad-like; no demos, samples, guarantees\n- Bio: must remove niche/region list and free site check offer",
   "instructions": {
-    "research": "Find 3 Indian small-business Instagram reels (any industry) that keep >40% viewers at 3s — note their first-frame visual and audio cue.",
-    "analysis": "Compare the 3 recent animated_ads posts (Dec 3, 7, 10) — list the exact first-frame visual and hook phrase for each; identify which had lowest skip rate.",
-    "writer": "Draft one caption for today's animated_ads post using a **contrast** hook: show a static product photo vs. the same photo with subtle AI motion (price tag pulse, background shimmer). No niche mention. End with 'Pay after you approve the final file.'",
-    "image": "Create a split-frame carousel cover: left side a plain product photo (e.g., a coffee cup, a gym dumbbell, a clinic reception desk), right side the same photo with a 1-second motion highlight (steam rising, logo glow, text slide). No brand logos.",
-    "video": "Produce a 5-second reel: 0-1s static photo, 1-2s motion starts, 2-4s loop the motion, 4-5s text overlay 'AI motion, ₹X per ad, pay after approval'. No voiceover, no face."
+    "research": "Find 3 real pain points freelancers/agencies in India voice when prospecting local businesses (e.g., \"spending evenings on Maps\", \"no phone numbers\", \"can't tell who's new\").",
+    "analysis": "Compare the two published lead gen posts (Dec 6, Dec 8) for hook phrasing and first-line length; note which kept viewers past 3s.",
+    "writer": "Write a lead gen post opening with 'Freelancers, agencies, anyone selling a service —' using a question hook about the prospecting grind; describe the sheet only as 'local businesses from Google Places with contact details, review counts, website check, including newly opened ones'.",
+    "image": "Create a simple desk-glow or silhouette graphic showing a laptop with a spreadsheet glimpse (no real data), text overlay: 'Stop scrolling Maps. Start calling.'",
+    "video": "Script a 15s reel: first 2s show thumb scrolling Maps vs. spreadsheet filter; next 10s show filter taps (city, review count, website yes/no); last 3s: 'Pay after approval. DM to ask if it fits.'"
   },
   "manual_tips": [
-    "Update Instagram bio to: 'AI chatbots • AI animated ads • Lead sheets • Websites for small businesses across India. Pay after approval. DM for honest advice.' (removes niches, region, timeframe, free offer)",
-    "Comment on 5 posts from Indian small-business accounts (cafes, gyms, clinics, shops) — ask a genuine question about their current ad creatives, no self-promo.",
-    "Reply to every story mention or tag within 2 hours with a helpful tip, not a pitch."
+    "Update Instagram bio to: 'Websites, AI chatbots, animated ads, lead sheets for small businesses across India. Pay after approval. DM for honest advice.', link unchanged",
+    "Post one thoughtful comment on a LinkedIn post by an Indian freelancer/agency discussing client acquisition (no self-promo).",
+    "Reply to any story reply or comment on your last lead gen post with a genuine follow-up question."
   ],
   "weak_signals": [
     {
@@ -23,44 +23,29 @@
       "detail": "connected through Zernio but no posts found (LinkedIn only reports posts published through Zernio; the owner's own LinkedIn numbers are in the manual stats)"
     },
     {
-      "id": "zero_engagement_streak",
-      "platform": "instagram",
-      "detail": "the last 16 settled posts got zero likes, comments, shares and saves"
-    },
-    {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "13 posts in 7 days and followers changed by -3"
+      "detail": "16 posts in 7 days and followers changed by -1"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 73% of viewers in the first 3 seconds across 21 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 73% of viewers in the first 3 seconds across 22 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'chatbot' earns 0% of what 'lead_gen' earns per person reached"
+      "detail": "by service, 'animated_ads' earns 0% of what 'lead_gen' earns per person reached"
     },
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'top3' earns 0% of what 'comparison' earns per person reached"
+      "detail": "by hook style, 'contrast' earns 0% of what 'comparison' earns per person reached"
     },
     {
       "id": "weak_format",
       "platform": "instagram",
-      "detail": "by format, 'video' earns 0% of what 'reel' earns per person reached"
-    },
-    {
-      "id": "zero_engagement_streak",
-      "platform": "bluesky",
-      "detail": "the last 12 settled posts got zero likes, comments, shares and saves"
-    },
-    {
-      "id": "follower_stall",
-      "platform": "bluesky",
-      "detail": "5 posts in 7 days and followers changed by +0"
+      "detail": "by format, 'carousel' earns 0% of what 'reel' earns per person reached"
     }
   ]
 }

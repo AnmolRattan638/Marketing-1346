@@ -1,0 +1,739 @@
+{
+  "id": "2026-12-15-f8eae4",
+  "date": "2026-12-15",
+  "created_at": "2026-12-15T10:36:25+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "The 'Search Dread' vs. 'The Instant Start'",
+  "idea_id": null,
+  "problem_id": "procrastination-due-to-search-friction",
+  "angle_type": null,
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "procrastination-due-to-search-friction",
+    "angle_type": null,
+    "hook_style": "contrast"
+  },
+  "hooks": [
+    {
+      "style": "contrast",
+      "text": "You sell websites to cafes. Where do you find them?"
+    },
+    {
+      "style": "question",
+      "text": "Freelancers, tired of staring at a blank search bar?"
+    },
+    {
+      "style": "value",
+      "text": "Freelancers: Skip lead hunting, pitch ready prospects today."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "contrast",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "SEO typically takes three to six months to start delivering results, after which it continues without ongoing ad spend.",
+        "figure": "3 to 6 months",
+        "source": "insights.calibreassociates.com",
+        "title": "SEO vs Paid Ads for Small Business in India Abhijeet Jain",
+        "url": "https://insights.calibreassociates.com/articles/seo-vs-paid-ads-small-business/",
+        "date": "2026-01-06",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Paid ads provide immediate visibility the day a campaign launches, but traffic stops when the budget stops.",
+        "figure": null,
+        "source": "insights.calibreassociates.com",
+        "title": "SEO vs Paid Ads for Small Business in India Abhijeet Jain",
+        "url": "https://insights.calibreassociates.com/articles/seo-vs-paid-ads-small-business/",
+        "date": "2026-01-06",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Google Ads target customers who are already searching for your product or service, while Meta Ads on Facebook and Instagram target people who are not actively searching.",
+        "figure": null,
+        "source": "nexiiom.com",
+        "title": "Digital advertising for small businesses in India: what actually works Nexiiom",
+        "url": "https://nexiiom.com/in/insights/digital-advertising-small-business-india/",
+        "date": "2026-09-21",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "WhatsApp click-to-chat often converts better than a website form.",
+        "figure": null,
+        "source": "nexiiom.com",
+        "title": "Digital advertising for small businesses in India: what actually works Nexiiom",
+        "url": "https://nexiiom.com/in/insights/digital-advertising-small-business-india/",
+        "date": "2026-09-21",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Management fees for digital advertising in India should include 18% GST.",
+        "figure": "18%",
+        "source": "nexiiom.com",
+        "title": "Digital advertising for small businesses in India: what actually works Nexiiom",
+        "url": "https://nexiiom.com/in/insights/digital-advertising-small-business-india/",
+        "date": "2026-09-21",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "ONDC commissions average between 3% and 5%, much lower than traditional marketplace commissions of 15% to 30%.",
+        "figure": "3-5%",
+        "source": "anuragology.com",
+        "title": "Indian Small Business Growth in 2026 Lessons for Entrepreneurs Anuragology - Anurag Prasad",
+        "url": "https://www.anuragology.com/blog/indian-small-business-growth-lessons-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The Indian direct-to-consumer (D2C) market is approaching a $60 billion valuation.",
+        "figure": "$60 billion",
+        "source": "anuragology.com",
+        "title": "Indian Small Business Growth in 2026 Lessons for Entrepreneurs Anuragology - Anurag Prasad",
+        "url": "https://www.anuragology.com/blog/indian-small-business-growth-lessons-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Nearly 50% of India's registered small enterprises are located in Tier‑2 and Tier‑3 cities.",
+        "figure": "50%",
+        "source": "anuragology.com",
+        "title": "Indian Small Business Growth in 2026 Lessons for Entrepreneurs Anuragology - Anurag Prasad",
+        "url": "https://www.anuragology.com/blog/indian-small-business-growth-lessons-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "The 'Search Dread' vs. 'The Instant Start'"
+  },
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+    "hooks": [
+      {
+        "text": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment COACHING and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "COACHING",
+      "gets": "a list of what can be automated in your institute",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Agar main aaj ek coaching institute ki website banata, to chaar kaam khud hote.",
+        "screen": "Chaar kaam khud",
+        "visual": "A coaching institute website with four task icons",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Admission form bhara, aur turant WhatsApp pe confirmation chala gaya.",
+        "screen": "Form -> WhatsApp",
+        "visual": "WhatsApp confirmation message appearing right after a form",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Aur ye to sirf pehla kaam hai. Doosra kaam parents ko sabse pasand aata hai.",
+        "screen": "Doosra kaam?",
+        "visual": "A second task icon half revealed",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Fee reminder apne aap jata hai, receipt ke saath. Batch ka time badla, to ek click mein sab parents ko message.",
+        "screen": "Fee reminder, batch notice",
+        "visual": "Fee reminder and a notice sent to all parents in one click",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Fee reminder aur receipt apne aap",
+          "Batch badla, ek click mein sab parents ko message"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Website sirf dikhane ke liye nahi, kaam karne ke liye hoti hai.",
+        "screen": "Dikhane nahi, kaam karne",
+        "visual": "Website hub connected to admission, fees, notice and attendance",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment COACHING and I'll set you up personally.",
+        "screen": "Comment COACHING",
+        "visual": "Comment box with the word COACHING",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "B2"
+  },
+  "script_style": "fixed-plan",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "restaurant",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 1,
+    "style": "product-walkthrough",
+    "hook_formula": "none",
+    "series": false,
+    "words": 101
+  },
+  "posts": {
+    "instagram": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦 𝗔𝗚𝗘𝗡𝗖𝗜𝗘𝗦 𝗞𝗜𝗦𝗜 𝗞𝗢 𝗕𝗛𝗜 𝗦𝗘𝗥𝗩𝗜𝗖𝗘 𝗕𝗘𝗖𝗛 𝗥𝗔𝗛𝗘 𝗛𝗢?\n\n→ Google 𝗣𝗟𝗔𝗖𝗘𝗦 se business ka naam, phone aur website milta hai. 📱\n\n→ Review count aur naye khule businesses bhi is 𝗦𝗛𝗘𝗘𝗧 mein hain.\n\n→ 𝗣𝗜𝗧𝗖𝗛 karne ke liye ready list, ab aapko kam search karni padegi.\n\nComment 𝗟𝗘𝗔𝗗𝗦 aur main DM mein ek checklist bhejunga: 20 business kaise chunein aur pehla message kya likhein. 🙂\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "I built Lead Finder just to run my own outreach on Google Maps.\n\nIt is a tool that finds local businesses and checks that they are real before any outreach begins. In the beginning, I used it entirely for my own work. The process was reliable, and it helped me reach the right people with verified details.\n\nAfter seeing how well it worked, I decided not to keep it as a private tool. I turned it into LocalSignal, a platform where anyone picks what they sell and where, and gets matching leads by email.\n\nThat transition changed how I think about building. When you create something strictly for yourself, you can tolerate shortcuts and rough steps. When you build a platform for other people, every part of the experience has to be straightforward, stable, and clear.\n\nDesigning for others from the start makes the underlying tool stronger. When was the last time you turned an internal tool into something open to everyone?",
+    "bluesky": "Freelancers and agencies, lose hours searching for local businesses? A daily sheet from Google Places: contact info, review counts, website checks, newly opened ones included. DM LEADS for a checklist on picking 20 businesses. #FreelanceIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I help freelancers and agencies get a daily Excel sheet of local businesses from Google Places, whatever you sell. I don't quote a price for lead gen without knowing your goal. What kind of clients do you want to reach?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for messaging. It works for any freelancer or agency selling to local businesses—marketing, design, video, SEO, ads, web, software, photography, accounting, consulting, coaching, anything. What service do you offer, and which local businesses do you want to reach?"
+    },
+    {
+      "if_they_say": "I'll think about it",
+      "reply": "Of course, no pressure. I'll send a one-page summary: what's included, how it works, and the timeline. Is the hesitation budget, timing, or whether it will actually bring enquiries?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with a glowing cyan screen showing an empty map search bar and a faint mountain silhouette, a handwritten lead list beside it on a brown café table; the laptop fills the upper two‑thirds of the frame, seen from slightly above eye level, leaving space for headline; cool front‑right key light adds a cyan rim, amber spill casts shadows; a steaming white mug and brass pen rest on the table, with a dark blurred café interior behind; palette of black, white and cyan accent with wood tones, evoking focused productivity; shot with an 85mm lens at f/1.8, shallow depth of field highlights edges and reflections; a constellation of cyan nodes linked by white lines hovers above the screen, suggesting lead connections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-15.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "procrastination-due-to-search-friction",
+      "angle_type": "contrast",
+      "style": "bold",
+      "headline": "Stop scrolling Maps. Start calling.",
+      "highlight": [
+        "Start calling"
+      ],
+      "sub": "Get straight to the pitch.",
+      "chat": [],
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "network"
+  },
+  "carousel": {
+    "flavor": "script:product-walkthrough",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-15.jpg",
+      "data/media/2026-12-15-s2.jpg",
+      "data/media/2026-12-15-s3.jpg",
+      "data/media/2026-12-15-s4.jpg",
+      "data/media/2026-12-15-s5.jpg",
+      "data/media/2026-12-15-s6.jpg",
+      "data/media/2026-12-15-s7.jpg"
+    ],
+    "alts": [
+      "You sell websites to cafes. Where do you find them?",
+      "Slide 2 of 7: Hours disappear while you hunt for leads.. Every day you open Google, type keywords, scroll pages, and still end up empty‑handed.",
+      "Slide 3 of 7: One message, weeks of silence.. Maine ek cafe ko 21 October ko message kiya. 23 November tak koi reply nahi aaya. Socha, agar roz ek ready list mil jaye to?",
+      "Slide 4 of 7: Meet LocalSignal – my personal lead‑gen tool.. LocalSignal is built for freelancers and agencies to pull local business data automatically.",
+      "Slide 5 of 7: Sign up, set your service, and get daily sheets.. Just visit the site, enter your profession and client type, and start receiving daily Excel sheets.",
+      "Slide 6 of 7: What’s inside each sheet?. Business name, address, phone number, and website – all pre‑qualified from Google Places.",
+      "Slide 7 of 7: Comment LEADS. I'll DM you a checklist on picking the first 20 businesses and the opening message."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "You sell websites to cafes. Where do you find them?",
+        "body": "Finding local clients feels like searching in the dark."
+      },
+      {
+        "role": "problem",
+        "headline": "Hours disappear while you hunt for leads.",
+        "body": "Every day you open Google, type keywords, scroll pages, and still end up empty‑handed."
+      },
+      {
+        "role": "problem",
+        "headline": "One message, weeks of silence.",
+        "body": "Maine ek cafe ko 21 October ko message kiya. 23 November tak koi reply nahi aaya. Socha, agar roz ek ready list mil jaye to?"
+      },
+      {
+        "role": "solution",
+        "headline": "Meet LocalSignal – my personal lead‑gen tool.",
+        "body": "LocalSignal is built for freelancers and agencies to pull local business data automatically."
+      },
+      {
+        "role": "solution",
+        "headline": "Sign up, set your service, and get daily sheets.",
+        "body": "Just visit the site, enter your profession and client type, and start receiving daily Excel sheets."
+      },
+      {
+        "role": "solution",
+        "headline": "What’s inside each sheet?",
+        "body": "Business name, address, phone number, and website – all pre‑qualified from Google Places."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment LEADS",
+        "body": "I'll DM you a checklist on picking the first 20 businesses and the opening message."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black laptop with a soft cyan glow, hands typing, a coffee mug, a glass hourglass spilling luminous cyan sand, scattered spreadsheets and sticky notes. laptop and hands fill the upper 55% of the frame, captured from an elevated eye‑level view, leaving a dark lower 45% for overlay. cool cyan key light from the screen, subtle white rim light on the hourglass, shadows on the desk. brushed‑metal desk foreground, midground of papers and a constellation of cyan nodes linked by thin white lines, background black void with white geometric accents. black, white, cyan accent, urgent sleek focus. 85mm lens at f/1.8, depth of field isolates the laptop, dust catches the cyan glow, glass reflections on the hourglass and brushed‑metal surface. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a black smartphone cradled in the backs of two hands, its glass screen glowing with a cyan pulse and a cyan notification orb; the phone occupies the upper half of the frame, seen from an angle, while the lower half fades into a dark expanse; a cyan light from the left bathes the device, a light outlines the hands, and shadows fall across the desk; a desk holds a coffee cup, scattered sticky notes, a metal pen, and a wall behind dotted with a constellation of cyan nodes linked by lines and a cyan wave; charcoal, black, white with cyan accent, anticipation; 85 mm lens at f/1.8, of field keeps the phone sharp, glass reflections catch dust, metal gleams, background blurs. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a matte‑black tablet with a cyan holographic map of local business nodes, held by hands seen from behind, fingertips hovering over icons; tablet and hands occupy the upper 55% of the frame, shot from an angle, while lower 45% fades into darkness; cyan key light from front left rims the hands, with white back‑glow outlining holographic nodes and soft shadows on desk; desk foreground, midground of cyan lines linking node constellations and geometric shards, and black background with angular shapes; charcoal base, white, cyan accent, conveying relief and progress; 85mm lens at f/1.8, depth of field on tablet, texture, glass reflections, dust catching cyan light, and a glowing data sphere of storefront icons hovering above the map as lead‑gen element. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte‑black laptop with a soft cyan glow, a relaxed hand on the keyboard, and a neat stack of white sheets edged in faint cyan; the laptop and hand occupy the upper 55% of the frame, shot from an elevated view, leaving a calm lower 45% for overlay; cool cyan key light from the left, rim light on the right edge, creating gentle shadows and a subtle halo on the sheets; metal desk in foreground, laptop and sheets in midground, black wall behind a constellation of cyan nodes linked by thin lines; black, white and cyan palette, conveying calm progress and relief; 85 mm lens at f/1.8, shallow depth of field highlights metal texture, glass reflections and dust catching cyan light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "On a matte-black desk, relaxed hands place a translucent sheet that glows cyan, its surface etched with tiny white icons of a building, a location pin, a phone handset, and a globe, representing business name, address, phone and website. The hands and sheet fill the upper 55% of the frame, seen from an elevated level, while the lower 45% stays dark for overlay text. Key light from left creates a cyan rim around the sheet and subtle shadows under the hands; a constellation of white nodes linked by thin cyan lines drifts in black background, complemented by a flowing cyan light wave. Palette: charcoal black, crisp white, cyan accent, evoking relief. Shot with an 85mm lens at f/1.8, shallow depth of field keeps the sheet sharp, desk texture adds detail. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "story",
+  "linkedin_topic": "tool-to-platform",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram copy contains an absolute outcome claim ('ab search nahi karni padti') which violates the rule against absolute outcome claims. It should be softened to indicate reduced searching rather than eliminating it."
+    ],
+    "revised": {
+      "instagram": "**FREELANCERS AGENCIES KISI KO BHI SERVICE BECH RAHE HO?**\n\n→ Google **PLACES** se business ka naam, phone aur website milta hai. 📱\n\n→ Review count aur naye khule businesses bhi is **SHEET** mein hain.\n\n→ **PITCH** karne ke liye ready list, ab aapko kam search karni padegi.\n\nComment **LEADS** aur main DM mein ek checklist bhejunga: 20 business kaise chunein aur pehla message kya likhein. 🙂\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "Freelancers and agencies, lose hours searching for local businesses? A daily sheet from Google Places: contact info, review counts, website checks, newly opened ones included. DM LEADS for a checklist on picking 20 businesses. #FreelanceIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "Buying a Small Business in India: The Search Fund Route",
+      "url": "https://www.dealplexus.com/blog/buying-a-small-business-india-search-fund",
+      "domain": "dealplexus.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Digital advertising for small businesses in India: what actually works Nexiiom",
+      "url": "https://nexiiom.com/in/insights/digital-advertising-small-business-india/",
+      "domain": "nexiiom.com",
+      "date": "2026-09-21",
+      "provider": "exa"
+    },
+    {
+      "title": "How SEO Helps Small Businesses India (2026): Plain...",
+      "url": "https://www.dhirajweb.dev/blog/how-seo-helps-small-business-india",
+      "domain": "dhirajweb.dev",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "SEO vs Paid Ads for Small Business in India Abhijeet Jain",
+      "url": "https://insights.calibreassociates.com/articles/seo-vs-paid-ads-small-business/",
+      "domain": "insights.calibreassociates.com",
+      "date": "2026-01-06",
+      "provider": "exa"
+    },
+    {
+      "title": "Indian Small Business Growth in 2026 Lessons for Entrepreneurs Anuragology - Anurag Prasad",
+      "url": "https://www.anuragology.com/blog/indian-small-business-growth-lessons-2026",
+      "domain": "anuragology.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Digital Marketing for a Small Business: Where to Start",
+      "url": "https://www.blackcrestmedia.com/blog/digital-marketing-for-small-business/",
+      "domain": "blackcrestmedia.com",
+      "date": "2026-11-03",
+      "provider": "exa"
+    },
+    {
+      "title": "Search Intent Statistics 2026 (How People Search Now) IP",
+      "url": "https://www.instantpress.co/blog/search-intent-statistics-2026",
+      "domain": "instantpress.co",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Consumers Are Abandoning Traditional Search Faster Than Brands Expect, New Study Finds - Eight Oh Two",
+      "url": "https://eightohtwo.com/blog/consumers-are-abandoning-traditional-search-faster-than-brands-expect-new-study-finds/",
+      "domain": "eightohtwo.com",
+      "date": "2026-01-13",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "kept",
+        "ai_before": 5.0,
+        "ai_after": 5.0,
+        "reason": "already reads human to the Critic"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 9,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 355.0,
+        "reach_p50": 703.0,
+        "reach_p90": 1503.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'language/exclusion', 'severity': 'low', 'description': \"The content is written primarily in Hindi (with so",
+          "{'category': 'privacy/spam', 'severity': 'medium', 'description': 'The post encourages users to obtain business contact ",
+          "{'category': 'legal/terms of service', 'severity': 'medium', 'description': 'Suggesting the use of Google Places data (b"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 6.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 351,
+            "share": 2,
+            "reply": 3,
+            "like": 4
+          },
+          "engagement_rate": 0.025,
+          "by_role": {
+            "public": {
+              "n": 9,
+              "avg_sentiment": 0.833,
+              "share_rate": 0.222
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Add something actionable",
+            "lift_pct": 4.0
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.8
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.8
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 10.8,
+        "breakout_probability": 0.0,
+        "reach_p10": 309.0,
+        "reach_p50": 613.0,
+        "reach_p90": 1348.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 7.0,
+          "educational": 7.0,
+          "novelty": 4.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 353,
+            "share": 4,
+            "like": 3,
+            "reply": 1
+          },
+          "engagement_rate": 0.0222,
+          "by_role": {
+            "public": {
+              "n": 8,
+              "avg_sentiment": 0.671,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 5,
+          "r_effective": 1.1667,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 12.4,
+        "breakout_probability": 0.0,
+        "reach_p10": 200.0,
+        "reach_p50": 410.0,
+        "reach_p90": 876.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 3.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 358,
+            "share": 1,
+            "like": 2,
+            "reply": 1
+          },
+          "engagement_rate": 0.011,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.903,
+              "share_rate": 0.25
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "question",
+          "p_beats_chosen": 0.12,
+          "lift_pct": -1.7,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.05,
+          "lift_pct": -6.0,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "linkedin: Add a capital hook line opening with 'Freelancers Agencies' or 'Anyone selling a service', include a DM line 'DM LEADS', and append broad hashtags #FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia.",
+      "bluesky: Remove 'LocalSignal' reference; start with a capital hook line like 'FREELANCERS AGENCIES GET DAILY GOOGLE PLACES LEADS', keep generic sheet description, add DM keyword LEADS, and include broad hashtags, all under 260 chars."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 10.8,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 10.8,
+      "bluesky": 12.4
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "google:gemini-3.8-flash",
+      "google:gemma-4-31b-it"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 4.8,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8212, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8315, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8265, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8210, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9952, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8531, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8548, please reduce your message size and try again. Need more tokens? Upgrad"
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
-- Hook style to try next: **contrast** (1.44x) or **question** (1.34x) — rotate away from comparison/top3 which dominate recent posts.
-- Avoid: static-vs-animated ad comparisons (used 3× in 10 days), 'Top 3' lists (used 2×), and any niche-specific examples.
-- First 3 seconds must show motion or a visible problem — skip rate 73% means current hooks don't stop the scroll.
-- Posts must read like a developer sharing real work: show code snippets, timeline screenshots, or raw AI output frames, never polished promos.
-- Keep captions under 120 chars; put the 'pay after approval' offer in the first reply, not the caption.
+- Hook: rotate to **question** or **comparison** (lead gen wins); avoid contrast until n≥3
+- Format: prioritize **reels** over carousels (carousels earn 0% of reels per reach)
+- Topic: stop repeating "manual vs sheet" comparison; lead gen audience is freelancers/agencies needing clients, not web devs
+- Tone: show developer's real work, never ad-like; no demos, samples, guarantees
+- Bio: must remove niche/region list and free site check offer

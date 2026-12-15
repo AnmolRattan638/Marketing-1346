@@ -98,7 +98,7 @@
   ]
  },
  "abstract": {
-  "count": 39,
+  "count": 41,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -106,21 +106,21 @@
     "mistake": "poke: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-14",
-    "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "on": "2026-12-15",
+    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-14",
-    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "on": "2026-12-15",
+    "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 61,
+  "count": 62,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-14",
+    "on": "2026-12-15",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -456,21 +456,21 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 48,
+  "count": 49,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
-    "on": "2026-12-14",
+    "on": "2026-12-15",
     "mistake": "poke: loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer; at least two of them"
    }
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 26,
+  "count": 27,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
-    "on": "2026-12-11",
+    "on": "2026-12-15",
     "mistake": "pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; never just 'business owners'"
    }
   ]
@@ -584,11 +584,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 40,
+  "count": 41,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-14",
+    "on": "2026-12-15",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -1146,13 +1146,9 @@
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 83,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (lekin, nahi); the body stays Hinglish",
+  "count": 84,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (hain, karte, ke, ye); the body stays Hinglish",
   "recent": [
-   {
-    "on": "2026-12-12",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hain, nahi, sakte); the body stays Hinglish"
-   },
    {
     "on": "2026-12-14",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hain, ka, lekin); the body stays Hinglish"
@@ -1160,6 +1156,10 @@
    {
     "on": "2026-12-14",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (lekin, nahi); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-15",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hain, karte, ke, ye); the body stays Hinglish"
    }
   ]
  },

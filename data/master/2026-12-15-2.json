@@ -1,0 +1,80 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Ek kaam karein. Apni dukaan ke Instagram bio ka link kholkar dekhein.",
+    "hooks": [
+      {
+        "text": "Ek kaam karein. Apni dukaan ke Instagram bio ka link kholkar dekhein.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment BIO and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "BIO",
+      "gets": "three fixes for your Instagram bio link",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek kaam karein. Apni dukaan ke Instagram bio ka link kholkar dekhein.",
+        "screen": "Bio ka link kholein",
+        "visual": "Instagram profile with the bio link being tapped",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Mobile pe saaf dikhta hai? Price dikhta hai? Ya customer ko DM karna padta hai?",
+        "screen": "Saaf? Price? DM?",
+        "visual": "Phone screen with a cluttered link page",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Har extra step pe customer ka ek hissa chala jata hai. To link mein kya hona chahiye?",
+        "screen": "Har step pe customer jata",
+        "visual": "Funnel losing people at each step",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Link seedha products aur price pe jaye. Wahan se ek click mein WhatsApp order.",
+        "screen": "Products + price -> WhatsApp",
+        "visual": "Link opening a clean products page with a WhatsApp button",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Link seedha products aur price pe",
+          "Ek click mein WhatsApp order"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Customer ko sochna nahi padta, isliye order ho jata hai.",
+        "screen": "Sochna nahi, order",
+        "visual": "Customer tapping order with a checkmark",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment BIO and I'll set you up personally.",
+        "screen": "Comment BIO",
+        "visual": "Comment box with the word BIO",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "C2"
+  },
+  "service": "website",
+  "slot": "2"
+}

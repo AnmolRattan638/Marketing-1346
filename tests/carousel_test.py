@@ -342,6 +342,7 @@ def fake_image(plan, focus, date, guidance=""):
         cards.render({"style": "bold", "headline": plan["hooks"][plan.get("chosen_hook", 0)]["text"], "highlight": [], "sub": "", "chat": [], "cta": 'DM "CHATBOT"', "tag": "T"}, p)
     return {"prompt": "hook prompt", "path": str(p.relative_to(ROOT)), "engine": "visual:x", "style_id": "glass-ui"}
 image_mod.run = fake_image
+run_daily.linkedin_day = lambda *a, **k: True        # these tests are about the posts, not the weekday: every day is a LinkedIn day here (the cadence has its own test)
 run_daily.pick_focus = lambda brand, history: bot
 dpath = config.DRAFTS / f"{run_daily.today}.json"
 

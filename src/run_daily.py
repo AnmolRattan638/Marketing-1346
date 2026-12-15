@@ -116,15 +116,28 @@ def stage(name, fn, fallback=None):
         return fallback
 
 
+def linkedin_days(brand) -> str:
+    names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+    return ", ".join(names[d] for d in sorted((brand.get("linkedin") or {}).get("weekdays") or range(7)))
+
+
+def linkedin_day(brand, day=None) -> bool:
+    """Is today one of the LinkedIn posting days (config/services.json, linkedin.weekdays; Monday=0)? Without that setting every day is one."""
+    days = (brand.get("linkedin") or {}).get("weekdays")
+    return True if not days else (day or dt.date.today()).weekday() in days
+
+
 LI: dict = {}          # today's LinkedIn result: written once, so rewriting the Instagram caption never makes a second LinkedIn post
 
 
 def polish_linkedin(posts, focus, brand, li_fmt="text"):
     """LinkedIn is its own post: a showcase of one real project told as a story and ended as an invitation (config/projects.json; without that file, the older rotation of a true story, something I built,
     a real question, who I am or a soft pitch), written by the LinkedIn writer and checked by the gate in linkedin_story.py. It is never the Instagram caption made longer. If nothing passes the checks there is no LinkedIn post that day."""
+    if "res" not in LI and not linkedin_day(brand):
+        LI["res"] = {"post": "", "mode": None, "topic": None, "problems": [], "skipped": True}      # a rest day: no post is written, so no story or project is used up
     if "res" not in LI:
         def make():
-            fx, hist = linkedin_story.facts(), linkedin_story.recent(60)
+            fx, hist = linkedin_story.facts(), linkedin_story.recent(200)
             mode, topic = linkedin_story.plan(fx, hist)          # config/projects.json: a showcase of the next real project; without it the older rotation
             return linkedin_writer.run(mode, topic, fx, recent_posts=[h["post"] for h in hist[-14:]], text_only=(li_fmt == "text"))
         LI["res"] = stage("linkedin_writer", make, fallback={"post": "", "mode": None, "topic": None, "problems": ["the LinkedIn writer was unavailable"]})
@@ -214,6 +227,7 @@ def main():
     ig_mode = "manual_reel" if dt.date.today().weekday() in brand.get("instagram", {}).get("manual_reel_weekdays", [2]) else "auto_image"
     try:
         li_fmt = formats.linkedin_format(today)        # text only by default (LINKEDIN_FORMAT=image / alternate changes it)
+        li_days = linkedin_days(brand)
     except Exception:
         li_fmt = "text"
 
@@ -350,7 +364,7 @@ def main():
 
     tg.send(("WARNINGS (a step failed and a fallback was used):\n- " + "\n- ".join(WARNINGS) + "\n\n" if WARNINGS else "") +
             f"Draft for {today}\nService: {focus['name']}\nTopic: {plan['topic']}\n{exp_line}"
-            f"Instagram today: {'MANUAL reel (post it yourself)' if ig_mode == 'manual_reel' else 'auto-posted image + caption'}\nLinkedIn today: {'TEXT ONLY (no image)' if li_fmt == 'text' else 'with the image'}\nFact-check: {'OK' if fc.get('ok') else fc.get('issues')}\nAd-score: {rv.get('ad_score')} (lower is better)\n{virality.telegram_line(vir_after, bt, vsum)}\n"
+            f"Instagram today: {'MANUAL reel (post it yourself)' if ig_mode == 'manual_reel' else 'auto-posted image + caption'}\nLinkedIn today: {('NO POST (rest day: LinkedIn posts on ' + li_days + ')') if LI.get('res', {}).get('skipped') else ('TEXT ONLY (no image)' if li_fmt == 'text' else 'with the image')}\nFact-check: {'OK' if fc.get('ok') else fc.get('issues')}\nAd-score: {rv.get('ad_score')} (lower is better)\n{virality.telegram_line(vir_after, bt, vsum)}\n"
             f"Account check ({state.get('stage')}): {state.get('summary')}" +
             (("\nLive weak spots: " + "; ".join(f"[{s['platform']}] {s['detail']}" for s in live_signals[:2])) if live_signals else "") +
             (("\nHumanizer: " + humanize.summary_line(hz)) if hz else "") +
@@ -380,7 +394,8 @@ def main():
         tg.send("[REPLY DRAFTS]\n" + "\n\n".join(f"If: {r['if_they_say']}\n-> {r['reply']}" for r in draft["replies"]))
     if not (car_data and "diagram" in car_data["roles"]):          # a carousel with the diagram slide already shows it
         stage("explainer", lambda: send_explainer(focus), fallback={})
-    tg.send(("Approve posting to LinkedIn and Bluesky? (Wednesday: Instagram is your manual reel.)" if ig_mode == "manual_reel" else "Approve posting to Instagram, LinkedIn and Bluesky?") + " It posts within seconds of your tap. Want your own image (e.g. from Adobe Express)? Send it to this chat as a photo first; add the caption 'ai' if it is AI-made.",
+    where = " and ".join(x for x, on in (("Instagram", ig_mode != "manual_reel"), ("LinkedIn", not LI.get("res", {}).get("skipped")), ("Bluesky", True)) if on)
+    tg.send((f"Approve posting to {where}?" + (" (Instagram is your manual reel today.)" if ig_mode == "manual_reel" else "")) + " It posts within seconds of your tap. Want your own image (e.g. from Adobe Express)? Send it to this chat as a photo first; add the caption 'ai' if it is AI-made.",
             buttons=[{"text": "Approve", "callback_data": f"approve:{draft['id']}"},
                      {"text": "Reject", "callback_data": f"reject:{draft['id']}"}])
 

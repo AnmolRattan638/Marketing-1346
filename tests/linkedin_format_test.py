@@ -124,6 +124,7 @@ llm.gemini = lambda p, s="", **k: writer_prompts.append(p) or json.dumps({"insta
 import src.agents.image as image_mod
 image_mod.run = lambda plan, focus, date, guidance="": {"prompt": "p", "path": None}
 from src import run_daily
+run_daily.linkedin_day = lambda *a, **k: True        # about the posts, not the weekday: every day is a LinkedIn day here (the cadence has its own test)
 run_daily.pick_focus = lambda brand, history: next(s for s in brand["services"] if s["id"] == "chatbot")
 run_daily.main()
 draft = config.load_json(config.DRAFTS / f"{run_daily.today}.json", None)

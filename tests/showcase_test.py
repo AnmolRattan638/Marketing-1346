@@ -150,4 +150,34 @@ for repo_name, v in saved.items():
 view = ls.showcase_view(doc, "localsignal:tool-to-platform", saved)
 assert view["history"].startswith("The first commit on GitHub is from 11 September 2026"), view["history"]
 assert ls.problems(GOOD, "showcase", {**fx, "_stats": saved}, (), TOPIC, ()) == []
-print("showcase test passed: fixed opener, one project told as a story, invitation close, rotation with angles, repeat gate, project-only numbers, GitHub feeder scrubbed and real")
+
+# 7. cadence: LinkedIn posts 3 days a week (Mon, Wed, Fri); on the other days nothing is written, nothing is used up, and the Telegram message says so
+import datetime as dt
+from src import run_daily as rd
+brand = json.loads((config.ROOT / "config" / "services.json").read_text(encoding="utf-8"))
+assert brand["linkedin"]["weekdays"] == [0, 2, 4]
+mon = dt.date(2026, 12, 14)                                      # a Monday
+days = [rd.linkedin_day(brand, mon + dt.timedelta(days=i)) for i in range(7)]
+assert days == [True, False, True, False, True, False, False], days
+assert rd.linkedin_day({}, mon + dt.timedelta(days=1)) is True, "without the setting every day posts, as before"
+assert rd.linkedin_days(brand) == "Monday, Wednesday, Friday"
+class Day(dt.date):
+    @classmethod
+    def today(cls): return cls(2026, 12, 15)                     # a Tuesday: a rest day
+real = rd.dt.date
+rd.dt.date = Day
+try:
+    rd.LI.clear()
+    called = []
+    rd.linkedin_writer.run = lambda *a, **k: called.append(1) or {"post": GOOD, "mode": "showcase", "topic": TOPIC, "problems": []}
+    posts = rd.polish_linkedin({"instagram": "IG", "linkedin": "old"}, {}, brand, "text")
+    assert posts["linkedin"] == "" and not called and rd.LI["res"]["skipped"] and rd.LI["res"]["topic"] is None
+    assert not [w for w in rd.WARNINGS if "LinkedIn" in w], "a rest day is not a failure"
+    Day.today = classmethod(lambda cls: cls(2026, 12, 16))       # a Wednesday: a posting day
+    rd.LI.clear()
+    posts = rd.polish_linkedin({"instagram": "IG"}, {}, brand, "text")
+    assert posts["linkedin"] == GOOD and called, "a posting day writes the post"
+finally:
+    rd.dt.date = real
+    rd.LI.clear()
+print("showcase test passed: 3 posting days a week, fixed opener, one project told as a story, invitation close, rotation with angles, repeat gate, project-only numbers, GitHub feeder scrubbed and real")

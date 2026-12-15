@@ -42,7 +42,7 @@ def redo(ask=None, send=None) -> int:
     if reason:
         send(f"LinkedIn redo: {reason} Nothing was changed.")
         return NOT_PENDING
-    fx, hist = story.facts(), story.recent(60)
+    fx, hist = story.facts(), story.recent(200)
     mode, topic = story.plan(fx, hist)
     res = linkedin_writer.run(mode, topic, fx, ask=ask, recent_posts=[h["post"] for h in hist[-14:]], text_only=(draft.get("linkedin_format", "text") == "text"))
     if not res["post"]:

@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "platform": "instagram",
+      "id": "18150428278607904",
+      "url": "https://www.instagram.com/reel/DhAyhMTJDig/",
+      "published_at": "2026-12-16T14:14:09.000Z",
+      "text": "AGAR MAIN AAJ EK COACHING INSTITUTE KI WEBSITE BANATA, TO CHAAR KAAM KHUD HOTE.\n\n→ Admission form bhara, aur turant WhatsApp pe confirmation chala gaya.\n→ Aur y",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 4,
+        "reach": 2,
+        "views": 4,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 75,
+        "avg_watch_s": 3.567,
+        "duration_s": 28
+      },
+      "matched": null
+    },
+    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4rfgvftwi2e",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4rfgvftwi2e",
@@ -38,9 +62,9 @@
       "format": "video",
       "source": "zernio",
       "metrics": {
-        "impressions": 1,
+        "impressions": 2,
         "reach": null,
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -51,12 +75,31 @@
         "avg_watch_s": null,
         "duration_s": null
       },
-      "matched": {
-        "date": "2026-12-16",
-        "service": "reel_scripts",
-        "hook_style": "question",
-        "topic": "The 'Blank Screen' Paralysis"
-      }
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "17990706774123005",
+      "url": "https://www.instagram.com/reel/Dg_sJk1J5Yr/",
+      "published_at": "2026-12-16T03:59:49.000Z",
+      "text": "AGAR MAIN AAJ EK COACHING INSTITUTE KI WEBSITE BANATA, TO CHAAR KAAM KHUD HOTE.\n\n→ Admission form bhara, aur turant WhatsApp pe confirmation chala gaya.\n→ Aur y",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 165,
+        "reach": 146,
+        "views": 165,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 82.8,
+        "avg_watch_s": 2.459,
+        "duration_s": 29
+      },
+      "matched": null
     },
     {
       "platform": "instagram",
@@ -149,17 +192,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 31,
-        "reach": 20,
-        "views": 31,
+        "impressions": 32,
+        "reach": 22,
+        "views": 32,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 81.5,
-        "avg_watch_s": 3.151,
+        "skip_rate": 82.1,
+        "avg_watch_s": 2.953,
         "duration_s": 29
       },
       "matched": null
@@ -4075,5 +4118,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-16T08:36:10+00:00"
+  "updated_at": "2026-12-16T21:05:30+00:00"
 }

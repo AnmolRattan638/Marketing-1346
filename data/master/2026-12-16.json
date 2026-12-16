@@ -1,0 +1,81 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Maan lo ek cafe ne website banwayi, bees hazaar lage, aur enquiry zero.",
+    "hooks": [
+      {
+        "text": "Maan lo ek cafe ne website banwayi, bees hazaar lage, aur enquiry zero.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment GOOGLE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "GOOGLE",
+      "gets": "a check of where your cafe shows up on Google",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maan lo ek cafe ne website banwayi, bees hazaar lage, aur enquiry zero.",
+        "screen": "EXAMPLE: 20,000 website, 0 enquiry",
+        "visual": "Website cost counter at twenty thousand and enquiries at zero",
+        "emotion": "warm",
+        "facts": [],
+        "example": true
+      },
+      {
+        "beat": "poke",
+        "line": "Website sundar thi. Lekin Google pe aati hi nahi thi.",
+        "screen": "Sundar, par Google pe nahi",
+        "visual": "A beautiful website that is missing in Google results",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Title aur description khaali the. Customer dhoondh nahi paya, to dekh bhi nahi paya.",
+        "screen": "Khaali title, khaali description",
+        "visual": "Search result with an empty title and description",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Har page ka apna title, apna description, aur shehar ka naam. Ye teen cheezein Google ko batati hain aap kaun ho.",
+        "screen": "Title, description, shehar",
+        "visual": "Search result with a filled title, description and city name",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Har page ka apna title",
+          "Apna description",
+          "Shehar ka naam"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Sundar website aur dhoondhi ja sakne wali website, dono chahiye.",
+        "screen": "Sundar + dhoondhi ja sake",
+        "visual": "Beautiful website now ranking in Google results",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment GOOGLE and I'll set you up personally.",
+        "screen": "Comment GOOGLE",
+        "visual": "Comment box with the word GOOGLE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "seo_blogs",
+    "fixed_plan": "D2"
+  },
+  "service": "seo_blogs"
+}

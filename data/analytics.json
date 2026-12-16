@@ -2,6 +2,93 @@
   "posts": [
     {
       "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4rfgvftwi2e",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4rfgvftwi2e",
+      "published_at": "2026-12-16T07:01:52.599713+00:00",
+      "text": "I often see owners stare at a blank screen. A 30‑second Hinglish script I use starts with ‘What one line keeps viewers watching?’, then a tip, then ‘Comment SCR",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-16",
+        "service": "reel_scripts",
+        "hook_style": "question",
+        "topic": "The 'Blank Screen' Paralysis"
+      }
+    },
+    {
+      "platform": "instagram",
+      "id": "18107905691653513",
+      "url": "https://www.instagram.com/stories/ardesignstech/4053153707383410021",
+      "published_at": "2026-12-16T03:59:53.000Z",
+      "text": "",
+      "format": "video",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1,
+        "reach": null,
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-16",
+        "service": "reel_scripts",
+        "hook_style": "question",
+        "topic": "The 'Blank Screen' Paralysis"
+      }
+    },
+    {
+      "platform": "instagram",
+      "id": "18126017470741454",
+      "url": "https://www.instagram.com/p/Dg-JMfDCvqI/",
+      "published_at": "2026-12-15T13:32:45.000Z",
+      "text": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦 𝗔𝗚𝗘𝗡𝗖𝗜𝗘𝗦 𝗞𝗜𝗦𝗜 𝗞𝗢 𝗕𝗛𝗜 𝗦𝗘𝗥𝗩𝗜𝗖𝗘 𝗕𝗘𝗖𝗛 𝗥𝗔𝗛𝗘 𝗛𝗢?\n\n→ Google 𝗣𝗟𝗔𝗖𝗘𝗦 se business ka naam, phone aur website milta hai. 📱\n\n→ Review count aur naye khule busin",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-15",
+        "service": "lead_gen",
+        "hook_style": "contrast",
+        "topic": "The 'Search Dread' vs. 'The Instant Start'"
+      }
+    },
+    {
+      "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4pksthcuy2u",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4pksthcuy2u",
       "published_at": "2026-12-15T13:32:41.670138+00:00",
@@ -12,7 +99,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -38,9 +125,9 @@
       "format": "video",
       "source": "zernio",
       "metrics": {
-        "impressions": 1,
+        "impressions": 2,
         "reach": null,
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -62,17 +149,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 13,
-        "reach": 7,
-        "views": 13,
+        "impressions": 31,
+        "reach": 20,
+        "views": 31,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 69.2,
-        "avg_watch_s": 1.912,
+        "skip_rate": 81.5,
+        "avg_watch_s": 3.151,
         "duration_s": 29
       },
       "matched": null
@@ -86,17 +173,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 113,
-        "reach": 98,
-        "views": 113,
-        "likes": 1,
+        "impressions": 117,
+        "reach": 102,
+        "views": 117,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 47.1,
-        "avg_watch_s": 5.888,
+        "skip_rate": 48.6,
+        "avg_watch_s": 5.716,
         "duration_s": 33
       },
       "matched": null
@@ -214,7 +301,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 1,
+        "likes": 2,
         "comments": 1,
         "shares": 0,
         "saves": null,
@@ -272,7 +359,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -354,7 +441,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -484,7 +571,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -590,7 +677,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -672,7 +759,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -778,7 +865,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -884,7 +971,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -942,7 +1029,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -1072,7 +1159,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -1130,7 +1217,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -1188,7 +1275,7 @@
         "impressions": null,
         "reach": null,
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
@@ -3421,35 +3508,6 @@
         "hook_style": "contrast",
         "topic": "WhatsApp DM replies vs a one-page site: the real time cost"
       }
-    },
-    {
-      "platform": "bluesky",
-      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3my2ncesz6n2g",
-      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3my2ncesz6n2g",
-      "published_at": "2026-10-17T08:10:32.873950+00:00",
-      "text": "𝗧𝗜𝗥𝗘𝗗 𝗢𝗙 𝗧𝗬𝗣𝗜𝗡𝗚 the same price list into WhatsApp chats all day?\n\nA simple one-page site puts your services, rates, and direct contact on one link you can share",
-      "format": "text",
-      "source": "bluesky",
-      "metrics": {
-        "impressions": null,
-        "reach": null,
-        "views": null,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": null,
-        "clicks": null,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-17",
-        "service": "website",
-        "hook_style": "contrast",
-        "topic": "WhatsApp DM replies vs a one-page site: the real time cost"
-      }
     }
   ],
   "accounts": {
@@ -3458,13 +3516,13 @@
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 93,
+      "followers": 96,
       "username": "Anmol Rattan"
     },
     "bluesky": {
       "followers": 2,
       "following": 2,
-      "posts": 55
+      "posts": 56
     }
   },
   "coverage": {
@@ -4005,9 +4063,17 @@
         "linkedin": 93,
         "bluesky": 2
       }
+    },
+    {
+      "date": "2026-12-16",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 96,
+        "bluesky": 2
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-15T13:57:43+00:00"
+  "updated_at": "2026-12-16T08:36:10+00:00"
 }

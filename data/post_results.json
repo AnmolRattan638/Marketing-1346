@@ -3401,7 +3401,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -3498,7 +3498,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -3595,7 +3595,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -3692,7 +3692,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -3789,7 +3789,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -3886,7 +3886,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -3983,7 +3983,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -4061,7 +4061,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -4139,7 +4139,7 @@
         }
       },
       "latest": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -4217,7 +4217,7 @@
         }
       },
       "latest": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
         "shares": 0
       }
@@ -4295,11 +4295,89 @@
         }
       },
       "latest": {
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    "2026-12-14|instagram": {
+      "date": "2026-12-14",
+      "platform": "instagram",
+      "service": "animated_ads",
+      "problem_id": "low-engagement-on-discount-announcements",
+      "angle_type": "comparison",
+      "hook_style": "contrast",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "silhouette",
+      "carousel_flavor": "bold-slow-reveal",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-14T07:14:35.000Z",
+      "url": "https://www.instagram.com/p/Dg65INnDN-P/",
+      "snap": {
+        "48h": {
+          "age_h": 49.4,
+          "source": "zernio",
+          "impressions": 4,
+          "reach": 1,
+          "views": 4,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 4,
+        "reach": 1,
+        "views": 4,
         "likes": 0,
         "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-14|bluesky": {
+      "date": "2026-12-14",
+      "platform": "bluesky",
+      "service": "animated_ads",
+      "problem_id": "low-engagement-on-discount-announcements",
+      "angle_type": "comparison",
+      "hook_style": "contrast",
+      "format": "text",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "silhouette",
+      "carousel_flavor": "bold-slow-reveal",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-14T07:14:33.875Z",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4mf7mzkpj2y",
+      "snap": {
+        "48h": {
+          "age_h": 49.4,
+          "source": "bluesky",
+          "likes": 2,
+          "comments": 1,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 2,
+        "comments": 1,
         "shares": 0
       }
     }
   },
-  "updated_at": "2026-12-15T13:57:46+00:00"
+  "updated_at": "2026-12-16T08:36:13+00:00"
 }

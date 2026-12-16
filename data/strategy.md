@@ -1,5 +1,3 @@
-- Hook: rotate to **question** or **comparison** (lead gen wins); avoid contrast until n≥3
-- Format: prioritize **reels** over carousels (carousels earn 0% of reels per reach)
-- Topic: stop repeating "manual vs sheet" comparison; lead gen audience is freelancers/agencies needing clients, not web devs
-- Tone: show developer's real work, never ad-like; no demos, samples, guarantees
-- Bio: must remove niche/region list and free site check offer
+- Hook style to try next: **question** (1.34x) or **top3** (1.25x) – rotate away from overused contrast/comparison.
+- Topics/phrasings to avoid: more "static vs animated" comparisons for animated_ads; more "WhatsApp vs chatbot" contrasts – they’re fatiguing.
+- Reminder: every post must read like a developer sharing real work, never an ad. No demos, no niche targeting, no invented results.

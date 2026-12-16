@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "stage": "brand new under 100 followers",
-  "followers": 5,
-  "summary": "Instagram at 5 followers (-1 in 7d) with 49 posts/30d but median engagement 0 and 73% reel skip rate in first 3s. LinkedIn growing (91 followers) but 0 posts/30d. Bio violates rules: niche/region targeting and free offer outside website posts. Lead gen posts outperform (1.33x).",
-  "guidance": "- Hook: rotate to **question** or **comparison** (lead gen wins); avoid contrast until n≥3\n- Format: prioritize **reels** over carousels (carousels earn 0% of reels per reach)\n- Topic: stop repeating \"manual vs sheet\" comparison; lead gen audience is freelancers/agencies needing clients, not web devs\n- Tone: show developer's real work, never ad-like; no demos, samples, guarantees\n- Bio: must remove niche/region list and free site check offer",
+  "followers": 6,
+  "summary": "Instagram at 6 followers; reels lose 73% viewers in first 3s – hook fails. Bio violates rules: niche (Himachal hotels/cafes), '24 hrs' timeframe, free site check offer (only allowed for website posts). LinkedIn 93 followers but 0 posts in 30d. Need stronger hooks, fix bio, post on LinkedIn.",
+  "guidance": "- Hook style to try next: **question** (1.34x) or **top3** (1.25x) – rotate away from overused contrast/comparison.\n- Topics/phrasings to avoid: more \"static vs animated\" comparisons for animated_ads; more \"WhatsApp vs chatbot\" contrasts – they’re fatiguing.\n- Reminder: every post must read like a developer sharing real work, never an ad. No demos, no niche targeting, no invented results.",
   "instructions": {
-    "research": "Find 3 real pain points freelancers/agencies in India voice when prospecting local businesses (e.g., \"spending evenings on Maps\", \"no phone numbers\", \"can't tell who's new\").",
-    "analysis": "Compare the two published lead gen posts (Dec 6, Dec 8) for hook phrasing and first-line length; note which kept viewers past 3s.",
-    "writer": "Write a lead gen post opening with 'Freelancers, agencies, anyone selling a service —' using a question hook about the prospecting grind; describe the sheet only as 'local businesses from Google Places with contact details, review counts, website check, including newly opened ones'.",
-    "image": "Create a simple desk-glow or silhouette graphic showing a laptop with a spreadsheet glimpse (no real data), text overlay: 'Stop scrolling Maps. Start calling.'",
-    "video": "Script a 15s reel: first 2s show thumb scrolling Maps vs. spreadsheet filter; next 10s show filter taps (city, review count, website yes/no); last 3s: 'Pay after approval. DM to ask if it fits.'"
+    "research": "Find 3 common reel script mistakes small Indian businesses make (e.g., no hook, too long, no CTA) from public articles/forums – no fabricated data.",
+    "analysis": "Compare recent reel skip rates (63–76%) with hook styles used; note contrast/comparison overuse; recommend question or curiosity hook for today’s script-writing post.",
+    "writer": "Write a reel-script post using a question hook (\"What's the one line that makes viewers stay past 3 seconds?\"), show a developer’s insight on script structure (hook → value → CTA), end with pay-after-approval offer and DM invite. No niche, no demos.",
+    "image": "Create a simple text-on-image carousel slide: \"Reel script structure: Hook → Value → CTA\" in desk-glow style (1.25x). No client branding.",
+    "video": "Plan a 15–20s reel: owner on camera (silhouette style, 1.25x) explaining one script tip; caption reinforces pay-after-approval. No demo footage."
   },
   "manual_tips": [
-    "Update Instagram bio to: 'Websites, AI chatbots, animated ads, lead sheets for small businesses across India. Pay after approval. DM for honest advice.', link unchanged",
-    "Post one thoughtful comment on a LinkedIn post by an Indian freelancer/agency discussing client acquisition (no self-promo).",
-    "Reply to any story reply or comment on your last lead gen post with a genuine follow-up question."
+    "Update Instagram bio to remove niche, region, timeframe, and free offer; keep only: \"Websites, AI chatbots, animated ads, lead gen for small businesses across India. Pay after approval. DM to chat.\"",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing reel scripts or content creation.",
+    "Post the same reel-script insight on LinkedIn as a text post (first LinkedIn post in 30 days)."
   ],
   "weak_signals": [
     {
@@ -25,12 +25,12 @@
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "16 posts in 7 days and followers changed by -1"
+      "detail": "17 posts in 7 days and followers changed by +0"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 73% of viewers in the first 3 seconds across 22 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 73% of viewers in the first 3 seconds across 25 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
@@ -45,7 +45,7 @@
     {
       "id": "weak_format",
       "platform": "instagram",
-      "detail": "by format, 'carousel' earns 0% of what 'reel' earns per person reached"
+      "detail": "by format, 'video' earns 0% of what 'reel' earns per person reached"
     }
   ]
 }

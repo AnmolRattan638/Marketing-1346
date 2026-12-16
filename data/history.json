@@ -411,5 +411,12 @@
     "topic": "The 'Search Dread' vs. 'The Instant Start'",
     "hook_style": "contrast",
     "status": "published"
+  },
+  {
+    "date": "2026-12-16",
+    "service": "reel_scripts",
+    "topic": "The 'Blank Screen' Paralysis",
+    "hook_style": "question",
+    "status": "published"
   }
 ]

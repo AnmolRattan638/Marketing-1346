@@ -2,7 +2,7 @@
   "id": "2026-12-16-603dd3",
   "date": "2026-12-16",
   "created_at": "2026-12-16T06:43:48+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "reel_scripts",
   "topic": "The 'Blank Screen' Paralysis",
   "idea_id": null,
@@ -735,5 +735,15 @@
         "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 17728, please reduce your message size and try again. Need more tokens? Upgra"
       }
     ]
+  },
+  "results": {
+    "linkedin": {
+      "ok": true,
+      "detail": "linkedin: no post today, nothing was posted"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "bluesky-direct: at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4rfgvftwi2e (4 slides)"
+    }
   }
 }

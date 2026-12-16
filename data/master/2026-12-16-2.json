@@ -1,0 +1,81 @@
+{
+  "master_script": {
+    "style": "fixed-plan",
+    "hook": "Customer aapke cafe ko Google karta hai. Pehla result kya aata hai? Jawab end mein.",
+    "hooks": [
+      {
+        "text": "Customer aapke cafe ko Google karta hai. Pehla result kya aata hai? Jawab end mein.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment FIRST and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "FIRST",
+      "gets": "a check of your first Google result",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Customer aapke cafe ko Google karta hai. Pehla result kya aata hai? Jawab end mein.",
+        "screen": "Pehla result kya?",
+        "visual": "Search results with the first result blurred out",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Shayad aapka Instagram. Ya competitor. Ya kuch bhi nahi.",
+        "screen": "Instagram? Competitor? Kuch nahi?",
+        "visual": "Three possible first results shown one after the other",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Teeno mein ek hi cheez fix karni hai. Pehle ye dekho ki customer ko kya milna chahiye.",
+        "screen": "Ek cheez fix",
+        "visual": "A single fix icon over three results",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehla result aapka apna page hona chahiye, jisme price, address aur WhatsApp ho.",
+        "screen": "Apna page: price, address, WhatsApp",
+        "visual": "Own page as the top Google result with price, address and WhatsApp",
+        "emotion": "warm",
+        "facts": [],
+        "steps": [
+          "Apna page pehle aaye",
+          "Price aur address",
+          "WhatsApp"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Jawab ye hai: pehla result wohi ho jo aap chahte ho. Baaki sab uske baad.",
+        "screen": "Pehla result aapka",
+        "visual": "Own cafe page highlighted as number one",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment FIRST and I'll set you up personally.",
+        "screen": "Comment FIRST",
+        "visual": "Comment box with the word FIRST",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "seo_blogs",
+    "fixed_plan": "E2"
+  },
+  "service": "seo_blogs",
+  "slot": "2"
+}

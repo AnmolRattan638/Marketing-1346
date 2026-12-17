@@ -2,6 +2,30 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18150533218582592",
+      "url": "https://www.instagram.com/reel/DhCtt4KphMl/",
+      "published_at": "2026-12-17T08:10:47.000Z",
+      "text": "MAAN LO EK CAFE NE WEBSITE BANWAYI, BEES HAZAAR LAGE, AUR ENQUIRY ZERO.\n\n→ Website sundar thi. Lekin Google pe aati hi nahi thi.\n→ Title aur description khaali ",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 119,
+        "reach": 115,
+        "views": 119,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saves": 1,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 83.8,
+        "avg_watch_s": 2.661,
+        "duration_s": 30
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
       "id": "18150428278607904",
       "url": "https://www.instagram.com/reel/DhAyhMTJDig/",
       "published_at": "2026-12-16T14:14:09.000Z",
@@ -9,17 +33,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 12,
-        "reach": 6,
-        "views": 12,
+        "impressions": 13,
+        "reach": 7,
+        "views": 13,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 75,
-        "avg_watch_s": 4.334,
+        "skip_rate": 77.8,
+        "avg_watch_s": 3.956,
         "duration_s": 28
       },
       "matched": null
@@ -4073,5 +4097,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-17T05:54:10+00:00"
+  "updated_at": "2026-12-17T13:08:42+00:00"
 }

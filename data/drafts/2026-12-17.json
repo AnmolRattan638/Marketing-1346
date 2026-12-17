@@ -2,7 +2,7 @@
   "id": "2026-12-17-806088",
   "date": "2026-12-17",
   "created_at": "2026-12-17T09:07:20+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "chatbot",
   "topic": "Why do so many leads slip through the cracks while you're busy answering basic timing and location queries for others?",
   "idea_id": null,
@@ -607,5 +607,19 @@
         "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7994, Req"
       }
     ]
+  },
+  "results": {
+    "instagram": {
+      "ok": true,
+      "detail": "zernio: posted 6b23f3c36013fcdedc334052 (7 slides)"
+    },
+    "linkedin": {
+      "ok": true,
+      "detail": "linkedin: no post today, nothing was posted"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "bluesky-direct: at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4upggqfah2u (4 slides)"
+    }
   }
 }

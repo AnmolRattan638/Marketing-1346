@@ -418,5 +418,12 @@
     "topic": "The 'Blank Screen' Paralysis",
     "hook_style": "question",
     "status": "published"
+  },
+  {
+    "date": "2026-12-17",
+    "service": "chatbot",
+    "topic": "Why do so many leads slip through the cracks while you're busy answering basic timing and location queries for others?",
+    "hook_style": "question",
+    "status": "published"
   }
 ]

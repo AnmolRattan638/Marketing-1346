@@ -4178,9 +4178,9 @@
         }
       },
       "latest": {
-        "impressions": 3,
-        "reach": 2,
-        "views": 3,
+        "impressions": 5,
+        "reach": 3,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4377,7 +4377,79 @@
         "comments": 1,
         "shares": 0
       }
+    },
+    "2026-12-15|instagram": {
+      "date": "2026-12-15",
+      "platform": "instagram",
+      "service": "lead_gen",
+      "problem_id": "procrastination-due-to-search-friction",
+      "angle_type": null,
+      "hook_style": "contrast",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "network",
+      "carousel_flavor": "script:product-walkthrough",
+      "slides": 7,
+      "structure": "retention-v2",
+      "vertical": "restaurant",
+      "hook_formula": "none",
+      "published_at": "2026-12-15T13:32:45.000Z",
+      "url": "https://www.instagram.com/p/Dg-JMfDCvqI/",
+      "snap": {
+        "48h": {
+          "age_h": 56.6,
+          "source": "zernio",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-15|bluesky": {
+      "date": "2026-12-15",
+      "platform": "bluesky",
+      "service": "lead_gen",
+      "problem_id": "procrastination-due-to-search-friction",
+      "angle_type": null,
+      "hook_style": "contrast",
+      "format": "text",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "network",
+      "carousel_flavor": "script:product-walkthrough",
+      "slides": 7,
+      "structure": "retention-v2",
+      "vertical": "restaurant",
+      "hook_formula": "none",
+      "published_at": "2026-12-15T13:32:41.670138+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4pksthcuy2u",
+      "snap": {
+        "48h": {
+          "age_h": 56.6,
+          "source": "bluesky",
+          "likes": 3,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-12-16T08:36:13+00:00"
+  "updated_at": "2026-12-17T22:07:24+00:00"
 }

@@ -2,6 +2,64 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18045311465848441",
+      "url": "https://www.instagram.com/p/DhDaUv2jr6C/",
+      "published_at": "2026-12-17T14:38:38.000Z",
+      "text": "𝗦𝗧𝗜𝗟𝗟 𝗧𝗬𝗣𝗜𝗡𝗚 𝗥𝗔𝗧𝗘𝗦 𝗠𝗔𝗡𝗨𝗔𝗟𝗟𝗬 𝗜𝗡𝗦𝗧𝗘𝗔𝗗 𝗢𝗙 𝗖𝗟𝗢𝗦𝗜𝗡𝗚?\n\n→ Grahak din bhar price aur location poochte rahte hain (shops, clinics, salons).\n→ 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣, website a",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-17",
+        "service": "chatbot",
+        "hook_style": "question",
+        "topic": "Why do so many leads slip through the cracks while you're busy answering basic timing and location queries for others?"
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4upggqfah2u",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4upggqfah2u",
+      "published_at": "2026-12-17T14:38:32.933311+00:00",
+      "text": "Many small businesses lose customers because no one replies to common questions like pricing, hours, booking after hours. A chatbot can answer those and save th",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-17",
+        "service": "chatbot",
+        "hook_style": "question",
+        "topic": "Why do so many leads slip through the cracks while you're busy answering basic timing and location queries for others?"
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18150533218582592",
       "url": "https://www.instagram.com/reel/DhCtt4KphMl/",
       "published_at": "2026-12-17T08:10:47.000Z",
@@ -19,7 +77,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 83.8,
-        "avg_watch_s": 2.661,
+        "avg_watch_s": 2.674,
         "duration_s": 30
       },
       "matched": null
@@ -33,17 +91,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 13,
-        "reach": 7,
-        "views": 13,
+        "impressions": 14,
+        "reach": 8,
+        "views": 14,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 77.8,
-        "avg_watch_s": 3.956,
+        "skip_rate": 70,
+        "avg_watch_s": 5.447,
         "duration_s": 28
       },
       "matched": null
@@ -394,9 +452,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 3,
-        "reach": 2,
-        "views": 3,
+        "impressions": 5,
+        "reach": 3,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3466,35 +3524,6 @@
       }
     },
     {
-      "platform": "bluesky",
-      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3my5ejjl3dn2l",
-      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3my5ejjl3dn2l",
-      "published_at": "2026-10-18T10:11:28.293833+00:00",
-      "text": "𝗠𝗢𝗧𝗜𝗢𝗡 𝗦𝗧𝗢𝗣𝗦 𝗦𝗖𝗥𝗢𝗟𝗟𝗦. The eye scans past still photos in a busy feed, but pauses on subtle movement. Adding a clean motion loop to a still photo helps small bus",
-      "format": "text",
-      "source": "bluesky",
-      "metrics": {
-        "impressions": null,
-        "reach": null,
-        "views": null,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": null,
-        "clicks": null,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-18",
-        "service": "animated_ads",
-        "hook_style": "curiosity",
-        "topic": "Static vs Motion: Why your photos are being ignored"
-      }
-    },
-    {
       "platform": "instagram",
       "id": "17963865513226390",
       "url": "https://www.instagram.com/p/DeocDJHjN3x/",
@@ -3536,7 +3565,7 @@
     "bluesky": {
       "followers": 2,
       "following": 2,
-      "posts": 56
+      "posts": 57
     }
   },
   "coverage": {
@@ -4097,5 +4126,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-17T13:08:42+00:00"
+  "updated_at": "2026-12-17T22:07:22+00:00"
 }

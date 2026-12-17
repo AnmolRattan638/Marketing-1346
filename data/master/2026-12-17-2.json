@@ -1,0 +1,205 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Ek cafe owner ad chalata hai, lekin log turant swipe karte hain?",
+    "hooks": [
+      {
+        "text": "A cafe owner boosts a photo ad, but 80% viewers swipe away.",
+        "score": 11.8,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek cafe owner ad chalata hai, lekin log turant swipe karte hain?",
+        "screen": "Log ad swipe karte hain",
+        "visual": "Phone screen showing cafe ad, thumb swiping away",
+        "emotion": "warm",
+        "steps": [
+          "cafe owner runs ad",
+          "many swipe away"
+        ],
+        "facts": [
+          "f4",
+          "f5"
+        ],
+        "example": null
+      },
+      {
+        "beat": "poke",
+        "line": "Maine cafe ko October message kiya. 23 November tak reply nahi aaya. Kya aapka ad bhi aisa hi fail ho raha hai?",
+        "screen": "Message deliver, reply nahi aaya",
+        "visual": "WhatsApp chat window with sent message, no reply",
+        "emotion": "warm",
+        "steps": [
+          "sent WhatsApp message",
+          "no reply till Nov 23",
+          "ad still failing?"
+        ],
+        "facts": [],
+        "example": null,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein ad ko rokti hain, teesri sabse zyada miss hoti hai...",
+        "screen": "Three things stop ads",
+        "visual": "Text appears one by one on a dark screen.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "fix",
+        "line": "Hook ko teen second mein dikhana chahiye. Log scroll karte hue rukte hain.",
+        "screen": "Hook teen second mein dikhana chahiye",
+        "visual": "Timer 0-3 sec, ad text appears",
+        "emotion": "warm",
+        "steps": [
+          "show hook early",
+          "stop scroll fast"
+        ],
+        "facts": [
+          "f4",
+          "f5"
+        ],
+        "example": null
+      },
+      {
+        "beat": "payoff",
+        "line": "Scroll rokne ke liye, pehli line strong banaye.",
+        "screen": "Pehli line strong banaye",
+        "visual": "Highlighted first line in bold on ad",
+        "emotion": "warm",
+        "steps": [
+          "focus on first line",
+          "make it strong"
+        ],
+        "facts": [
+          "f3"
+        ],
+        "example": null
+      },
+      {
+        "beat": "recap",
+        "line": "Call to action dena hai. Warna customer samajh nahi paata kya kare.",
+        "screen": "Call to action dena hai",
+        "visual": "CTA button highlighted with arrow",
+        "emotion": "warm",
+        "steps": [
+          "add call to action",
+          "guide customer next step"
+        ],
+        "facts": [
+          "f6"
+        ],
+        "example": null
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS and I'll set you up personally.",
+        "screen": "Comment ADS",
+        "visual": "Developer points to the comment box on screen.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "example": null
+      }
+    ],
+    "cta": "Comment ADS and I'll set you up personally.",
+    "linkedin_english": "Small business owners lose customers when their photo ads get scrolled past. Animated ads for Instagram and Facebook can show your offer in seconds. Comment ADS and I will set you up personally.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Indian consumers now pause to verify trust and seek social proof before buying.",
+        "figure": null,
+        "source": "autocarpro.in",
+        "title": "Why Indian Consumers are Becoming Harder to Persuade in an Always-on Sale Economy Autocar Professional",
+        "url": "https://www.autocarpro.in/opinion-column/why-indian-consumers-are-becoming-harder-to-persuade-in-an-always-on-sale-economy-135607",
+        "date": "2026-10-31",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Only 12% of readers who leave a page say they left because they already got the answer they needed.",
+        "figure": "12%",
+        "source": "clutch.co",
+        "title": "Why People Stop Reading Articles and What Content Teams Can Do About It Clutch.co",
+        "url": "https://clutch.co/resources/reader-bounce-rates",
+        "date": "2026-07-07",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Businesses that focus on themselves rather than the customer's benefit fail to answer the customer's 'What’s in it for me?' question.",
+        "figure": null,
+        "source": "adindiaadvertising.com",
+        "title": "What Makes Someone Stop Scrolling and Start Buying",
+        "url": "https://www.adindiaadvertising.com/post/what-makes-someone-stop-scrolling-and-start-buying",
+        "date": "2026-08-29",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "The first line of an ad, called the hook, exists solely to stop the reader’s scroll.",
+        "figure": null,
+        "source": "tryetch.online",
+        "title": "Ad Copy & CTAs That Convert: Formulas for Indian Small Shops Etch Blog",
+        "url": "https://tryetch.online/blog/ad-copy-ctas-that-convert",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "An effective hook names the reader’s problem or desire using the exact words the reader would use.",
+        "figure": null,
+        "source": "tryetch.online",
+        "title": "Ad Copy & CTAs That Convert: Formulas for Indian Small Shops Etch Blog",
+        "url": "https://tryetch.online/blog/ad-copy-ctas-that-convert",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Without a clear, specific, time-bound reason to act, interested visitors often bookmark the page and never return.",
+        "figure": null,
+        "source": "zyniqmedia.com",
+        "title": "Your Ads Get Clicks But No Sales — Here's Why (2026)",
+        "url": "https://www.zyniqmedia.com/blog/ads-clicks-but-no-sales.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Generic statements like ‘Quality products, great service’ are not offers; they are merely decorative copy.",
+        "figure": null,
+        "source": "zyniqmedia.com",
+        "title": "Your Ads Get Clicks But No Sales — Here's Why (2026)",
+        "url": "https://www.zyniqmedia.com/blog/ads-clicks-but-no-sales.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "topic": "Why is it so hard to get a customer to stop scrolling and actually read your offer?",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hain, karte, lekin); the body stays Hinglish"
+    ]
+  },
+  "service": "animated_ads",
+  "slot": "2"
+}

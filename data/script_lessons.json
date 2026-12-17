@@ -54,11 +54,11 @@
   ]
  },
  "steps": {
-  "count": 4,
+  "count": 5,
   "rule": "The fix beat walks through 2-3 short steps and the spoken line follows them.",
   "recent": [
    {
-    "on": "2026-12-09",
+    "on": "2026-12-17",
     "mistake": "fix: needs 2-3 concrete steps (each 7 words max) in `steps`, and the spoken line must walk through them"
    }
   ]
@@ -98,7 +98,7 @@
   ]
  },
  "abstract": {
-  "count": 44,
+  "count": 45,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -107,20 +107,20 @@
    },
    {
     "on": "2026-12-16",
-    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "mistake": "poke: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-16",
-    "mistake": "poke: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "on": "2026-12-17",
+    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 62,
+  "count": 63,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-15",
+    "on": "2026-12-17",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -178,7 +178,7 @@
   "rule": "CTA asks for keyword BLOG but offers setup step-by-step explanation instead of the one ask (honest advice on which questions your "
  },
  "other:script is only N words (min N); the reel": {
-  "count": 6,
+  "count": 7,
   "rule": "script is only N words (min N); the reel is too thin, add one concrete detail and its reason",
   "recent": [
    {
@@ -188,6 +188,10 @@
    {
     "on": "2026-12-16",
     "mistake": "poke: script is only 79 words (min 80); the reel is too thin, add one concrete detail and its reason"
+   },
+   {
+    "on": "2026-12-17",
+    "mistake": "poke: script is only 76 words (min 80); the reel is too thin, add one concrete detail and its reason"
    }
   ]
  },
@@ -306,20 +310,20 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 81,
+  "count": 83,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
-   {
-    "on": "2026-12-11",
-    "mistake": "fix: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
-   },
    {
     "on": "2026-12-11",
     "mistake": "recap: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    },
    {
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
+   },
+   {
+    "on": "2026-12-17",
+    "mistake": "rehook: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    }
   ]
  },
@@ -446,21 +450,21 @@
   ]
  },
  "other:loops: it must hold the answer back with": {
-  "count": 10,
+  "count": 11,
   "rule": "loops: it must hold the answer back with a question or a promise (..., ...), not state the fix",
   "recent": [
    {
-    "on": "2026-12-14",
+    "on": "2026-12-17",
     "mistake": "rehook: loops: it must hold the answer back with a question or a promise ('aur ye teesra step zyada log chhod dete hain', 'par asli wajah ye nahi hai'), not state the fix"
    }
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 50,
+  "count": 51,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "mistake": "poke: loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer; at least two of them"
    }
   ]
@@ -584,11 +588,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 42,
+  "count": 43,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -686,11 +690,11 @@
   ]
  },
  "other:a percentage from a handful of tests; sa": {
-  "count": 5,
+  "count": 6,
   "rule": "a percentage from a handful of tests; say the count (...) as my own small test",
   "recent": [
    {
-    "on": "2026-12-08",
+    "on": "2026-12-17",
     "mistake": "proof: a percentage from a handful of tests; say the count ('5 mein se 4') as my own small test"
    }
   ]
@@ -1128,20 +1132,20 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 348,
+  "count": 355,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
-    "on": "2026-12-14",
-    "mistake": "poke: sentences: 'Maine ek local cafe ko 21...' has 20 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-17",
+    "mistake": "recap: sentences: 'Teesri cheez: saare enquiries ek jagah...' has 15 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-16",
-    "mistake": "rehook: sentences: 'Teen cheezein jo reel ko sudharte...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-17",
+    "mistake": "fix: sentences: 'Pehla step: bot common questions ka...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-16",
-    "mistake": "recap: sentences: 'Teesri cheez: call to action dena,...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-17",
+    "mistake": "payoff: sentences: 'Ek survey ke mutabiq, 74% service...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
@@ -1360,20 +1364,20 @@
   ]
  },
  "other:dangling reference (...): the viewer has": {
-  "count": 25,
+  "count": 29,
   "rule": "dangling reference (...): the viewer has not heard what list this is. Name the thing in the same sentence (...), or drop the ordin",
   "recent": [
    {
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "mistake": "recap: dangling reference ('Teesra'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    },
    {
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "mistake": "rehook: dangling reference ('Teesri'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    },
    {
-    "on": "2026-12-16",
-    "mistake": "rehook: dangling reference ('Teesra'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
+    "on": "2026-12-17",
+    "mistake": "recap: dangling reference ('Teesri'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    }
   ]
  },
@@ -1414,6 +1418,16 @@
    {
     "on": "2026-12-16",
     "mistake": "linkedin[context]: the post says \"lead finder\" but never says what it is; a reader who has never heard of it is lost. Within the first two paragraphs add one plain sentence about it, for example: \"A tool that finds local businesses, verifies each lead in sever"
+   }
+  ]
+ },
+ "other:repeats the pain beat (same words: cafe,": {
+  "count": 1,
+  "rule": "repeats the pain beat (same words: cafe, message, reply); the hook already said that, so this beat must add something NEW: a diffe",
+  "recent": [
+   {
+    "on": "2026-12-17",
+    "mistake": "poke: repeats the pain beat (same words: cafe, message, reply); the hook already said that, so this beat must add something NEW: a different fact, the consequence, a number from the proof"
    }
   ]
  }

@@ -1,3 +1,5 @@
-- Hook style to try next: **question** (1.34x) or **top3** (1.25x) – rotate away from overused contrast/comparison.
-- Topics/phrasings to avoid: more "static vs animated" comparisons for animated_ads; more "WhatsApp vs chatbot" contrasts – they’re fatiguing.
-- Reminder: every post must read like a developer sharing real work, never an ad. No demos, no niche targeting, no invented results.
+- Hook style to try: **question** (1.34x) or **top3** (1.25x) — rotate away from contrast/comparison which are overused and underperforming.
+- Avoid: "contrast" hooks (0% vs comparison), "animated_ads" service focus (0% vs lead_gen), video format (0% vs reel).
+- Stop repeating: "same questions" phrasing (used 3+ times), "night vs day" contrasts.
+- Posts must read like a developer sharing real work, not ads. No demos, no niche targeting, no guaranteed outcomes.
+- Use desk-glow or silhouette image styles (1.25x/1.19x). Carousel: myth-bust or self-test-signs (1.75x).

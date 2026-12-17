@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "stage": "brand new under 100 followers",
   "followers": 6,
-  "summary": "Instagram at 6 followers; reels lose 73% viewers in first 3s – hook fails. Bio violates rules: niche (Himachal hotels/cafes), '24 hrs' timeframe, free site check offer (only allowed for website posts). LinkedIn 93 followers but 0 posts in 30d. Need stronger hooks, fix bio, post on LinkedIn.",
-  "guidance": "- Hook style to try next: **question** (1.34x) or **top3** (1.25x) – rotate away from overused contrast/comparison.\n- Topics/phrasings to avoid: more \"static vs animated\" comparisons for animated_ads; more \"WhatsApp vs chatbot\" contrasts – they’re fatiguing.\n- Reminder: every post must read like a developer sharing real work, never an ad. No demos, no niche targeting, no invented results.",
+  "summary": "Instagram bio violates rules: names niches (hotels, cafes, gyms, homestays), region (Himachal), timeframe (24 hrs), and free offer outside website posts. Reels lose 74% viewers in first 3 seconds — hooks fail. Contrast hooks earn 0% vs comparison. Lead-gen outperforms chatbot 1.33x vs 1.2x. Only 6 followers, 0 DMs.",
+  "guidance": "- Hook style to try: **question** (1.34x) or **top3** (1.25x) — rotate away from contrast/comparison which are overused and underperforming.\n- Avoid: \"contrast\" hooks (0% vs comparison), \"animated_ads\" service focus (0% vs lead_gen), video format (0% vs reel).\n- Stop repeating: \"same questions\" phrasing (used 3+ times), \"night vs day\" contrasts.\n- Posts must read like a developer sharing real work, not ads. No demos, no niche targeting, no guaranteed outcomes.\n- Use desk-glow or silhouette image styles (1.25x/1.19x). Carousel: myth-bust or self-test-signs (1.75x).",
   "instructions": {
-    "research": "Find 3 common reel script mistakes small Indian businesses make (e.g., no hook, too long, no CTA) from public articles/forums – no fabricated data.",
-    "analysis": "Compare recent reel skip rates (63–76%) with hook styles used; note contrast/comparison overuse; recommend question or curiosity hook for today’s script-writing post.",
-    "writer": "Write a reel-script post using a question hook (\"What's the one line that makes viewers stay past 3 seconds?\"), show a developer’s insight on script structure (hook → value → CTA), end with pay-after-approval offer and DM invite. No niche, no demos.",
-    "image": "Create a simple text-on-image carousel slide: \"Reel script structure: Hook → Value → CTA\" in desk-glow style (1.25x). No client branding.",
-    "video": "Plan a 15–20s reel: owner on camera (silhouette style, 1.25x) explaining one script tip; caption reinforces pay-after-approval. No demo footage."
+    "research": "Find 3 real Indian small-business pain points about answering repetitive customer queries (pricing, timings, availability) from public forums/reviews — not niche-specific.",
+    "analysis": "Compare the last 5 chatbot posts: which hook style (question/top3/contrast) got any saves/shares? Note exact phrasing of the one with highest save rate.",
+    "writer": "Write a question-hook carousel post: 'What happens when a customer asks for your price at 10 PM and you're asleep?' — 3 slides: problem, how a chatbot handles it generically, pay-after-approval offer. No niche, no demo, no timeframe.",
+    "image": "Create a desk-glow style carousel cover: laptop screen showing a generic chat bubble 'What's your price?' with soft desk lighting. No logos, no business names.",
+    "video": "Skip video today. Reel skip rate 74% — fix static content first."
   },
   "manual_tips": [
-    "Update Instagram bio to remove niche, region, timeframe, and free offer; keep only: \"Websites, AI chatbots, animated ads, lead gen for small businesses across India. Pay after approval. DM to chat.\"",
-    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing reel scripts or content creation.",
-    "Post the same reel-script insight on LinkedIn as a text post (first LinkedIn post in 30 days)."
+    "Update Instagram bio to: 'Websites, AI chatbots, animated ads & lead sheets for small businesses across India. Pay after approval. DM for honest advice.' (removes niche, region, timeframe, non-website free offer)",
+    "Comment on 5 posts by Indian freelancers/agencies selling services to local businesses — add value, don't pitch.",
+    "Reply to any story poll/question from accounts targeting Indian small businesses — be helpful, visible."
   ],
   "weak_signals": [
     {
@@ -25,12 +25,12 @@
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "17 posts in 7 days and followers changed by +0"
+      "detail": "21 posts in 7 days and followers changed by +0"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 73% of viewers in the first 3 seconds across 25 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 74% of viewers in the first 3 seconds across 27 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",

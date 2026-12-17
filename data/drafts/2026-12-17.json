@@ -1,0 +1,611 @@
+{
+  "id": "2026-12-17-806088",
+  "date": "2026-12-17",
+  "created_at": "2026-12-17T09:07:20+00:00",
+  "status": "pending",
+  "service": "chatbot",
+  "topic": "Why do so many leads slip through the cracks while you're busy answering basic timing and location queries for others?",
+  "idea_id": null,
+  "problem_id": "time-wasted-on-repetitive-basic-question",
+  "angle_type": "question",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "time-wasted-on-repetitive-basic-question",
+    "angle_type": null,
+    "hook_style": "question"
+  },
+  "hooks": [
+    {
+      "style": "question",
+      "text": "Are you still typing rates and locations instead of closing sales?"
+    },
+    {
+      "style": "top3",
+      "text": "3 ways manual replies drain your day and profit."
+    },
+    {
+      "style": "myth",
+      "text": "Myth: You need tech expertise to auto‑reply basic queries."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "question",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Only 37% of US companies replied to a web enquiry within an hour.",
+        "figure": "37%",
+        "source": "webstario.com",
+        "title": "Lead Follow Up: How Small Businesses Stop Losing Enquiries",
+        "url": "https://webstario.com/lead-follow-up-automation",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "23% of US companies never replied to a web enquiry.",
+        "figure": "23%",
+        "source": "webstario.com",
+        "title": "Lead Follow Up: How Small Businesses Stop Losing Enquiries",
+        "url": "https://webstario.com/lead-follow-up-automation",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Companies that contacted a lead within an hour were nearly seven times as likely to have a meaningful conversation.",
+        "figure": "seven times",
+        "source": "webstario.com",
+        "title": "Lead Follow Up: How Small Businesses Stop Losing Enquiries",
+        "url": "https://webstario.com/lead-follow-up-automation",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Effective WhatsApp lead management for a service business follows five steps: capture, qualify, assign, book, and request a review.",
+        "figure": "five",
+        "source": "watsberry.com",
+        "title": "WhatsApp Lead Management for Service Businesses in India",
+        "url": "https://www.watsberry.com/resources/whatsapp-lead-management-service-business-india",
+        "date": "2026-09-27",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "A staff member may retype the same five answers about forty times a day.",
+        "figure": "forty",
+        "source": "charvijobs.com",
+        "title": "n8n WhatsApp Automation for Small Business: Save 15+ Hrs 2026",
+        "url": "https://charvijobs.com/n8n-whatsapp-automation-for-small-business/",
+        "date": "2026-06-27",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "74% of service businesses miss the five‑minute lead‑response window.",
+        "figure": "74%",
+        "source": "prnewswire.com",
+        "title": "Blazeo Benchmark Finds 74% of Service Businesses Miss the Five-Minute Lead-Response Window",
+        "url": "https://www.prnewswire.com/news-releases/blazeo-benchmark-finds-74-of-service-businesses-miss-the-five-minute-lead-response-window-302886479.html",
+        "date": "2026-09-23",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The Blazeo Benchmark surveyed 573 service‑based businesses.",
+        "figure": "573",
+        "source": "prnewswire.com",
+        "title": "Blazeo Benchmark Finds 74% of Service Businesses Miss the Five-Minute Lead-Response Window",
+        "url": "https://www.prnewswire.com/news-releases/blazeo-benchmark-finds-74-of-service-businesses-miss-the-five-minute-lead-response-window-302886479.html",
+        "date": "2026-09-23",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Leads often get lost because enquiries come from many channels such as WhatsApp, Instagram DMs, website forms, Google Business Profile calls, Justdial, and referrals, leaving no single list.",
+        "figure": null,
+        "source": "webstario.com",
+        "title": "Lead Follow Up: How Small Businesses Stop Losing Enquiries",
+        "url": "https://webstario.com/lead-follow-up-automation",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "Why do so many leads slip through the cracks while you're busy answering basic timing and location queries for others?"
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗦𝗧𝗜𝗟𝗟 𝗧𝗬𝗣𝗜𝗡𝗚 𝗥𝗔𝗧𝗘𝗦 𝗠𝗔𝗡𝗨𝗔𝗟𝗟𝗬 𝗜𝗡𝗦𝗧𝗘𝗔𝗗 𝗢𝗙 𝗖𝗟𝗢𝗦𝗜𝗡𝗚?\n\n→ Grahak din bhar price aur location poochte rahte hain (shops, clinics, salons).\n→ 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣, website aur DM par jaldi jawab deta hai.\n→ Name aur number save kar leta hai, lead miss hone ka chance kam hota hai. 🙂\n\nComment 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 for the 10‑question checklist. You pay only after approval. ✅\n\n#SmallBusinessIndia #WhatsAppBusiness #ChatbotIndia #SmallBiz #IndiaBusiness",
+    "linkedin": "",
+    "bluesky": "Many small businesses lose customers because no one replies to common questions like pricing, hours, booking after hours. A chatbot can answer those and save the contact for next morning. DM CHATBOT if you want the checklist. #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "How much?",
+      "reply": "Hi, thanks for messaging. I build AI chatbots that answer customer questions and collect enquiries on WhatsApp, your website and DMs. What do you want customers to do—call, WhatsApp, book, or fill a form? The bot starts at INR 2,999 or INR 4,999, plus INR 299/month maintenance, and you pay only after approving the work. I can give a fixed-price scope after we talk. Prefer WhatsApp or here?"
+    },
+    {
+      "if_they_say": "Do you do this for my kind of business?",
+      "reply": "Hi, thanks for messaging. I help any small business that talks to customers on WhatsApp, Instagram or phone—shops, clinics, salons—get enquiries without missing messages. Quick question: is your main problem getting enquiries, converting followers, or managing leads?"
+    },
+    {
+      "if_they_say": "Can you explain how it works?",
+      "reply": "Hi, thanks for messaging. You tell me what your business sells and what customers keep asking; I build the chatbot; you review it and ask for changes; you pay only after approving the work. What kind of questions do your customers ask most often?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with a dark, glowing screen showing a minimalist chat bubble with a question‑mark icon, a white ceramic mug with steam, and a small white sticky note half sliding off the desk edge into a dark gap. laptop occupies the upper two‑thirds, captured from eye level with a downward angle, leaving the lower 40% clear for headline. natural daylight from a left window casts amber highlights, while the screen emits a cool blue rim glow and shadows. light wooden desk, window backdrop, and the sticky note indicating leads slipping. neutral greys, warm wood, soft‑blue accent, focused and efficient. 85 mm lens at f/1.8, shallow depth of field, brushed‑metal edges, glass reflections, dust motes lit. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-17.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "time-wasted-on-repetitive-basic-question",
+      "angle_type": "question",
+      "style": "chat",
+      "headline": "Still typing rates and locations manually?",
+      "highlight": [
+        "typing rates"
+      ],
+      "sub": "Leads go cold while you type.",
+      "chat": [
+        {
+          "side": "left",
+          "text": "Do you have a price list?",
+          "time": "2:14 PM"
+        },
+        {
+          "side": "left",
+          "text": "Where are you located?",
+          "time": "2:16 PM"
+        }
+      ],
+      "cta": "Comment \"CHATBOT\"",
+      "tag": "FOR EVERY SMALL BUSINESS",
+      "chat_overlay": true
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "bright-desk"
+  },
+  "carousel": {
+    "flavor": "common-mistake",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-17.jpg",
+      "data/media/2026-12-17-s2.jpg",
+      "data/media/2026-12-17-s3.jpg",
+      "data/media/2026-12-17-s4.jpg",
+      "data/media/2026-12-17-s5.jpg",
+      "data/media/2026-12-17-s6.jpg",
+      "data/media/2026-12-17-s7.jpg"
+    ],
+    "alts": [
+      "Are you still typing rates and locations instead of closing sales?",
+      "Slide 2 of 7: Manual replies eat hours that could be spent selling.. When you answer the same timing or location question dozens of times, the clock keeps ticking while potential sales sit idle.",
+      "Slide 3 of 7: Missed leads quietly turn into lost revenue.. A lead that waits for a reply often moves to a competitor, leaving you with a silent loss you may never notice.",
+      "Slide 4 of 7: Let an AI chatbot answer FAQs instantly.. Set up a bot, feed it your common pricing, timing and location answers, and let it reply automatically to every enquiry.",
+      "Slide 5 of 7: No coding needed – just a simple setup.. You provide the FAQs, the bot learns them, and it runs on WhatsApp, Instagram or your website without any programming.",
+      "Slide 6 of 7: It can spare up time for real sales talks.. While the bot handles routine queries, you can focus on closing deals and building relationships.",
+      "Slide 7 of 7: Comment CHATBOT. I’ll DM you a one‑page checklist of the key questions your bot should answer, and we can discuss if it fits your business."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Are you still typing rates and locations instead of closing sales?",
+        "body": "A quick price reply feels easy, but it steals time from real conversations."
+      },
+      {
+        "role": "problem",
+        "headline": "Manual replies eat hours that could be spent selling.",
+        "body": "When you answer the same timing or location question dozens of times, the clock keeps ticking while potential sales sit idle."
+      },
+      {
+        "role": "problem",
+        "headline": "Missed leads quietly turn into lost revenue.",
+        "body": "A lead that waits for a reply often moves to a competitor, leaving you with a silent loss you may never notice."
+      },
+      {
+        "role": "solution",
+        "headline": "Let an AI chatbot answer FAQs instantly.",
+        "body": "Set up a bot, feed it your common pricing, timing and location answers, and let it reply automatically to every enquiry."
+      },
+      {
+        "role": "solution",
+        "headline": "No coding needed – just a simple setup.",
+        "body": "You provide the FAQs, the bot learns them, and it runs on WhatsApp, Instagram or your website without any programming."
+      },
+      {
+        "role": "solution",
+        "headline": "It can spare up time for real sales talks.",
+        "body": "While the bot handles routine queries, you can focus on closing deals and building relationships."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment CHATBOT",
+        "body": "I’ll DM you a one‑page checklist of the key questions your bot should answer, and we can discuss if it fits your business."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black laptop with a dark, faintly glowing interface and blue‑lit keys, a pair of hands typing, the right hand clutching a small hourglass spilling soft‑blue sand. the laptop and hands fill the upper 55% of the frame, seen from an angle, while the lower 45% stays a dark blur for overlay. warm daylight streams from a left window, casting shadows, with a cool blue rim light highlighting the hourglass and a subtle edge glow on the laptop. a steel tabletop, a white ceramic mug beside the laptop, a blurred cityscape through the window, dust motes catching the light. neutral greys with a soft‑blue accent, conveying urgency. 85 mm lens at f/1.8, field, focus on hands and hourglass, showing metal texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "matte‑black laptop with dark glowing interface sits on light wooden desk, translucent soft‑blue chat bubble hovers just beyond screen as hands reach toward it, fingertips barely touching floating lead. places laptop and hands in upper half, leaving lower portion calm and dark for overlay. soft overhead key light casts warm illumination across desk, with a cool blue rim glow around the bubble and gentle shadows. includes a sleek brushed‑metal desk lamp, a clear glass tumbler reflecting light, a faint matte wall and a distant blurred cityscape visible through a glass partition. Colour palette: neutral wood, matte black, white and soft‑blue accent creates tension. Camera: 85 mm lens at f/1.8, shallow depth of field keeps hands and laptop crisp, brushed wood grain and glass reflections visible. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a matte‑black laptop with brushed‑metal chassis, its dark screen lit by a floating holographic chat bubble merging a question‑mark and check‑mark, symbolising instant AI FAQ replies; hands rest on the keyboard. laptop and bubble fill the upper 55% of the frame, seen from a view, while the lower 45% stays a calm dark space for overlay. a key light highlights the wooden desk, and the bubble emits a glow outlining the laptop. a light wooden desk with grain in foreground, behind a brushed‑metal wall with a city blur. warm wood, cool gray, matte black with a soft‑blue accent, feeling calm confidence. 85mm lens at f/1.8, depth of field keeps laptop and bubble sharp; brushed metal reflects highlights, wood shows texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "On a wooden desk, a matte‑black laptop with a dark screen and blue backlight sits beside a white tablet showing a glowing blue chat‑bubble icon, indicating a chatbot. Relaxed hands, seen from behind, rest on the laptop’s palm‑rest and tap the tablet, showing setup. The devices occupy the upper 55 % of the frame, captured from an eye‑level view, while the lower 45 % fades into a shadow for overlay. Daylight streams from a window, casting amber highlights, complemented by a cool blue rim light outlining the gadgets and creating shadows. A ceramic mug rests nearby; background blurs a cityscape. Palette blends neutrals with a blue accent, evoking confidence. Shot with an 85 mm lens at f/1.8, shallow depth of field renders laptop edges and tablet reflections sharply, with dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "A pair of hands rest on a matte‑black laptop with a soft‑blue glowing interface, the keys lit by a cool hue, the laptop placed in the upper fifty‑five percent of the frame, shot from an elevated eye level leaving the lower forty‑five percent clear for overlay. Amber light from a desk lamp on the right washes wooden desk, while a blue rim outlines the laptop and a hovering AI chat‑bubble cluster floats above the keyboard, showing the bot handling routine queries. Behind, a blurred wall with a city silhouette adds depth. The palette blends warm walnut, charcoal, white and a soft‑blue accent, evoking relief and focus. Captured with an 85 mm lens at f/1.8, shallow depth of field renders brushed‑metal laptop surface and desk grain in detail, dust motes catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Absolute outcome claim: 'koi LEAD nahi miss hota' guarantees no missed leads; softened to 'lead miss hone ka chance kam hota hai'.",
+      "Absolute speed claim: 'instantly jawab deta hai' softened to 'jaldi jawab deta hai'."
+    ],
+    "revised": {
+      "instagram": "**STILL TYPING RATES MANUALLY INSTEAD OF CLOSING?**\n\n→ Grahak din bhar price aur location poochte rahte hain (shops, clinics, salons).\n→ **CHATBOT** **WHATSAPP**, website aur DM par jaldi jawab deta hai.\n→ Name aur number save kar leta hai, lead miss hone ka chance kam hota hai. 🙂\n\nComment **CHATBOT** for the 10‑question checklist. You pay only after approval. ✅\n\n#SmallBusinessIndia #WhatsAppBusiness #ChatbotIndia #SmallBiz #IndiaBusiness",
+      "bluesky": "Many small businesses lose customers because no one replies to common questions like pricing, hours, booking after hours. A chatbot can answer those and save the contact for next morning. DM CHATBOT if you want the checklist. #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lead Follow Up: How Small Businesses Stop Losing Enquiries",
+      "url": "https://webstario.com/lead-follow-up-automation",
+      "domain": "webstario.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "WhatsApp Lead Management for Service Businesses in India",
+      "url": "https://www.watsberry.com/resources/whatsapp-lead-management-service-business-india",
+      "domain": "watsberry.com",
+      "date": "2026-09-27",
+      "provider": "exa"
+    },
+    {
+      "title": "Medium",
+      "url": "https://medium.com/@mrrajput123chauhan/why-indian-local-businesses-lose-leads-on-whatsapp-e178908cf7ec",
+      "domain": "medium.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Turn Missed Calls Into Booked Appointments With AI",
+      "url": "https://www.picktime.com/resources/how-to-turn-missed-calls-into-booked-appointments-with-ai/",
+      "domain": "picktime.com",
+      "date": "2026-04-16",
+      "provider": "exa"
+    },
+    {
+      "title": "How Small Businesses in India Can Leverage AI in 2026 (Without Breaking the Budget)",
+      "url": "https://www.yuverse.ai/blog/how-small-businesses-can-leverage-ai-india-2026",
+      "domain": "yuverse.ai",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "n8n WhatsApp Automation for Small Business: Save 15+ Hrs 2026",
+      "url": "https://charvijobs.com/n8n-whatsapp-automation-for-small-business/",
+      "domain": "charvijobs.com",
+      "date": "2026-06-27",
+      "provider": "exa"
+    },
+    {
+      "title": "Speed to Lead Statistics: What the Research Says SFIRA",
+      "url": "https://sfira.ai/blog/speed-to-lead-statistics",
+      "domain": "sfira.ai",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Blazeo Benchmark Finds 74% of Service Businesses Miss the Five-Minute Lead-Response Window",
+      "url": "https://www.prnewswire.com/news-releases/blazeo-benchmark-finds-74-of-service-businesses-miss-the-five-minute-lead-response-window-302886479.html",
+      "domain": "prnewswire.com",
+      "date": "2026-09-23",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 8.7,
+        "breakout_probability": 0.0,
+        "reach_p10": 341.0,
+        "reach_p50": 699.0,
+        "reach_p90": 1477.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'language/exclusion', 'severity': 'low', 'description': 'The copy mixes English with Hindi (e.g., \"Grahak d"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 3.0,
+          "educational": 5.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 6.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 350,
+            "share": 2,
+            "like": 2,
+            "reply": 1
+          },
+          "engagement_rate": 0.0141,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.534,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.5
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.3
+          },
+          {
+            "title": "Add something actionable",
+            "lift_pct": 3.3
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 207.0,
+        "reach_p50": 428.0,
+        "reach_p90": 946.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'medium', 'description': 'The post suggests that small businesses must adopt a chatbot",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'The message fails to acknowledge that some customers pr",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The content assumes all small businesses have the ability t"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 5.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 369,
+            "share": 2,
+            "like": 1,
+            "reply": 1,
+            "dislike": 1
+          },
+          "engagement_rate": 0.0134,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.336,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "top3",
+          "p_beats_chosen": 0.15,
+          "lift_pct": -0.7,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "myth",
+          "p_beats_chosen": 0.99,
+          "lift_pct": 17.3,
+          "decisive": true
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Rewrite hook in English with light Hinglish (e.g., 'STILL TYPING RATES MANUALLY INSTEAD OF CLOSING?') and add 2–3 varied business types in the FAQ line (e.g., 'shops, clinics, salons').",
+      "linkedin: Write a new post in plain sentences: hook, 2–3 short lines with varied business examples, 'Pay after approval', DM CHATBOT for checklist, broad hashtags.",
+      "bluesky: Add 'Pay after approval.' before DM line; replace 'price and location' with varied examples (e.g., 'common questions like pricing, hours, booking'). Keep under 260 chars."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 10.5
+    },
+    "after": {
+      "instagram": 8.7,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8204, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8510, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8466, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8457, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 12.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3194, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1147, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4734, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2959, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9811, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 33.9,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7994, Req"
+      }
+    ]
+  }
+}

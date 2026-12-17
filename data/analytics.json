@@ -9,9 +9,9 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
-        "reach": 2,
-        "views": 4,
+        "impressions": 12,
+        "reach": 6,
+        "views": 12,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -19,7 +19,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 75,
-        "avg_watch_s": 3.567,
+        "avg_watch_s": 4.334,
         "duration_s": 28
       },
       "matched": null
@@ -62,9 +62,9 @@
       "format": "video",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
+        "impressions": 3,
         "reach": null,
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -86,17 +86,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 165,
-        "reach": 146,
-        "views": 165,
+        "impressions": 166,
+        "reach": 148,
+        "views": 166,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 82.8,
-        "avg_watch_s": 2.459,
+        "skip_rate": 83.6,
+        "avg_watch_s": 2.439,
         "duration_s": 29
       },
       "matched": null
@@ -3498,59 +3498,6 @@
         "hook_style": "curiosity",
         "topic": "Static vs Motion: Why your photos are being ignored"
       }
-    },
-    {
-      "platform": "instagram",
-      "id": "18633921886021319",
-      "url": "https://www.instagram.com/reel/DenTdR4J_qi/",
-      "published_at": "2026-10-17T23:40:12.000Z",
-      "text": "Still running your business without a proper website?\n\nI create high-converting websites for local businesses across India.\n\nHotels • Cafes • Homestays • Restau",
-      "format": "reel",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 45,
-        "reach": 30,
-        "views": 45,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saves": 1,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": 74.2,
-        "avg_watch_s": 7.329,
-        "duration_s": 26
-      },
-      "matched": null
-    },
-    {
-      "platform": "instagram",
-      "id": "18078130643437883",
-      "url": "https://www.instagram.com/p/Delpa8TiEep/",
-      "published_at": "2026-10-17T08:10:36.000Z",
-      "text": "𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 𝗣𝗔𝗥 𝗕𝗔𝗥-𝗕𝗔𝗥 𝗥𝗔𝗧𝗘 𝗟𝗜𝗦𝗧 𝗕𝗛𝗘𝗝𝗧𝗘 𝗕𝗛𝗘𝗝𝗧𝗘 𝗧𝗛𝗔𝗞 𝗚𝗔𝗬𝗘?\n\n→ Typing rates manually on chat wastes 𝗛𝗢𝗨𝗥𝗦 every single day.\n→ One clean 𝗢𝗡𝗘-𝗣𝗔𝗚𝗘 link shows your ser",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 15,
-        "reach": 6,
-        "views": 15,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-17",
-        "service": "website",
-        "hook_style": "contrast",
-        "topic": "WhatsApp DM replies vs a one-page site: the real time cost"
-      }
     }
   ],
   "accounts": {
@@ -4114,9 +4061,17 @@
         "linkedin": 96,
         "bluesky": 2
       }
+    },
+    {
+      "date": "2026-12-17",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 96,
+        "bluesky": 2
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-16T21:05:30+00:00"
+  "updated_at": "2026-12-17T05:54:10+00:00"
 }

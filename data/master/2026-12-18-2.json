@@ -1,0 +1,198 @@
+{
+  "master_script": {
+    "style": "product-walkthrough",
+    "hook": "Kya aap roz ghante local businesses khojte hain?",
+    "hooks": [
+      {
+        "text": "Kya aap roz ghante local businesses khojte hain?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Bohot kam log enquiry ke baad ye kar rahe hain...",
+        "score": 11.4,
+        "formula": "nobody"
+      },
+      {
+        "text": "Kaash mujhe local clients dhundhne ka tareeka pehle pata hota...",
+        "score": 11.4,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai ki local businesses reply nahi dete...",
+        "score": 11.4,
+        "formula": "noticed"
+      },
+      {
+        "text": "You sell to cafes but spend hours finding them...",
+        "score": 10.9,
+        "formula": ""
+      },
+      {
+        "text": "Teen ghante khoj, sirf ek reply milti hai...",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aap roz ghante local businesses khojte hain?",
+        "screen": "Find local clients fast",
+        "visual": "Freelancer scrolling Google Places while a cafe waits",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko ek cafe ko WhatsApp kiya. 23 November tak koi reply nahi aaya...",
+        "screen": "23 November tak koi reply nahi",
+        "visual": "Blurred WhatsApp chat showing delivered message, no reply",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [],
+        "example": null,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Kya ho agar aapko har din local businesses ki sheet mile? Kaise? Step by step batata hoon...",
+        "screen": "Har din nayi sheet mile?",
+        "visual": "Excel sheet icon appearing on phone screen",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "fix",
+        "line": "LocalSignal mera personal software hai, jo maine freelancers aur agencies ke liye banaya hai.",
+        "screen": "LocalSignal for freelancers",
+        "visual": "Developer showing LocalSignal dashboard on laptop",
+        "emotion": "calm",
+        "steps": [],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "payoff",
+        "line": "Website par jayein, signup karein, aur apni profession aur client type likhein.",
+        "screen": "Website, signup, profession likhein",
+        "visual": "Finger tapping signup button on website",
+        "emotion": "excited",
+        "steps": [
+          "Website par jayein",
+          "Signup karein",
+          "Apni profession aur client type likhein"
+        ],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "recap",
+        "line": "Sheet mein naam, address, phone aur website milte hain. Pitch angle aur social links bhi milte hain.",
+        "screen": "Sheet: naam, phone, website, links",
+        "visual": "Excel sheet rows with business details scrolling",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS and I'll set you up personally.",
+        "screen": "Comment LEADS",
+        "visual": "Comment box with keyboard appearing",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [],
+        "example": null
+      }
+    ],
+    "cta": "Comment LEADS and I'll set you up personally.",
+    "linkedin_english": "You sell to local cafes but waste hours finding them. LocalSignal sends you a daily Excel sheet of pre-qualified local businesses with names, phones and websites. Comment LEADS and I will set you up personally.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Your Google Business Profile should list the correct business name.",
+        "figure": null,
+        "source": "starorbittech.com",
+        "title": "WhatsApp Business for Small Businesses in India 2026 StarOrbitTech",
+        "url": "https://www.starorbittech.com/blog/whatsapp-business-for-small-businesses-in-india-2026-guide-leads-bookings",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Short, easy-to-pronounce, and easy-to-spell names are easier to remember and search online.",
+        "figure": null,
+        "source": "innov8.work",
+        "title": "15 Winning Business Name Ideas by Industry",
+        "url": "https://www.innov8.work/blog/how-to-choose-a-winning-business-name-15-business-name-ideas-by-industry",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The professionalism of a business name influences 14% of consumer decisions during the research stage.",
+        "figure": "14%",
+        "source": "brightlocal.com",
+        "title": "What makes consumers choose your business? - BrightLocal",
+        "url": "https://www.brightlocal.com/research/consumer-search-behavior-decisions/",
+        "date": "2026-07-15",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Being visible on Google Search and Google Maps is a key factor for online lead generation.",
+        "figure": null,
+        "source": "digitalmarketingbyog.com",
+        "title": "Lead Generation for Small Business in India: 9 Channels (2026)",
+        "url": "https://digitalmarketingbyog.com/lead-generation-for-small-business-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Choosing the correct primary category in your Google Business Profile is part of profile optimization.",
+        "figure": null,
+        "source": "starorbittech.com",
+        "title": "WhatsApp Business for Small Businesses in India 2026 StarOrbitTech",
+        "url": "https://www.starorbittech.com/blog/whatsapp-business-for-small-businesses-in-india-2026-guide-leads-bookings",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Providing an accurate address in your Google Business Profile is part of profile optimization.",
+        "figure": null,
+        "source": "starorbittech.com",
+        "title": "WhatsApp Business for Small Businesses in India 2026 StarOrbitTech",
+        "url": "https://www.starorbittech.com/blog/whatsapp-business-for-small-businesses-in-india-2026-guide-leads-bookings",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      }
+    ],
+    "topic": "Top 3 details that turn a random business name into a qualified lead.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "notes": [
+      "style remark (not blocking): pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
+    ]
+  },
+  "service": "lead_gen",
+  "slot": "2"
+}

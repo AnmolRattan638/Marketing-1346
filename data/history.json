@@ -425,5 +425,12 @@
     "topic": "Why do so many leads slip through the cracks while you're busy answering basic timing and location queries for others?",
     "hook_style": "question",
     "status": "published"
+  },
+  {
+    "date": "2026-12-18",
+    "service": "animated_ads",
+    "topic": "Why do some businesses get cinematic-looking ads using only their existing phone photos?",
+    "hook_style": "question",
+    "status": "published"
   }
 ]

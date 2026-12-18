@@ -2,7 +2,7 @@
   "id": "2026-12-18-526e52",
   "date": "2026-12-18",
   "created_at": "2026-12-18T09:16:09+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "animated_ads",
   "topic": "Why do some businesses get cinematic-looking ads using only their existing phone photos?",
   "idea_id": null,
@@ -731,5 +731,19 @@
         "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4046, Req"
       }
     ]
+  },
+  "results": {
+    "instagram": {
+      "ok": true,
+      "detail": "zernio: posted 6b25046c0be2e4731661296f (7 slides)"
+    },
+    "linkedin": {
+      "ok": true,
+      "detail": "buffer: sent to Buffer 6b250492ca3630c14d751306 (due 2026-12-18T10:01:54.411Z)"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "bluesky-direct: at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4wqgpagjm2l (4 slides)"
+    }
   }
 }

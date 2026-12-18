@@ -1,6 +1,35 @@
 {
   "posts": [
     {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4wqgpagjm2l",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4wqgpagjm2l",
+      "published_at": "2026-12-18T10:01:55.930501+00:00",
+      "text": "Static phone photos often get ignored on Instagram and Facebook. AI motion can turn them into eye‑catching stop‑scroll ads, without needing an expensive shoot. ",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-18",
+        "service": "animated_ads",
+        "hook_style": "question",
+        "topic": "Why do some businesses get cinematic-looking ads using only their existing phone photos?"
+      }
+    },
+    {
       "platform": "instagram",
       "id": "18045311465848441",
       "url": "https://www.instagram.com/p/DhDaUv2jr6C/",
@@ -9,9 +38,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": null,
-        "reach": null,
-        "views": null,
+        "impressions": 2,
+        "reach": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -455,7 +484,7 @@
         "impressions": 5,
         "reach": 3,
         "views": 5,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
@@ -3493,35 +3522,6 @@
         "hook_style": "question",
         "topic": "Why do your customers stop messaging you after 9 PM?"
       }
-    },
-    {
-      "platform": "bluesky",
-      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3myc6hovdhd2o",
-      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3myc6hovdhd2o",
-      "published_at": "2026-10-20T08:06:23.206706+00:00",
-      "text": "𝗪𝗛𝗬 𝗗𝗢 𝗟𝗘𝗔𝗗𝗦 𝗩𝗔𝗡𝗜𝗦𝗛 𝗔𝗙𝗧𝗘𝗥 𝟵 𝗣𝗠?\n\n→ Late‑night buyers lose interest if nobody replies.\n→ A simple chatbot answers instantly and helps retain the enquiry.\n\nDM 𝗕𝗢𝗧",
-      "format": "text",
-      "source": "bluesky",
-      "metrics": {
-        "impressions": null,
-        "reach": null,
-        "views": null,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": null,
-        "clicks": null,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-20",
-        "service": "chatbot",
-        "hook_style": "question",
-        "topic": "Why do your customers stop messaging you after 9 PM?"
-      }
     }
   ],
   "accounts": {
@@ -3530,13 +3530,13 @@
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 96,
+      "followers": 98,
       "username": "Anmol Rattan"
     },
     "bluesky": {
-      "followers": 2,
+      "followers": 3,
       "following": 2,
-      "posts": 57
+      "posts": 58
     }
   },
   "coverage": {
@@ -4098,12 +4098,12 @@
       "date": "2026-12-18",
       "followers": {
         "instagram": 6,
-        "linkedin": 96,
-        "bluesky": 2
+        "linkedin": 98,
+        "bluesky": 3
       }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-18T05:25:53+00:00"
+  "updated_at": "2026-12-18T12:48:10+00:00"
 }

@@ -67,17 +67,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 119,
-        "reach": 115,
-        "views": 119,
+        "impressions": 120,
+        "reach": 116,
+        "views": 120,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saves": 1,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 83.8,
-        "avg_watch_s": 2.674,
+        "skip_rate": 83.9,
+        "avg_watch_s": 2.659,
         "duration_s": 30
       },
       "matched": null
@@ -3522,35 +3522,6 @@
         "hook_style": "question",
         "topic": "Why do your customers stop messaging you after 9 PM?"
       }
-    },
-    {
-      "platform": "instagram",
-      "id": "17963865513226390",
-      "url": "https://www.instagram.com/p/DeocDJHjN3x/",
-      "published_at": "2026-10-18T10:11:23.000Z",
-      "text": "𝗞𝗬𝗨𝗡 𝗘𝗞 𝗠𝗢𝗩𝗜𝗡𝗚 𝗣𝗛𝗢𝗧𝗢 𝗙𝗘𝗘𝗗 𝗠𝗘𝗜𝗡 𝗦𝗖𝗥𝗢𝗟𝗟 𝗥𝗢𝗞 𝗗𝗘𝗧𝗜 𝗛𝗔𝗜?\n\n→ Static photo fast feed mein aasaani se blend ho jaati hai.\n→ 𝗠𝗢𝗧𝗜𝗢𝗡 aate hi human eye instinctively pause",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 40,
-        "reach": 18,
-        "views": 40,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-18",
-        "service": "animated_ads",
-        "hook_style": "curiosity",
-        "topic": "Static vs Motion: Why your photos are being ignored"
-      }
     }
   ],
   "accounts": {
@@ -4122,9 +4093,17 @@
         "linkedin": 96,
         "bluesky": 2
       }
+    },
+    {
+      "date": "2026-12-18",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 96,
+        "bluesky": 2
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-17T22:07:22+00:00"
+  "updated_at": "2026-12-18T05:25:53+00:00"
 }

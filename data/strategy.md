@@ -1,5 +1,5 @@
-- Hook style to try: **question** (1.34x) or **top3** (1.25x) — rotate away from contrast/comparison which are overused and underperforming.
-- Avoid: "contrast" hooks (0% vs comparison), "animated_ads" service focus (0% vs lead_gen), video format (0% vs reel).
-- Stop repeating: "same questions" phrasing (used 3+ times), "night vs day" contrasts.
-- Posts must read like a developer sharing real work, not ads. No demos, no niche targeting, no guaranteed outcomes.
-- Use desk-glow or silhouette image styles (1.25x/1.19x). Carousel: myth-bust or self-test-signs (1.75x).
+- Hook: rotate to **question** (1.34x median) or **top3** (1.25x); stop using **contrast** for animated ads (0% vs comparison).
+- Format: post **reels**, not generic video (reels earn >0, video earns 0).
+- Content: show developer at work (desk-glow 1.25x, silhouette 1.19x); avoid static flyer comparisons (repeated, rejected).
+- Tone: real work log, not ad. No demos, no guarantees, no niche targeting.
+- CTA: only "pay after approval" + short DM conversation.

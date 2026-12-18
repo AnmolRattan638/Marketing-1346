@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "stage": "brand new under 100 followers",
   "followers": 6,
-  "summary": "Instagram bio violates rules: names niches (hotels, cafes, gyms, homestays), region (Himachal), timeframe (24 hrs), and free offer outside website posts. Reels lose 74% viewers in first 3 seconds — hooks fail. Contrast hooks earn 0% vs comparison. Lead-gen outperforms chatbot 1.33x vs 1.2x. Only 6 followers, 0 DMs.",
-  "guidance": "- Hook style to try: **question** (1.34x) or **top3** (1.25x) — rotate away from contrast/comparison which are overused and underperforming.\n- Avoid: \"contrast\" hooks (0% vs comparison), \"animated_ads\" service focus (0% vs lead_gen), video format (0% vs reel).\n- Stop repeating: \"same questions\" phrasing (used 3+ times), \"night vs day\" contrasts.\n- Posts must read like a developer sharing real work, not ads. No demos, no niche targeting, no guaranteed outcomes.\n- Use desk-glow or silhouette image styles (1.25x/1.19x). Carousel: myth-bust or self-test-signs (1.75x).",
+  "summary": "Instagram reels lose 74% viewers in first 3 seconds; animated ads earn 0% vs lead_gen per reach. Bio violates rules: niche/region lock (Himachal hotels/cafes), promises 24hr delivery, offers free site check outside website posts.",
+  "guidance": "- Hook: rotate to **question** (1.34x median) or **top3** (1.25x); stop using **contrast** for animated ads (0% vs comparison).\n- Format: post **reels**, not generic video (reels earn >0, video earns 0).\n- Content: show developer at work (desk-glow 1.25x, silhouette 1.19x); avoid static flyer comparisons (repeated, rejected).\n- Tone: real work log, not ad. No demos, no guarantees, no niche targeting.\n- CTA: only \"pay after approval\" + short DM conversation.",
   "instructions": {
-    "research": "Find 3 real Indian small-business pain points about answering repetitive customer queries (pricing, timings, availability) from public forums/reviews — not niche-specific.",
-    "analysis": "Compare the last 5 chatbot posts: which hook style (question/top3/contrast) got any saves/shares? Note exact phrasing of the one with highest save rate.",
-    "writer": "Write a question-hook carousel post: 'What happens when a customer asks for your price at 10 PM and you're asleep?' — 3 slides: problem, how a chatbot handles it generically, pay-after-approval offer. No niche, no demo, no timeframe.",
-    "image": "Create a desk-glow style carousel cover: laptop screen showing a generic chat bubble 'What's your price?' with soft desk lighting. No logos, no business names.",
-    "video": "Skip video today. Reel skip rate 74% — fix static content first."
+    "research": "Find 3 Indian small-business pain points about static ads (e.g. \"festival offer ignored\", \"WhatsApp forward looks like spam\", \"print flyer cost vs zero enquiries\") — no competitor names, no stats.",
+    "analysis": "Pick the pain point that fits a 3-second visual hook: show a thumb scrolling past a static image, then pausing on subtle motion. Note the exact frame where motion starts.",
+    "writer": "Write a 90-character reel hook as a question: \"Why does your Diwali offer get scrolled past?\" Follow with 2 lines: problem (static blends), hint (motion brakes scroll). End with \"Pay after approval — DM to discuss.\" No emojis.",
+    "image": "Create a split-frame thumbnail: left side static festival poster (muted), right side same poster with one subtle AI motion element (glow, text slide). Style: desk-glow lighting, developer screen visible. No logos, no client names.",
+    "video": "Produce a 7-second reel: 0-1s thumb scrolls past static image (sound: swipe), 1-3s same image gains subtle motion (soft chime), 3-7s screen recording of you adjusting motion timing in After Effects/Runway. Caption: \"Static = invisible. Motion = pause. Pay after approval.\""
   },
   "manual_tips": [
-    "Update Instagram bio to: 'Websites, AI chatbots, animated ads & lead sheets for small businesses across India. Pay after approval. DM for honest advice.' (removes niche, region, timeframe, non-website free offer)",
-    "Comment on 5 posts by Indian freelancers/agencies selling services to local businesses — add value, don't pitch.",
-    "Reply to any story poll/question from accounts targeting Indian small businesses — be helpful, visible."
+    "Update Instagram bio to: \"AI chatbots, animated ads, lead sheets, websites for small businesses across India. Pay after approval. DM for honest advice.\"",
+    "Comment on 5 posts by Indian freelancers/agencies selling services to local businesses — ask about their lead flow, don't pitch.",
+    "Reply to every story reply or comment on your last 3 posts with a follow-up question (not a pitch)."
   ],
   "weak_signals": [
     {
@@ -25,12 +25,12 @@
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "21 posts in 7 days and followers changed by +0"
+      "detail": "19 posts in 7 days and followers changed by +0"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 74% of viewers in the first 3 seconds across 27 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 74% of viewers in the first 3 seconds across 28 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",

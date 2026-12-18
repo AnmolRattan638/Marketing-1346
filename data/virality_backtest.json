@@ -4,10 +4,10 @@
       "n": 44,
       "spearman": 0.52,
       "p_value": 0.0,
-      "score_spread": 13.5,
+      "score_spread": 13.4,
       "llm_scored": 30,
       "median_actual_reach": 3.0,
-      "median_predicted_reach": 699.0,
+      "median_predicted_reach": 699.5,
       "reach_ratio": 0.004,
       "verdict": "some signal"
     },

@@ -1,6 +1,35 @@
 {
   "posts": [
     {
+      "platform": "instagram",
+      "id": "18106496024179313",
+      "url": "https://www.instagram.com/p/DhFfdxnl8Jc/",
+      "published_at": "2026-12-18T10:02:45.000Z",
+      "text": "𝗔𝗔𝗣𝗞𝗘 𝗣𝗛𝗢𝗡𝗘 𝗣𝗛𝗢𝗧𝗢 𝗦𝗘 𝗠𝗢𝗩𝗜𝗡𝗚 𝗔𝗗 𝗕𝗔𝗡𝗧𝗔 𝗛𝗔𝗜?\n\n→ Purane phone photos mein AI motion daal sakte hain.\n→ Expensive shoot ki zaroorat nahi padti.\n→ Reel, story ya Inst",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 2,
+        "reach": 1,
+        "views": 2,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-18",
+        "service": "animated_ads",
+        "hook_style": "question",
+        "topic": "Why do some businesses get cinematic-looking ads using only their existing phone photos?"
+      }
+    },
+    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4wqgpagjm2l",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4wqgpagjm2l",
@@ -28,6 +57,54 @@
         "hook_style": "question",
         "topic": "Why do some businesses get cinematic-looking ads using only their existing phone photos?"
       }
+    },
+    {
+      "platform": "instagram",
+      "id": "18002625945114338",
+      "url": "https://www.instagram.com/stories/ardesignstech/4054766806033136460",
+      "published_at": "2026-12-18T09:24:49.000Z",
+      "text": "",
+      "format": "video",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1,
+        "reach": null,
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18102834083431913",
+      "url": "https://www.instagram.com/reel/DhFa73YpHfc/",
+      "published_at": "2026-12-18T09:24:44.000Z",
+      "text": "EK CAFE OWNER AD CHALATA HAI, LEKIN LOG TURANT SWIPE KARTE HAIN?\n\n→ Maine cafe ko October message kiya. 23 November tak reply nahi aaya. Kya aapka ad bhi aisa h",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 135,
+        "reach": 133,
+        "views": 135,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 64.8,
+        "avg_watch_s": 4.943,
+        "duration_s": 32
+      },
+      "matched": null
     },
     {
       "platform": "instagram",
@@ -361,7 +438,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 82.4,
-        "avg_watch_s": 4.259,
+        "avg_watch_s": 4.242,
         "duration_s": 32
       },
       "matched": null
@@ -426,7 +503,7 @@
         "impressions": 4,
         "reach": 1,
         "views": 4,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
@@ -4105,5 +4182,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-18T12:48:10+00:00"
+  "updated_at": "2026-12-18T22:00:22+00:00"
 }

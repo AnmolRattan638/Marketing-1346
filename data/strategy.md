@@ -1,5 +1,5 @@
-- Hook: rotate to **question** (1.34x median) or **top3** (1.25x); stop using **contrast** for animated ads (0% vs comparison).
-- Format: post **reels**, not generic video (reels earn >0, video earns 0).
-- Content: show developer at work (desk-glow 1.25x, silhouette 1.19x); avoid static flyer comparisons (repeated, rejected).
-- Tone: real work log, not ad. No demos, no guarantees, no niche targeting.
-- CTA: only "pay after approval" + short DM conversation.
+- Hook style: use contrast or top3 (both ~1.2x median); avoid question hooks (0% of contrast).
+- Format: carousels outperform video per reach; skip reels today.
+- Avoid repeated phrasing: "Why do so many leads slip…" used twice, zero engagement.
+- Posts must read as a developer showing real work, never an ad.
+- High skip rate means first 3 seconds fail; open with visual split-screen, not talking head.

@@ -1,0 +1,636 @@
+{
+  "id": "2026-12-19-912949",
+  "date": "2026-12-19",
+  "created_at": "2026-12-19T08:47:22+00:00",
+  "status": "pending",
+  "service": "website",
+  "topic": "Why do agencies use words like 'Full-stack' and 'Scalability' when you just need a way for customers to find your shop?",
+  "idea_id": null,
+  "problem_id": "agencies-quoting-high-prices-with-compli",
+  "angle_type": "comparison",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "agencies-quoting-high-prices-with-compli",
+    "angle_type": null,
+    "hook_style": "question"
+  },
+  "hooks": [
+    {
+      "style": "question",
+      "text": "Does your website quote sound like engineering class?"
+    },
+    {
+      "style": "myth",
+      "text": "Shop owners: Myth—complex tech boosts sales. Fact—simple sites win."
+    },
+    {
+      "style": "value",
+      "text": "Shop owners: Cut the jargon, get a site that drives calls today."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "question",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Full-stack development agencies provide end-to-end engineering across frontend, backend, APIs, databases, cloud infrastructure, and DevOps.",
+        "figure": null,
+        "source": "yellowchalk.com",
+        "title": "Full stack Development Agency: Top 10 Companies Yellowchalk",
+        "url": "https://yellowchalk.com/blog/top-full-stack-development-agency",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The global full-stack development service market is projected to reach USD 592.25 billion by 2032, growing at a CAGR of 25.49% from 2026-2032.",
+        "figure": "USD 592.25 billion",
+        "source": "yellowchalk.com",
+        "title": "Full stack Development Agency: Top 10 Companies Yellowchalk",
+        "url": "https://yellowchalk.com/blog/top-full-stack-development-agency",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "A standard business website typically ships in 2 to 4 weeks.",
+        "figure": null,
+        "source": "dev.to",
+        "title": "What It Really Takes to Build a Website or App for a Small Business in India - DEV Community",
+        "url": "https://dev.to/kartiksabale/what-it-really-takes-to-build-a-website-or-app-for-a-small-business-in-india-1mca",
+        "date": "2026-12-15",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "A basic business website package starts from ₹19,999, while a website plus product package costs ₹49,999.",
+        "figure": null,
+        "source": "dev.to",
+        "title": "What It Really Takes to Build a Website or App for a Small Business in India - DEV Community",
+        "url": "https://dev.to/kartiksabale/what-it-really-takes-to-build-a-website-or-app-for-a-small-business-in-india-1mca",
+        "date": "2026-12-15",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Website development quotes in India range from ₹15,000 to ₹4 lakh.",
+        "figure": null,
+        "source": "orangemantra.com",
+        "title": "Website Development Cost in India 2026: Pricing Guide",
+        "url": "https://www.orangemantra.com/blog/guide-on-determining-website-development-cost/",
+        "date": "2026-07-14",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Two similar website projects received quotes of ₹25,000 and ₹2,00,000.",
+        "figure": null,
+        "source": "orangemantra.com",
+        "title": "Website Development Cost in India 2026: Pricing Guide",
+        "url": "https://www.orangemantra.com/blog/guide-on-determining-website-development-cost/",
+        "date": "2026-07-14",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Agencies often promise ‘scalable sites’ without quantifying capacity; a specific scalability claim can be held to for a period of eighteen months.",
+        "figure": null,
+        "source": "commissioningdesk.com",
+        "title": "What agency buzzwords actually mean (a translation guide)",
+        "url": "https://commissioningdesk.com/agency-buzzwords-what-they-mean/",
+        "date": "2026-06-01",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "The YAGNI principle advises developers not to build infrastructure for problems that don’t yet exist, to avoid unnecessary cost and complexity.",
+        "figure": null,
+        "source": "whitelabeliq.com",
+        "title": "Over- vs Under-Engineering Your Website White Label IQ",
+        "url": "https://www.whitelabeliq.com/blog/over-engineering-vs-under-engineering-websites/",
+        "date": "2026-03-11",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "Why do agencies use words like 'Full-stack' and 'Scalability' when you just need a way for customers to find your shop?"
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗠𝗬𝗧𝗛: 𝗬𝗢𝗨 𝗡𝗘𝗘𝗗 𝗙𝗨𝗟𝗟‑𝗦𝗧𝗔𝗖𝗞 𝗧𝗘𝗖𝗛 𝗧𝗢 𝗚𝗘𝗧 𝗖𝗔𝗟𝗟𝗦\n\n→ Sirf contact, map aur services dikhane ke liye 𝗪𝗘𝗕𝗦𝗜𝗧𝗘 kafi hai. 📱\n→ Full‑stack jaise words chhote karobar ke liye zaroori nahi.\n→ Simple 𝗠𝗢𝗕𝗜𝗟𝗘‑𝗙𝗜𝗥𝗦𝗧 site se customers 24 ghante enquiry kar sakte hain.\n\nComment 𝗪𝗘𝗕𝗦𝗜𝗧𝗘 and I’ll DM you a quick look at your site with 3 things to fix.\n\n#SmallBusinessIndia #WebsiteIndia #HonestWebDev #SmallBizIndia",
+    "linkedin": "",
+    "bluesky": "Many think they need a full‑stack site, but a simple mobile page with your phone, map and services can help a wide range of small businesses – from a cafe to a clinic. Comment WEBSITE and I’ll DM you a quick look at your site with 3 things to improve."
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build simple mobile-first websites for small shops, cafes and clinics across India. Quick question: what do you want customers to do on your site—call, WhatsApp, or fill a form? Packages start at INR 1,499 and go up to INR 3,599, plus INR 800 for domain setup. You pay only after you approve the work. Want a fixed-price scope?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, glad you asked. I build websites for any small business in India—hotels, gyms, salons, coaching centres, shops. What kind of business do you run, and what do customers keep asking you on WhatsApp or phone?"
+    },
+    {
+      "if_they_say": "I'll think about it",
+      "reply": "Of course, no pressure. I can send a one-page summary: what's included, timeline and price range. Is the hesitation budget, timing, or whether a website will actually bring enquiries? If budget is the concern, we can start small and expand later. You pay only after you approve the work."
+    }
+  ],
+  "image": {
+    "prompt": "a brushed‑silver laptop with matte finish sits on a light oak boutique counter, its screen glowing a minimalist homepage with a shop icon while faint ghosted gear and cloud symbols hover behind the UI; the laptop occupies the upper two thirds, shot from an eye‑level angle, leaving a calm lower 40 % for headline space; amber key light from the left washes the metal, blue rim light outlines the display and soft shadows fall behind, adding glow; foreground shows a potted succulent and a ceramic mug, background blurs; palette of indigo, blue‑violet accent and amber wood creates a calm, confident mood; captured with an 85mm lens at f/1.8, shallow depth of field keeps the laptop crisp, metal reflects light and the screen catches dust particles. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-19.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "agencies-quoting-high-prices-with-compli",
+      "angle_type": "jargon_confusion",
+      "style": "bold",
+      "headline": "Does your website quote sound like engineering class?",
+      "highlight": [
+        "engineering class"
+      ],
+      "sub": "You just need customers to find your shop.",
+      "chat": [],
+      "cta": "Comment \"WEBSITE\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "silhouette"
+  },
+  "carousel": {
+    "flavor": "question-hook",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-19.jpg",
+      "data/media/2026-12-19-s2.jpg",
+      "data/media/2026-12-19-s3.jpg",
+      "data/media/2026-12-19-s4.jpg",
+      "data/media/2026-12-19-s5.jpg",
+      "data/media/2026-12-19-s6.jpg",
+      "data/media/2026-12-19-s7.jpg"
+    ],
+    "alts": [
+      "Does your website quote sound like engineering class?",
+      "Slide 2 of 7: Jargon steals time from your real work. You spend your day decoding quotes instead of answering customers and updating your menu or services.",
+      "Slide 3 of 7: Unnecessary features push the simple stuff aside. A shop, cafe or clinic needs search, contact and location first. Complex code comes after, if ever.",
+      "Slide 4 of 7: Start with what a customer needs to do. Find your shop, see what you offer, call or message you. That is the whole job of a small business site.",
+      "Slide 5 of 7: Build it mobile-first and keep it fast. Most people open sites on phones. A clean page with your number, map and services loads quickly and works everywhere.",
+      "Slide 6 of 7: Just tools that help your customers. You get simple tools: search, contact and map. Only what helps a customer reach you.",
+      "Slide 7 of 7: Comment WEBSITE. I’ll send you a one-page checklist: 10 things customers judge on a site, with an honest note on whether you need a new one."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Does your website quote sound like engineering class?",
+        "body": "You only need customers to find your shop and call you."
+      },
+      {
+        "role": "problem",
+        "headline": "Jargon steals time from your real work",
+        "body": "You spend your day decoding quotes instead of answering customers and updating your menu or services."
+      },
+      {
+        "role": "problem",
+        "headline": "Unnecessary features push the simple stuff aside",
+        "body": "A shop, cafe or clinic needs search, contact and location first. Complex code comes after, if ever."
+      },
+      {
+        "role": "solution",
+        "headline": "Start with what a customer needs to do",
+        "body": "Find your shop, see what you offer, call or message you. That is the whole job of a small business site."
+      },
+      {
+        "role": "solution",
+        "headline": "Build it mobile-first and keep it fast",
+        "body": "Most people open sites on phones. A clean page with your number, map and services loads quickly and works everywhere."
+      },
+      {
+        "role": "solution",
+        "headline": "Just tools that help your customers",
+        "body": "You get simple tools: search, contact and map. Only what helps a customer reach you."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment WEBSITE",
+        "body": "I’ll send you a one-page checklist: 10 things customers judge on a site, with an honest note on whether you need a new one."
+      }
+    ],
+    "scene_prompts": {
+      "2": "Dark silhouette in a matte‑black chair leans over a steel desk, hands on a sleek silver laptop with a violet glow, a swirling vortex of deep‑blue document sheets hovers above the screen, a ceramic mug and sticky notes nearby; the figure occupies the upper 55% of the frame from a slightly elevated view, leaving the lower 45% a calm indigo matte for text; cool key light from the left rim‑lights the silhouette while a warm lamp casts gentle shadows; behind, a wall with faint network lines and a cityscape beyond a tall window, with dust catching the glow; palette deep indigo, violet, accent deep blue, evoking focused tension; 85 mm f/1.8, shallow depth keeps the laptop and vortex sharp as the background melts into soft bokeh and metal reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a dark silhouette of a person from behind at a matte‑black desk, one hand reaching for a glowing blue phone icon while the other steadies a white map pin amid neon UI widgets—sliders, charts, toggles—crowding the surface. the figure fills the upper 55%, leaving a dark lower 45% for text. key light from the left washes the scene in indigo, a violet rim outlines the silhouette, and drifting light particles sparkle, casting soft shadows. brushed‑metal desk reflects glints, a haze of particles floats, and a blurred wall recedes. indigo with blue and violet accents, determined focus. 85mm lens at f/1.8, shallow depth of field isolates hands and icons, brushed metal texture and glass reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "An matte‑black laptop with a softly glowing screen rests on a brushed‑metal desk, a dark silhouette of a person in profile, hands poised over the keyboard, occupies the upper 55% of the frame in eye‑level perspective, while the lower 45% stays calm for text. A left key light washes the scene in deep indigo, rimming the silhouette with a blue‑violet glow and highlighting a floating translucent shop‑front icon above the laptop. Foreground: a ceramic mug and a potted succulent on a concrete slab; midground: laptop and holographic icon; background: blurred wall of soft gradients with drifting particles. Palette: deep indigo with blue‑violet accent, feeling of relief. Shot with an 85 mm lens at f/1.8, shallow depth of field renders brushed metal and glass details crisp, dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a dark silhouette of a person from behind at a matte‑black desk, hands holding a thin smartphone glowing deep‑blue and a silver laptop with violet sheen; the figure occupies the upper 55% of the frame, eye‑level with high angle, leaving the lower 45% as a dark space for overlay; cool left‑front key light casts a deep‑blue rim on the silhouette and a violet rim on the laptop, shadows on the desk; brushed‑metal desk with dust catching light, translucent UI shapes floating in midground, indigo wall with a subtle gradient; indigo palette with a deep‑blue accent and violet highlights, evoking calm confidence and speed; 85mm lens at f/1.8, shallow depth of field, glossy desk reflections and illuminated dust specks. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "a matte‑black desk holds a brushed‑metal laptop with a glowing deep‑blue screen, and a dark silhouette of a person seen from behind, hands resting on the desk edge; the silhouette and laptop sit in the upper 55% of the frame, leaving the lower 45% a calm dark space. a front‑left key light washes the laptop in soft blue, while a violet rim light outlines the silhouette and casts shadows. a floating map pin hovers above the laptop, glowing with the deep‑blue accent, surrounded by drifting light particles and network lines; background deep indigo. indigo, soft blue and violet palette conveys calm, organized progress; shot with an 85mm lens at f/1.8, shallow depth of field keeps them crisp, brushed metal with subtle highlights and dust motes in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram post offers a free one-page checklist, which is not an allowed offer; replace with a quick website review or conversation.",
+      "Bluesky post addresses agencies and only mentions clinics and salons, violating the rule to target any small business and not a single niche.",
+      "Bluesky post offers a free one-page checklist, which is not an allowed offer; replace with a quick website review.",
+      "Bluesky original wording contained an absolute claim that the solution works for any small business; softened to a non‑absolute claim."
+    ],
+    "revised": {
+      "instagram": "**MYTH: YOU NEED FULL‑STACK TECH TO GET CALLS**\n\n→ Sirf contact, map aur services dikhane ke liye **WEBSITE** kafi hai. 📱\n→ Full‑stack jaise words chhote karobar ke liye zaroori nahi.\n→ Simple **MOBILE‑FIRST** site se customers 24 ghante enquiry kar sakte hain.\n\nComment **WEBSITE** and I’ll DM you a quick look at your site with 3 things to fix.\n\n#SmallBusinessIndia #WebsiteIndia #HonestWebDev #SmallBizIndia",
+      "bluesky": "Many think they need a full‑stack site, but a simple mobile page with your phone, map and services can help a wide range of small businesses – from a cafe to a clinic. Comment WEBSITE and I’ll DM you a quick look at your site with 3 things to improve."
+    }
+  },
+  "sources": [
+    {
+      "title": "Full stack Development Agency: Top 10 Companies Yellowchalk",
+      "url": "https://yellowchalk.com/blog/top-full-stack-development-agency",
+      "domain": "yellowchalk.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "What It Really Takes to Build a Website or App for a Small Business in India - DEV Community",
+      "url": "https://dev.to/kartiksabale/what-it-really-takes-to-build-a-website-or-app-for-a-small-business-in-india-1mca",
+      "domain": "dev.to",
+      "date": "2026-12-15",
+      "provider": "exa"
+    },
+    {
+      "title": "Top Full-Stack Development Companies in India Best Agency",
+      "url": "https://fixnhour.com/blog/full-stack-development-companies-india",
+      "domain": "fixnhour.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Website Development Cost in India 2026: Pricing Guide",
+      "url": "https://www.orangemantra.com/blog/guide-on-determining-website-development-cost/",
+      "domain": "orangemantra.com",
+      "date": "2026-07-14",
+      "provider": "exa"
+    },
+    {
+      "title": "How to Build Scalable Website Architecture Web Development Firm The QA",
+      "url": "https://www.theqa.in/blogs/designing-a-website-architecture-that-scales-as-your-business-grows",
+      "domain": "theqa.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Over- vs Under-Engineering Your Website White Label IQ",
+      "url": "https://www.whitelabeliq.com/blog/over-engineering-vs-under-engineering-websites/",
+      "domain": "whitelabeliq.com",
+      "date": "2026-03-11",
+      "provider": "exa"
+    },
+    {
+      "title": "The Rise of the Full-Stack Agency: Why Partnerships Win in 2026",
+      "url": "https://www.youtube.com/watch?v=auZnDkF58fk",
+      "domain": "youtube.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "What agency buzzwords actually mean (a translation guide)",
+      "url": "https://commissioningdesk.com/agency-buzzwords-what-they-mean/",
+      "domain": "commissioningdesk.com",
+      "date": "2026-06-01",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 9,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 375.0,
+        "reach_p50": 762.0,
+        "reach_p90": 1680.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'medium', 'description': 'The post suggests that small businesses (chhote karobar) do ",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The mix of Hindi and English may alienate non‑Hindi‑speakin",
+          "{'category': 'tone_deafness', 'severity': 'low', 'description': 'The phrase “Full‑stack jaise words” could be interprete"
+        ],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 4.0,
+          "educational": 6.0,
+          "novelty": 4.0,
+          "controversy": 3.0,
+          "emotional_intensity": 2.0,
+          "relatability": 5.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 354,
+            "share": 7,
+            "reply": 6,
+            "like": 4
+          },
+          "engagement_rate": 0.0458,
+          "by_role": {
+            "public": {
+              "n": 17,
+              "avg_sentiment": 0.597,
+              "share_rate": 0.412
+            }
+          },
+          "cascade_size": 8,
+          "r_effective": 1.5625,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 26,
+          "reach_fraction": 0.039,
+          "r_effective": 0.8694,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.9
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.8
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.8
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.4,
+        "breakout_probability": 0.0,
+        "reach_p10": 225.0,
+        "reach_p50": 471.0,
+        "reach_p90": 1040.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'low', 'description': 'The phrasing \"Many think they need a full‑stack site, but a sim",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'Mentioning that a simple mobile page can help \"from a c"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 5.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 6.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 361,
+            "share": 2,
+            "like": 3,
+            "reply": 2
+          },
+          "engagement_rate": 0.019,
+          "by_role": {
+            "public": {
+              "n": 7,
+              "avg_sentiment": 0.677,
+              "share_rate": 0.286
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 2.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.99,
+          "lift_pct": 16.0,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.04,
+          "lift_pct": -4.5,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace the first line with a capitalized myth‑busting hook (e.g., \"MYTH: YOU NEED FULL‑STACK TECH TO GET CALLS\") and add one concrete, varied‑business detail (e.g., \"a bakery in Lucknow sees 30% more calls with a click‑to‑call b",
+      "bluesky: Rewrite the opening as a capitalized myth‑busting statement, drop \"small shop\" language, include a second example business type, and keep total length under 260 characters."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "bluesky": 0.4
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 20.0,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8686, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8710, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8792, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 23.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7994, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 21.9,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7995, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5848, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 12.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5505, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8714, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 23.8,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7994, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 23.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7991, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6724, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7988, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9652, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 3.6,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    ]
+  }
+}

@@ -4,22 +4,22 @@
       "n": 44,
       "spearman": 0.52,
       "p_value": 0.0,
-      "score_spread": 13.4,
+      "score_spread": 13.5,
       "llm_scored": 30,
       "median_actual_reach": 3.0,
-      "median_predicted_reach": 699.5,
+      "median_predicted_reach": 701.0,
       "reach_ratio": 0.004,
       "verdict": "some signal"
     },
     "linkedin": {
       "n": 3,
-      "spearman": -1.0,
-      "p_value": 0.0,
+      "spearman": -0.87,
+      "p_value": 0.33,
       "score_spread": 0.3,
       "llm_scored": 0,
       "median_actual_reach": 57.0,
-      "median_predicted_reach": 589.0,
-      "reach_ratio": 0.097,
+      "median_predicted_reach": 599.0,
+      "reach_ratio": 0.095,
       "verdict": "too early"
     }
   },

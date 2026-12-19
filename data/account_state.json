@@ -1,31 +1,26 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "stage": "brand new under 100 followers",
   "followers": 6,
-  "summary": "Instagram reels lose 74% viewers in first 3 seconds; animated ads earn 0% vs lead_gen per reach. Bio violates rules: niche/region lock (Himachal hotels/cafes), promises 24hr delivery, offers free site check outside website posts.",
-  "guidance": "- Hook: rotate to **question** (1.34x median) or **top3** (1.25x); stop using **contrast** for animated ads (0% vs comparison).\n- Format: post **reels**, not generic video (reels earn >0, video earns 0).\n- Content: show developer at work (desk-glow 1.25x, silhouette 1.19x); avoid static flyer comparisons (repeated, rejected).\n- Tone: real work log, not ad. No demos, no guarantees, no niche targeting.\n- CTA: only \"pay after approval\" + short DM conversation.",
+  "summary": "Weakest: Reel hooks lose 74% viewers in first 3 seconds. Bio violates rules by targeting Himachal niches, promising 24hr delivery, and offering free site check broadly.",
+  "guidance": "- Hook style: use contrast or top3 (both ~1.2x median); avoid question hooks (0% of contrast).\n- Format: carousels outperform video per reach; skip reels today.\n- Avoid repeated phrasing: \"Why do so many leads slip…\" used twice, zero engagement.\n- Posts must read as a developer showing real work, never an ad.\n- High skip rate means first 3 seconds fail; open with visual split-screen, not talking head.",
   "instructions": {
-    "research": "Find 3 Indian small-business pain points about static ads (e.g. \"festival offer ignored\", \"WhatsApp forward looks like spam\", \"print flyer cost vs zero enquiries\") — no competitor names, no stats.",
-    "analysis": "Pick the pain point that fits a 3-second visual hook: show a thumb scrolling past a static image, then pausing on subtle motion. Note the exact frame where motion starts.",
-    "writer": "Write a 90-character reel hook as a question: \"Why does your Diwali offer get scrolled past?\" Follow with 2 lines: problem (static blends), hint (motion brakes scroll). End with \"Pay after approval — DM to discuss.\" No emojis.",
-    "image": "Create a split-frame thumbnail: left side static festival poster (muted), right side same poster with one subtle AI motion element (glow, text slide). Style: desk-glow lighting, developer screen visible. No logos, no client names.",
-    "video": "Produce a 7-second reel: 0-1s thumb scrolls past static image (sound: swipe), 1-3s same image gains subtle motion (soft chime), 3-7s screen recording of you adjusting motion timing in After Effects/Runway. Caption: \"Static = invisible. Motion = pause. Pay after approval.\""
+    "research": "Find contrast-style hooks for website development that highlight a clear before/after difference for any small business.",
+    "analysis": "Compare carousel vs reel performance for website posts; note carousel format outperforms video per reach.",
+    "writer": "Write a carousel post using contrast hook: one business owner manually answers 'price?' on WhatsApp at night vs another who points to a site link. No niche, no promises.",
+    "image": "Design a 3-slide carousel: slide 1 split screen (WhatsApp chat vs website), slide 2 close-up of site link, slide 3 simple CTA: 'Pay after approval. DM for advice.'",
+    "video": "Skip reel today; focus on carousel. If making reel later, start with a visual contrast in first 1 second, no talking head."
   },
   "manual_tips": [
-    "Update Instagram bio to: \"AI chatbots, animated ads, lead sheets, websites for small businesses across India. Pay after approval. DM for honest advice.\"",
-    "Comment on 5 posts by Indian freelancers/agencies selling services to local businesses — ask about their lead flow, don't pitch.",
-    "Reply to every story reply or comment on your last 3 posts with a follow-up question (not a pitch)."
+    "Update Instagram bio to remove Himachal reference, niche list, '24 hrs' claim, and broaden free offer to 'Free 3-point website check via DM (website posts only).'",
+    "Comment on 5 posts from Indian small business owners (cafes, gyms, clinics) asking about their online challenges.",
+    "Share a behind-the-scenes photo of your code editor working on a generic website component (no client details) to show real work."
   ],
   "weak_signals": [
     {
       "id": "no_posts_seen",
       "platform": "linkedin",
       "detail": "connected through Zernio but no posts found (LinkedIn only reports posts published through Zernio; the owner's own LinkedIn numbers are in the manual stats)"
-    },
-    {
-      "id": "follower_stall",
-      "platform": "instagram",
-      "detail": "19 posts in 7 days and followers changed by +0"
     },
     {
       "id": "high_skip_rate",
@@ -35,17 +30,17 @@
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'animated_ads' earns 0% of what 'lead_gen' earns per person reached"
+      "detail": "by service, 'website' earns 0% of what 'animated_ads' earns per person reached"
     },
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'contrast' earns 0% of what 'comparison' earns per person reached"
+      "detail": "by hook style, 'question' earns 0% of what 'contrast' earns per person reached"
     },
     {
       "id": "weak_format",
       "platform": "instagram",
-      "detail": "by format, 'video' earns 0% of what 'reel' earns per person reached"
+      "detail": "by format, 'video' earns 0% of what 'carousel' earns per person reached"
     }
   ]
 }

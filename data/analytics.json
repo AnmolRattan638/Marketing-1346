@@ -2,6 +2,64 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18115768970350985",
+      "url": "https://www.instagram.com/p/DhIekp9DAER/",
+      "published_at": "2026-12-19T13:51:56.000Z",
+      "text": "𝗠𝗬𝗧𝗛: 𝗬𝗢𝗨 𝗡𝗘𝗘𝗗 𝗙𝗨𝗟𝗟‑𝗦𝗧𝗔𝗖𝗞 𝗧𝗘𝗖𝗛 𝗧𝗢 𝗚𝗘𝗧 𝗖𝗔𝗟𝗟𝗦\n\n→ Sirf contact, map aur services dikhane ke liye 𝗪𝗘𝗕𝗦𝗜𝗧𝗘 kafi hai. 📱\n→ Full‑stack jaise words chhote karobar ke liy",
+      "format": "carousel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-19",
+        "service": "website",
+        "hook_style": "question",
+        "topic": "Why do agencies use words like 'Full-stack' and 'Scalability' when you just need a way for customers to find your shop?"
+      }
+    },
+    {
+      "platform": "bluesky",
+      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3n4znqpqql22y",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4znqpqql22y",
+      "published_at": "2026-12-19T13:51:50.814317+00:00",
+      "text": "Many think they need a full‑stack site, but a simple mobile page with your phone, map and services can help a wide range of small businesses – from a cafe to a ",
+      "format": "text",
+      "source": "bluesky",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null,
+        "clicks": null,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-19",
+        "service": "website",
+        "hook_style": "question",
+        "topic": "Why do agencies use words like 'Full-stack' and 'Scalability' when you just need a way for customers to find your shop?"
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18106496024179313",
       "url": "https://www.instagram.com/p/DhFfdxnl8Jc/",
       "published_at": "2026-12-18T10:02:45.000Z",
@@ -91,17 +149,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 135,
+        "impressions": 137,
         "reach": 133,
-        "views": 135,
+        "views": 137,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 64.8,
-        "avg_watch_s": 4.929,
+        "skip_rate": 64.3,
+        "avg_watch_s": 5.127,
         "duration_s": 32
       },
       "matched": null
@@ -173,17 +231,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 120,
+        "impressions": 123,
         "reach": 116,
-        "views": 120,
+        "views": 123,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saves": 1,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 83.9,
-        "avg_watch_s": 2.659,
+        "skip_rate": 82.5,
+        "avg_watch_s": 2.91,
         "duration_s": 30
       },
       "matched": null
@@ -197,16 +255,16 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 14,
+        "impressions": 15,
         "reach": 8,
-        "views": 14,
+        "views": 15,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 70,
+        "skip_rate": 63.6,
         "avg_watch_s": 5.447,
         "duration_s": 28
       },
@@ -3514,35 +3572,6 @@
       }
     },
     {
-      "platform": "bluesky",
-      "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3myjrbycw7u25",
-      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3myjrbycw7u25",
-      "published_at": "2026-10-23T08:31:50.870716+00:00",
-      "text": "𝗠𝗔𝗡𝗨𝗔𝗟 𝗦𝗘𝗔𝗥𝗖𝗛𝗜𝗡𝗚 on Google Maps eats your billable hours before you send one pitch.\n\nI pull local business data via Google Places into a clean sheet. Whatever y",
-      "format": "text",
-      "source": "bluesky",
-      "metrics": {
-        "impressions": null,
-        "reach": null,
-        "views": null,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": null,
-        "clicks": null,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-23",
-        "service": "lead_gen",
-        "hook_style": "top3",
-        "topic": "3 things that happen when you spend 4 hours on Google Maps for 5 leads"
-      }
-    },
-    {
       "platform": "instagram",
       "id": "18211376089363305",
       "url": "https://www.instagram.com/p/De1InrBjTUl/",
@@ -3613,7 +3642,7 @@
     "bluesky": {
       "followers": 3,
       "following": 2,
-      "posts": 58
+      "posts": 59
     }
   },
   "coverage": {
@@ -4190,5 +4219,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-19T12:11:55+00:00"
+  "updated_at": "2026-12-19T17:07:16+00:00"
 }

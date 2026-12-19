@@ -32,6 +32,9 @@ def pick_arm(cfg: dict | None = None, state: Path = STATE, today: date | None = 
     forced = os.getenv("REEL_HOOK_ARM") or ((cfg or {}).get("experiment") or {}).get("arm") or ""
     if forced in ARMS:
         return forced
+    from . import classic
+    if classic.active(cfg, state=state):            # the old-style test: the old openings only (phone, slam), never the proof-first one
+        return ("phone", "slam")[classic.done(state) % 2]
     runs = _load(state)
     last = runs[-1].get("arm") if runs else None
     n = ARMS.index(last) + 1 if last in ARMS else (today or date.today()).toordinal()      # the arm after the last one tried
@@ -39,7 +42,8 @@ def pick_arm(cfg: dict | None = None, state: Path = STATE, today: date | None = 
 
 
 def record(out_dir: Path, entry: dict, state: Path = STATE) -> None:
-    entry = {"date": date.today().isoformat(), **entry}
+    from . import classic
+    entry = {"date": date.today().isoformat(), "style": classic.style(), **entry}
     try:
         (out_dir / "experiment.json").write_text(json.dumps(entry, indent=2, ensure_ascii=False), encoding="utf-8")
         state.parent.mkdir(parents=True, exist_ok=True)

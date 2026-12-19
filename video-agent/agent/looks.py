@@ -125,6 +125,9 @@ def pick_transition(scene: dict, index: int, look: dict, cfg: dict, prev: str | 
     if index == 0:
         return "settle"
     want = scene.get("transition")
+    from . import classic
+    if classic.active():                       # the old-style test: the planner's choice, else this reel's mixed set
+        return want if want else (TRANSITION_SETS.get(look.get("transitions"), TRANSITION_SETS["mixed"]))[(index - 1) % len(TRANSITION_SETS.get(look.get("transitions"), TRANSITION_SETS["mixed"]))]
     punchy = scene.get("beat") in ("pain", "poke", "rehook", "cta")
     pool = list(PUNCHY if punchy else SOFT)
     if want and want != "settle" and want != prev:

@@ -119,7 +119,8 @@ def _wall_logo(cuts: list, scene_frames: list[int], a: dict) -> str | None:
 def behind_word(text: str, cuts: list[dict], hook_frames: int) -> dict | None:
     """The giant word behind his head in the hook (compulsory in every reel with the transparent presenter): the longest word of the hook line, in capitals.
     Only when he is on screen in the hook."""
-    if not any(c.get("alpha") and c["frame"] != "none" and c["f"] < hook_frames for c in cuts):
+    from . import classic
+    if classic.active() or not any(c.get("alpha") and c["frame"] != "none" and c["f"] < hook_frames for c in cuts):
         return None
     ws = re.findall(r"[^\W\d_][\w'-]*", text or "", flags=re.UNICODE)
     ws = [w for w in ws if 4 <= len(w) <= 8] or [w for w in ws if len(w) >= 4] or ws      # short and punchy: a long word would have to shrink

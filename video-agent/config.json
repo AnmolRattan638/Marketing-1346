@@ -2,6 +2,7 @@
   "language": "en",
   "voice_engine": "sarvam",
   "voice_speed": 1.15,
+  "classic_test": {"enabled": true, "reels": 5},
   "voices": {
     "en": {
       "kokoro": {

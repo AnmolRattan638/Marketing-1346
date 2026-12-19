@@ -146,8 +146,9 @@ def build_manifest(plan: dict, built: list[dict], cfg: dict, look: dict | None =
         if b.get("zones"):
             props["captionZones"] = b["zones"]          # smart placement: where the captions sit, moment by moment (agent/caption_zones.py)
         props["pulses"] += [f["atSecond"] for f in fx if f["type"] in ("stat", "glitch", "title")]     # the picture hits with the graphic
-        from . import cadence
-        props["pulses"] += cadence.fill(list(props["pulses"]), frames / fps, b.get("words"))      # a picture change at least every ~2.6 s
+        from . import cadence, classic
+        if not classic.active():
+            props["pulses"] += cadence.fill(list(props["pulses"]), frames / fps, b.get("words"))      # a picture change at least every ~2.6 s
         props["pulses"].sort()
         if (cfg.get("fx") or {}).get("grain"):
             props["grain"] = cfg["fx"]["grain"]

@@ -22,3 +22,24 @@ Turn OFF auto-translation/dubbing on each reel (78% of one reel's views were tra
 **Log (fill after 48 h)**
 | Date | Arm | Seconds | Views | Skip % | Avg watch | Likes/Saves/Shares | Notes |
 |---|---|---|---|---|---|---|---|
+
+## Old-style test (5 reels)
+
+Reach fell from ~120-150 views and 55-61% skip (weeks of 16 and 23 November) to ~65 views and 82-85% skip (from 30 November). Editing and script rules changed together in #144, #145, #148, #149 and #157, so
+the next 5 reels are made the old way (`video-agent/agent/classic.py`, switch `classic_test` in `video-agent/config.json`), then the pipeline goes back to the current style by itself.
+
+| What | Old style (test) | Current |
+|---|---|---|
+| Presenter cuts | even, ~2.4 s, not on words | every ~1.5 s on speech pauses |
+| Zoom steps | 1.0 / 1.05 / 1.1 | 1.0 / 1.07 / 1.14 |
+| Picture pulses | none added | at least one every ~2.6 s |
+| Transitions | the planner's choice or the mixed set | punchy / soft sets matched to the beat |
+| Giant word, exploding caption, forced proof scene | off | on |
+| Opening | phone or slam | proof, phone, slam, zig in turn |
+| Script structure | the old rotating structures | counted list only |
+| Hook language | Hinglish allowed (CTA stays English) | English only |
+
+Entries in `video-agent/state/experiments.json` carry `"style": "classic"` or `"current"`; that is how the 5 are counted. Force with `REEL_STYLE=classic|current`.
+
+Reading it: fill the sheet above for each classic reel, then compare the average 3-second hold (100 - skip %) and average watch with the baseline (skip ~83% since 30 November). Under about 500 views a reel
+says little: five reels in a row is a hint, not a proof (alternating old and current would be stronger, set `REEL_STYLE` per day if you want that).

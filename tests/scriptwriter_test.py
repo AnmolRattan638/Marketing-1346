@@ -1,4 +1,5 @@
 """Offline test: fact sheet verification + master scriptwriter rules. LLM mocked."""
+import os; os.environ["REEL_STYLE"] = "current"      # these tests are about the current rules (the old-style test is in classic_test.py)
 import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from src.agents import factsheet as fs, scriptwriter as sw

@@ -165,6 +165,9 @@ def enforce(scenes: list[dict], protect: set[int] | None = None, seed: str = "")
 def caption_plan(graphic: list[bool], look_caption: str, seed: str = "", explode_at: int | None = None) -> list[str]:
     """One caption style per scene: at least MIN_CAPTIONS different in the reel, never the same in two scenes in a row. Graphic scenes can only show the classic styles
     (their own heading is the picture), footage scenes the placed reference styles; the reel's own look is used first."""
+    from . import classic
+    if classic.active():
+        explode_at = None                       # the old-style test: no exploding caption (agent/classic.py)
     rng = random.Random(seed)
     used: dict[str, int] = {}
     out: list[str] = []

@@ -209,13 +209,25 @@ Everything else (Hinglish body, complete sentences, only cited numbers) still ap
 '''
 
 
+def classic_test() -> bool:
+    """The old-style test (video-agent/agent/classic.py): the next few reels are scripted the old way: rotating structures, a Hinglish hook allowed. Never raises."""
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("_classic_style", Path(__file__).resolve().parents[2] / "video-agent" / "agent" / "classic.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return bool(mod.active())
+    except Exception:
+        return False
+
+
 def pick_style(history):
     """The structure under test; with ONLY_STYLE unset, the least recently used style, never the same as yesterday."""
-    if ONLY_STYLE in BY_ID:
+    if ONLY_STYLE in BY_ID and not classic_test():
         return BY_ID[os.getenv("SCRIPT_STYLE") if os.getenv("SCRIPT_STYLE") in BY_ID else ONLY_STYLE]
     last = [h.get("script_style") for h in history if h.get("script_style")]
     order = {s["id"]: (len(last) - 1 - max((i for i, x in enumerate(last) if x == s["id"]), default=-10 ** 6)) for s in STYLES}
-    cand = sorted(STYLES, key=lambda s: -order[s["id"]])
+    cand = sorted([s for s in STYLES if s["id"] != "counted-list"] if classic_test() else STYLES, key=lambda s: -order[s["id"]])      # the old-style test: never the counted list
     if last:
         cand = [s for s in cand if s["id"] != last[-1]] or cand
     return cand[0]
@@ -509,7 +521,7 @@ def language_problems(beats) -> list[str]:
     out = []
     for i, b in enumerate(beats):
         name, line = str(b.get("beat") or ""), str(b.get("line") or "")
-        if i == 0 or name == "cta":
+        if (i == 0 and not classic_test()) or name == "cta":
             hit = HINGLISH.findall(line)
             if len(hit) >= 1:
                 out.append(f"{name}: language: the {'hook' if i == 0 else 'CTA'} must be plain, simple English (professional), no Hindi words ({', '.join(sorted({h.lower() for h in hit})[:4])}); the body stays Hinglish")
@@ -815,7 +827,7 @@ Beats, in this exact order: {style['beats']}
 VERIFIED FACTS (the ONLY facts you may use; cite by id):
 {json.dumps(sheet['facts'], ensure_ascii=False)}
 VOICE: {voice[:900]}
-LANGUAGE (strict): the HOOK and the CTA are plain, simple, professional ENGLISH (no Hindi words in them). Every OTHER spoken line is HINGLISH in Roman letters, everyday spoken Hindi with English tech words, like talking to a business owner. SHORT SENTENCES: every sentence is short, at most {SENT_MAX} words (the hook at most {HOOK_SENT_MAX}), and COMPLETE: subject, verb, a clear end. Two short sentences are better than one long one; never shorten a sentence by deleting its verb or helper word. Good hook: "Listen if you own a cafe. Your WhatsApp is losing customers." Good body: "Customer ne raat 11 baje message kiya. Aapne subah reply diya. Tab tak woh chala gaya." Say "business", never "dukaan" (it sounds like a corner shop). Example: "Raat 11 baje customer ne WhatsApp kiya, aur aapne subah reply diya. Tab tak woh dusre business ke paas chala gaya." Not translated-sounding Hindi, not plain English.
+LANGUAGE (strict): {'the CTA is plain, simple, professional ENGLISH (no Hindi words in it); the HOOK may be Hinglish, a direct question or a sharp line in everyday words' if classic_test() else 'the HOOK and the CTA are plain, simple, professional ENGLISH (no Hindi words in them)'}. Every OTHER spoken line is HINGLISH in Roman letters, everyday spoken Hindi with English tech words, like talking to a business owner. SHORT SENTENCES: every sentence is short, at most {SENT_MAX} words (the hook at most {HOOK_SENT_MAX}), and COMPLETE: subject, verb, a clear end. Two short sentences are better than one long one; never shorten a sentence by deleting its verb or helper word. Good hook: "Listen if you own a cafe. Your WhatsApp is losing customers." Good body: "Customer ne raat 11 baje message kiya. Aapne subah reply diya. Tab tak woh chala gaya." Say "business", never "dukaan" (it sounds like a corner shop). Example: "Raat 11 baje customer ne WhatsApp kiya, aur aapne subah reply diya. Tab tak woh dusre business ke paas chala gaya." Not translated-sounding Hindi, not plain English.
 
 Write ONE script with EXACTLY {len(style['beats'])} beats, in this order: {style['beats']}. The LAST beat is `{style['beats'][-1]}`; never stop early and never drop it. In the BODY, any digit you speak or put on screen (other than a clock time or an '3 steps' style count) must come from a cited fact or from the capabilities list below; otherwise say it in words with no digit. The HOOK is the exception: it may use a relatable invented number. Rules: no greeting or intro; one idea; 
 SPOKEN LINES: the hook is {HOOK_WORDS[0]}-{HOOK_WORDS[1]} words. Every other beat is {WORDS[0]}-{WORDS[1]} words in 1-2 full spoken sentences, the rehook {REHOOK_WORDS[0]}-{REHOOK_WORDS[1]} words (one line), and the CTA {CTA_WORDS[0]}-{CTA_WORDS[1]}. TOTAL budget for the whole script: {TOTAL_WORDS[0]}-{TOTAL_WORDS[1]} words (about 30-45 seconds). Be DETAILED, not padded: each beat gives its concrete idea, the reason, and one picture the viewer can see (who, when, what happens); the first 5 seconds still decide everything, so the hook and rehook stay sharp. No filler, no repeating what the last beat said. Never promise a guaranteed result or an outcome we cannot prove: say what the system does (replies to every message, instantly, day and night), not what it will earn.

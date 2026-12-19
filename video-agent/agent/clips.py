@@ -16,6 +16,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
+from . import classic
 from .common import ROOT, WORK
 
 SLOT = 3.2          # seconds of source per slot
@@ -27,6 +28,7 @@ ACTION = {"question", "excited", "pointr", "pointl", "pointdown", "leanin", "pai
 FALLBACK = {"pointl": ("pointr",), "pointr": ("pointl",), "hook": ("excited", "leanin"), "count": ("agree", "explain"), "but": ("question", "explain"), "pain": ("leanin", "explain"),
             "agree": ("explain",), "excited": ("explain",), "leanin": ("explain",), "question": ("explain",), "pointdown": ("pointr", "explain"), "idle": ("explain",), "explain": ("idle",)}
 NAME = re.compile(r"^(?P<type>[a-z]+)_(?P<angle>[FLR])_(?P<take>\d+)\.(?:mp4|webm)$", re.I)
+ALPHA_ZOOMS_CLASSIC = (1.0, 1.05, 1.1)      # before #144 (agent/classic.py)
 ALPHA_ZOOMS = (1.0, 1.07, 1.14)    # a small presenter under a full-screen picture: a small punch-in only, a big one would cover the picture
 HOOK_ZOOMS = (1.0, 1.06, 1.12)     # the opening: the headline sits right above his head, so the zoom stops short of it
 CLOSE_ZOOMS = (1.0, 1.25, 1.5)     # a big presenter (not the opening): a real zoom toward his face (with the slow push-in on top the head fills the upper half); the captions move to his chest
@@ -160,10 +162,12 @@ def plan(texts: list[str], layouts: list[str | None], frames: list[int], fps: in
     last_clip, last_angle, zi = "", "", rng.randrange(3)
     cuts: list[dict] = []
     start = 0
+    old_style = classic.active()                  # the old-style test: even cuts every ~2.4 s, the old zoom steps
+    zooms = ALPHA_ZOOMS_CLASSIC if old_style else ALPHA_ZOOMS
     for i, (text, lay, fr) in enumerate(zip(texts, layouts, frames)):
         secs = fr / fps
         alpha_lib = lib[0].path.suffix.lower() == ".webm"
-        n_cuts = max(1, round(secs / CUT_SECONDS)) if alpha_lib else max(1, -(-int(secs * 10) // 24))      # presenter in front of graphics: a cut about every 1.5 s; footage clips: ceil(secs / 2.4)
+        n_cuts = max(1, round(secs / CUT_SECONDS)) if alpha_lib and not old_style else max(1, -(-int(secs * 10) // 24))      # presenter in front of graphics: a cut about every 1.5 s; footage clips: ceil(secs / 2.4)
         if i == len(texts) - 1 and secs <= 4.6:
             n_cuts = 1                                          # the call to action is one clean point-down cut
         want = intent(text, i, len(texts), lay, have)
@@ -183,7 +187,7 @@ def plan(texts: list[str], layouts: list[str | None], frames: list[int], fps: in
             length = min(secs / n_cuts, SLOT / 0.95)
             rate = min(rng.choice(RATES), SLOT / max(length, 0.1))
             zi = (zi + rng.choice((1, 2))) % 3
-            bounds = cut_points(words[i] if words and i < len(words) else None, fr, fps, n_cuts)
+            bounds = cut_points(None if old_style else (words[i] if words and i < len(words) else None), fr, fps, n_cuts)
             f0 = start + bounds[k]
             f1 = start + bounds[k + 1]
             used.add((c.name, s)); uses[(c.name, s)] = uses.get((c.name, s), 0) + 1
@@ -196,7 +200,7 @@ def plan(texts: list[str], layouts: list[str | None], frames: list[int], fps: in
                     frame = "full" if star else "compact"
             else:
                 frame = "none" if lay in ("hook", "logo", "hookproof") else ("compact" if lay in FULL or lay is None else "full")
-            cuts.append({"f": f0, "n": f1 - f0, "src": c.name, "from": round(s, 3), "rate": round(rate, 3), "zoom": ((HOOK_ZOOMS if (lay == "hook" or i == 0) else CLOSE_ZOOMS) if (alpha and frame == "full") else ALPHA_ZOOMS if alpha else ZOOMS)[zi], "angle": c.angle, "type": typ,
+            cuts.append({"f": f0, "n": f1 - f0, "src": c.name, "from": round(s, 3), "rate": round(rate, 3), "zoom": ((HOOK_ZOOMS if (lay == "hook" or i == 0) else CLOSE_ZOOMS) if (alpha and frame == "full") else zooms if alpha else ZOOMS)[zi], "angle": c.angle, "type": typ,
                          "frame": frame, **({"alpha": True, "push": 1.0 if (lay == "hook" or i == 0) else 1.12} if alpha else {})})      # the opening gets no slow push (the headline sits above his head)
             last_clip, last_angle = c.name, c.angle
         start += fr

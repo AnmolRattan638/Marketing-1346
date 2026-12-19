@@ -1,4 +1,5 @@
 """Presenter clip library: names, slots, what-is-said -> clip type, no repeats inside a reel, alternating angles, zooms, frames, staging. Fake clips, no network."""
+import os; os.environ["REEL_STYLE"] = "current"      # these tests are about the current rules (the old-style test is in classic_test.py)
 import pathlib, subprocess, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "video-agent"))
 from agent import avatar, clips

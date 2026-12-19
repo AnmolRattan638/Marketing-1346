@@ -14,7 +14,7 @@ from . import captions, reel_text
 from .common import ROOT, WORK, load_config, log, media_duration
 from . import footage as _footage
 from .footage import fetch_clip
-from . import edits, finish, grade, master_script, scenarios, viral, webresearch
+from . import classic as classic_lib, edits, finish, grade, master_script, scenarios, viral, webresearch
 from .hybrid import Editor, HybridError
 from .manifest import available_sfx, build_manifest
 from .plan import make_plan, sample_plan
@@ -159,7 +159,7 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
             voiced[dm][1]["graphic"] = {"layout": "title", "heading": "Dekho kaise"}
         from . import effects_rule      # compulsory: several different animation styles in every reel
         from . import proof as _proof
-        _note = effects_rule.ensure_proof([v[1] for v in voiced], _proof.pick(f"{date.today().isoformat()}|{topic}")) if proof_ok else None      # one real proof, only when the script tells that story
+        _note = effects_rule.ensure_proof([v[1] for v in voiced], _proof.pick(f"{date.today().isoformat()}|{topic}")) if proof_ok and not classic_lib.active(cfg) else None      # one real proof, only when the script tells that story
         if _note:
             log(f"proof: {_note}")
         for note in effects_rule.enforce([v[1] for v in voiced], {i for i in (ba, dm) if i is not None} | effects_rule.proof_indices([v[1] for v in voiced]), f"{date.today().isoformat()}|{topic}"):

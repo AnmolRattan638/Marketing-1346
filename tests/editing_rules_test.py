@@ -1,3 +1,4 @@
+import os; os.environ["REEL_STYLE"] = "current"      # these tests are about the current rules (the old-style test is in classic_test.py)
 import pathlib
 import sys
 

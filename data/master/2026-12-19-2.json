@@ -1,0 +1,169 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Ek salon ki website 3 second se zyada load hoti hai, to 53% visitors turant chhod dete hain, aapko bhi lagta hai?",
+    "hooks": [
+      {
+        "text": "A salon website with only a phone number can lose clients while you sleep.",
+        "score": 11.5,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Ek salon ki website 3 second se zyada load hoti hai, to 53% visitors turant chhod dete hain, aapko bhi lagta hai?",
+        "screen": "Slow site, lost visitors",
+        "visual": "Phone screen with loading spinner, sad salon owner",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f4"
+        ]
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko ek local cafe ko WhatsApp message kiya. Message deliver hua, lekin 23 November tak koi reply nahi aaya?",
+        "screen": "No reply after weeks",
+        "visual": "WhatsApp chat with single sent message, no reply",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein website par grahak ko rokti hain. Par asli wajah ye nahi hai.",
+        "screen": "Three Things Stop Customers",
+        "visual": "Numbers one, two, three appear; the third is highlighted.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "WhatsApp button lagayein. Grahak turant message kar sakta hai. Click to call button lagayein. Grahak turant phone kar sakta hai.",
+        "screen": "Add WhatsApp and call buttons",
+        "visual": "Website screenshot showing WhatsApp and call icons",
+        "emotion": "warm",
+        "steps": [
+          "WhatsApp button lagayein",
+          "Click to call button lagayein"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Site ko 3 second se kam load karayein. 1 se 3 second tak load hone par 32% chhod dete hain.",
+        "screen": "Fast load, keep visitors",
+        "visual": "Loading bar quickly filling, happy customers",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f1"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Enquiry form hata dein. Booking engine lagayein. Grahak khud appointment book kar sakta hai.",
+        "screen": "Add booking, remove form",
+        "visual": "Website showing booking calendar, no enquiry form",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "A comment box animation with the word WEBSITE highlighted.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "A salon website with only a phone number loses clients while you sleep. Add WhatsApp messaging, fast mobile loading, and a real booking engine so guests can book at any hour. Comment WEBSITE and I will set you up personally.",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a one-page checklist: 10 things a customer judges your website on, with an honest note on whether you need a new one",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "When page load time increases from 1 second to 3 seconds, bounce probability rises by 32%.",
+        "figure": "32%",
+        "source": "valuetechsolution.com",
+        "title": "Your slow website is costing you leads — here's the proof · Value Tech Solution",
+        "url": "https://valuetechsolution.com/blog/website-speed-conversion-rate-india",
+        "date": "2026-07-08",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "When page load time increases from 1 second to 6 seconds, bounce probability rises by 106%.",
+        "figure": "106%",
+        "source": "valuetechsolution.com",
+        "title": "Your slow website is costing you leads — here's the proof · Value Tech Solution",
+        "url": "https://valuetechsolution.com/blog/website-speed-conversion-rate-india",
+        "date": "2026-07-08",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "When page load time increases from 1 second to 10 seconds, bounce probability rises by 123%.",
+        "figure": "123%",
+        "source": "valuetechsolution.com",
+        "title": "Your slow website is costing you leads — here's the proof · Value Tech Solution",
+        "url": "https://valuetechsolution.com/blog/website-speed-conversion-rate-india",
+        "date": "2026-07-08",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "If a mobile page takes longer than 3 seconds to load, 53% of visitors abandon before the page finishes loading.",
+        "figure": "53%",
+        "source": "dotcom-monitor.com",
+        "title": "How Website Speed Impacts SEO & AI Search in 2026",
+        "url": "https://www.dotcom-monitor.com/blog/website-speed-affect-seo",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Mobile bounce rates are about 7% for 1‑second pages, 11% for 3‑second pages, and 38% for 5‑second pages.",
+        "figure": null,
+        "source": "dotcom-monitor.com",
+        "title": "How Website Speed Impacts SEO & AI Search in 2026",
+        "url": "https://www.dotcom-monitor.com/blog/website-speed-affect-seo",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Google’s mobile testing simulates a Slow 4G connection of roughly 1.6 Mbps download, 400 Kbps upload, and a 150 ms round‑trip delay, and throttles the CPU to about a quarter of a normal machine.",
+        "figure": null,
+        "source": "webight.com",
+        "title": "Indian SMB Sites Load in 9 Seconds on Jio. Your Customers Are on Jio. Webight",
+        "url": "https://www.webight.com/blog/nine-seconds-on-jio",
+        "date": "2026-06-23",
+        "verdict": "verified",
+        "id": "f6"
+      }
+    ],
+    "topic": "The 3-second bounce vs. the instant load",
+    "service": "website",
+    "keyword": "WEBSITE",
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): poke: script is 120 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 22 to 20 words max by dropping a detail, an example or a repeat; ever",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
+    ]
+  },
+  "service": "website",
+  "slot": "2"
+}

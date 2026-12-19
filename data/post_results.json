@@ -4447,6 +4447,8 @@
         }
       },
       "latest": {
+        "impressions": 1,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4601,5 +4603,5 @@
       }
     }
   },
-  "updated_at": "2026-12-19T17:07:18+00:00"
+  "updated_at": "2026-12-19T21:20:28+00:00"
 }

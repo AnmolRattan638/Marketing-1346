@@ -9,9 +9,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": null,
+        "impressions": 1,
         "reach": null,
-        "views": null,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -158,8 +158,8 @@
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 64.3,
-        "avg_watch_s": 5.127,
+        "skip_rate": 65.1,
+        "avg_watch_s": 5.113,
         "duration_s": 32
       },
       "matched": null
@@ -232,7 +232,7 @@
       "source": "zernio",
       "metrics": {
         "impressions": 123,
-        "reach": 116,
+        "reach": 117,
         "views": 123,
         "likes": 3,
         "comments": 0,
@@ -240,8 +240,8 @@
         "saves": 1,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 82.5,
-        "avg_watch_s": 2.91,
+        "skip_rate": 83.3,
+        "avg_watch_s": 2.89,
         "duration_s": 30
       },
       "matched": null
@@ -256,7 +256,7 @@
       "source": "zernio",
       "metrics": {
         "impressions": 15,
-        "reach": 8,
+        "reach": 9,
         "views": 15,
         "likes": 1,
         "comments": 0,
@@ -264,8 +264,8 @@
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 63.6,
-        "avg_watch_s": 5.447,
+        "skip_rate": 72.7,
+        "avg_watch_s": 4.998,
         "duration_s": 28
       },
       "matched": null
@@ -356,9 +356,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": null,
+        "impressions": 1,
         "reach": null,
-        "views": null,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4219,5 +4219,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-19T17:07:16+00:00"
+  "updated_at": "2026-12-19T21:20:26+00:00"
 }

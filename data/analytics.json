@@ -101,7 +101,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 64.8,
-        "avg_watch_s": 4.943,
+        "avg_watch_s": 4.929,
         "duration_s": 32
       },
       "matched": null
@@ -4178,9 +4178,17 @@
         "linkedin": 98,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-19",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 98,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-18T22:00:22+00:00"
+  "updated_at": "2026-12-19T05:15:21+00:00"
 }

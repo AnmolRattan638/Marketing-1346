@@ -1,6 +1,7 @@
 """Offline smoke test: stubs every LLM/Telegram/Buffer call and runs the whole daily + approval flow."""
 import json, pathlib, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import _all_channels; assert _all_channels.ALL_ON  # these tests are about the mechanics with every channel on
 import os
 os.environ.update(BUFFER_API_KEY='x', ZERNIO_API_KEY='y')
 import tempfile as _tf, pathlib as _pl

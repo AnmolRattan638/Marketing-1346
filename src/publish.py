@@ -2,7 +2,7 @@
 import datetime as dt
 import os
 import requests
-from . import buffer, config, direct
+from . import buffer, channels, config, direct
 
 
 class Buffer:
@@ -193,6 +193,7 @@ def publish_draft(draft):
     image_url = f"https://raw.githubusercontent.com/{config.REPO}/{config.BRANCH}/{image_path}" if image_path else None
     results = {}
     manual_ig = draft.get("instagram_mode") == "manual_reel"
+    brand = config.services()
     car = draft.get("carousel") or {}
     raw = lambda rel: f"https://raw.githubusercontent.com/{config.REPO}/{config.BRANCH}/{rel}"
 
@@ -206,6 +207,9 @@ def publish_draft(draft):
 
     for p in config.PLATFORMS:
         if p == "instagram" and manual_ig:      # Wednesday: you post the reel yourself
+            continue
+        if channels.paused(brand, p) or (p == "instagram" and not channels.feed_posts(brand)):      # config/services.json: paused_platforms / instagram.feed_posts
+            results[p] = {"ok": True, "detail": f"{p}: paused in config/services.json, nothing was posted"}
             continue
         if p == "instagram" and not image_url:
             results[p] = {"ok": False, "detail": "Instagram needs an image and none was generated"}

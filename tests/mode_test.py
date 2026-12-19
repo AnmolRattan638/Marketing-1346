@@ -1,6 +1,7 @@
 """Offline tests: Instagram auto on normal days, manual on Wednesday; text-card image fallback."""
 import json, pathlib, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import _all_channels; assert _all_channels.ALL_ON  # these tests are about the mechanics with every channel on
 from src import config, publish
 from src.agents import image
 

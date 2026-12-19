@@ -1,6 +1,7 @@
 """Offline test: LinkedIn is pinned to one publisher (Buffer first); Instagram and Bluesky keep the general order."""
 import os, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import _all_channels; assert _all_channels.ALL_ON  # these tests are about the mechanics with every channel on
 from src import publish
 
 calls = []

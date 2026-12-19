@@ -2,6 +2,7 @@
 multi-image publishing with a single-image fallback, the Telegram album, and a full daily run."""
 import copy, json, os, pathlib, re, shutil, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import _all_channels; assert _all_channels.ALL_ON  # these tests are about the mechanics with every channel on
 from PIL import Image
 from src import buffer, carousel, config, direct, learning, llm, publish, tg
 from src.agents import carousel as ca, cards

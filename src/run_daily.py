@@ -3,7 +3,7 @@ import datetime as dt
 import os, secrets, subprocess
 import sys, traceback
 import requests
-from . import linkedin_story, marketingskills, reel_plan, analytics, browser_research, captions, carousel, config, diagrams, formats, humanize, ideas, learning, llm, structure, tg, virality, web_research
+from . import channels, linkedin_story, marketingskills, reel_plan, analytics, browser_research, captions, carousel, config, diagrams, formats, humanize, ideas, learning, llm, structure, tg, virality, web_research
 from .agents import analysis, carousel as carousel_agent, factcheck, factsheet, fit as fit_agent, image, scriptwriter, linkedin_writer, problems as problems_agent, research, strategist, video, writer
 
 today = dt.date.today().isoformat()
@@ -62,7 +62,7 @@ def start_reel2_now(token) -> bool:
     """Reel 2 is normally PART 2 of reel 1 (same service and facts, no new research), so it needs only reel 1's saved script.
     Start it at the same moment as reel 1 instead of waiting for the evening timer. The second-reel workflow does nothing if today's
     reel 2 script already exists, so the old evening timer stays a harmless backup."""
-    if not reel2_with_reel1():
+    if not reel2_with_reel1() or not channels.second_reel(config.services()):
         return False
     try:
         r = requests.post(f"https://api.github.com/repos/{config.REPO}/actions/workflows/second-reel.yml/dispatches", timeout=30,
@@ -81,6 +81,12 @@ def hand_off_to_video(master, focus) -> bool:
     token = os.getenv("GITHUB_TOKEN")
     if not master or os.getenv("GITHUB_ACTIONS") != "true" or not token:
         return False
+    if not channels.reel_day(config.services()):         # a rest day (config/services.json instagram.reel_weekdays): no reel is rendered, and the later "start the reel" step is skipped too
+        if os.getenv("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write("reel_started=1\n")
+        print("reel: rest day, no reel today")
+        return True
     if FIXED_REEL and master is not FIXED_REEL[0]["master_script"]:      # the plan's script is already the reel: the pipeline's own script must not overwrite it
         return False
     try:
@@ -364,7 +370,7 @@ def main():
 
     tg.send(("WARNINGS (a step failed and a fallback was used):\n- " + "\n- ".join(WARNINGS) + "\n\n" if WARNINGS else "") +
             f"Draft for {today}\nService: {focus['name']}\nTopic: {plan['topic']}\n{exp_line}"
-            f"Instagram today: {'MANUAL reel (post it yourself)' if ig_mode == 'manual_reel' else 'auto-posted image + caption'}\nLinkedIn today: {('NO POST (rest day: LinkedIn posts on ' + li_days + ')') if LI.get('res', {}).get('skipped') else ('TEXT ONLY (no image)' if li_fmt == 'text' else 'with the image')}\nFact-check: {'OK' if fc.get('ok') else fc.get('issues')}\nAd-score: {rv.get('ad_score')} (lower is better)\n{virality.telegram_line(vir_after, bt, vsum)}\n"
+            f"Instagram today: {'MANUAL reel (post it yourself)' if ig_mode == 'manual_reel' else ('auto-posted image + caption' if channels.feed_posts(brand) else 'no feed post (paused); reel: ' + ('yes' if channels.reel_day(brand) else 'rest day'))}\nLinkedIn today: {('NO POST (rest day: LinkedIn posts on ' + li_days + ')') if LI.get('res', {}).get('skipped') else ('TEXT ONLY (no image)' if li_fmt == 'text' else 'with the image')}\nFact-check: {'OK' if fc.get('ok') else fc.get('issues')}\nAd-score: {rv.get('ad_score')} (lower is better)\n{virality.telegram_line(vir_after, bt, vsum)}\n"
             f"Account check ({state.get('stage')}): {state.get('summary')}" +
             (("\nLive weak spots: " + "; ".join(f"[{s['platform']}] {s['detail']}" for s in live_signals[:2])) if live_signals else "") +
             (("\nHumanizer: " + humanize.summary_line(hz)) if hz else "") +
@@ -380,6 +386,8 @@ def main():
     elif img.get("path"):
         tg.send_photo(config.ROOT / img["path"], img.get("prompt") or "")
     for p in config.PLATFORMS:
+        if channels.paused(brand, p) or (p == "instagram" and ig_mode != "manual_reel" and not channels.feed_posts(brand)):
+            continue                                            # paused in config/services.json: nothing to approve, nothing to post
         tg.send(f"[{p.upper()}{' CAPTION FOR YOUR REEL' if p == 'instagram' and ig_mode == 'manual_reel' else (' CAPTION, auto-posted with the image' if p == 'instagram' else '')}]\n{posts[p]}")
     if vid:
         parts = vid.get("parts") or []
@@ -394,7 +402,7 @@ def main():
         tg.send("[REPLY DRAFTS]\n" + "\n\n".join(f"If: {r['if_they_say']}\n-> {r['reply']}" for r in draft["replies"]))
     if not (car_data and "diagram" in car_data["roles"]):          # a carousel with the diagram slide already shows it
         stage("explainer", lambda: send_explainer(focus), fallback={})
-    where = " and ".join(x for x, on in (("Instagram", ig_mode != "manual_reel"), ("LinkedIn", not LI.get("res", {}).get("skipped")), ("Bluesky", True)) if on)
+    where = " and ".join(x for x, on in (("Instagram", ig_mode != "manual_reel" and channels.feed_posts(brand)), ("LinkedIn", not LI.get("res", {}).get("skipped")), ("Bluesky", not channels.paused(brand, "bluesky"))) if on)
     tg.send((f"Approve posting to {where}?" + (" (Instagram is your manual reel today.)" if ig_mode == "manual_reel" else "")) + " It posts within seconds of your tap. Want your own image (e.g. from Adobe Express)? Send it to this chat as a photo first; add the caption 'ai' if it is AI-made.",
             buttons=[{"text": "Approve", "callback_data": f"approve:{draft['id']}"},
                      {"text": "Reject", "callback_data": f"reject:{draft['id']}"}])

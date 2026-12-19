@@ -7,7 +7,7 @@ import sys
 
 import requests
 
-from . import config, ideas, reel_plan, verticals, web_research, browser_research, tg
+from . import channels, config, ideas, reel_plan, verticals, web_research, browser_research, tg
 from .agents import analysis, factsheet, research, scriptwriter
 from .run_daily import WARNINGS, ensure_fit, pick_focus, stage, today
 
@@ -66,6 +66,9 @@ def main():
     path = config.DATA / "master" / f"{today}-{SLOT}.json"
     if path.exists() and not force:
         print(f"Second reel script for {today} already exists; nothing to do.")
+        return 0
+    if not channels.second_reel(config.services()) or not channels.reel_day(config.services()):
+        print("Second reel is off (config/services.json instagram.second_reel / reel_weekdays); nothing to do.")
         return 0
     brand, history = config.services(), config.history()
     fixed = reel_plan.get(today, 2)                              # config/reel_plan.json: a hand-written script for today's second reel (None = write one as usual)

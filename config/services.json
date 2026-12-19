@@ -59,21 +59,68 @@
       "walkthrough": {
         "name": "LocalSignal",
         "what": "LocalSignal is my own software, built for freelancers and agencies, that gives you a sheet of local businesses to pitch every day",
-        "who": ["freelancer", "agenc"],
-        "steps": ["go to the website", "sign up", "write your profession and your client type"],
-        "sheet_has": ["business name", "address", "phone number", "website (if it has one)", "a pitch angle", "Instagram page link", "LinkedIn page link", "Facebook page link (if it has one)"],
-        "must_cover": [
-          {"what": "the product name LocalSignal", "rx": "local ?signal"},
-          {"what": "who it is for (freelancers and agencies)", "rx": "freelanc|agenc"},
-          {"what": "that you go to the website", "rx": "website"},
-          {"what": "that you sign up", "rx": "sign ?up|signup|register"},
-          {"what": "that you write your profession and client type", "rx": "profession"},
-          {"what": "that you write your client type", "rx": "client type|client ka type|kis tarah ke client|clients? (?:ka )?type"}
+        "who": [
+          "freelancer",
+          "agenc"
         ],
-        "sheet_rx": ["\\b(?:naam|name)\\b", "address", "phone|number", "website", "pitch", "instagram", "linkedin", "facebook"],
+        "steps": [
+          "go to the website",
+          "sign up",
+          "write your profession and your client type"
+        ],
+        "sheet_has": [
+          "business name",
+          "address",
+          "phone number",
+          "website (if it has one)",
+          "a pitch angle",
+          "Instagram page link",
+          "LinkedIn page link",
+          "Facebook page link (if it has one)"
+        ],
+        "must_cover": [
+          {
+            "what": "the product name LocalSignal",
+            "rx": "local ?signal"
+          },
+          {
+            "what": "who it is for (freelancers and agencies)",
+            "rx": "freelanc|agenc"
+          },
+          {
+            "what": "that you go to the website",
+            "rx": "website"
+          },
+          {
+            "what": "that you sign up",
+            "rx": "sign ?up|signup|register"
+          },
+          {
+            "what": "that you write your profession and client type",
+            "rx": "profession"
+          },
+          {
+            "what": "that you write your client type",
+            "rx": "client type|client ka type|kis tarah ke client|clients? (?:ka )?type"
+          }
+        ],
+        "sheet_rx": [
+          "\\b(?:naam|name)\\b",
+          "address",
+          "phone|number",
+          "website",
+          "pitch",
+          "instagram",
+          "linkedin",
+          "facebook"
+        ],
         "sheet_min": 4
       },
-      "never_say": ["cold (?:message|messages|email|emails|outreach|dm|dms)\\b.{0,50}\\b(?:delete|deleted|ignore|ignored|spam|fail|fails|nahi chalta|kaam nahi|nahi karta|nahi karega|nahi karegi|waste)", "outreach\\b.{0,20}\\b(?:kaam nahi|nahi kaam|work nahi|doesn.t work|does not work|nahi karega|nahi karegi)", "\\b(?:ignore|delete|spam)\\w*\\b.{0,30}\\b(?:cold|outreach|pitch)"],
+      "never_say": [
+        "cold (?:message|messages|email|emails|outreach|dm|dms)\\b.{0,50}\\b(?:delete|deleted|ignore|ignored|spam|fail|fails|nahi chalta|kaam nahi|nahi karta|nahi karega|nahi karegi|waste)",
+        "outreach\\b.{0,20}\\b(?:kaam nahi|nahi kaam|work nahi|doesn.t work|does not work|nahi karega|nahi karegi)",
+        "\\b(?:ignore|delete|spam)\\w*\\b.{0,30}\\b(?:cold|outreach|pitch)"
+      ],
       "capabilities": [
         "it delivers a daily Excel sheet of local businesses",
         "each row has the business name and contact details found on Google Places plus a note from its website",
@@ -142,7 +189,15 @@
     "manual_reel_weekdays": [
       2
     ],
-    "note": "Weekday numbers: Monday=0 ... Sunday=6. On these days you post the reel yourself (the draft includes the 3 Flow prompts). On every other day the approved image + caption is posted to Instagram automatically."
+    "note": "Weekday numbers: Monday=0 ... Sunday=6. On these days you post the reel yourself (the draft includes the 3 Flow prompts). On every other day the approved image + caption is posted to Instagram automatically. Since 19 Dec: the automatic image/carousel posts are OFF (feed_posts=false: they got 2-3 views each), the agent makes a reel only on reel_weekdays (Mon, Tue, Thu, Fri) and Wednesday is your manual reel, so 5 reels a week at most, and there is no second reel a day (second_reel=false). Bluesky is paused (paused_platforms). Turn any back on here.",
+    "feed_posts": false,
+    "reel_weekdays": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "second_reel": false
   },
   "linkedin": {
     "weekdays": [
@@ -151,5 +206,8 @@
       4
     ],
     "note": "LinkedIn gets 3 showcase posts a week: Monday, Wednesday and Friday (Monday=0 ... Sunday=6). Posting every day repeated the same facts and LinkedIn stopped pushing them; on the other days no LinkedIn post is written, so no story is used up. Change the list to change the days."
-  }
+  },
+  "paused_platforms": [
+    "bluesky"
+  ]
 }

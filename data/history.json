@@ -432,5 +432,12 @@
     "topic": "Why do some businesses get cinematic-looking ads using only their existing phone photos?",
     "hook_style": "question",
     "status": "published"
+  },
+  {
+    "date": "2026-12-19",
+    "service": "website",
+    "topic": "Why do agencies use words like 'Full-stack' and 'Scalability' when you just need a way for customers to find your shop?",
+    "hook_style": "question",
+    "status": "published"
   }
 ]

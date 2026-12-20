@@ -2,6 +2,30 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18130208033298893",
+      "url": "https://www.instagram.com/reel/DhJ4cmvJJOK/",
+      "published_at": "2026-12-20T03:00:06.000Z",
+      "text": "KYA AAP ROZ GHANTE LOCAL BUSINESSES KHOJTE HAIN?\n\n→ Maine 21 October ko ek cafe ko WhatsApp kiya. 23 November tak koi reply nahi aaya...\n→ Kya ho agar aapko har",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 2,
+        "reach": 2,
+        "views": 2,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 100,
+        "avg_watch_s": 0.549,
+        "duration_s": 36
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
       "id": "18115768970350985",
       "url": "https://www.instagram.com/p/DhIekp9DAER/",
       "published_at": "2026-12-19T13:51:56.000Z",
@@ -910,17 +934,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 14,
+        "impressions": 15,
         "reach": 9,
-        "views": 14,
+        "views": 15,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 88.9,
-        "avg_watch_s": 5.65,
+        "skip_rate": 80,
+        "avg_watch_s": 7.926,
         "duration_s": 44
       },
       "matched": null
@@ -1074,17 +1098,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 11,
-        "reach": 8,
-        "views": 11,
-        "likes": 0,
+        "impressions": 12,
+        "reach": 9,
+        "views": 12,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 55.6,
-        "avg_watch_s": 6.61,
+        "skip_rate": 50,
+        "avg_watch_s": 8.941,
         "duration_s": 42
       },
       "matched": null
@@ -3599,35 +3623,6 @@
         "hook_style": "top3",
         "topic": "3 things that happen when you spend 4 hours on Google Maps for 5 leads"
       }
-    },
-    {
-      "platform": "instagram",
-      "id": "17993804046108451",
-      "url": "https://www.instagram.com/p/DetXVa6CFxH/",
-      "published_at": "2026-10-20T08:06:27.000Z",
-      "text": "𝗥𝗔𝗔𝗧 𝗞𝗢 𝗘𝗡𝗤𝗨𝗜𝗥𝗬 𝗔𝗔𝗬𝗜 𝗣𝗔𝗥 𝗥𝗘𝗣𝗟𝗬 𝗡𝗔𝗛𝗜 𝗗𝗘 𝗣𝗔𝗔𝗬𝗘?\n\n→ Customer raat 10 baje poochhta hai, subah tak bhool jaata hai.\n→ Ek AI chatbot turant basic details dekar 𝗟𝗘𝗔𝗗𝗦",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 274,
-        "reach": 93,
-        "views": 274,
-        "likes": 6,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-20",
-        "service": "chatbot",
-        "hook_style": "question",
-        "topic": "Why do your customers stop messaging you after 9 PM?"
-      }
     }
   ],
   "accounts": {
@@ -4215,9 +4210,17 @@
         "linkedin": 100,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-20",
+      "followers": {
+        "instagram": 6,
+        "linkedin": 100,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-19T21:20:26+00:00"
+  "updated_at": "2026-12-20T05:03:13+00:00"
 }

@@ -3,6 +3,7 @@
   "voice_engine": "sarvam",
   "voice_speed": 1.15,
   "classic_test": {"enabled": true, "reels": 5},
+  "reel_posting": {"enabled": true, "platforms": ["instagram", "youtube", "facebook", "linkedin", "threads", "bluesky"]},
   "voices": {
     "en": {
       "kokoro": {

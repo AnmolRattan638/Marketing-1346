@@ -4213,6 +4213,18 @@
           "shares": 0,
           "saves": 0,
           "clicks": 0
+        },
+        "7d": {
+          "age_h": 173.5,
+          "source": "zernio",
+          "impressions": 5,
+          "reach": 3,
+          "views": 5,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
         }
       },
       "latest": {
@@ -4250,6 +4262,13 @@
           "age_h": 55.2,
           "source": "bluesky",
           "likes": 1,
+          "comments": 0,
+          "shares": 0
+        },
+        "7d": {
+          "age_h": 173.5,
+          "source": "bluesky",
+          "likes": 2,
           "comments": 0,
           "shares": 0
         }
@@ -4577,9 +4596,9 @@
         }
       },
       "latest": {
-        "impressions": 2,
+        "impressions": 3,
         "reach": 1,
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4620,7 +4639,85 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-12-18|instagram": {
+      "date": "2026-12-18",
+      "platform": "instagram",
+      "service": "animated_ads",
+      "problem_id": "lack-of-budget-for-professional-video-sh",
+      "angle_type": "comparison",
+      "hook_style": "question",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "angle_type",
+      "image_style": "glass-ui",
+      "carousel_flavor": "scenario-story",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-18T10:02:45.000Z",
+      "url": "https://www.instagram.com/p/DhFfdxnl8Jc/",
+      "snap": {
+        "48h": {
+          "age_h": 50.3,
+          "source": "zernio",
+          "impressions": 4,
+          "reach": 1,
+          "views": 4,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 4,
+        "reach": 1,
+        "views": 4,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-18|bluesky": {
+      "date": "2026-12-18",
+      "platform": "bluesky",
+      "service": "animated_ads",
+      "problem_id": "lack-of-budget-for-professional-video-sh",
+      "angle_type": "comparison",
+      "hook_style": "question",
+      "format": "text",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "angle_type",
+      "image_style": "glass-ui",
+      "carousel_flavor": "scenario-story",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-18T10:01:55.930501+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4wqgpagjm2l",
+      "snap": {
+        "48h": {
+          "age_h": 50.3,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-12-20T05:03:16+00:00"
+  "updated_at": "2026-12-20T12:20:15+00:00"
 }

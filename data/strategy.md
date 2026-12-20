@@ -1,5 +1,6 @@
-- Hook style: use contrast or top3 (both ~1.2x median); avoid question hooks (0% of contrast).
-- Format: carousels outperform video per reach; skip reels today.
-- Avoid repeated phrasing: "Why do so many leads slip…" used twice, zero engagement.
-- Posts must read as a developer showing real work, never an ad.
-- High skip rate means first 3 seconds fail; open with visual split-screen, not talking head.
+- Hook is critical: 74% skip in first 3 s → front‑load a clear, curiosity‑driving question or contrast.
+- Use proven hook styles: question (13 posts) and top‑3 (8 posts); rotate them to avoid fatigue.
+- Keep reels ≤15 s; place the hook in first 2 s (bold text or striking visual) and maintain steady watch time.
+- Favor carousel or image posts with desk‑glow or silhouette visuals (higher scores) for lead‑gen; test but don’t rely solely on myth‑bust carousel (only 2 data points).
+- Use feed as primary view source; add a simple CTA “DM for a quick check” and mention “pay after approval”.
+- Avoid niche, regional, or free‑offer language in copy and bio.

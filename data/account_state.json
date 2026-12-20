@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "stage": "brand new under 100 followers",
-  "followers": 6,
-  "summary": "Weakest: Reel hooks lose 74% viewers in first 3 seconds. Bio violates rules by targeting Himachal niches, promising 24hr delivery, and offering free site check broadly.",
-  "guidance": "- Hook style: use contrast or top3 (both ~1.2x median); avoid question hooks (0% of contrast).\n- Format: carousels outperform video per reach; skip reels today.\n- Avoid repeated phrasing: \"Why do so many leads slip…\" used twice, zero engagement.\n- Posts must read as a developer showing real work, never an ad.\n- High skip rate means first 3 seconds fail; open with visual split-screen, not talking head.",
+  "followers": 8,
+  "summary": "Weakest area: reels have a 74% skip rate in the first 3 seconds, showing hooks aren’t stopping the scroll. The Instagram bio also mentions specific niches, Himachal region and a free site check, which violates the brand’s all‑India, non‑free‑offer policy.",
+  "guidance": "- Hook is critical: 74% skip in first 3 s → front‑load a clear, curiosity‑driving question or contrast.\n- Use proven hook styles: question (13 posts) and top‑3 (8 posts); rotate them to avoid fatigue.\n- Keep reels ≤15 s; place the hook in first 2 s (bold text or striking visual) and maintain steady watch time.\n- Favor carousel or image posts with desk‑glow or silhouette visuals (higher scores) for lead‑gen; test but don’t rely solely on myth‑bust carousel (only 2 data points).\n- Use feed as primary view source; add a simple CTA “DM for a quick check” and mention “pay after approval”.\n- Avoid niche, regional, or free‑offer language in copy and bio.",
   "instructions": {
-    "research": "Find contrast-style hooks for website development that highlight a clear before/after difference for any small business.",
-    "analysis": "Compare carousel vs reel performance for website posts; note carousel format outperforms video per reach.",
-    "writer": "Write a carousel post using contrast hook: one business owner manually answers 'price?' on WhatsApp at night vs another who points to a site link. No niche, no promises.",
-    "image": "Design a 3-slide carousel: slide 1 split screen (WhatsApp chat vs website), slide 2 close-up of site link, slide 3 simple CTA: 'Pay after approval. DM for advice.'",
-    "video": "Skip reel today; focus on carousel. If making reel later, start with a visual contrast in first 1 second, no talking head."
+    "research": "Find three high‑engagement question or top‑3 hooks from Indian small‑business posts (non‑niche) and note their first‑3‑second visual/text elements.",
+    "analysis": "Compare skip rate and avg watch time of reels using question vs top‑3 hooks; identify which opening element reduces early drops.",
+    "writer": "Write a lead‑gen post with a question hook (e.g., “What if you’re losing local leads while answering the same 5 queries?”), include ‘pay after approval’, CTA to DM, and only national hashtags.",
+    "image": "Create a desk‑glow carousel (or single image) showing a simple lead‑sheet mockup with icons for Google Places, phone, email; keep text minimal and generic.",
+    "video": "Produce a 12‑second reel: first 2 s flashing ‘Missing Leads?’ + bold text, quick voiceover asking the same question, then a glimpse of the lead sheet; end with ‘DM for quick advice, pay after approval’."
   },
   "manual_tips": [
-    "Update Instagram bio to remove Himachal reference, niche list, '24 hrs' claim, and broaden free offer to 'Free 3-point website check via DM (website posts only).'",
-    "Comment on 5 posts from Indian small business owners (cafes, gyms, clinics) asking about their online challenges.",
-    "Share a behind-the-scenes photo of your code editor working on a generic website component (no client details) to show real work."
+    "Edit the Instagram bio to remove specific niches, Himachal reference, and the free site check; keep it generic about helping Indian small businesses with AI tools and lead generation.",
+    "Spend 15 minutes commenting on recent posts from diverse Indian small‑business pages (e.g., cafes, gyms, clinics) offering a brief, helpful tip on handling repetitive customer queries.",
+    "On LinkedIn, like and comment on at least five posts about small‑business growth or AI tools, using thoughtful insights to attract profile visits and DMs."
   ],
   "weak_signals": [
     {
@@ -25,22 +25,27 @@
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 74% of viewers in the first 3 seconds across 28 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 74% of viewers in the first 3 seconds across 27 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'website' earns 0% of what 'animated_ads' earns per person reached"
+      "detail": "by service, 'lead_gen' earns 0% of what 'animated_ads' earns per person reached"
     },
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'question' earns 0% of what 'contrast' earns per person reached"
+      "detail": "by hook style, 'top3' earns 0% of what 'contrast' earns per person reached"
     },
     {
       "id": "weak_format",
       "platform": "instagram",
       "detail": "by format, 'video' earns 0% of what 'carousel' earns per person reached"
+    },
+    {
+      "id": "zero_engagement_streak",
+      "platform": "bluesky",
+      "detail": "the last 3 settled posts got zero likes, comments, shares and saves"
     }
   ]
 }

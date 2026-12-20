@@ -1,0 +1,865 @@
+{
+  "id": "2026-12-20-b5da58",
+  "date": "2026-12-20",
+  "created_at": "2026-12-20T08:49:26+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "How to stop using your billable hours for lead research and start using them for actual client work.",
+  "idea_id": null,
+  "problem_id": "manual-lead-searching-exhaustion",
+  "angle_type": "how_to",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "angle_type",
+    "problem_id": "manual-lead-searching-exhaustion",
+    "angle_type": "how_to",
+    "hook_style": "comparison"
+  },
+  "hooks": [
+    {
+      "style": "comparison",
+      "text": "Kya aap roz ghante bhool ke local businesses khojte hain?"
+    },
+    {
+      "style": "top3",
+      "text": "Top 3 ways to reclaim billable hours from lead hunting."
+    },
+    {
+      "style": "value",
+      "text": "Service pros: Try this: download a ready lead list in 30 seconds."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "comparison",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "47% of freelancers spend 10‑20% of their working hours on unpaid administrative tasks such as invoicing, accounting, and follow‑ups.",
+        "figure": "47%",
+        "source": "plutio.com",
+        "title": "Freelance Time Tracking: How to Bill Every Hour (2026)",
+        "url": "https://www.plutio.com/freelancer-magazine/freelance-time-tracking",
+        "date": "2026-02-08",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Losing just 15 minutes of work each day without tracking it adds up to more than 60 hours of unbilled time over a year.",
+        "figure": "60+ hours",
+        "source": "plutio.com",
+        "title": "Freelance Time Tracking: How to Bill Every Hour (2026)",
+        "url": "https://www.plutio.com/freelancer-magazine/freelance-time-tracking",
+        "date": "2026-02-08",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "A Clockify survey shows the average freelancer spends roughly 60% of their time on billable work and 40% on non‑billable tasks, with about 6 hours per week dedicated to admin.",
+        "figure": "60%",
+        "source": "plutio.com",
+        "title": "Freelance Time Tracking: How to Bill Every Hour (2026)",
+        "url": "https://www.plutio.com/freelancer-magazine/freelance-time-tracking",
+        "date": "2026-02-08",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Consultants typically spend more than 6 hours each week on research and preparation that does not require their expertise.",
+        "figure": "6 hours per week",
+        "source": "ideople.com",
+        "title": "The Consultant's Guide to Reclaiming 10… — Ideople Blog",
+        "url": "https://ideople.com/blog/education/consultants-guide-reclaiming-billable-hours",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Proposal follow‑up activities consume over 4 hours per week for many consultants.",
+        "figure": "4 hours per week",
+        "source": "ideople.com",
+        "title": "The Consultant's Guide to Reclaiming 10… — Ideople Blog",
+        "url": "https://ideople.com/blog/education/consultants-guide-reclaiming-billable-hours",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Compiling weekly client updates and status reports takes about 5 hours per week for consultants.",
+        "figure": "5 hours per week",
+        "source": "ideople.com",
+        "title": "The Consultant's Guide to Reclaiming 10… — Ideople Blog",
+        "url": "https://ideople.com/blog/education/consultants-guide-reclaiming-billable-hours",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "In a typical services team, 65.9% of the weekly work is billable while the remaining 34.1% is non‑billable.",
+        "figure": "65.9%",
+        "source": "blog.asa.team",
+        "title": "Billable vs Non-Billable Hours Asa.Team Blog",
+        "url": "https://blog.asa.team/billable-vs-non-billable-hours/",
+        "date": "2026-08-05",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Field sales reps spend roughly 9% of their work time on prospecting research (about 3.6 hours in a 40‑hour week), and B2B reps spend about 11% (around 4.4 hours).",
+        "figure": "9%",
+        "source": "salesmotion.io",
+        "title": "Sales Team Account Research Time: Where the Hours Go Salesmotion",
+        "url": "https://salesmotion.io/blog/how-sales-reps-waste-time-on-research",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "How to stop using your billable hours for lead research and start using them for actual client work."
+  },
+  "master_script": {
+    "style": "product-walkthrough",
+    "hook": "Kya aap roz ghante bhool ke local businesses khojte hain?",
+    "hooks": [
+      {
+        "text": "Kya aap roz ghante bhool ke local businesses khojte hain?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Shayad aap agree na karo, har enquiry lead nahi hoti.",
+        "score": 9.9,
+        "formula": "disagree"
+      },
+      {
+        "text": "Ye aapko hairan kar sakta hai: leads kahan kho jaati hain.",
+        "score": 9.9,
+        "formula": "surprise"
+      },
+      {
+        "text": "Follow-up ki kami hi wajah hai ki leads thandi pad jaati hain.",
+        "score": 9.8,
+        "formula": "reason"
+      },
+      {
+        "text": "You want cafe clients but spend hours searching.",
+        "score": 9.5,
+        "formula": ""
+      },
+      {
+        "text": "Maan lo aap ek cafe ko message karte hain, koi reply nahi aata.",
+        "score": 7.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aap roz ghante bhool ke local businesses khojte hain?",
+        "screen": "Cafe clients? Hours searching.",
+        "visual": "Anmol looking at phone, cafe exterior behind him",
+        "emotion": "empathetic",
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko ek cafe ko WhatsApp kiya. 23 November tak koi reply nahi aaya.",
+        "screen": "Cafe messaged. No reply.",
+        "visual": "Blurred WhatsApp chat with cafe, dates shown",
+        "emotion": "urgent",
+        "facts": [],
+        "example": false,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Kya ho agar aapko har din local businesses ki sheet mile? Bataoon kaise?",
+        "screen": "Daily business sheet?",
+        "visual": "Excel sheet on screen scrolling",
+        "emotion": "curious",
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "fix",
+        "line": "LocalSignal mera software hai, jo maine freelancers aur agencies ke liye design kiya hai.",
+        "screen": "LocalSignal for freelancers.",
+        "visual": "Anmol at laptop, software logo",
+        "emotion": "calm",
+        "steps": [
+          "Website par jana hai",
+          "Signup karna hai",
+          "Apni profession aur client type likhna hai"
+        ],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "payoff",
+        "line": "Website par jana hai, signup karna hai, aur profession aur client type likhna hai.",
+        "screen": "Three steps to start.",
+        "visual": "Finger tapping signup button on phone",
+        "emotion": "warm",
+        "facts": [],
+        "example": false,
+        "steps": [
+          "Website par jana hai",
+          "aur profession",
+          "client type likhna hai"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "Roz ek Excel sheet milti hai: naam, address, phone, website.",
+        "screen": "Daily Excel sheet.",
+        "visual": "Excel rows with business names and contacts",
+        "emotion": "calm",
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS and I'll set you up personally.",
+        "screen": "Comment LEADS",
+        "visual": "Text overlay with comment box animation",
+        "emotion": "excited",
+        "facts": [],
+        "example": false
+      }
+    ],
+    "cta": "Comment LEADS and I'll set you up personally.",
+    "linkedin_english": "You spend hours finding local businesses to pitch. LocalSignal sends you a daily Excel sheet of pre-qualified leads. Comment LEADS and I will set you up personally.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "offer"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "47% of freelancers spend 10‑20% of their working hours on unpaid administrative tasks such as invoicing, accounting, and follow‑ups.",
+        "figure": "47%",
+        "source": "plutio.com",
+        "title": "Freelance Time Tracking: How to Bill Every Hour (2026)",
+        "url": "https://www.plutio.com/freelancer-magazine/freelance-time-tracking",
+        "date": "2026-02-08",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Losing just 15 minutes of work each day without tracking it adds up to more than 60 hours of unbilled time over a year.",
+        "figure": "60+ hours",
+        "source": "plutio.com",
+        "title": "Freelance Time Tracking: How to Bill Every Hour (2026)",
+        "url": "https://www.plutio.com/freelancer-magazine/freelance-time-tracking",
+        "date": "2026-02-08",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "A Clockify survey shows the average freelancer spends roughly 60% of their time on billable work and 40% on non‑billable tasks, with about 6 hours per week dedicated to admin.",
+        "figure": "60%",
+        "source": "plutio.com",
+        "title": "Freelance Time Tracking: How to Bill Every Hour (2026)",
+        "url": "https://www.plutio.com/freelancer-magazine/freelance-time-tracking",
+        "date": "2026-02-08",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Consultants typically spend more than 6 hours each week on research and preparation that does not require their expertise.",
+        "figure": "6 hours per week",
+        "source": "ideople.com",
+        "title": "The Consultant's Guide to Reclaiming 10… — Ideople Blog",
+        "url": "https://ideople.com/blog/education/consultants-guide-reclaiming-billable-hours",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Proposal follow‑up activities consume over 4 hours per week for many consultants.",
+        "figure": "4 hours per week",
+        "source": "ideople.com",
+        "title": "The Consultant's Guide to Reclaiming 10… — Ideople Blog",
+        "url": "https://ideople.com/blog/education/consultants-guide-reclaiming-billable-hours",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Compiling weekly client updates and status reports takes about 5 hours per week for consultants.",
+        "figure": "5 hours per week",
+        "source": "ideople.com",
+        "title": "The Consultant's Guide to Reclaiming 10… — Ideople Blog",
+        "url": "https://ideople.com/blog/education/consultants-guide-reclaiming-billable-hours",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "In a typical services team, 65.9% of the weekly work is billable while the remaining 34.1% is non‑billable.",
+        "figure": "65.9%",
+        "source": "blog.asa.team",
+        "title": "Billable vs Non-Billable Hours Asa.Team Blog",
+        "url": "https://blog.asa.team/billable-vs-non-billable-hours/",
+        "date": "2026-08-05",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Field sales reps spend roughly 9% of their work time on prospecting research (about 3.6 hours in a 40‑hour week), and B2B reps spend about 11% (around 4.4 hours).",
+        "figure": "9%",
+        "source": "salesmotion.io",
+        "title": "Sales Team Account Research Time: Where the Hours Go Salesmotion",
+        "url": "https://salesmotion.io/blog/how-sales-reps-waste-time-on-research",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "How to stop using your billable hours for lead research and start using them for actual client work.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "notes": [
+      "style remark (not blocking): pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
+    ]
+  },
+  "script_style": "product-walkthrough",
+  "structure": {
+    "structure": "rehook-only",
+    "vertical": "none",
+    "context_first": false,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "product-walkthrough",
+    "hook_formula": "none",
+    "series": false,
+    "words": 85
+  },
+  "posts": {
+    "instagram": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦/𝗔𝗚𝗘𝗡𝗖𝗜𝗘𝗦 𝗞𝗬𝗔 𝗔𝗔𝗣 𝗥𝗢𝗭 𝗚𝗛𝗔𝗡𝗧𝗘 𝗟𝗢𝗖𝗔𝗟 𝗕𝗨𝗦𝗜𝗡𝗘𝗦𝗦𝗘𝗦 𝗞𝗛𝗢𝗝𝗧𝗘 𝗛𝗔𝗜𝗡?\n\n→ Billable ghante leads dhoondne mein barbaad mat karein.\n→ LocalSignal, mera software, aapko daily 𝗘𝗫𝗖𝗘𝗟 sheet deta hai: naam, address, phone, website status, pitch angle.\n→ Sirf website pe jaake sign up karo, apni profession aur client type likho – sheet turant mil jaayegi.\n→ Jo bhi aap bechte hain, uske liye list ready.\n\nComment 𝗟𝗘𝗔𝗗𝗦 aur main DM mein details bhejunga. Pay after approval. 📱\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "",
+    "bluesky": "Freelancers & agencies: stop wasting billable hours hunting local businesses. LocalSignal sends a daily Excel sheet with name, address, phone and website status. Visit the website, sign up, enter your profession and client type – the sheet lands in your inbox. DM LEADS to discuss."
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I help freelancers and agencies get a daily Excel sheet of local businesses to pitch, whatever they sell. I don't quote a price before understanding what you need customers to do. What service do you sell and who is your ideal client?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for messaging. LocalSignal works for any freelancer or agency selling to local businesses — marketing, design, video, SEO, ads, web, software, photography, accounting, consulting, coaching, anything. What do you offer and who are your ideal clients?"
+    },
+    {
+      "if_they_say": "i'll think about it",
+      "reply": "Of course, no pressure. I can send a one-page checklist on picking the first 20 local businesses to contact and what to say in the first message. Just comment LEADS and I'll send it to your DM. You pay only after you approve the work."
+    }
+  ],
+  "image": {
+    "prompt": "A laptop showing a bright city map covered in glowing location pins over small shopfronts, with a cup of tea beside it, in the upper two thirds of the frame. A pure black background with crisp white and cyan light. Lit by crisp white and cyan point lights with a faint blue bloom around each node. With a constellation of bright nodes joined by thin lines, flowing light waves, and sharp angled geometric shapes in white and the accent colour, with generous dark empty space. Surfaces: polished black glass, thin glowing wires and fine light dust. Accent colour: cyan and white. Shot with a 35mm lens at f/2.8 with razor-sharp focus on the central nodes and creamy bokeh in the distance. Soft, calm, uncluttered space across the lower 40% of the frame. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-20.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "how_to",
+      "style": "bold",
+      "headline": "Lead searching vs. client work",
+      "highlight": [
+        "client work"
+      ],
+      "sub": "Ready-made lists. Pay after approval. DM for check.",
+      "chat": [],
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "network"
+  },
+  "carousel": {
+    "flavor": "script:product-walkthrough",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-20.jpg",
+      "data/media/2026-12-20-s2.jpg",
+      "data/media/2026-12-20-s3.jpg",
+      "data/media/2026-12-20-s4.jpg",
+      "data/media/2026-12-20-s5.jpg",
+      "data/media/2026-12-20-s6.jpg",
+      "data/media/2026-12-20-s7.jpg"
+    ],
+    "alts": [
+      "Kya aap roz ghante bhool ke local businesses khojte hain?",
+      "Slide 2 of 7: Har din Google pe scroll karte‑karte waqt nikal jata hai billable hours.. Aapka kaam client ke liye hai, research ke liye nahi.",
+      "Slide 3 of 7: Ek cafe ko WhatsApp kiya, 2 mahine tak koi reply nahi.. Socho agar har din ready local business sheet milti, to pitch kitna asaan hota?",
+      "Slide 4 of 7: LocalSignal – aapke liye banaya lead‑gen software.. Har din Google Places se pre‑qualified businesses ki Excel sheet generate karta hai.",
+      "Slide 5 of 7: Bas website par signup, profession aur client type set karo.. Phir aapko daily sheet milti, turant outreach shuru karo.",
+      "Slide 6 of 7: Sheet mein milte hain: naam, address, phone, website.. Har business ko verify kiya gaya, aapke pitch ke liye ready.",
+      "Slide 7 of 7: Comment LEADS. Aapko DM mein ek checklist milegi – 20 best local leads aur first message template."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Kya aap roz ghante bhool ke local businesses khojte hain?",
+        "body": "Billable time ko lead search mein waste karna band karo."
+      },
+      {
+        "role": "problem",
+        "headline": "Har din Google pe scroll karte‑karte waqt nikal jata hai billable hours.",
+        "body": "Aapka kaam client ke liye hai, research ke liye nahi."
+      },
+      {
+        "role": "problem",
+        "headline": "Ek cafe ko WhatsApp kiya, 2 mahine tak koi reply nahi.",
+        "body": "Socho agar har din ready local business sheet milti, to pitch kitna asaan hota?"
+      },
+      {
+        "role": "solution",
+        "headline": "LocalSignal – aapke liye banaya lead‑gen software.",
+        "body": "Har din Google Places se pre‑qualified businesses ki Excel sheet generate karta hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Bas website par signup, profession aur client type set karo.",
+        "body": "Phir aapko daily sheet milti, turant outreach shuru karo."
+      },
+      {
+        "role": "solution",
+        "headline": "Sheet mein milte hain: naam, address, phone, website.",
+        "body": "Har business ko verify kiya gaya, aapke pitch ke liye ready."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment LEADS",
+        "body": "Aapko DM mein ek checklist milegi – 20 best local leads aur first message template."
+      }
+    ],
+    "scene_prompts": {
+      "2": "Matte‑black laptop with a cyan glow rests on a brushed‑metal desk, hands scrolling on its glass trackpad, fingertips lit; the laptop fills the upper half of the frame, the camera angled above eye level, leaving a dark band below for a caption. Cool cyan key light from the left washes the scene, a cyan rim outlines the device, and shadows fall on the desk. In front, an hourglass spills cyan grains; behind, a dark wall bears a constellation of white nodes linked by thin cyan lines with a mist catching the glow. Palette of charcoal, matte black, crisp white and a cyan accent creates a focused, urgent mood. Shot with an 85mm lens at f/1.8, depth of field isolates the laptop, brushed‑metal surface shows dust motes in the cyan light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a matte‑black smartphone with a cyan glow on its screen, showing a double‑check icon, cradled by slender hands; the phone fills the upper 55% of the frame, seen from eye‑level. hands and phone dominate the upper two‑thirds, while the lower 45% fades into a dark plane for overlay. cool cyan key light from front‑right rim‑lights the hands, with a white back‑glow outlining the device and shadows on a brushed‑metal café table. the table holds a half‑filled coffee cup, a crumpled receipt, a stack of dated calendars; behind, a blurred café interior with haze and a constellation of cyan nodes linking the phone. Colour & mood: black‑white‑cyan palette, anticipation. Camera & texture: 85mm lens at f/1.8, shallow depth of field, glass reflections, dust catching the cyan light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "A matte‑black laptop with a softly glowing cyan screen rests on a metal desk, its keyboard typed by slender hands while a stylus hovers over a glass tablet; the laptop and hands fill the upper 55% of the frame, viewed from eye, leaving a dark space below for text. Cool cyan key light spills from the screen, rim‑lighting the hands, with amber for shadows. Foreground shows a mug; midground adds a cyan spreadsheet with faint rows hovering above the laptop and a constellation of bright nodes linked by thin cyan lines; background is black. Palette: black, white, cyan; mood: calm, organized, empowered. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the hands and holographic sheet razor‑sharp, revealing metal texture and dust motes catching the cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte-black laptop with a cyan glow, three floating cyan icons of a globe, briefcase, and group silhouettes above the display, and hands resting on the keyboard, seen from behind. The laptop fills the upper 55% of the frame, shot from a view, leaving lower 40% for text. Cyan light from the left front washes the scene, rim‑lighting hands and laptop edge, casting shadows on a metal desk. Behind, a black void holds a constellation of white nodes linked by thin cyan lines and a flowing cyan light wave, dust motes catching the glow. Palette: black, white, cyan accent, confidence. Captured with an 85mm lens at f/1.8, shallow depth of field keeps laptop and hands sharp while nodes melt into bokeh; textures include metal, matte laptop finish, glass reflections, dust. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": [
+      "slide_prompt: none"
+    ]
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram draft missing required statements about LocalSignal, website, sign up, profession, and client type",
+      "Instagram draft offered a free one-page checklist, which is not allowed",
+      "Instagram draft did not list enough sheet columns (at least 4 required)",
+      "Bluesky draft missing required statements about website, sign up, profession, and client type",
+      "Bluesky draft incomplete sentence ('DM LEADS for a')",
+      "Bluesky draft referenced Google Maps instead of Google Places",
+      "Bluesky draft likely exceeded 300 characters in original"
+    ],
+    "revised": {
+      "instagram": "**FREELANCERS/AGENCIES KYA AAP ROZ GHANTE LOCAL BUSINESSES KHOJTE HAIN?**\n\n→ Billable ghante leads dhoondne mein barbaad mat karein.  \n→ LocalSignal, mera software, aapko daily **EXCEL** sheet deta hai: naam, address, phone, website status, pitch angle.  \n→ Sirf website pe jaake sign up karo, apni profession aur client type likho – sheet turant mil jaayegi.  \n→ Jo bhi aap bechte hain, uske liye list ready.\n\nComment **LEADS** aur main DM mein details bhejunga. Pay after approval. 📱\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "Freelancers & agencies: stop wasting billable hours hunting local businesses. LocalSignal sends a daily Excel sheet with name, address, phone and website status. Visit the website, sign up, enter your profession and client type – the sheet lands in your inbox. DM LEADS to discuss."
+    }
+  },
+  "sources": [
+    {
+      "title": "Consultant utilization: stop billable hour leakage Floral",
+      "url": "https://floral.so/insights/consultant-utilization-billable-hour-leak",
+      "domain": "floral.so",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Freelance Time Tracking: How to Bill Every Hour (2026)",
+      "url": "https://www.plutio.com/freelancer-magazine/freelance-time-tracking",
+      "domain": "plutio.com",
+      "date": "2026-02-08",
+      "provider": "exa"
+    },
+    {
+      "title": "The Consultant's Guide to Reclaiming 10… — Ideople Blog",
+      "url": "https://ideople.com/blog/education/consultants-guide-reclaiming-billable-hours",
+      "domain": "ideople.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Billable vs Non-Billable Hours Asa.Team Blog",
+      "url": "https://blog.asa.team/billable-vs-non-billable-hours/",
+      "domain": "blog.asa.team",
+      "date": "2026-08-05",
+      "provider": "exa"
+    },
+    {
+      "title": "Medium",
+      "url": "https://teamtrackin-official.medium.com/how-a-small-agency-can-stop-losing-money-on-unbilled-hours-bf879b7860bb",
+      "domain": "teamtrackin-official.medium.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Billable vs Non-Billable Hours: Complete Agency Guide 2026 Laya",
+      "url": "https://withlaya.com/resources/billable-vs-non-billable-hours-agency-guide",
+      "domain": "withlaya.com",
+      "date": "2026-04-27",
+      "provider": "exa"
+    },
+    {
+      "title": "Sales Team Account Research Time: Where the Hours Go Salesmotion",
+      "url": "https://salesmotion.io/blog/how-sales-reps-waste-time-on-research",
+      "domain": "salesmotion.io",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How Much Time Do Freelancers Waste Weekly? — Data from 5,000 Jobbers.io Users – Jobbers",
+      "url": "https://www.jobbers.io/how-much-time-do-freelancers-waste-weekly-data-from-5000-jobbers-io-users/",
+      "domain": "jobbers.io",
+      "date": "2026-04-20",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "kept",
+        "ai_before": 8.0,
+        "ai_after": 8.0,
+        "reason": "already reads human to the Critic"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 10,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 331.0,
+        "reach_p50": 661.0,
+        "reach_p90": 1376.0,
+        "risk": "high",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'medium', 'description': \"The content is written primarily in Hindi, which exclude",
+          "{'category': 'tone-deafness', 'severity': 'high', 'description': 'The post offers daily Excel sheets containing personal",
+          "{'category': 'class', 'severity': 'medium', 'description': 'The messaging positions freelancers/agencies as profiting fr"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 3.0,
+          "educational": 2.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 366,
+            "share": 2,
+            "like": 1,
+            "reply": 2
+          },
+          "engagement_rate": 0.0135,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.618,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 2.7
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 2.6
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 2.5
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 207.0,
+        "reach_p50": 430.0,
+        "reach_p90": 876.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'tone-deafness', 'severity': 'medium', 'description': 'The message dismisses local businesses as a waste of",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The copy assumes all freelancers and agencies have access t",
+          "{'category': 'class', 'severity': 'low', 'description': 'By framing local businesses as low‑value targets for “billable "
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 2.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 358,
+            "share": 1,
+            "like": 2,
+            "reply": 2
+          },
+          "engagement_rate": 0.0138,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.916,
+              "share_rate": 0.2
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "top3",
+          "p_beats_chosen": 0.7,
+          "lift_pct": 0.1,
+          "decisive": false
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.83,
+          "lift_pct": 0.5,
+          "decisive": true
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "Instagram: Revise the capital hook line to a concise Hinglish version that highlights time saved and includes a concrete example (e.g., restaurants, salons).",
+      "Instagram: Rephrase the phrase 'ROZ GHANTE BHOOL KE' to a softer wording like 'Har din ghante lagte hain' to avoid tone‑deafness.",
+      "Bluesky: Shorten the copy to under 260 characters, add a fresh hook and a concrete benefit (e.g., 'Stop scrolling maps—get a daily Excel sheet of ready‑to‑contact local businesses').",
+      "LinkedIn: Add a plain‑sentence post describing the lead sheet, include a CTA to message 'LEADS' for a checklist, and note 'Pay after approval.'"
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "FAILED openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free (HTTP 400)",
+      "groq.com:openai/gpt-oss-120b",
+      "google:gemma-4-31b-it",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it"
+    ],
+    "failures": [
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "400",
+        "seconds": 0.2,
+        "error": "HTTP 400 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8284, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10096, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2488, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3660, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 12.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5118, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6250, Req"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "400",
+        "seconds": 0.2,
+        "error": "HTTP 400 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "400",
+        "seconds": 0.1,
+        "error": "HTTP 400 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10485, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9829, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 5.5,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    ]
+  }
+}

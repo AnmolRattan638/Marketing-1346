@@ -4407,6 +4407,18 @@
           "shares": 0,
           "saves": 0,
           "clicks": 0
+        },
+        "7d": {
+          "age_h": 171.8,
+          "source": "zernio",
+          "impressions": 4,
+          "reach": 1,
+          "views": 4,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
         }
       },
       "latest": {
@@ -4442,6 +4454,13 @@
       "snap": {
         "48h": {
           "age_h": 49.4,
+          "source": "bluesky",
+          "likes": 2,
+          "comments": 1,
+          "shares": 0
+        },
+        "7d": {
+          "age_h": 171.8,
           "source": "bluesky",
           "likes": 2,
           "comments": 1,
@@ -4719,5 +4738,5 @@
       }
     }
   },
-  "updated_at": "2026-12-21T05:42:55+00:00"
+  "updated_at": "2026-12-21T11:04:41+00:00"
 }

@@ -2,7 +2,7 @@
   "id": "2026-12-21-7c3f3b",
   "date": "2026-12-21",
   "created_at": "2026-12-21T09:52:14+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "chatbot",
   "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?",
   "idea_id": null,
@@ -924,5 +924,19 @@
         "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
       }
     ]
+  },
+  "results": {
+    "instagram": {
+      "ok": true,
+      "detail": "instagram: paused in config/services.json, nothing was posted"
+    },
+    "linkedin": {
+      "ok": true,
+      "detail": "buffer: sent to Buffer 6b293e6242e1a7d746ad9f4e (due 2026-12-21T14:57:38.321Z)"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "bluesky: paused in config/services.json, nothing was posted"
+    }
   }
 }

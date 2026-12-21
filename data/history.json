@@ -446,5 +446,12 @@
     "topic": "How to stop using your billable hours for lead research and start using them for actual client work.",
     "hook_style": "comparison",
     "status": "published"
+  },
+  {
+    "date": "2026-12-21",
+    "service": "chatbot",
+    "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?",
+    "hook_style": "question",
+    "status": "published"
   }
 ]

@@ -439,5 +439,12 @@
     "topic": "Why do agencies use words like 'Full-stack' and 'Scalability' when you just need a way for customers to find your shop?",
     "hook_style": "question",
     "status": "published"
+  },
+  {
+    "date": "2026-12-20",
+    "service": "lead_gen",
+    "topic": "How to stop using your billable hours for lead research and start using them for actual client work.",
+    "hook_style": "comparison",
+    "status": "published"
   }
 ]

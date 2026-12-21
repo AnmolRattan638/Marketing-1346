@@ -2,7 +2,7 @@
   "id": "2026-12-20-b5da58",
   "date": "2026-12-20",
   "created_at": "2026-12-20T08:49:26+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "lead_gen",
   "topic": "How to stop using your billable hours for lead research and start using them for actual client work.",
   "idea_id": null,
@@ -861,5 +861,19 @@
         "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
       }
     ]
+  },
+  "results": {
+    "instagram": {
+      "ok": true,
+      "detail": "instagram: paused in config/services.json, nothing was posted"
+    },
+    "linkedin": {
+      "ok": true,
+      "detail": "linkedin: no post today, nothing was posted"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "bluesky: paused in config/services.json, nothing was posted"
+    }
   }
 }

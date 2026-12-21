@@ -1,0 +1,928 @@
+{
+  "id": "2026-12-21-7c3f3b",
+  "date": "2026-12-21",
+  "created_at": "2026-12-21T09:52:14+00:00",
+  "status": "pending",
+  "service": "chatbot",
+  "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?",
+  "idea_id": null,
+  "problem_id": "inability-to-respond-during-peak-service",
+  "angle_type": "question",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "inability-to-respond-during-peak-service",
+    "angle_type": null,
+    "hook_style": "question"
+  },
+  "hooks": [
+    {
+      "style": "question",
+      "text": "Shop owners, aapko pata hai kitne customers raat ko chhoot jate hain?"
+    },
+    {
+      "style": "top3",
+      "text": "Small business owners: top 3 AI chat tricks for rush‑hour replies."
+    },
+    {
+      "style": "myth",
+      "text": "Small business owners: myth—busy shops can’t reply fast; fact—AI replies instantly."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "question",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "A WhatsApp chatbot can automatically reply to about 80 price or timing queries per day, freeing staff to focus on walk‑in customers.",
+        "figure": "80",
+        "source": "navigotechsolutions.com",
+        "title": "WhatsApp Chatbot for Small Business India 2026: Full Guide NaviGo Tech Solutions",
+        "url": "https://navigotechsolutions.com/blog/whatsapp-chatbot-for-small-business-india-2026-full-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "An AI agent can answer price and stock questions 24 hours a day, 7 days a week.",
+        "figure": "24/7",
+        "source": "web.wogent.in",
+        "title": "WhatsApp AI Agent for Retail Shops in India Wogent",
+        "url": "https://web.wogent.in/whatsapp-ai-agent-for-retail-shops/",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The WhatsApp Business App, which is free, provides a product catalogue, quick replies, away messages and greeting messages on a single device.",
+        "figure": null,
+        "source": "tbbn.in",
+        "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+        "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "A keyword bot can instantly provide price information such as iPhone 15 screen replacement at ₹3,500, Samsung S23 at ₹2,800 and OnePlus at ₹2,200.",
+        "figure": null,
+        "source": "mobibix.in",
+        "title": "WhatsApp Automation for Your Shop: Menu Bot, AI Replies, and Human Handover Explained MobiBix Blog",
+        "url": "https://mobibix.in/blog/whatsapp-automation-coexistence-shop-guide",
+        "date": "2026-04-03",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The catalogue feature in the WhatsApp Business App turns a conversation into a storefront and eliminates the need for a separate rate list, saving hours each week.",
+        "figure": null,
+        "source": "tbbn.in",
+        "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+        "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A menu bot can present an interactive numbered menu (1 – Repair Status, 2 – Pricing, 3 – Drop Off, 4 – Talk to Human) so customers navigate like an IVR.",
+        "figure": null,
+        "source": "mobibix.in",
+        "title": "WhatsApp Automation for Your Shop: Menu Bot, AI Replies, and Human Handover Explained MobiBix Blog",
+        "url": "https://mobibix.in/blog/whatsapp-automation-coexistence-shop-guide",
+        "date": "2026-04-03",
+        "verdict": "verified",
+        "id": "f6"
+      }
+    ],
+    "dropped": 2,
+    "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?"
+  },
+  "master_script": {
+    "style": "pain-poke-fix",
+    "hook": "Gym owners, aapko pata hai kitne customers raat ko chhoot jate hain?",
+    "hooks": [
+      {
+        "text": "Gym owners, aapko pata hai kitne customers raat ko chhoot jate hain?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Bohot kam business raat ke messages ka ye jawab dete hain…",
+        "score": 11.4,
+        "formula": "nobody"
+      },
+      {
+        "text": "Kaash mujhe raat ke WhatsApp messages ke liye ye pehle pata hota…",
+        "score": 11.3,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai, raat ko aane wale enquiries ka kya hota hai…",
+        "score": 11.3,
+        "formula": "noticed"
+      },
+      {
+        "text": "21 October ko ek cafe owner ne raat 11 baje message kiya, koi reply nahi aaya…",
+        "score": 10.9,
+        "formula": ""
+      },
+      {
+        "text": "Raat ko WhatsApp pe enquiry aati hai, aap reply karte hain, customer chala jata hai.",
+        "score": 7.8,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Gym owners, aapko pata hai kitne customers raat ko chhoot jate hain?",
+        "screen": "Missed night enquiries",
+        "visual": "Phone screen showing unread WhatsApp message at night",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "poke",
+        "line": "Gym ko message kiya. Reply nahi aaya. Aap theek kar sakte hain?",
+        "screen": "Gym ko message, reply missing",
+        "visual": "Phone screen showing sent message, no reply",
+        "emotion": "warm",
+        "steps": [
+          "Gym ko message kiya",
+          "Reply nahi aaya",
+          "Theek kar sakte hain"
+        ],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "rehook",
+        "line": "Par asli problem sirf speed nahi, poora enquiry record na hona hai…",
+        "screen": "Missing enquiry log",
+        "visual": "Empty spreadsheet beside WhatsApp chat",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "fix",
+        "line": "WhatsApp Business free hai, catalogue milta hai. AI chatbot lagao, turant reply aayega.",
+        "screen": "WhatsApp Business free, AI chatbot",
+        "visual": "WhatsApp Business settings with catalogue option",
+        "emotion": "warm",
+        "steps": [
+          "WhatsApp Business free",
+          "catalogue milta hai",
+          "AI chatbot lagao, turant reply"
+        ],
+        "facts": [
+          "f3"
+        ],
+        "example": false
+      },
+      {
+        "beat": "payoff",
+        "line": "WhatsApp chatbot roz 80 queries ka reply deta hai. 24x7 instant reply karta hai.",
+        "screen": "80 queries daily, instant 24x7 reply",
+        "visual": "Chatbot dashboard displaying 80 queries count",
+        "emotion": "warm",
+        "steps": [
+          "WhatsApp chatbot 80 queries",
+          "24x7 instant reply karta"
+        ],
+        "facts": [
+          "f1",
+          "f2"
+        ],
+        "example": false
+      },
+      {
+        "beat": "recap",
+        "line": "Raat ki enquiries ab miss nahi hoti. Har enquiry ek jagah record hoti hai.",
+        "screen": "Night enquiries saved, no missed bookings",
+        "visual": "Gym booking calendar with all slots filled",
+        "emotion": "warm",
+        "steps": [
+          "Raat ki enquiries miss nahi",
+          "Har enquiry record hoti"
+        ],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "cta",
+        "line": "Comment CHATBOT and I'll set you up personally.",
+        "screen": "Comment CHATBOT",
+        "visual": "Call‑to‑action button with the word CHATBOT",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [],
+        "example": false
+      }
+    ],
+    "cta": "Comment CHATBOT and I'll set you up personally.",
+    "linkedin_english": "If you run a gym, you lose customers after midnight... A WhatsApp chatbot can automatically answer about 80 price or timing queries per day, freeing staff to focus on walk‑in customers. Comment CHATBOT and I’ll send you a checklist to see if it fits your business.",
+    "marketing": {
+      "keyword": "CHATBOT",
+      "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "A WhatsApp chatbot can automatically reply to about 80 price or timing queries per day, freeing staff to focus on walk‑in customers.",
+        "figure": "80",
+        "source": "navigotechsolutions.com",
+        "title": "WhatsApp Chatbot for Small Business India 2026: Full Guide NaviGo Tech Solutions",
+        "url": "https://navigotechsolutions.com/blog/whatsapp-chatbot-for-small-business-india-2026-full-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "An AI agent can answer price and stock questions 24 hours a day, 7 days a week.",
+        "figure": "24/7",
+        "source": "web.wogent.in",
+        "title": "WhatsApp AI Agent for Retail Shops in India Wogent",
+        "url": "https://web.wogent.in/whatsapp-ai-agent-for-retail-shops/",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The WhatsApp Business App, which is free, provides a product catalogue, quick replies, away messages and greeting messages on a single device.",
+        "figure": null,
+        "source": "tbbn.in",
+        "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+        "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "A keyword bot can instantly provide price information such as iPhone 15 screen replacement at ₹3,500, Samsung S23 at ₹2,800 and OnePlus at ₹2,200.",
+        "figure": null,
+        "source": "mobibix.in",
+        "title": "WhatsApp Automation for Your Shop: Menu Bot, AI Replies, and Human Handover Explained MobiBix Blog",
+        "url": "https://mobibix.in/blog/whatsapp-automation-coexistence-shop-guide",
+        "date": "2026-04-03",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The catalogue feature in the WhatsApp Business App turns a conversation into a storefront and eliminates the need for a separate rate list, saving hours each week.",
+        "figure": null,
+        "source": "tbbn.in",
+        "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+        "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A menu bot can present an interactive numbered menu (1 – Repair Status, 2 – Pricing, 3 – Drop Off, 4 – Talk to Human) so customers navigate like an IVR.",
+        "figure": null,
+        "source": "mobibix.in",
+        "title": "WhatsApp Automation for Your Shop: Menu Bot, AI Replies, and Human Handover Explained MobiBix Blog",
+        "url": "https://mobibix.in/blog/whatsapp-automation-coexistence-shop-guide",
+        "date": "2026-04-03",
+        "verdict": "verified",
+        "id": "f6"
+      }
+    ],
+    "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?",
+    "service": "chatbot",
+    "keyword": "CHATBOT",
+    "notes": [
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): poke: proof: no real proof is cited. Rewrite this beat around ONE real proof and put its id in `facts`. Use p1: Maine ek local gym ko WhatsApp par message kiya (29 June). "
+    ]
+  },
+  "script_style": "pain-poke-fix",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "gym",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 3,
+    "style": "pain-poke-fix",
+    "hook_formula": "none",
+    "series": false,
+    "words": 85
+  },
+  "posts": {
+    "instagram": "SHOP OWNERS, AAPKO PATA HAI KITNE CUSTOMERS RAAT KO CHOOT JATE HAIN?\n\n→ 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣, Instagram DM aur website par turant reply mil sakta hai.\n\n→ Walk-in customers se busy ho kar bhi 𝗟𝗘𝗔𝗗 miss hone ki sambhavna kam ho sakti hai.\n\n→ Raat ke baad bhi 𝗘𝗡𝗤𝗨𝗜𝗥𝗬 capture ho sakti hai, staff ka time bacha sakta hai. 💬\n\nComment 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 karo, checklist DM mein. Pay after approval.\n\n#SmallBusinessIndia #AI #Chatbot #FreelanceIndia #Freelancers",
+    "linkedin": "Founders, CEOs and Creative Marketing Agencies, I have something to showcase to you.\n\nA security warning lands in my inbox. Is it a real hole or just noise? Aegis Pentest is a local defensive verification pipeline: it checks my own code and my own localhost apps for security bugs, and confirms which findings are real.\n\nI needed a way to stop guessing and start proving. One finding triggers one fixed, hand-written probe. It returns confirmed or not_reproduced, so a suspicion becomes either proven or dropped.\n\nI watch it sign in as two different users and check that user B cannot open user A's data, the classic broken-authorization bug known as BOLA.\n\nThe stack runs static analysis with Semgrep, tests with pytest and Hypothesis, mutation testing with mutmut, live-app checks of headers, CORS and unauthenticated access, and a map of every route and the auth rule that protects it. Re-verify re-runs only the tools that found something and reports what is resolved, what remains and what is new.\n\nIf you ship software and want the checking done by something other than the code's author, I would be glad to show you how it works or talk it through.",
+    "bluesky": "A customer messages at 11 pm asking for rates while you are busy with walk‑ins. An AI chatbot can answer instantly on WhatsApp, website and DMs, and helps capture enquiries so they’re less likely to be missed. DM CHATBOT if you want to talk about whether it fits your business. 💬"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build AI chatbots that answer customer questions and take enquiries on WhatsApp, website and DMs. Quick question: what do you want customers to do—call, WhatsApp, book, or fill a form? Pricing is INR 2,999 or INR 4,999, plus INR 299/month maintenance, and you pay only after approving the work. I can explain how it would work for you and give a fixed-price scope. Prefer a 5-minute WhatsApp chat or details here?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for reaching out. I build AI chatbots for small businesses that answer common questions and collect enquiries automatically. Quick question: what kind of business do you run, and what do customers ask you most often?"
+    },
+    {
+      "if_they_say": "will it work on WhatsApp?",
+      "reply": "Hi, thanks for asking. Yes, the chatbot works on WhatsApp, your website and Instagram DMs, and it saves every enquiry in one place. What do you want customers to do when they message you—call, WhatsApp, book, or fill a form?"
+    }
+  ],
+  "image": {
+    "prompt": null,
+    "path": "data/media/2026-12-21.jpg",
+    "engine": "designed_card",
+    "style": "chat",
+    "ai_generated": false,
+    "spec": {
+      "problem_id": "inability-to-respond-during-peak-service",
+      "angle_type": "problem",
+      "style": "chat",
+      "headline": "Who answers WhatsApp during rush hour?",
+      "highlight": [
+        "Who answers"
+      ],
+      "sub": "Lost sales while busy.",
+      "chat": [
+        {
+          "side": "left",
+          "text": "Hi, can I get a quote?",
+          "time": "10:15 AM"
+        },
+        {
+          "side": "left",
+          "text": "Are you available now?",
+          "time": "10:16 AM"
+        },
+        {
+          "side": "left",
+          "text": "I'll look elsewhere then.",
+          "time": "10:30 AM"
+        }
+      ],
+      "cta": "Comment \"CHATBOT\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [],
+    "style_id": "desk-glow"
+  },
+  "carousel": {
+    "flavor": "script:pain-poke-fix",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-21.jpg",
+      "data/media/2026-12-21-s2.jpg",
+      "data/media/2026-12-21-s3.jpg",
+      "data/media/2026-12-21-s4.jpg",
+      "data/media/2026-12-21-s5.jpg",
+      "data/media/2026-12-21-s6.jpg",
+      "data/media/2026-12-21-s7.jpg"
+    ],
+    "alts": [
+      "Shop owners, aapko pata hai kitne customers raat ko chhoot jate hain?",
+      "Slide 2 of 7: Raat ko aapke shop ka traffic kam, lekin messages aate rehte hain. Customers raat ko rate ya timing poochte hain, par aapke paas turant reply nahi hota.",
+      "Slide 3 of 7: Message aaya, reply nahi aaya – aap isse theek kar sakte hain?. Par asli problem sirf speed nahi, poora enquiry record na hona bhi hai…",
+      "Slide 4 of 7: WhatsApp Business simple hai, catalogue milta hai – AI chatbot lagao. WhatsApp Business App provides catalogue, quick replies, away & greeting messages on one device (source: tbbn.in).",
+      "Slide 5 of 7: Chatbot 80 queries per day reply karta hai, 24/7 instant. A WhatsApp chatbot can automatically reply to about 80 price or timing queries per day (source: navigotechsolutions.com). AI agent answers price & stock 24/7 (source: web.wogent.in).",
+      "Slide 6 of 7: Raat ki enquiries ab kam miss hoti hain, sab ek jagah record hoti hain. Har WhatsApp ya Instagram DM turant reply hota hai, aur sabhi enquiries ek system me store hoti hain.",
+      "Slide 7 of 7: Comment CHATBOT. Comment below and I’ll DM you a checklist of 10 questions your WhatsApp bot should answer."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Shop owners, aapko pata hai kitne customers raat ko chhoot jate hain?",
+        "body": "Jab aap counter pe busy ho, WhatsApp queries ka jawab kaun deta?"
+      },
+      {
+        "role": "problem",
+        "headline": "Raat ko aapke shop ka traffic kam, lekin messages aate rehte hain",
+        "body": "Customers raat ko rate ya timing poochte hain, par aapke paas turant reply nahi hota."
+      },
+      {
+        "role": "problem",
+        "headline": "Message aaya, reply nahi aaya – aap isse theek kar sakte hain?",
+        "body": "Par asli problem sirf speed nahi, poora enquiry record na hona bhi hai…"
+      },
+      {
+        "role": "solution",
+        "headline": "WhatsApp Business simple hai, catalogue milta hai – AI chatbot lagao",
+        "body": "WhatsApp Business App provides catalogue, quick replies, away & greeting messages on one device (source: tbbn.in)."
+      },
+      {
+        "role": "solution",
+        "headline": "Chatbot 80 queries per day reply karta hai, 24/7 instant",
+        "body": "A WhatsApp chatbot can automatically reply to about 80 price or timing queries per day (source: navigotechsolutions.com). AI agent answers price & stock 24/7 (source: web.wogent.in)."
+      },
+      {
+        "role": "solution",
+        "headline": "Raat ki enquiries ab kam miss hoti hain, sab ek jagah record hoti hain",
+        "body": "Har WhatsApp ya Instagram DM turant reply hota hai, aur sabhi enquiries ek system me store hoti hain."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment CHATBOT",
+        "body": "Comment below and I’ll DM you a checklist of 10 questions your WhatsApp bot should answer."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black laptop with a dim dark screen, brushed‑metal edges rimmed in warm gold, hands poised over the keyboard, a black ceramic mug beside it; laptop and hands fill the upper 55% from an eye‑level view, leaving a calm dark lower 40% for text; an amber desk lamp on the left casts a soft pool, highlighting the gold rim and creating gentle shadows; dark walnut desk, a closed notebook and pen in front, a leafy plant silhouette and blurred city lights behind; charcoal slate with a warm gold accent, quiet anticipation; 85mm lens at f/1.8, shallow depth of field, brushed metal and glass reflections, fine dust catching the glow, and a chat bubble glowing gold above the screen. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a matte-black laptop with a glowing dark screen, hands of a person gently pressing keys, a floating gold chat bubble hovering above the keyboard. the laptop and hands fill the upper 55% of the frame, seen from an eye level, leaving a lower 45% for text. a key light from the right creates a pool, casting a gold rim on the bubble and shadows, while a rim light traces the laptop edges. a dark brushed‑metal desk, a black ceramic mug, a reflective surface, dust motes caught in the light. charcoal and slate palette with warm gold accent, feeling focused and determined. 85mm lens at f/1.8, depth of field, focus on the laptop surface, metal texture, glass reflections, haze. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "Matte‑black laptop with a soft amber screen rests on a brushed‑metal desk, its keyboard rim‑lit warm gold while hands hover over the touchpad, displaying a floating holographic catalogue of cards edged warm gold with faint AI circuit lines. The laptop fills the upper 55% of the frame, eye‑level view, leaving the lower 45% a calm space for overlay text. A left‑front key light casts amber wash, rim‑lighting the laptop and a gold back‑glow outlines the catalogue, soft shadows. Foreground: black ceramic mug and closed notebook with silver pen; mid‑ground: faint lamp; background: deep navy wall with faint plant silhouette, thin haze. Palette: deep navy, charcoal, amber, warm gold accent; calm confidence. 85mm lens at f/1.8, shallow depth of field shows brushed‑metal texture, glass reflections, dust motes catching glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte-black laptop with a softly glowing dark screen and brushed‑metal edges, relaxed hands on the keyboard; the laptop fills the upper 55% of the frame, seen from a high eye‑level angle, leaving a calm blurred lower 45% for text. Warm tungsten key light from the right front washes the scene in amber, while a cool rim light outlines the laptop, casting shadows. A sleek smartphone beside the laptop emits a gold halo of floating chat bubbles, a lamp glows nearby, and a dark walnut desk recedes into a charcoal wall with haze. Charcoal, matte black, brushed steel palette with a single warm gold accent conveys calm efficiency. 85mm f/1.8, shallow DOF keeps laptop and hands crisp while desk and background melt into creamy bokeh, highlighting brushed metal texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "On a walnut desk a matte‑black laptop with edges and a glowing screen sits in the upper 55% of the frame, a gold halo spilling from a sphere above the keyboard where tiny chat bubbles merge into one hub; hands hover over the keys, seen from behind at eye‑level, leaving the lower area calm and dark. Amber lamp on the right casts gentle shadows, while a left key light adds a rim glow. Foreground: black ceramic mug, closed notebook with silver pen, small leafy plant; background fades into a deep navy wall with bokeh. Palette of charcoal, deep navy, amber punctuated by gold accent, evoking calm relief. Shot with an 85mm lens at f/1.8, shallow depth of field keeps laptop and hands crisp, dust catches the glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ]
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "showcase",
+  "linkedin_topic": "aegis-pentest:proof",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Absolute outcome claim \"LEAD miss nahi hoti\" in Instagram draft.",
+      "Absolute outcome claim \"staff free rehta hai\" in Instagram draft.",
+      "Absolute outcome claim \"nothing is missed\" in Bluesky draft."
+    ],
+    "revised": {
+      "instagram": "**SHOP OWNERS, AAPKO PATA HAI KITNE CUSTOMERS RAAT KO CHOOT JATE HAIN?\n\n→ **WHATSAPP**, Instagram DM aur website par turant reply mil sakta hai.\n\n→ Walk-in customers se busy ho kar bhi **LEAD** miss hone ki sambhavna kam ho sakti hai.\n\n→ Raat ke baad bhi **ENQUIRY** capture ho sakti hai, staff ka time bacha sakta hai. 💬\n\nComment **CHATBOT** karo, checklist DM mein. Pay after approval.\n\n#SmallBusinessIndia #AI #Chatbot #FreelanceIndia #Freelancers",
+      "bluesky": "A customer messages at 11 pm asking for rates while you are busy with walk‑ins. An AI chatbot can answer instantly on WhatsApp, website and DMs, and helps capture enquiries so they’re less likely to be missed. DM CHATBOT if you want to talk about whether it fits your business. 💬"
+    }
+  },
+  "sources": [
+    {
+      "title": "WhatsApp Chatbot for Small Business India 2026: Full Guide NaviGo Tech Solutions",
+      "url": "https://navigotechsolutions.com/blog/whatsapp-chatbot-for-small-business-india-2026-full-guide",
+      "domain": "navigotechsolutions.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "WhatsApp AI Agent for Retail Shops in India Wogent",
+      "url": "https://web.wogent.in/whatsapp-ai-agent-for-retail-shops/",
+      "domain": "web.wogent.in",
+      "date": "2026-10-13",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+      "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+      "domain": "tbbn.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "WhatsApp Automation for Your Shop: Menu Bot, AI Replies, and Human Handover Explained MobiBix Blog",
+      "url": "https://mobibix.in/blog/whatsapp-automation-coexistence-shop-guide",
+      "domain": "mobibix.in",
+      "date": "2026-04-03",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Chatbot for Business: 2026 Cost Guide (India)",
+      "url": "https://larwell.com/blog/whatsapp-chatbot-for-business-2026-cost-setup-guide",
+      "domain": "larwell.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Never Miss a WhatsApp Lead: Cost of Slow Replies CoDude Blog",
+      "url": "https://codude.io/blog/never-miss-a-whatsapp-lead-cost-of-slow-replies",
+      "domain": "codude.io",
+      "date": "2026-08-14",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Ordering Statistics 2026: Restaurant Data",
+      "url": "https://www.duck-hub.com/blog/whatsapp-ordering-statistics",
+      "domain": "duck-hub.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "The State of Business Messaging Customer Engagement Report WhatsApp for Business",
+      "url": "https://whatsappbusiness.com/resources/resource-library/state-of-business-messaging/",
+      "domain": "whatsappbusiness.com",
+      "date": "2026-02-05",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "kept",
+        "ai_before": 75.0,
+        "ai_after": 70.0,
+        "reason": "kept the original: length 63 -> 78 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 9,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 353.0,
+        "reach_p50": 712.0,
+        "reach_p90": 1500.0,
+        "risk": "high",
+        "risk_issues": [
+          "{'category': 'Profanity/Vulgar Language', 'severity': 'high', 'description': 'The phrase \"RAAT KO CHOOT JATE HAIN\" conta",
+          "{'category': 'Language Exclusion', 'severity': 'medium', 'description': 'The entire copy is written in Hindi (with occas",
+          "{'category': 'Tone‑deafness', 'severity': 'low', 'description': 'The opening question frames customers as \"leaving\" at n"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 4.0,
+          "educational": 5.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 5.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 360,
+            "share": 3,
+            "like": 5,
+            "reply": 1
+          },
+          "engagement_rate": 0.0244,
+          "by_role": {
+            "public": {
+              "n": 9,
+              "avg_sentiment": 0.631,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.5
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.2
+          },
+          {
+            "title": "Add something actionable",
+            "lift_pct": 3.2
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 282.0,
+        "reach_p50": 565.0,
+        "reach_p90": 1166.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'medium', 'description': 'The content explicitly addresses only \"Founders, CEOs an",
+          "{'category': 'class', 'severity': 'low', 'description': 'By focusing on high‑level executives and agencies, the messagin",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'The copy assumes that senior executives are the primary"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 4.0,
+          "controversy": 1.0,
+          "emotional_intensity": 1.0,
+          "relatability": 2.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Long post",
+            "impact": "medium"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 375,
+            "share": 2,
+            "like": 1,
+            "reply": 1
+          },
+          "engagement_rate": 0.0106,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.585,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.4,
+        "breakout_probability": 0.0,
+        "reach_p10": 210.0,
+        "reach_p50": 436.0,
+        "reach_p90": 890.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 4.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 367,
+            "share": 1,
+            "like": 1
+          },
+          "engagement_rate": 0.0054,
+          "by_role": {
+            "public": {
+              "n": 2,
+              "avg_sentiment": 0.8,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "top3",
+          "p_beats_chosen": 0.97,
+          "lift_pct": 6.4,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "myth",
+          "p_beats_chosen": 0.97,
+          "lift_pct": 6.4,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace colloquial slang with neutral language, add a concrete chatbot example, and include multiple national hashtags (#FreelanceIndia #Freelancers #SmallBusinessIndia #AI #Chatbot).",
+      "linkedin: Rewrite to address all Indian small businesses, use a capital hook line, plain sentences, DM CTA, and focus on AI chatbot/lead‑gen/website services; remove unrelated security content.",
+      "bluesky: Remove the free checklist offer, keep CTA as a DM for a quick chat, add a concrete chatbot scenario, and ensure total length stays under 260 characters."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 10.4
+    }
+  },
+  "llm": {
+    "answered": [
+      "FAILED openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free (HTTP 400)",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "FAILED google:gemma-4-26b-a4b-it (ProviderDown)",
+      "FAILED google:gemini-3.8-flash (ProviderDown)",
+      "FAILED gemma: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "FAILED google:gemini-3.7-flash (ProviderDown)",
+      "FAILED gemini: all its models",
+      "google:gemma-4-26b-a4b-it"
+    ],
+    "failures": [
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "400",
+        "seconds": 0.2,
+        "error": "HTTP 400 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 4.5,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "ProviderDown",
+        "seconds": 244.6,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "ProviderDown",
+        "seconds": 244.4,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2614, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5223, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9303, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "ProviderDown",
+        "seconds": 243.4,
+        "error": "generativelanguage.googleapis.com unreachable: ReadTimeout"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "400",
+        "seconds": 0.1,
+        "error": "HTTP 400 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6255, Req"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "400",
+        "seconds": 0.1,
+        "error": "HTTP 400 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5572, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9727, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9776, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 122.3,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    ]
+  }
+}

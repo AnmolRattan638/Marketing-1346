@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "stage": "brand new under 100 followers",
   "followers": 8,
-  "summary": "Weakest area: reels have a 74% skip rate in the first 3 seconds, showing hooks aren’t stopping the scroll. The Instagram bio also mentions specific niches, Himachal region and a free site check, which violates the brand’s all‑India, non‑free‑offer policy.",
-  "guidance": "- Hook is critical: 74% skip in first 3 s → front‑load a clear, curiosity‑driving question or contrast.\n- Use proven hook styles: question (13 posts) and top‑3 (8 posts); rotate them to avoid fatigue.\n- Keep reels ≤15 s; place the hook in first 2 s (bold text or striking visual) and maintain steady watch time.\n- Favor carousel or image posts with desk‑glow or silhouette visuals (higher scores) for lead‑gen; test but don’t rely solely on myth‑bust carousel (only 2 data points).\n- Use feed as primary view source; add a simple CTA “DM for a quick check” and mention “pay after approval”.\n- Avoid niche, regional, or free‑offer language in copy and bio.",
+  "summary": "Bio targets Himachal hotels etc. and offers a free check, violating brand rules; needs generic India-wide focus and no free offers outside posts.",
+  "guidance": "- Use carousel format (best engagement) with bright‑desk or desk‑glow visuals.\n- Prioritize hook styles that performed well: question, top‑3, then myth‑bust. Rotate them.\n- Keep the first 3 seconds compelling; current reels drop 74% early.\n- Avoid pure video reels; if used, keep <15 s and start with a hook.\n- Phrase topics broadly (e.g., “any small business”) and never claim guarantees.\n- End with a clear DM call‑to‑action and “pay after approval”.",
   "instructions": {
-    "research": "Find three high‑engagement question or top‑3 hooks from Indian small‑business posts (non‑niche) and note their first‑3‑second visual/text elements.",
-    "analysis": "Compare skip rate and avg watch time of reels using question vs top‑3 hooks; identify which opening element reduces early drops.",
-    "writer": "Write a lead‑gen post with a question hook (e.g., “What if you’re losing local leads while answering the same 5 queries?”), include ‘pay after approval’, CTA to DM, and only national hashtags.",
-    "image": "Create a desk‑glow carousel (or single image) showing a simple lead‑sheet mockup with icons for Google Places, phone, email; keep text minimal and generic.",
-    "video": "Produce a 12‑second reel: first 2 s flashing ‘Missing Leads?’ + bold text, quick voiceover asking the same question, then a glimpse of the lead sheet; end with ‘DM for quick advice, pay after approval’."
+    "research": "Identify a universal repetitive‑question pain point for any Indian small business and draft a 2‑line example chat (clearly marked as example).",
+    "analysis": "Review last 12 chatbot posts: question hook got highest engagement, top‑3 close behind; carousel outperformed image. Choose question hook + carousel for today.",
+    "writer": "Write a short post from the developer’s perspective describing the example chat, how an AI chatbot can reduce repetitive queries, and invite DMs for honest advice; include “pay after approval”.",
+    "image": "Create a desk‑glow carousel slide showing a chat bubble UI with the example conversation; use bright colors and minimal text.",
+    "video": "If a video is used, make it ≤15 s, start with a striking hook (“Tired of answering the same 5 questions?”), then quickly show the chat UI, end with DM CTA."
   },
   "manual_tips": [
-    "Edit the Instagram bio to remove specific niches, Himachal reference, and the free site check; keep it generic about helping Indian small businesses with AI tools and lead generation.",
-    "Spend 15 minutes commenting on recent posts from diverse Indian small‑business pages (e.g., cafes, gyms, clinics) offering a brief, helpful tip on handling repetitive customer queries.",
-    "On LinkedIn, like and comment on at least five posts about small‑business growth or AI tools, using thoughtful insights to attract profile visits and DMs."
+    "Comment on at least 5 recent posts from small‑business owners using hashtags #SmallBusinessIndia #FreelanceIndia, adding genuine value.",
+    "Like and share relevant posts from local business pages to increase visibility.",
+    "Edit the Instagram bio to remove region‑specific and niche language and the free‑check offer; make it a generic statement about AI solutions for Indian businesses."
   ],
   "weak_signals": [
     {
@@ -25,12 +25,12 @@
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 74% of viewers in the first 3 seconds across 27 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 74% of viewers in the first 3 seconds across 28 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'lead_gen' earns 0% of what 'animated_ads' earns per person reached"
+      "detail": "by service, 'website' earns 0% of what 'animated_ads' earns per person reached"
     },
     {
       "id": "weak_hook_style",
@@ -41,11 +41,6 @@
       "id": "weak_format",
       "platform": "instagram",
       "detail": "by format, 'video' earns 0% of what 'carousel' earns per person reached"
-    },
-    {
-      "id": "zero_engagement_streak",
-      "platform": "bluesky",
-      "detail": "the last 3 settled posts got zero likes, comments, shares and saves"
     }
   ]
 }

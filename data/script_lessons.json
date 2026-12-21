@@ -80,20 +80,20 @@
   "rule": "the ask ... is not in offers_allowed; fix to use an allowed offer like ..."
  },
  "number-unbacked": {
-  "count": 135,
+  "count": 137,
   "rule": "Every digit must come from a cited fact; if no fact has the number, say it in words with no digit.",
   "recent": [
    {
-    "on": "2026-12-18",
-    "mistake": "fix: number(s) ['3'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
-   },
-   {
-    "on": "2026-12-19",
-    "mistake": "rehook: number(s) ['3'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
-   },
-   {
     "on": "2026-12-19",
     "mistake": "payoff: number(s) ['7'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+   },
+   {
+    "on": "2026-12-21",
+    "mistake": "fix: number(s) ['1', '2'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+   },
+   {
+    "on": "2026-12-21",
+    "mistake": "fix: number(s) ['3'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
    }
   ]
  },
@@ -116,11 +116,11 @@
   ]
  },
  "connectors": {
-  "count": 69,
+  "count": 70,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-20",
+    "on": "2026-12-21",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -470,11 +470,11 @@
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 29,
+  "count": 30,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
-    "on": "2026-12-20",
+    "on": "2026-12-21",
     "mistake": "pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; never just 'business owners'"
    }
   ]
@@ -1080,7 +1080,7 @@
   ]
  },
  "beats-exact": {
-  "count": 4,
+  "count": 5,
   "rule": "Return exactly the style's beats in order, including the last one.",
   "recent": [
    {
@@ -1088,7 +1088,7 @@
     "mistake": "beats must be exactly ['pain', 'poke', 'rehook', 'fix', 'payoff', 'cta'], got ['pain', 'poke', 'rehook', 'fix', 'payoff', 'cta', 'cta']"
    },
    {
-    "on": "2026-12-10",
+    "on": "2026-12-21",
     "mistake": "beats must be exactly ['pain', 'poke', 'rehook', 'fix', 'payoff', 'recap', 'cta'], got []"
    }
   ]
@@ -1132,20 +1132,20 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 385,
+  "count": 392,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
-    "on": "2026-12-19",
-    "mistake": "recap: sentences: 'Teesri cheez: enquiry form nahin, booking...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-21",
+    "mistake": "fix: sentences: 'Pehle WhatsApp Business App set karo,...' has 19 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-20",
-    "mistake": "fix: sentences: 'LocalSignal mera software hai, jo maine...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-21",
+    "mistake": "payoff: sentences: 'Ek WhatsApp chatbot roz lagbhag 80...' has 20 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-20",
-    "mistake": "payoff: sentences: 'Website par jana hai, signup karna...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-21",
+    "mistake": "recap: sentences: 'Toh aapke gym ki raat ki...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
@@ -1210,11 +1210,11 @@
   ]
  },
  "other:proof: no real proof is cited. Rewrite t": {
-  "count": 16,
+  "count": 17,
   "rule": "proof: no real proof is cited. Rewrite this beat around ONE real proof and put its id in `facts`. Use pN: Maine ek local gym ko Wh",
   "recent": [
    {
-    "on": "2026-12-18",
+    "on": "2026-12-21",
     "mistake": "poke: proof: no real proof is cited. Rewrite this beat around ONE real proof and put its id in `facts`. Use p1: Maine ek local gym ko WhatsApp par message kiya (29 June). Message deliver hua, lekin 23 November tak koi reply nahi aaya. (other ids: p2, p3, p4, p"
    }
   ]
@@ -1484,6 +1484,26 @@
    {
     "on": "2026-12-19",
     "mistake": "poke: clarity: write the month in full (October, November)"
+   }
+  ]
+ },
+ "other:repeats the rehook beat (same words: cha": {
+  "count": 1,
+  "rule": "repeats the rehook beat (same words: chatbot, karta, reply); the hook already said that, so this beat must add something NEW: a di",
+  "recent": [
+   {
+    "on": "2026-12-21",
+    "mistake": "fix: repeats the rehook beat (same words: chatbot, karta, reply); the hook already said that, so this beat must add something NEW: a different fact, the consequence, a number from the proof"
+   }
+  ]
+ },
+ "other:repeats the fix beat (same words: busine": {
+  "count": 1,
+  "rule": "repeats the fix beat (same words: busine, message, reply); the hook already said that, so this beat must add something NEW: a diff",
+  "recent": [
+   {
+    "on": "2026-12-21",
+    "mistake": "payoff: repeats the fix beat (same words: busine, message, reply); the hook already said that, so this beat must add something NEW: a different fact, the consequence, a number from the proof"
    }
   ]
  }

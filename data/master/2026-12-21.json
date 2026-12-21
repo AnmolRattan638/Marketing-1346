@@ -1,0 +1,208 @@
+{
+  "master_script": {
+    "style": "pain-poke-fix",
+    "hook": "Gym owners, aapko pata hai kitne customers raat ko chhoot jate hain?",
+    "hooks": [
+      {
+        "text": "Gym owners, aapko pata hai kitne customers raat ko chhoot jate hain?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Bohot kam business raat ke messages ka ye jawab dete hain…",
+        "score": 11.4,
+        "formula": "nobody"
+      },
+      {
+        "text": "Kaash mujhe raat ke WhatsApp messages ke liye ye pehle pata hota…",
+        "score": 11.3,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai, raat ko aane wale enquiries ka kya hota hai…",
+        "score": 11.3,
+        "formula": "noticed"
+      },
+      {
+        "text": "21 October ko ek cafe owner ne raat 11 baje message kiya, koi reply nahi aaya…",
+        "score": 10.9,
+        "formula": ""
+      },
+      {
+        "text": "Raat ko WhatsApp pe enquiry aati hai, aap reply karte hain, customer chala jata hai.",
+        "score": 7.8,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Gym owners, aapko pata hai kitne customers raat ko chhoot jate hain?",
+        "screen": "Missed night enquiries",
+        "visual": "Phone screen showing unread WhatsApp message at night",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "poke",
+        "line": "Gym ko message kiya. Reply nahi aaya. Aap theek kar sakte hain?",
+        "screen": "Gym ko message, reply missing",
+        "visual": "Phone screen showing sent message, no reply",
+        "emotion": "warm",
+        "steps": [
+          "Gym ko message kiya",
+          "Reply nahi aaya",
+          "Theek kar sakte hain"
+        ],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "rehook",
+        "line": "Par asli problem sirf speed nahi, poora enquiry record na hona hai…",
+        "screen": "Missing enquiry log",
+        "visual": "Empty spreadsheet beside WhatsApp chat",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "fix",
+        "line": "WhatsApp Business free hai, catalogue milta hai. AI chatbot lagao, turant reply aayega.",
+        "screen": "WhatsApp Business free, AI chatbot",
+        "visual": "WhatsApp Business settings with catalogue option",
+        "emotion": "warm",
+        "steps": [
+          "WhatsApp Business free",
+          "catalogue milta hai",
+          "AI chatbot lagao, turant reply"
+        ],
+        "facts": [
+          "f3"
+        ],
+        "example": false
+      },
+      {
+        "beat": "payoff",
+        "line": "WhatsApp chatbot roz 80 queries ka reply deta hai. 24x7 instant reply karta hai.",
+        "screen": "80 queries daily, instant 24x7 reply",
+        "visual": "Chatbot dashboard displaying 80 queries count",
+        "emotion": "warm",
+        "steps": [
+          "WhatsApp chatbot 80 queries",
+          "24x7 instant reply karta"
+        ],
+        "facts": [
+          "f1",
+          "f2"
+        ],
+        "example": false
+      },
+      {
+        "beat": "recap",
+        "line": "Raat ki enquiries ab miss nahi hoti. Har enquiry ek jagah record hoti hai.",
+        "screen": "Night enquiries saved, no missed bookings",
+        "visual": "Gym booking calendar with all slots filled",
+        "emotion": "warm",
+        "steps": [
+          "Raat ki enquiries miss nahi",
+          "Har enquiry record hoti"
+        ],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "cta",
+        "line": "Comment CHATBOT and I'll set you up personally.",
+        "screen": "Comment CHATBOT",
+        "visual": "Call‑to‑action button with the word CHATBOT",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [],
+        "example": false
+      }
+    ],
+    "cta": "Comment CHATBOT and I'll set you up personally.",
+    "linkedin_english": "If you run a gym, you lose customers after midnight... A WhatsApp chatbot can automatically answer about 80 price or timing queries per day, freeing staff to focus on walk‑in customers. Comment CHATBOT and I’ll send you a checklist to see if it fits your business.",
+    "marketing": {
+      "keyword": "CHATBOT",
+      "gets": "a one-page checklist: the 10 questions a WhatsApp reply bot should answer for your business, so you can see if it fits",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "A WhatsApp chatbot can automatically reply to about 80 price or timing queries per day, freeing staff to focus on walk‑in customers.",
+        "figure": "80",
+        "source": "navigotechsolutions.com",
+        "title": "WhatsApp Chatbot for Small Business India 2026: Full Guide NaviGo Tech Solutions",
+        "url": "https://navigotechsolutions.com/blog/whatsapp-chatbot-for-small-business-india-2026-full-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "An AI agent can answer price and stock questions 24 hours a day, 7 days a week.",
+        "figure": "24/7",
+        "source": "web.wogent.in",
+        "title": "WhatsApp AI Agent for Retail Shops in India Wogent",
+        "url": "https://web.wogent.in/whatsapp-ai-agent-for-retail-shops/",
+        "date": "2026-10-13",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The WhatsApp Business App, which is free, provides a product catalogue, quick replies, away messages and greeting messages on a single device.",
+        "figure": null,
+        "source": "tbbn.in",
+        "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+        "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "A keyword bot can instantly provide price information such as iPhone 15 screen replacement at ₹3,500, Samsung S23 at ₹2,800 and OnePlus at ₹2,200.",
+        "figure": null,
+        "source": "mobibix.in",
+        "title": "WhatsApp Automation for Your Shop: Menu Bot, AI Replies, and Human Handover Explained MobiBix Blog",
+        "url": "https://mobibix.in/blog/whatsapp-automation-coexistence-shop-guide",
+        "date": "2026-04-03",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The catalogue feature in the WhatsApp Business App turns a conversation into a storefront and eliminates the need for a separate rate list, saving hours each week.",
+        "figure": null,
+        "source": "tbbn.in",
+        "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+        "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A menu bot can present an interactive numbered menu (1 – Repair Status, 2 – Pricing, 3 – Drop Off, 4 – Talk to Human) so customers navigate like an IVR.",
+        "figure": null,
+        "source": "mobibix.in",
+        "title": "WhatsApp Automation for Your Shop: Menu Bot, AI Replies, and Human Handover Explained MobiBix Blog",
+        "url": "https://mobibix.in/blog/whatsapp-automation-coexistence-shop-guide",
+        "date": "2026-04-03",
+        "verdict": "verified",
+        "id": "f6"
+      }
+    ],
+    "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?",
+    "service": "chatbot",
+    "keyword": "CHATBOT",
+    "notes": [
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): poke: proof: no real proof is cited. Rewrite this beat around ONE real proof and put its id in `facts`. Use p1: Maine ek local gym ko WhatsApp par message kiya (29 June). "
+    ]
+  },
+  "service": "chatbot"
+}

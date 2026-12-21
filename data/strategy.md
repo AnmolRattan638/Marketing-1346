@@ -1,6 +1,6 @@
-- Hook is critical: 74% skip in first 3 s → front‑load a clear, curiosity‑driving question or contrast.
-- Use proven hook styles: question (13 posts) and top‑3 (8 posts); rotate them to avoid fatigue.
-- Keep reels ≤15 s; place the hook in first 2 s (bold text or striking visual) and maintain steady watch time.
-- Favor carousel or image posts with desk‑glow or silhouette visuals (higher scores) for lead‑gen; test but don’t rely solely on myth‑bust carousel (only 2 data points).
-- Use feed as primary view source; add a simple CTA “DM for a quick check” and mention “pay after approval”.
-- Avoid niche, regional, or free‑offer language in copy and bio.
+- Use carousel format (best engagement) with bright‑desk or desk‑glow visuals.
+- Prioritize hook styles that performed well: question, top‑3, then myth‑bust. Rotate them.
+- Keep the first 3 seconds compelling; current reels drop 74% early.
+- Avoid pure video reels; if used, keep <15 s and start with a hook.
+- Phrase topics broadly (e.g., “any small business”) and never claim guarantees.
+- End with a clear DM call‑to‑action and “pay after approval”.

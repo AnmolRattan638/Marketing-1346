@@ -9,20 +9,25 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 37,
-        "reach": 24,
-        "views": 37,
+        "impressions": 63,
+        "reach": 46,
+        "views": 63,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 1,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 77.4,
-        "avg_watch_s": 5.083,
+        "skip_rate": 81.1,
+        "avg_watch_s": 3.917,
         "duration_s": 36
       },
-      "matched": null
+      "matched": {
+        "date": "2026-12-20",
+        "service": "lead_gen",
+        "hook_style": "comparison",
+        "topic": "How to stop using your billable hours for lead research and start using them for actual client work."
+      }
     },
     {
       "platform": "instagram",
@@ -462,17 +467,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 32,
+        "impressions": 33,
         "reach": 22,
-        "views": 32,
+        "views": 33,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 82.1,
-        "avg_watch_s": 2.953,
+        "skip_rate": 79.3,
+        "avg_watch_s": 3.21,
         "duration_s": 29
       },
       "matched": null
@@ -1043,7 +1048,7 @@
         "impressions": 5,
         "reach": 2,
         "views": 5,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
@@ -4218,9 +4223,17 @@
         "linkedin": 101,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-21",
+      "followers": {
+        "instagram": 7,
+        "linkedin": 101,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-20T21:38:11+00:00"
+  "updated_at": "2026-12-21T05:42:53+00:00"
 }

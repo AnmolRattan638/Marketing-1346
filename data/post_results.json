@@ -4131,9 +4131,9 @@
         }
       },
       "latest": {
-        "impressions": 5,
-        "reach": 1,
-        "views": 5,
+        "impressions": 8,
+        "reach": 2,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4693,9 +4693,9 @@
         }
       },
       "latest": {
-        "impressions": 6,
+        "impressions": 7,
         "reach": 2,
-        "views": 6,
+        "views": 7,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4736,7 +4736,85 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    "2026-12-19|instagram": {
+      "date": "2026-12-19",
+      "platform": "instagram",
+      "service": "website",
+      "problem_id": "agencies-quoting-high-prices-with-compli",
+      "angle_type": "comparison",
+      "hook_style": "question",
+      "format": "carousel",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "silhouette",
+      "carousel_flavor": "question-hook",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-19T13:51:56.000Z",
+      "url": "https://www.instagram.com/p/DhIekp9DAER/",
+      "snap": {
+        "48h": {
+          "age_h": 49.6,
+          "source": "zernio",
+          "impressions": 5,
+          "reach": 1,
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 5,
+        "reach": 1,
+        "views": 5,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
+    },
+    "2026-12-19|bluesky": {
+      "date": "2026-12-19",
+      "platform": "bluesky",
+      "service": "website",
+      "problem_id": "agencies-quoting-high-prices-with-compli",
+      "angle_type": "comparison",
+      "hook_style": "question",
+      "format": "text",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "silhouette",
+      "carousel_flavor": "question-hook",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-19T13:51:50.814317+00:00",
+      "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3n4znqpqql22y",
+      "snap": {
+        "48h": {
+          "age_h": 49.6,
+          "source": "bluesky",
+          "likes": 1,
+          "comments": 1,
+          "shares": 0
+        }
+      },
+      "latest": {
+        "likes": 1,
+        "comments": 1,
+        "shares": 0
+      }
     }
   },
-  "updated_at": "2026-12-21T11:04:41+00:00"
+  "updated_at": "2026-12-21T15:26:11+00:00"
 }

@@ -2,6 +2,64 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18120986203832862",
+      "url": "https://www.instagram.com/reel/DhNM3ZzMBIn/",
+      "published_at": "2026-12-21T09:53:35.000Z",
+      "text": "GYM OWNERS, AAPKO PATA HAI KITNE CUSTOMERS RAAT KO CHHOOT JATE HAIN?\n\n→ Gym ko message kiya. Reply nahi aaya. Aap theek kar sakte hain?\n→ Par asli problem sirf ",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 6,
+        "reach": 5,
+        "views": 6,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 66.7,
+        "avg_watch_s": 5.012,
+        "duration_s": 34
+      },
+      "matched": {
+        "date": "2026-12-21",
+        "service": "chatbot",
+        "hook_style": "question",
+        "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?"
+      }
+    },
+    {
+      "platform": "linkedin",
+      "id": "urn:li:ugcPost:7540715928540315648",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540715928540315648/",
+      "published_at": "2026-12-21T09:52:57.828Z",
+      "text": "GYM OWNERS, AAPKO PATA HAI KITNE CUSTOMERS RAAT KO CHHOOT JATE HAIN?\n\n→ Gym ko message kiya. Reply nahi aaya. Aap theek kar sakte hain?\n→ Par asli problem sirf ",
+      "format": "text",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1,
+        "reach": 1,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-21",
+        "service": "chatbot",
+        "hook_style": "question",
+        "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?"
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18130208033298893",
       "url": "https://www.instagram.com/reel/DhJ4cmvJJOK/",
       "published_at": "2026-12-20T03:00:06.000Z",
@@ -9,17 +67,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 63,
-        "reach": 46,
-        "views": 63,
+        "impressions": 65,
+        "reach": 47,
+        "views": 65,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 1,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 81.1,
-        "avg_watch_s": 3.917,
+        "skip_rate": 81.5,
+        "avg_watch_s": 3.912,
         "duration_s": 36
       },
       "matched": {
@@ -96,9 +154,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 6,
+        "impressions": 7,
         "reach": 2,
-        "views": 6,
+        "views": 7,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -515,17 +573,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 55,
+        "impressions": 56,
         "reach": 49,
-        "views": 55,
+        "views": 56,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 2,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 82.4,
-        "avg_watch_s": 4.242,
+        "skip_rate": 80.8,
+        "avg_watch_s": 4.449,
         "duration_s": 32
       },
       "matched": null
@@ -857,9 +915,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 5,
-        "reach": 1,
-        "views": 5,
+        "impressions": 8,
+        "reach": 2,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3632,11 +3690,11 @@
   ],
   "accounts": {
     "instagram": {
-      "followers": 7,
+      "followers": 8,
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 101,
+      "followers": 103,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -3654,7 +3712,7 @@
     "linkedin": {
       "source": "zernio",
       "ok": true,
-      "note": "connected through Zernio but no posts found (LinkedIn only reports posts published through Zernio; the owner's own LinkedIn numbers are in the manual stats)"
+      "note": null
     },
     "bluesky": {
       "source": "bluesky",
@@ -4227,13 +4285,13 @@
     {
       "date": "2026-12-21",
       "followers": {
-        "instagram": 7,
-        "linkedin": 101,
+        "instagram": 8,
+        "linkedin": 103,
         "bluesky": 3
       }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-21T05:42:53+00:00"
+  "updated_at": "2026-12-21T15:26:09+00:00"
 }

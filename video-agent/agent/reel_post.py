@@ -119,6 +119,17 @@ def post_all(http, key: str, video: Path, caption: str, hook: str, ask: str, pla
     return out
 
 
+def needs_manual(res: dict | None) -> bool:
+    """True when the reel must still come to Telegram for you to post: posting is off, nothing was posted, the bots held it, it was a dry run, or any platform failed.
+    False when every connected platform took it (or it had already gone out earlier)."""
+    if not res:
+        return True
+    if res.get("all", "").startswith("skipped: this reel was already posted"):
+        return False
+    vals = list(res.values())
+    return not any(v.startswith("posted") for v in vals) or any(v.startswith("failed") for v in vals)
+
+
 def run(cfg: dict, video: Path, plan: dict, master: dict | None, service: str, worth: bool, send, log, http=None, state: Path = STATE) -> dict | None:
     s = settings(cfg)
     key = os.getenv("ZERNIO_API_KEY")
@@ -131,7 +142,7 @@ def run(cfg: dict, video: Path, plan: dict, master: dict | None, service: str, w
     mk = (master or {}).get("marketing") or {}
     ask = f"Comment {mk['keyword']} and I'll send it." if mk.get("keyword") else ""
     if not worth:
-        send("Reel NOT posted to the channels: the viewer bots did not pass it. It is above on Telegram if you want to post it yourself.")
+        send("Reel NOT posted to the channels: the viewer bots did not pass it. Sending it here so you can look at it and post it yourself if you want.")
         return {"all": "held: not worth posting"}
     if http is None:
         import requests as http
@@ -140,8 +151,8 @@ def run(cfg: dict, video: Path, plan: dict, master: dict | None, service: str, w
         res = post_all(http, key, video, caption, hook, ask, s["platforms"], run_key, state, dry=os.getenv("REEL_POST") == "dry")
     except Exception as e:
         log(f"reel posting failed: {e}")
-        send(f"Reel posting failed before anything went out: {str(e)[:200]}. The reel is above on Telegram.")
+        send(f"Reel posting failed before anything went out: {str(e)[:200]}. Sending the reel here to post yourself.")
         return None
     log(f"reel posting: {res}")
-    send("Reel posting:\n" + "\n".join(f"- {p}: {v}" for p, v in res.items()))
+    send("Reel posting:\n" + "\n".join(f"- {p}: {v}" for p, v in res.items()) + ("\nSome did not go out: the reel, script and caption follow here to post yourself." if needs_manual(res) else "\nAll posted. Nothing to do."))
     return res

@@ -45,4 +45,10 @@ real = json.loads((ROOT / "video-agent" / "config.json").read_text()); assert rp
 sent = []; os.environ["ZERNIO_API_KEY"] = "k"
 assert rp.run(real, video, {"scenes": [{"narration": "Hook line here."}]}, None, "website", False, sent.append, print, Http(["youtube"]), state) == {"all": "held: not worth posting"} and "NOT posted" in sent[0]
 os.environ.pop("ZERNIO_API_KEY"); assert rp.run(real, video, {}, None, "", True, sent.append, print) is None
+# Telegram only gets the reel when something went wrong
+nm = rp.needs_manual
+assert nm(None) and nm({}) and nm({"all": "held: not worth posting"}) and nm({"youtube": "skipped: not connected in Zernio"})
+assert nm({"instagram": "posted 1", "youtube": "failed: 400 no"}) and nm({"youtube": "dry run: would post x"})
+assert not nm({"instagram": "posted 1", "youtube": "posted 2", "bluesky": "skipped: not connected in Zernio"})
+assert not nm({"all": "skipped: this reel was already posted"})
 print("reel_post_test ok")

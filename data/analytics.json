@@ -2,6 +2,102 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "17984306832158697",
+      "url": "https://www.instagram.com/reel/DhPxKoKBuHM/",
+      "published_at": "2026-12-22T09:49:17.000Z",
+      "text": "MAINE APNE SALON KE LIYE 20‑SECOND AD BANAYA, 2 BOOKINGS MISS HUE?\n\n→ Maine ek restaurant ko 21 October ko WhatsApp kiya. Unka dinner rush tha. Lekin 23 Novembe",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1,
+        "reach": 1,
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 100,
+        "avg_watch_s": 2.52,
+        "duration_s": 36
+      },
+      "matched": null
+    },
+    {
+      "platform": "linkedin",
+      "id": "urn:li:ugcPost:7541077369936207872",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541077369936207872/",
+      "published_at": "2026-12-22T09:49:12.116Z",
+      "text": "MAINE APNE SALON KE LIYE 20‑SECOND AD BANAYA, 2 BOOKINGS MISS HUE?\n\n→ Maine ek restaurant ko 21 October ko WhatsApp kiya. Unka dinner rush tha. Lekin 23 Novembe",
+      "format": "video",
+      "source": "zernio",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18390064381225238",
+      "url": "https://www.instagram.com/stories/ardesignstech/4057422581989697563",
+      "published_at": "2026-12-22T01:21:24.000Z",
+      "text": "",
+      "format": "video",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 7,
+        "reach": 5,
+        "views": 7,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "17945100612401975",
+      "url": "https://www.instagram.com/reel/DhO28CBJaU_/",
+      "published_at": "2026-12-22T01:21:19.000Z",
+      "text": "EK SALON KI WEBSITE 3 SECOND SE ZYADA LOAD HOTI HAI, TO 53% VISITORS TURANT CHHOD DETE HAIN, AAPKO BHI LAGTA HAI?\n\n→ Teen cheezein website par grahak ko rokti h",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1461,
+        "reach": 1331,
+        "views": 1461,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0,
+        "saves": 3,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 78.2,
+        "avg_watch_s": 3.295,
+        "duration_s": 44
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
       "id": "18120986203832862",
       "url": "https://www.instagram.com/reel/DhNM3ZzMBIn/",
       "published_at": "2026-12-21T09:53:35.000Z",
@@ -9,17 +105,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 15,
-        "reach": 12,
-        "views": 15,
-        "likes": 2,
+        "impressions": 24,
+        "reach": 19,
+        "views": 24,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 73.3,
-        "avg_watch_s": 4.849,
+        "skip_rate": 82.6,
+        "avg_watch_s": 3.621,
         "duration_s": 34
       },
       "matched": {
@@ -38,9 +134,9 @@
       "format": "text",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
-        "reach": 2,
-        "views": null,
+        "impressions": 6,
+        "reach": 3,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -77,7 +173,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 81.8,
-        "avg_watch_s": 3.876,
+        "avg_watch_s": 3.785,
         "duration_s": 36
       },
       "matched": {
@@ -154,9 +250,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 10,
+        "impressions": 11,
         "reach": 5,
-        "views": 10,
+        "views": 11,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -246,7 +342,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 64.1,
-        "avg_watch_s": 5.283,
+        "avg_watch_s": 5.257,
         "duration_s": 32
       },
       "matched": null
@@ -328,7 +424,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 81.5,
-        "avg_watch_s": 3.376,
+        "avg_watch_s": 3.371,
         "duration_s": 30
       },
       "matched": null
@@ -621,17 +717,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 66,
+        "impressions": 67,
         "reach": 59,
-        "views": 66,
+        "views": 67,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 78.7,
-        "avg_watch_s": 2.886,
+        "skip_rate": 77.4,
+        "avg_watch_s": 3.089,
         "duration_s": 28
       },
       "matched": null
@@ -891,17 +987,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 143,
-        "reach": 123,
-        "views": 143,
+        "impressions": 145,
+        "reach": 124,
+        "views": 145,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 82.4,
-        "avg_watch_s": 2.831,
+        "skip_rate": 82,
+        "avg_watch_s": 2.884,
         "duration_s": 35
       },
       "matched": null
@@ -915,9 +1011,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 8,
+        "impressions": 9,
         "reach": 2,
-        "views": 8,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -1021,9 +1117,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 2,
-        "reach": 1,
-        "views": 2,
+        "impressions": 5,
+        "reach": 2,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3690,7 +3786,7 @@
   ],
   "accounts": {
     "instagram": {
-      "followers": 8,
+      "followers": 10,
       "username": "ardesignstech"
     },
     "linkedin": {
@@ -4293,7 +4389,7 @@
     {
       "date": "2026-12-22",
       "followers": {
-        "instagram": 8,
+        "instagram": 10,
         "linkedin": 103,
         "bluesky": 3
       }
@@ -4301,5 +4397,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-22T00:38:02+00:00"
+  "updated_at": "2026-12-22T14:03:29+00:00"
 }

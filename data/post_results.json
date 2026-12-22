@@ -1206,9 +1206,9 @@
         }
       },
       "latest": {
-        "impressions": 19,
+        "impressions": 22,
         "reach": 4,
-        "views": 19,
+        "views": 22,
         "likes": 0,
         "comments": 1,
         "shares": 0,
@@ -4615,9 +4615,9 @@
         }
       },
       "latest": {
-        "impressions": 3,
+        "impressions": 4,
         "reach": 1,
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4693,9 +4693,9 @@
         }
       },
       "latest": {
-        "impressions": 7,
-        "reach": 2,
-        "views": 7,
+        "impressions": 10,
+        "reach": 5,
+        "views": 10,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4771,9 +4771,9 @@
         }
       },
       "latest": {
-        "impressions": 5,
-        "reach": 1,
-        "views": 5,
+        "impressions": 8,
+        "reach": 4,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4816,5 +4816,5 @@
       }
     }
   },
-  "updated_at": "2026-12-21T15:26:11+00:00"
+  "updated_at": "2026-12-22T00:38:04+00:00"
 }

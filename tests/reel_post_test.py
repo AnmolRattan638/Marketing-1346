@@ -24,11 +24,11 @@ class Http:
 
 tmp = pathlib.Path(tempfile.mkdtemp()); video = tmp / "final.mp4"; video.write_bytes(b"x" * 10); state = tmp / "s.json"
 cap, hook, ask = "HOOK\n\n→ a\n\nComment WEBSITE likho #SmallBusinessIndia " * 2, "Cafe owners lose 3 customers every night to slow replies.", "Comment WEBSITE and I'll send it."
-http = Http(["instagram", "youtube", "linkedin", "bluesky", "tiktok"], fail={"linkedin"})
+http = Http(["instagram", "youtube", "linkedin", "bluesky", "tiktok"], fail={"threads"})
 res = rp.post_all(http, "k", video, cap, hook, ask, list(rp.DEFAULT), "d|1", state)
 assert http.puts == 1, "one upload, many posts"
 assert res["instagram"].startswith("posted") and res["youtube"].startswith("posted") and res["bluesky"].startswith("posted"), res
-assert res["linkedin"].startswith("failed") and res["facebook"].startswith("skipped") and res["threads"].startswith("skipped"), res
+assert "linkedin" not in res and res["facebook"].startswith("skipped") and res["threads"].startswith("skipped"), res
 assert "tiktok" not in res and all(b["mediaItems"] == [{"url": "https://pub/x.mp4", "type": "video"}] for b in http.posts)
 by = {b["platforms"][0]["platform"]: b for b in http.posts}
 assert len(by["bluesky"]["content"]) <= 300 and by["youtube"]["platforms"][0]["platformSpecificData"]["title"].startswith("Cafe owners")
@@ -39,7 +39,7 @@ assert rp.post_all(http, "k", video, cap, hook, ask, list(rp.DEFAULT), "d|1", st
 h2 = Http([]); assert set(rp.post_all(h2, "k", video, cap, hook, ask, ["youtube"], "d|2", state).values()) == {"skipped: not connected in Zernio"} and h2.puts == 0
 h3 = Http(["youtube"]); r3 = rp.post_all(h3, "k", video, cap, hook, ask, ["youtube"], "d|3", state, dry=True); assert h3.puts == 0 and not h3.posts and "dry run" in r3["youtube"]
 # switches
-assert rp.settings({}) is None and rp.settings({"reel_posting": {"enabled": True, "platforms": ["tiktok", "youtube"]}})["platforms"] == ["youtube"]
+assert rp.settings({}) is None and rp.settings({"reel_posting": {"enabled": True, "platforms": ["tiktok", "linkedin", "youtube"]}})["platforms"] == ["youtube"]
 real = json.loads((ROOT / "video-agent" / "config.json").read_text()); assert rp.settings(real) and "tiktok" not in rp.settings(real)["platforms"]
 # a reel the bots did not pass is held and says so; no key = silent no-op
 sent = []; os.environ["ZERNIO_API_KEY"] = "k"

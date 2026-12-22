@@ -1,10 +1,10 @@
 """Post the finished reel straight to every video channel that is connected in Zernio, instead of only sending it to Telegram.
 
-  config.json -> "reel_posting": {"enabled": true, "platforms": ["instagram", "youtube", "facebook", "linkedin", "threads", "bluesky"]}
+  config.json -> "reel_posting": {"enabled": true, "platforms": ["instagram", "youtube", "facebook", "threads", "bluesky"]}
 
 One upload to Zernio (presign, then PUT), then one post per platform, so a refusal on one never stops the others. Platforms that are not connected in Zernio are skipped, not failed.
 Only a reel the viewer bots passed (worth_posting) goes out; a weak one stays on Telegram for you to look at. A reel is never posted twice (state/posted_reels.json).
-TikTok is left out on purpose: it is banned in India. REEL_POST=dry prints what would be posted and sends nothing.
+TikTok (banned in India) and LinkedIn (its posts are the written showcase stories; a reel through Zernio fails there) are left out on purpose, even if listed. REEL_POST=dry prints what would be posted and sends nothing.
 """
 from __future__ import annotations
 
@@ -16,7 +16,8 @@ from pathlib import Path
 
 BASE = "https://zernio.com/api/v1"
 STATE = Path(__file__).resolve().parents[1] / "state" / "posted_reels.json"
-DEFAULT = ("instagram", "youtube", "facebook", "linkedin", "threads", "bluesky")
+DEFAULT = ("instagram", "youtube", "facebook", "threads", "bluesky")
+NEVER = ("tiktok", "linkedin")      # TikTok is banned in India; LinkedIn is a text-story channel here (src/linkedin_story.py), a reel posted there through Zernio fails
 LIMITS = {"bluesky": 300, "threads": 500}
 
 
@@ -31,7 +32,7 @@ def settings(cfg: dict) -> dict | None:
     c = (cfg or {}).get("reel_posting") or {}
     if not c.get("enabled") or os.getenv("REEL_POST") == "off":
         return None
-    return {"platforms": [p for p in (c.get("platforms") or DEFAULT) if p != "tiktok"]}
+    return {"platforms": [p for p in (c.get("platforms") or DEFAULT) if p not in NEVER]}
 
 
 def clip(text: str, n: int) -> str:

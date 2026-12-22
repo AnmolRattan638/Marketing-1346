@@ -1,6 +1,5 @@
-- Use carousel format (best engagement) with bright‑desk or desk‑glow visuals.
-- Prioritize hook styles that performed well: question, top‑3, then myth‑bust. Rotate them.
-- Keep the first 3 seconds compelling; current reels drop 74% early.
-- Avoid pure video reels; if used, keep <15 s and start with a hook.
-- Phrase topics broadly (e.g., “any small business”) and never claim guarantees.
-- End with a clear DM call‑to‑action and “pay after approval”.
+- Hook style to try next: **question** (1.26× median, n=15) or **contrast** (1.18×, n=7); rotate away from **top3** (0% of contrast per reach).
+- Avoid phrasing that sounds like a pitch: "cinematic-looking ads", "scroll-breaker", "invisible announcement" — these have been used recently and read like ads.
+- Keep posts as a developer showing real work: describe the problem (budget for video shoots, static images ignored) and how AI motion helps, without promising outcomes.
+- Format: carousels outperform video per reach; use **desk-glow** or **silhouette** image style.
+- Goal: earn a DM — end with "pay after approval" or "DM for a quick chat on fit".

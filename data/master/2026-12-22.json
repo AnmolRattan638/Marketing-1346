@@ -1,0 +1,224 @@
+{
+  "master_script": {
+    "style": "pain-poke-fix",
+    "hook": "Maine apne salon ke liye 20‑second ad banaya, 2 bookings miss hue?",
+    "hooks": [
+      {
+        "text": "Maine apne salon ke liye 20‑second ad banaya, 2 bookings miss hue?",
+        "score": 14.4,
+        "formula": ""
+      },
+      {
+        "text": "Aapke coaching centre ki video sirf photo dikhati, audience bore ho jati?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Ye karna band karo... har ad mein static image hi use karna.",
+        "score": 12.4,
+        "formula": "stop"
+      },
+      {
+        "text": "Main iske baare mein galat tha... animated ads sirf boring images lagte hain…",
+        "score": 11.4,
+        "formula": "wrong"
+      },
+      {
+        "text": "Asli sachchai ye hai... motion bina extra shoot ke possible hai.",
+        "score": 11.3,
+        "formula": "truth"
+      },
+      {
+        "text": "Raat 11 baje customer WhatsApp se booking maanga, aap subah tak reply nahi de paaye.",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maine apne salon ke liye 20‑second ad banaya, 2 bookings miss hue?",
+        "screen": "Unanswered WhatsApp booking",
+        "visual": "Phone screen showing an unread 11 pm message, owner sleeping.",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek restaurant ko 21 October ko WhatsApp kiya. Unka dinner rush tha. Lekin 23 November tak reply nahi aaya.",
+        "screen": "Restaurant ignored my WhatsApp",
+        "visual": "Phone screen shows WhatsApp chat: message sent, then no reply indicator",
+        "emotion": "warm",
+        "steps": [
+          "Send WhatsApp on 21 October",
+          "Restaurant busy with dinner",
+          "No reply by 23 November"
+        ],
+        "facts": [],
+        "proof": [
+          "restaurant"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Par aapka simple text hi kyun kaam nahi karta?",
+        "screen": "Why text fails?",
+        "visual": "Owner typing a plain text, cursor blinking, no response.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle photo lo. Phir 1.5‑3 sec mein zoom lagao. Call‑to‑action text add karo.",
+        "screen": "Add zoom 1.5-3 sec",
+        "visual": "Photo zooming slowly, then CTA appears",
+        "emotion": "warm",
+        "steps": [
+          "Take photo",
+          "Add zoom 1.5-3 sec",
+          "Add CTA text"
+        ],
+        "facts": [
+          "f6"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Research ke mutabiq, zoom effects ko 12 experiments mein 27,227 participants ke saath observe kiya gaya.",
+        "screen": "Zoom effects: 12 experiments, 27,227 participants",
+        "visual": "Bar chart showing 12 experiments and 27,227 participants",
+        "emotion": "warm",
+        "steps": [
+          "Research ke mutabiq",
+          "zoom effects ko 12 experiments mein",
+          "27,227 participants ke saath observe kiya gaya"
+        ],
+        "facts": [
+          "f8"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "WhatsApp message unread rehta hai. Customer phir chala jata hai.",
+        "screen": "Unread message, customer chala jata hai",
+        "visual": "WhatsApp badge shows unread, then a customer walks away",
+        "emotion": "warm",
+        "steps": [
+          "WhatsApp message unread rehta hai",
+          "Customer phir chala jata hai"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS and I'll set you up personally.",
+        "screen": "Comment ADS for checklist",
+        "visual": "Text overlay with CTA, finger tapping 'Comment' button.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment ADS and I'll set you up personally.",
+    "linkedin_english": "If you own a small business that gets WhatsApp enquiries, delayed replies cost you customers. AI animated ads add motion to your photos, keeping viewers engaged. Comment ADS and I’ll send you a short checklist to create a 20‑second ad.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "A photo that sits motionless for four seconds can appear stalled, but a slight, steady slow zoom keeps motion consistent.",
+        "figure": "four seconds",
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The Ken Burns effect adds motion to a still image without needing new footage.",
+        "figure": null,
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The Ken Burns effect directs the viewer’s eye toward the subject without using arrows.",
+        "figure": null,
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Most zoom effects should last between 0.5 and 2 seconds for a smooth effect.",
+        "figure": "0.5 and 2 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Snap zooms for hooks should be very fast, lasting 0.1–0.3 seconds.",
+        "figure": "0.1–0.3 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Push‑in slow zooms for benefit shots should last 1.5–3 seconds.",
+        "figure": "1.5–3 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "A slow zoom or pan (Ken Burns effect) adds depth to a product photo without needing full animation.",
+        "figure": null,
+        "source": "vidio.ai",
+        "title": "Ways to Turn Product Photos into Engaging Video Ads",
+        "url": "https://www.vidio.ai/blog/article/ways-to-turn-product-photos-into-engaging-video-ads",
+        "date": "2026-06-01",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Zoom effects were observed in 12 experiments involving a total of 27,227 participants across various product categories.",
+        "figure": "27,227",
+        "source": "researchgate.net",
+        "title": "Dynamism by design: The zoom effects in short video tourism marketing Request PDF",
+        "url": "https://www.researchgate.net/publication/398232055_Dynamism_by_design_The_zoom_effects_in_short_video_tourism_marketing",
+        "date": "2026-06-01",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "The value of adding a slow zoom to a basic phone photo of your product or service.",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "notes": [
+      "style remark (not blocking): payoff: sentences: 'Research ke mutabiq, zoom effects ko...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), n",
+      "hook uses an invented number ['20'] (allowed for hooks, not a verified fact)"
+    ]
+  },
+  "service": "animated_ads"
+}

@@ -80,25 +80,25 @@
   "rule": "the ask ... is not in offers_allowed; fix to use an allowed offer like ..."
  },
  "number-unbacked": {
-  "count": 137,
+  "count": 139,
   "rule": "Every digit must come from a cited fact; if no fact has the number, say it in words with no digit.",
   "recent": [
    {
-    "on": "2026-12-19",
-    "mistake": "payoff: number(s) ['7'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
-   },
-   {
-    "on": "2026-12-21",
-    "mistake": "fix: number(s) ['1', '2'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
-   },
-   {
     "on": "2026-12-21",
     "mistake": "fix: number(s) ['3'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+   },
+   {
+    "on": "2026-12-22",
+    "mistake": "payoff: number(s) ['27'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+   },
+   {
+    "on": "2026-12-22",
+    "mistake": "poke: number(s) ['30'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
    }
   ]
  },
  "abstract": {
-  "count": 51,
+  "count": 53,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -106,21 +106,21 @@
     "mistake": "poke: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-20",
-    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "on": "2026-12-22",
+    "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-20",
-    "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "on": "2026-12-22",
+    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 70,
+  "count": 71,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-21",
+    "on": "2026-12-22",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -144,7 +144,7 @@
   ]
  },
  "screen": {
-  "count": 50,
+  "count": 51,
   "rule": "`screen` text is a 2-6 word bold headline that works on mute; no full sentence.",
   "recent": [
    {
@@ -153,11 +153,11 @@
    },
    {
     "on": "2026-12-19",
-    "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 7)"
+    "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 6)"
    },
    {
-    "on": "2026-12-19",
-    "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 6)"
+    "on": "2026-12-22",
+    "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 7)"
    }
   ]
  },
@@ -178,13 +178,9 @@
   "rule": "CTA asks for keyword BLOG but offers setup step-by-step explanation instead of the one ask (honest advice on which questions your "
  },
  "other:script is only N words (min N); the reel": {
-  "count": 8,
+  "count": 9,
   "rule": "script is only N words (min N); the reel is too thin, add one concrete detail and its reason",
   "recent": [
-   {
-    "on": "2026-11-24",
-    "mistake": "poke: script is only 78 words (min 80); the reel is too thin, add one concrete detail and its reason"
-   },
    {
     "on": "2026-12-17",
     "mistake": "poke: script is only 76 words (min 80); the reel is too thin, add one concrete detail and its reason"
@@ -192,6 +188,10 @@
    {
     "on": "2026-12-19",
     "mistake": "poke: script is only 79 words (min 80); the reel is too thin, add one concrete detail and its reason"
+   },
+   {
+    "on": "2026-12-22",
+    "mistake": "poke: script is only 78 words (min 80); the reel is too thin, add one concrete detail and its reason"
    }
   ]
  },
@@ -470,11 +470,11 @@
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 30,
+  "count": 31,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
-    "on": "2026-12-21",
+    "on": "2026-12-22",
     "mistake": "pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; never just 'business owners'"
    }
   ]
@@ -588,11 +588,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 47,
+  "count": 48,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-19",
+    "on": "2026-12-22",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -1114,13 +1114,9 @@
   ]
  },
  "other:grammar: a number of seconds/minutes nee": {
-  "count": 6,
+  "count": 7,
   "rule": "grammar: a number of seconds/minutes needs ... or ... right after it: ...",
   "recent": [
-   {
-    "on": "2026-12-06",
-    "mistake": "fix: grammar: a number of seconds/minutes needs 'mein' or 'tak' right after it: \"15 sec m\""
-   },
    {
     "on": "2026-12-12",
     "mistake": "recap: grammar: a number of seconds/minutes needs 'mein' or 'tak' right after it: \"24 ghante k\""
@@ -1128,24 +1124,28 @@
    {
     "on": "2026-12-18",
     "mistake": "fix: grammar: a number of seconds/minutes needs 'mein' or 'tak' right after it: \"30 second a\""
+   },
+   {
+    "on": "2026-12-22",
+    "mistake": "fix: grammar: a number of seconds/minutes needs 'mein' or 'tak' right after it: \"3 sec s\""
    }
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 392,
+  "count": 400,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
-    "on": "2026-12-21",
-    "mistake": "fix: sentences: 'Pehle WhatsApp Business App set karo,...' has 19 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-22",
+    "mistake": "payoff: sentences: 'Research ke mutabiq, 27,227 participants ne...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-21",
-    "mistake": "payoff: sentences: 'Ek WhatsApp chatbot roz lagbhag 80...' has 20 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-22",
+    "mistake": "recap: sentences: 'Toh jab aapka WhatsApp message raat...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-21",
-    "mistake": "recap: sentences: 'Toh aapke gym ki raat ki...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-22",
+    "mistake": "poke: sentences: 'Maine restaurant ko 21 October ko...' has 15 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
@@ -1220,13 +1220,9 @@
   ]
  },
  "other:proof: cite a proof in ONE beat only; re": {
-  "count": 14,
+  "count": 15,
   "rule": "proof: cite a proof in ONE beat only; remove this proof and its id from `facts`",
   "recent": [
-   {
-    "on": "2026-12-08",
-    "mistake": "fix: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
-   },
    {
     "on": "2026-12-10",
     "mistake": "payoff: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
@@ -1234,6 +1230,10 @@
    {
     "on": "2026-12-19",
     "mistake": "poke: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
+   },
+   {
+    "on": "2026-12-22",
+    "mistake": "recap: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
    }
   ]
  },

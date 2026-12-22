@@ -1,31 +1,26 @@
 {
-  "date": "2026-12-21",
-  "stage": "brand new under 100 followers",
+  "date": "2026-12-22",
+  "stage": "brand new under 100 followers, building trust",
   "followers": 8,
-  "summary": "Bio targets Himachal hotels etc. and offers a free check, violating brand rules; needs generic India-wide focus and no free offers outside posts.",
-  "guidance": "- Use carousel format (best engagement) with bright‑desk or desk‑glow visuals.\n- Prioritize hook styles that performed well: question, top‑3, then myth‑bust. Rotate them.\n- Keep the first 3 seconds compelling; current reels drop 74% early.\n- Avoid pure video reels; if used, keep <15 s and start with a hook.\n- Phrase topics broadly (e.g., “any small business”) and never claim guarantees.\n- End with a clear DM call‑to‑action and “pay after approval”.",
+  "summary": "Instagram reels lose 75% of viewers in the first 3 seconds across 27 reels — the hook fails to stop the scroll. Bio violates brand rules: names niches (hotels, cafes, gyms, homestays), region (Himachal), promises 24-hr delivery, and offers a free site check outside website posts.",
+  "guidance": "- Hook style to try next: **question** (1.26× median, n=15) or **contrast** (1.18×, n=7); rotate away from **top3** (0% of contrast per reach).\n- Avoid phrasing that sounds like a pitch: \"cinematic-looking ads\", \"scroll-breaker\", \"invisible announcement\" — these have been used recently and read like ads.\n- Keep posts as a developer showing real work: describe the problem (budget for video shoots, static images ignored) and how AI motion helps, without promising outcomes.\n- Format: carousels outperform video per reach; use **desk-glow** or **silhouette** image style.\n- Goal: earn a DM — end with \"pay after approval\" or \"DM for a quick chat on fit\".",
   "instructions": {
-    "research": "Identify a universal repetitive‑question pain point for any Indian small business and draft a 2‑line example chat (clearly marked as example).",
-    "analysis": "Review last 12 chatbot posts: question hook got highest engagement, top‑3 close behind; carousel outperformed image. Choose question hook + carousel for today.",
-    "writer": "Write a short post from the developer’s perspective describing the example chat, how an AI chatbot can reduce repetitive queries, and invite DMs for honest advice; include “pay after approval”.",
-    "image": "Create a desk‑glow carousel slide showing a chat bubble UI with the example conversation; use bright colors and minimal text.",
-    "video": "If a video is used, make it ≤15 s, start with a striking hook (“Tired of answering the same 5 questions?”), then quickly show the chat UI, end with DM CTA."
+    "research": "Find 2-3 real examples of small Indian businesses (cafe, gym, D2C brand) using static images in ads; note the visual flatness vs. subtle motion (pan, zoom, text reveal).",
+    "analysis": "Compare the last 3 animated_ads posts (contrast, question, curiosity hooks) — which kept viewers past 3s? Use that retention pattern for today's hook.",
+    "writer": "Write a carousel (5-6 slides) opening with a question hook: \"Why does a static photo feel invisible while a 3-second motion loop makes thumbs pause?\" Show the problem (budget, time, skill) and the AI motion solution generically. End: \"Pay after approval. DM to see if it fits.\"",
+    "image": "Create 5-6 carousel frames in desk-glow style: split frames showing static vs. subtle motion (pan/zoom/text fade) on generic product/service photos. No logos, no business names.",
+    "video": "Skip video today — carousel format earns more per reach. If testing a reel later, front-load the motion difference in the first 1.5s with a side-by-side loop."
   },
   "manual_tips": [
-    "Comment on at least 5 recent posts from small‑business owners using hashtags #SmallBusinessIndia #FreelanceIndia, adding genuine value.",
-    "Like and share relevant posts from local business pages to increase visibility.",
-    "Edit the Instagram bio to remove region‑specific and niche language and the free‑check offer; make it a generic statement about AI solutions for Indian businesses."
+    "Update Instagram bio to: \"AI chatbots, animated ads, lead gen & websites for small businesses across India. Pay after approval. DM for a quick chat.\" Remove niches, region, timeframe, and free offer.",
+    "Comment thoughtfully on 5 posts from Indian small business owners (cafes, gyms, salons, D2C) discussing ad struggles or content creation — no pitching, just empathy or a relevant observation.",
+    "Reply to every story mention or comment on your own posts within 2 hours to signal activity to the algorithm."
   ],
   "weak_signals": [
     {
-      "id": "no_posts_seen",
-      "platform": "linkedin",
-      "detail": "connected through Zernio but no posts found (LinkedIn only reports posts published through Zernio; the owner's own LinkedIn numbers are in the manual stats)"
-    },
-    {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 74% of viewers in the first 3 seconds across 28 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 75% of viewers in the first 3 seconds across 27 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",

@@ -2,40 +2,16 @@
   "posts": [
     {
       "platform": "instagram",
-      "id": "17984306832158697",
-      "url": "https://www.instagram.com/reel/DhPxKoKBuHM/",
-      "published_at": "2026-12-22T09:49:17.000Z",
-      "text": "MAINE APNE SALON KE LIYE 20‑SECOND AD BANAYA, 2 BOOKINGS MISS HUE?\n\n→ Maine ek restaurant ko 21 October ko WhatsApp kiya. Unka dinner rush tha. Lekin 23 Novembe",
-      "format": "reel",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 1,
-        "reach": 1,
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": 100,
-        "avg_watch_s": 2.52,
-        "duration_s": 36
-      },
-      "matched": null
-    },
-    {
-      "platform": "linkedin",
-      "id": "urn:li:ugcPost:7541077369936207872",
-      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541077369936207872/",
-      "published_at": "2026-12-22T09:49:12.116Z",
-      "text": "MAINE APNE SALON KE LIYE 20‑SECOND AD BANAYA, 2 BOOKINGS MISS HUE?\n\n→ Maine ek restaurant ko 21 October ko WhatsApp kiya. Unka dinner rush tha. Lekin 23 Novembe",
+      "id": "18131525143919211",
+      "url": "https://www.instagram.com/stories/ardesignstech/4057802697668441074",
+      "published_at": "2026-12-22T13:56:38.000Z",
+      "text": "",
       "format": "video",
       "source": "zernio",
       "metrics": {
-        "impressions": null,
+        "impressions": 2,
         "reach": null,
-        "views": null,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -47,6 +23,83 @@
         "duration_s": null
       },
       "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18176114050469471",
+      "url": "https://www.instagram.com/reel/DhQNYVXJCGm/",
+      "published_at": "2026-12-22T13:56:33.000Z",
+      "text": "GYM OWNERS, AAPKO PATA HAI KITNE CUSTOMERS RAAT KO CHHOOT JATE HAIN?\n\n→ Gym ko message kiya. Reply nahi aaya. Aap theek kar sakte hain?\n→ Par asli problem sirf ",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 24,
+        "reach": 16,
+        "views": 24,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 64.7,
+        "avg_watch_s": 4.988,
+        "duration_s": 34
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "17984306832158697",
+      "url": "https://www.instagram.com/reel/DhPxKoKBuHM/",
+      "published_at": "2026-12-22T09:49:17.000Z",
+      "text": "MAINE APNE SALON KE LIYE 20‑SECOND AD BANAYA, 2 BOOKINGS MISS HUE?\n\n→ Maine ek restaurant ko 21 October ko WhatsApp kiya. Unka dinner rush tha. Lekin 23 Novembe",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 12,
+        "reach": 9,
+        "views": 12,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 70,
+        "avg_watch_s": 5.077,
+        "duration_s": 36
+      },
+      "matched": null
+    },
+    {
+      "platform": "linkedin",
+      "id": "urn:li:ugcPost:7541077369936207872",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541077369936207872/",
+      "published_at": "2026-12-22T09:49:12.116Z",
+      "text": "MAINE APNE SALON KE LIYE 20‑SECOND AD BANAYA, 2 BOOKINGS MISS HUE?\n\n→ Maine ek restaurant ko 21 October ko WhatsApp kiya. Unka dinner rush tha. Lekin 23 Novembe",
+      "format": "text",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 4,
+        "reach": 1,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": {
+        "date": "2026-12-22",
+        "service": "animated_ads",
+        "hook_style": "value",
+        "topic": "The value of adding a slow zoom to a basic phone photo of your product or service."
+      }
     },
     {
       "platform": "instagram",
@@ -81,17 +134,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 1461,
-        "reach": 1331,
-        "views": 1461,
+        "impressions": 1468,
+        "reach": 1339,
+        "views": 1468,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saves": 3,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 78.2,
-        "avg_watch_s": 3.295,
+        "skip_rate": 78.3,
+        "avg_watch_s": 3.285,
         "duration_s": 44
       },
       "matched": null
@@ -134,9 +187,9 @@
       "format": "text",
       "source": "zernio",
       "metrics": {
-        "impressions": 6,
-        "reach": 3,
-        "views": 2,
+        "impressions": 8,
+        "reach": 4,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -356,9 +409,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
-        "reach": 1,
-        "views": 4,
+        "impressions": 6,
+        "reach": 3,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -857,17 +910,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 103,
-        "reach": 98,
-        "views": 103,
+        "impressions": 106,
+        "reach": 99,
+        "views": 106,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 86.9,
-        "avg_watch_s": 1.956,
+        "skip_rate": 87,
+        "avg_watch_s": 1.961,
         "duration_s": 28
       },
       "matched": null
@@ -4397,5 +4450,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-22T14:03:29+00:00"
+  "updated_at": "2026-12-22T23:08:56+00:00"
 }

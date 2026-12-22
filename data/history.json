@@ -453,5 +453,12 @@
     "topic": "When your shop is full of walk-in customers, who answers the WhatsApp message asking for your rates?",
     "hook_style": "question",
     "status": "published"
+  },
+  {
+    "date": "2026-12-22",
+    "service": "animated_ads",
+    "topic": "The value of adding a slow zoom to a basic phone photo of your product or service.",
+    "hook_style": "value",
+    "status": "published"
   }
 ]

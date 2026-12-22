@@ -1,25 +1,25 @@
 {
   "platforms": {
     "instagram": {
-      "n": 47,
-      "spearman": 0.49,
+      "n": 48,
+      "spearman": 0.48,
       "p_value": 0.0,
       "score_spread": 13.4,
-      "llm_scored": 33,
+      "llm_scored": 34,
       "median_actual_reach": 3.0,
-      "median_predicted_reach": 695.0,
+      "median_predicted_reach": 696.0,
       "reach_ratio": 0.004,
       "verdict": "some signal"
     },
     "linkedin": {
       "n": 3,
-      "spearman": -1.0,
-      "p_value": 0.0,
+      "spearman": -0.87,
+      "p_value": 0.33,
       "score_spread": 0.3,
       "llm_scored": 0,
       "median_actual_reach": 57.0,
-      "median_predicted_reach": 584.0,
-      "reach_ratio": 0.098,
+      "median_predicted_reach": 523.0,
+      "reach_ratio": 0.109,
       "verdict": "too early"
     }
   },

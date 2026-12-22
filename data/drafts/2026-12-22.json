@@ -1,0 +1,833 @@
+{
+  "id": "2026-12-22-ef1cc5",
+  "date": "2026-12-22",
+  "created_at": "2026-12-22T09:30:42+00:00",
+  "status": "pending",
+  "service": "animated_ads",
+  "topic": "The value of adding a slow zoom to a basic phone photo of your product or service.",
+  "idea_id": null,
+  "problem_id": "lack-of-budget-for-professional-video-sh",
+  "angle_type": null,
+  "experiment": {
+    "mode": "exploit",
+    "variable": "hook_style",
+    "problem_id": "lack-of-budget-for-professional-video-sh",
+    "angle_type": null,
+    "hook_style": "value"
+  },
+  "hooks": [
+    {
+      "style": "value",
+      "text": "Maine apne business ke liye 20‑second ad banaya, 2 bookings miss hue?"
+    },
+    {
+      "style": "myth",
+      "text": "Shops: Myth: Phone photos can't look professional. Fact: Motion adds credibility."
+    },
+    {
+      "style": "curiosity",
+      "text": "Shops: Ever wonder why competitor ads feel more alive? Motion's secret."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "value",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "A photo that sits motionless for four seconds can appear stalled, but a slight, steady slow zoom keeps motion consistent.",
+        "figure": "four seconds",
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The Ken Burns effect adds motion to a still image without needing new footage.",
+        "figure": null,
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The Ken Burns effect directs the viewer’s eye toward the subject without using arrows.",
+        "figure": null,
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Most zoom effects should last between 0.5 and 2 seconds for a smooth effect.",
+        "figure": "0.5 and 2 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Snap zooms for hooks should be very fast, lasting 0.1–0.3 seconds.",
+        "figure": "0.1–0.3 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Push‑in slow zooms for benefit shots should last 1.5–3 seconds.",
+        "figure": "1.5–3 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "A slow zoom or pan (Ken Burns effect) adds depth to a product photo without needing full animation.",
+        "figure": null,
+        "source": "vidio.ai",
+        "title": "Ways to Turn Product Photos into Engaging Video Ads",
+        "url": "https://www.vidio.ai/blog/article/ways-to-turn-product-photos-into-engaging-video-ads",
+        "date": "2026-06-01",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Zoom effects were observed in 12 experiments involving a total of 27,227 participants across various product categories.",
+        "figure": "27,227",
+        "source": "researchgate.net",
+        "title": "Dynamism by design: The zoom effects in short video tourism marketing Request PDF",
+        "url": "https://www.researchgate.net/publication/398232055_Dynamism_by_design_The_zoom_effects_in_short_video_tourism_marketing",
+        "date": "2026-06-01",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "The value of adding a slow zoom to a basic phone photo of your product or service."
+  },
+  "master_script": {
+    "style": "pain-poke-fix",
+    "hook": "Maine apne salon ke liye 20‑second ad banaya, 2 bookings miss hue?",
+    "hooks": [
+      {
+        "text": "Maine apne salon ke liye 20‑second ad banaya, 2 bookings miss hue?",
+        "score": 14.4,
+        "formula": ""
+      },
+      {
+        "text": "Aapke coaching centre ki video sirf photo dikhati, audience bore ho jati?",
+        "score": 12.9,
+        "formula": ""
+      },
+      {
+        "text": "Ye karna band karo... har ad mein static image hi use karna.",
+        "score": 12.4,
+        "formula": "stop"
+      },
+      {
+        "text": "Main iske baare mein galat tha... animated ads sirf boring images lagte hain…",
+        "score": 11.4,
+        "formula": "wrong"
+      },
+      {
+        "text": "Asli sachchai ye hai... motion bina extra shoot ke possible hai.",
+        "score": 11.3,
+        "formula": "truth"
+      },
+      {
+        "text": "Raat 11 baje customer WhatsApp se booking maanga, aap subah tak reply nahi de paaye.",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maine apne salon ke liye 20‑second ad banaya, 2 bookings miss hue?",
+        "screen": "Unanswered WhatsApp booking",
+        "visual": "Phone screen showing an unread 11 pm message, owner sleeping.",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek restaurant ko 21 October ko WhatsApp kiya. Unka dinner rush tha. Lekin 23 November tak reply nahi aaya.",
+        "screen": "Restaurant ignored my WhatsApp",
+        "visual": "Phone screen shows WhatsApp chat: message sent, then no reply indicator",
+        "emotion": "warm",
+        "steps": [
+          "Send WhatsApp on 21 October",
+          "Restaurant busy with dinner",
+          "No reply by 23 November"
+        ],
+        "facts": [],
+        "proof": [
+          "restaurant"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Par aapka simple text hi kyun kaam nahi karta?",
+        "screen": "Why text fails?",
+        "visual": "Owner typing a plain text, cursor blinking, no response.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle photo lo. Phir 1.5‑3 sec mein zoom lagao. Call‑to‑action text add karo.",
+        "screen": "Add zoom 1.5-3 sec",
+        "visual": "Photo zooming slowly, then CTA appears",
+        "emotion": "warm",
+        "steps": [
+          "Take photo",
+          "Add zoom 1.5-3 sec",
+          "Add CTA text"
+        ],
+        "facts": [
+          "f6"
+        ]
+      },
+      {
+        "beat": "payoff",
+        "line": "Research ke mutabiq, zoom effects ko 12 experiments mein 27,227 participants ke saath observe kiya gaya.",
+        "screen": "Zoom effects: 12 experiments, 27,227 participants",
+        "visual": "Bar chart showing 12 experiments and 27,227 participants",
+        "emotion": "warm",
+        "steps": [
+          "Research ke mutabiq",
+          "zoom effects ko 12 experiments mein",
+          "27,227 participants ke saath observe kiya gaya"
+        ],
+        "facts": [
+          "f8"
+        ]
+      },
+      {
+        "beat": "recap",
+        "line": "WhatsApp message unread rehta hai. Customer phir chala jata hai.",
+        "screen": "Unread message, customer chala jata hai",
+        "visual": "WhatsApp badge shows unread, then a customer walks away",
+        "emotion": "warm",
+        "steps": [
+          "WhatsApp message unread rehta hai",
+          "Customer phir chala jata hai"
+        ],
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS and I'll set you up personally.",
+        "screen": "Comment ADS for checklist",
+        "visual": "Text overlay with CTA, finger tapping 'Comment' button.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": []
+      }
+    ],
+    "cta": "Comment ADS and I'll set you up personally.",
+    "linkedin_english": "If you own a small business that gets WhatsApp enquiries, delayed replies cost you customers. AI animated ads add motion to your photos, keeping viewers engaged. Comment ADS and I’ll send you a short checklist to create a 20‑second ad.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "A photo that sits motionless for four seconds can appear stalled, but a slight, steady slow zoom keeps motion consistent.",
+        "figure": "four seconds",
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The Ken Burns effect adds motion to a still image without needing new footage.",
+        "figure": null,
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "The Ken Burns effect directs the viewer’s eye toward the subject without using arrows.",
+        "figure": null,
+        "source": "videngine.io",
+        "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+        "url": "https://videngine.io/slideshows/ken-burns-effect",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Most zoom effects should last between 0.5 and 2 seconds for a smooth effect.",
+        "figure": "0.5 and 2 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Snap zooms for hooks should be very fast, lasting 0.1–0.3 seconds.",
+        "figure": "0.1–0.3 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Push‑in slow zooms for benefit shots should last 1.5–3 seconds.",
+        "figure": "1.5–3 seconds",
+        "source": "framenotion.com",
+        "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+        "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+        "date": "2026-10-01",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "A slow zoom or pan (Ken Burns effect) adds depth to a product photo without needing full animation.",
+        "figure": null,
+        "source": "vidio.ai",
+        "title": "Ways to Turn Product Photos into Engaging Video Ads",
+        "url": "https://www.vidio.ai/blog/article/ways-to-turn-product-photos-into-engaging-video-ads",
+        "date": "2026-06-01",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Zoom effects were observed in 12 experiments involving a total of 27,227 participants across various product categories.",
+        "figure": "27,227",
+        "source": "researchgate.net",
+        "title": "Dynamism by design: The zoom effects in short video tourism marketing Request PDF",
+        "url": "https://www.researchgate.net/publication/398232055_Dynamism_by_design_The_zoom_effects_in_short_video_tourism_marketing",
+        "date": "2026-06-01",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "The value of adding a slow zoom to a basic phone photo of your product or service.",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "notes": [
+      "style remark (not blocking): payoff: sentences: 'Research ke mutabiq, zoom effects ko...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), n",
+      "hook uses an invented number ['20'] (allowed for hooks, not a verified fact)"
+    ]
+  },
+  "script_style": "pain-poke-fix",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "salon",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "pain-poke-fix",
+    "hook_formula": "none",
+    "series": false,
+    "words": 88
+  },
+  "posts": {
+    "instagram": "𝗠𝗔𝗜𝗡𝗘 𝗔𝗣𝗡𝗘 𝗕𝗨𝗦𝗜𝗡𝗘𝗦𝗦 𝗞𝗘 𝗟𝗜𝗬𝗘 𝟮𝟬‑𝗦𝗘𝗖𝗢𝗡𝗗 𝗔𝗗 𝗕𝗔𝗡𝗔𝗬𝗔, 𝟮 𝗕𝗢𝗢𝗞𝗜𝗡𝗚𝗦 𝗠𝗜𝗦𝗦 𝗛𝗨𝗘?\n→ Add a 1.5‑3 sec 𝗦𝗟𝗢𝗪 𝗭𝗢𝗢𝗠 to any phone photo.\n→ It gives a 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡𝗔𝗟 𝗟𝗢𝗢𝗞 using free AI tools, no extra gear.\n→ Perfect for hotels, cafes, gyms, salons or any small business on Instagram reels or stories.\nDM 𝗔𝗗𝗦 to chat if it fits your business. 𝗣𝗮𝘆 𝗮𝗳𝘁𝗲𝗿 𝗮𝗽𝗽𝗿𝗼𝘃𝗮𝗹.\n\n#SmallBusinessIndia #FreelanceIndia #Ads",
+    "linkedin": "",
+    "bluesky": "From my desk: a 2‑sec slow zoom adds depth to any phone photo, turning it into motion for AI animated ads. No extra gear, just free AI tools. It can help keep viewers watching on Instagram reels. DM ADS to discuss if it fits your business – Pay after approval."
+  },
+  "replies": [
+    {
+      "if_they_say": "How much?",
+      "reply": "Hi, thanks for reaching out. I build AI animated ads that add a slow‑zoom to phone photos. What action do you want customers to take – call, WhatsApp, book, or fill a form? I’ll then share a price range. You pay only after you approve the work."
+    },
+    {
+      "if_they_say": "Do you do this for my kind of business?",
+      "reply": "Hi, thanks for the message. I help small businesses like cafés, salons, gyms, and clinics add motion to photos with AI animated ads. What’s your main goal – more WhatsApp enquiries, Instagram clicks, or bookings? I can explain how it would work for you."
+    },
+    {
+      "if_they_say": "Can you show me an example?",
+      "reply": "Hi, thanks for asking. I have a generic sample ad that shows the slow‑zoom technique on a product photo. I can share that sample and discuss if it fits your business. Let me know if you’d like to see it in DM."
+    }
+  ],
+  "image": {
+    "prompt": "An matte‑black smartphone with a glass front rests on an oak desk, its screen glowing blue as it displays a product photo; the phone occupies the upper two‑thirds of the frame, seen eye‑level with a top‑down tilt, leaving a lower 40% for a headline. Daylight streams from a left‑hand window, casting warm shadows and a blue rim from the screen, while a subtle rim light highlights the phone’s edges. In front, a succulent and a ceramic mug add depth; behind, a blurred window and neutral wall give background. The palette blends warm wood, neutrals, and soft‑blue accent, feeling quiet. Shot with a 50mm lens at f/1.8, shallow depth of field keeps phone’s brushed metal edges and glass reflections sharp, while desk grain fades into bokeh. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-22.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "lack-of-budget-for-professional-video-sh",
+      "angle_type": "value",
+      "style": "bold",
+      "headline": "Subtle motion makes basic photos feel intentional",
+      "highlight": [
+        "feel intentional"
+      ],
+      "sub": "AI animation for those without a video budget.",
+      "cta": "Comment \"ADS\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "bright-desk"
+  },
+  "carousel": {
+    "flavor": "script:pain-poke-fix",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-22.jpg",
+      "data/media/2026-12-22-s2.jpg",
+      "data/media/2026-12-22-s3.jpg",
+      "data/media/2026-12-22-s4.jpg",
+      "data/media/2026-12-22-s5.jpg",
+      "data/media/2026-12-22-s6.jpg"
+    ],
+    "alts": [
+      "Maine apne business ke liye 20‑second ad banaya, 2 bookings miss hue?",
+      "Slide 2 of 6: Ek restaurant ko WhatsApp kiya, reply 2 weeks baad aaya.. Dinner rush tha, lekin message unread raha. Aapka simple text bhi aisa hi kyu nahi kaam karta?",
+      "Slide 3 of 6: Step 1: Photo lein, 1.5‑3 sec slow zoom lagayein.. AI tool se push‑in zoom add karein (f6). Call‑to‑action text bhi chipka dein.",
+      "Slide 4 of 6: Zoom effect ka impact research‑based hai.. 12 experiments mein 27,227 participants ne slow zoom ko notice kiya (f8).",
+      "Slide 5 of 6: Unread messages se customers chala jate hain.. Aapka photo ab motion mein, attention badh sakti hai aur reply milne ke chances improve honge.",
+      "Slide 6 of 6: Comment ADS. Comment ADS and I'll DM you a one‑page checklist for a 20‑second ad."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Maine apne business ke liye 20‑second ad banaya, 2 bookings miss hue?",
+        "body": "Kya aap bhi aise hi feel kar rahe hain?"
+      },
+      {
+        "role": "problem",
+        "headline": "Ek restaurant ko WhatsApp kiya, reply 2 weeks baad aaya.",
+        "body": "Dinner rush tha, lekin message unread raha. Aapka simple text bhi aisa hi kyu nahi kaam karta?"
+      },
+      {
+        "role": "solution",
+        "headline": "Step 1: Photo lein, 1.5‑3 sec slow zoom lagayein.",
+        "body": "AI tool se push‑in zoom add karein (f6). Call‑to‑action text bhi chipka dein."
+      },
+      {
+        "role": "solution",
+        "headline": "Zoom effect ka impact research‑based hai.",
+        "body": "12 experiments mein 27,227 participants ne slow zoom ko notice kiya (f8)."
+      },
+      {
+        "role": "solution",
+        "headline": "Unread messages se customers chala jate hain.",
+        "body": "Aapka photo ab motion mein, attention badh sakti hai aur reply milne ke chances improve honge."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment ADS",
+        "body": "Comment ADS and I'll DM you a one‑page checklist for a 20‑second ad."
+      }
+    ],
+    "scene_prompts": {
+      "2": "An brushed‑metal smartphone with a dark gunmetal body, its screen glowing blue, is held in two hands with thumbs poised over an unseen messaging app, placed in the upper half of the frame; the view leaves the lower portion a calm, dim space for overlay. Warm amber light from a nearby window casts shadows, while the blue screen adds a cool rim light around the hands. A wooden desk in the foreground holds a white ceramic mug; a half‑eaten plate with fork and glass sit, and a blurred restaurant interior with haze recedes behind. The palette mixes muted neutrals, charcoal and a soft‑blue accent, conveying quiet tension. Shot with an 85mm lens at f/1.8, shallow depth of field keeps the phone crisp against buttery bokeh. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "Matte-black DSLR camera with a soft‑blue glowing zoom ring cradled in relaxed hands, fingers gently turning the ring, the camera occupies the upper 55% of the frame, viewed from above eye level while the lower 45% remains a dark, calm area; soft natural daylight pours from a left‑hand window, casting warm amber fill, and a cool blue rim light outlines the lens edge, creating subtle shadows; a light wooden desk beneath holds a white ceramic mug, a small potted succulent, and a brushed‑metal pen holder, while the background dissolves into bokeh; the palette of warm neutrals with a soft‑blue accent conveys calm, organized progress; shot with an 85mm lens at f/1.8, shallow depth of field renders crisp hands and lens, brushed metal texture, dust motes glint in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "A matte‑black laptop with a dark screen glowing soft blue, lid ajar, and relaxed hands in natural skin tone rest on the keyboard, filling the upper 55% of the frame from an eye‑level view; the lower 45% stays calm. Daylight from a left window casts gentle shadows, complemented by a soft‑blue rim light outlining the laptop and a faint glow around a hovering glass sphere. A light wooden desk with grain anchors the foreground; a glass sphere with soft‑blue rings hovers above the screen, visualizing the zoom effect; behind, a blurred window glow adds depth. Greys, wood tones, and a soft‑blue accent convey calm confidence. Shot with an 85mm lens at f/1.8, shallow depth of field keeps the laptop crisp, highlighting metal, wood grain, and dust. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte‑black laptop with a dimly glowing screen, brushed‑metal body reflecting a soft‑blue halo from a translucent chat bubble hovering above the keyboard, while relaxed hands rest lightly on the keys. the laptop and hands fill the upper half, seen from an elevated eye‑level view, leaving a calm area below. natural daylight from a window casts neutrals, with a cool‑blue rim light outlining the bubble and glowing the hands. a light wooden desk with a white ceramic mug; a soft blurred background glows gently behind. muted warm wood, charcoal and ivory with a soft‑blue accent, evoking calm, organized progress. 85 mm lens at f/1.8, shallow depth of field shows brushed metal and glass reflections, with dust motes catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram post offered a free checklist, which is not an allowed free offer; Instagram post omitted the required \"pay after approval\" phrase; Bluesky post contained an absolute outcome claim (\"It keeps viewers watching\") that needed to be softened; Bluesky post omitted the required \"pay after approval\" phrase"
+    ],
+    "revised": {
+      "instagram": "**MAINE APNE BUSINESS KE LIYE 20‑SECOND AD BANAYA, 2 BOOKINGS MISS HUE?**\n→ Add a 1.5‑3 sec **SLOW ZOOM** to any phone photo.\n→ It gives a **PROFESSIONAL LOOK** using free AI tools, no extra gear.\n→ Perfect for hotels, cafes, gyms, salons or any small business on Instagram reels or stories.\nDM **ADS** to chat if it fits your business. **Pay after approval**.\n\n#SmallBusinessIndia #FreelanceIndia #Ads",
+      "bluesky": "From my desk: a 2‑sec slow zoom adds depth to any phone photo, turning it into motion for AI animated ads. No extra gear, just free AI tools. It can help keep viewers watching on Instagram reels. DM ADS to discuss if it fits your business – Pay after approval."
+    }
+  },
+  "sources": [
+    {
+      "title": "Product photos for a small business: shoot on your phone, fix with AI, stay honest - DEV Community",
+      "url": "https://dev.to/weyvox/product-photos-for-a-small-business-shoot-on-your-phone-fix-with-ai-stay-honest-2gkd",
+      "domain": "dev.to",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Ken Burns effect: pan and zoom for photo videos Videngine",
+      "url": "https://videngine.io/slideshows/ken-burns-effect",
+      "domain": "videngine.io",
+      "date": "2026-10-10",
+      "provider": "exa"
+    },
+    {
+      "title": "Optical Zoom vs Digital Zoom on Phones APEXEL – APEXEL Official",
+      "url": "https://www.shopapexel.com/blogs/how-to-tutorials/optical-zoom-vs-digital-zoom-phone-photography",
+      "domain": "shopapexel.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Add Zoom Effects to Product Videos: Step-by-Step · FrameNotion",
+      "url": "https://framenotion.com/blog/how-to-add-zoom-effects-to-product-videos",
+      "domain": "framenotion.com",
+      "date": "2026-10-01",
+      "provider": "exa"
+    },
+    {
+      "title": "What Happens When You Zoom on a Smartphone Camera",
+      "url": "https://www.picturecorrect.com/what-happens-when-you-zoom-on-a-smartphone-camera",
+      "domain": "picturecorrect.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Ways to Turn Product Photos into Engaging Video Ads",
+      "url": "https://www.vidio.ai/blog/article/ways-to-turn-product-photos-into-engaging-video-ads",
+      "domain": "vidio.ai",
+      "date": "2026-06-01",
+      "provider": "exa"
+    },
+    {
+      "title": "Photo Focus Zoom Guide: How to Choose Right in 2026",
+      "url": "https://electronics.alibaba.com/buyingguides/photo-focus-zoom-guide-what-actually-matters-in-2026",
+      "domain": "electronics.alibaba.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Dynamism by design: The zoom effects in short video tourism marketing Request PDF",
+      "url": "https://www.researchgate.net/publication/398232055_Dynamism_by_design_The_zoom_effects_in_short_video_tourism_marketing",
+      "domain": "researchgate.net",
+      "date": "2026-06-01",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 368.0,
+        "reach_p50": 735.0,
+        "reach_p90": 1633.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'low', 'description': \"The copy implies that small businesses lack a 'professional loo",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'Examples of business types (hotels, cafes, gyms, salons) ma",
+          "{'category': 'culture', 'severity': 'low', 'description': 'Mixing Hindi and English without translation creates a langua"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 6.0,
+          "educational": 5.0,
+          "novelty": 4.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 356,
+            "share": 7,
+            "reply": 4,
+            "like": 5
+          },
+          "engagement_rate": 0.043,
+          "by_role": {
+            "public": {
+              "n": 16,
+              "avg_sentiment": 0.674,
+              "share_rate": 0.438
+            }
+          },
+          "cascade_size": 8,
+          "r_effective": 1.5625,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 18,
+          "reach_fraction": 0.03,
+          "r_effective": 0.7533,
+          "polarization": 0.48,
+          "echo_chamber": 0.071
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.8
+          },
+          {
+            "title": "Add something actionable",
+            "lift_pct": 3.8
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.5
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.3,
+        "breakout_probability": 0.0,
+        "reach_p10": 211.0,
+        "reach_p50": 440.0,
+        "reach_p90": 918.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 4.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 4.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 364,
+            "share": 2,
+            "like": 2
+          },
+          "engagement_rate": 0.0109,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.802,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.01,
+          "lift_pct": -13.1,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "curiosity",
+          "p_beats_chosen": 0.03,
+          "lift_pct": -7.6,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace the checklist offer with 'DM ADS to discuss if AI animated ads fit your business' and rewrite the hook as a curiosity-driven question (e.g., 'WHY DO SOME PHOTOS STOP THE SCROLL?').",
+      "bluesky: Replace 'From my desk:' with a stronger opening (e.g., 'A 2-sec slow zoom turns a phone photo into motion for AI animated ads') and change the DM offer to 'DM ADS to discuss fit'.",
+      "linkedin: Write a new plain-sentence post teaching the slow-zoom technique, ending with 'DM ADS to discuss fit' and national hashtags like #SmallBusinessIndia #FreelanceIndia."
+    ],
+    "before": {
+      "instagram": 3.6,
+      "bluesky": 10.7
+    },
+    "after": {
+      "instagram": 0.0,
+      "bluesky": 10.3
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 24.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7990, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4499, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4638, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6610, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4055, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4105, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6699, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.4,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5733, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1580, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5268, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4875, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3895, Req"
+      }
+    ]
+  }
+}

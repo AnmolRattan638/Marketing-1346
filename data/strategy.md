@@ -1,5 +1,4 @@
-- Hook style to try next: **question** (1.26× median, n=15) or **contrast** (1.18×, n=7); rotate away from **top3** (0% of contrast per reach).
-- Avoid phrasing that sounds like a pitch: "cinematic-looking ads", "scroll-breaker", "invisible announcement" — these have been used recently and read like ads.
-- Keep posts as a developer showing real work: describe the problem (budget for video shoots, static images ignored) and how AI motion helps, without promising outcomes.
-- Format: carousels outperform video per reach; use **desk-glow** or **silhouette** image style.
-- Goal: earn a DM — end with "pay after approval" or "DM for a quick chat on fit".
+- Rotate hook styles: use **question** (1.26x, n=15) or **top3** (1.25x, n=8) next; avoid **contrast** (overused 5/13 recent posts, only 1.18x).
+- Favour **carousels** (myth-bust 1.75x, self-test-signs 1.75x) and **images** (desk-glow 1.25x) over reels (retention-v2 0.83x).
+- Stop repeating "walk-in customers vs WhatsApp" and "price quoting" scenarios — used in 4+ recent posts.
+- Every post must read like a developer sharing real work, never an ad. No promises, no demos, no niche targeting.

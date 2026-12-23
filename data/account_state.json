@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-22",
-  "stage": "brand new under 100 followers, building trust",
-  "followers": 8,
-  "summary": "Instagram reels lose 75% of viewers in the first 3 seconds across 27 reels — the hook fails to stop the scroll. Bio violates brand rules: names niches (hotels, cafes, gyms, homestays), region (Himachal), promises 24-hr delivery, and offers a free site check outside website posts.",
-  "guidance": "- Hook style to try next: **question** (1.26× median, n=15) or **contrast** (1.18×, n=7); rotate away from **top3** (0% of contrast per reach).\n- Avoid phrasing that sounds like a pitch: \"cinematic-looking ads\", \"scroll-breaker\", \"invisible announcement\" — these have been used recently and read like ads.\n- Keep posts as a developer showing real work: describe the problem (budget for video shoots, static images ignored) and how AI motion helps, without promising outcomes.\n- Format: carousels outperform video per reach; use **desk-glow** or **silhouette** image style.\n- Goal: earn a DM — end with \"pay after approval\" or \"DM for a quick chat on fit\".",
+  "date": "2026-12-23",
+  "stage": "brand new under 100 followers",
+  "followers": 10,
+  "summary": "Reels lose 75% of viewers in first 3 seconds across 29 reels — hooks fail to stop scroll. Median engagement is 0 on Instagram and LinkedIn. Instagram bio violates brand rules: names specific niches (hotels, cafes, gyms, homestays), region (Himachal), promises 24hr delivery, and offers free site check in bio (only allowed in website posts).",
+  "guidance": "- Rotate hook styles: use **question** (1.26x, n=15) or **top3** (1.25x, n=8) next; avoid **contrast** (overused 5/13 recent posts, only 1.18x).\n- Favour **carousels** (myth-bust 1.75x, self-test-signs 1.75x) and **images** (desk-glow 1.25x) over reels (retention-v2 0.83x).\n- Stop repeating \"walk-in customers vs WhatsApp\" and \"price quoting\" scenarios — used in 4+ recent posts.\n- Every post must read like a developer sharing real work, never an ad. No promises, no demos, no niche targeting.",
   "instructions": {
-    "research": "Find 2-3 real examples of small Indian businesses (cafe, gym, D2C brand) using static images in ads; note the visual flatness vs. subtle motion (pan, zoom, text reveal).",
-    "analysis": "Compare the last 3 animated_ads posts (contrast, question, curiosity hooks) — which kept viewers past 3s? Use that retention pattern for today's hook.",
-    "writer": "Write a carousel (5-6 slides) opening with a question hook: \"Why does a static photo feel invisible while a 3-second motion loop makes thumbs pause?\" Show the problem (budget, time, skill) and the AI motion solution generically. End: \"Pay after approval. DM to see if it fits.\"",
-    "image": "Create 5-6 carousel frames in desk-glow style: split frames showing static vs. subtle motion (pan/zoom/text fade) on generic product/service photos. No logos, no business names.",
-    "video": "Skip video today — carousel format earns more per reach. If testing a reel later, front-load the motion difference in the first 1.5s with a side-by-side loop."
+    "research": "Find 3 real SEO blog writing pain points Indian small businesses mention in forums/Groups (e.g. 'no time to write', 'don't know keywords', 'content doesn't rank'). Quote exact phrases.",
+    "analysis": "Compare the 2 carousel posts that hit 1.75x (myth-bust, self-test-signs) — note their first slide hook, slide count, and CTA wording. Apply pattern to today's SEO topic.",
+    "writer": "Write a carousel post for SEO blog writing. Hook style: **question**. Slide 1: one relatable question any service business asks about content. Slides 2-4: 3 honest realities (no jargon). Final slide: pay-after-approval + DM for honest fit check. No niche examples, no region, no timeframes.",
+    "image": "Create 5-slide carousel using **desk-glow** style (1.25x, n=6). Slide 1: large question text on dark desk background with subtle code glow. Slides 2-4: one short bullet + tiny icon each. Slide 5: simple DM prompt. No logos, no client names, no 'demo' language.",
+    "video": "Skip reel today. Reel hooks fail at 3s (75% drop). If video needed later, test **retention-v2** structure with a **question** hook in first 1s, but only after carousel baseline improves."
   },
   "manual_tips": [
-    "Update Instagram bio to: \"AI chatbots, animated ads, lead gen & websites for small businesses across India. Pay after approval. DM for a quick chat.\" Remove niches, region, timeframe, and free offer.",
-    "Comment thoughtfully on 5 posts from Indian small business owners (cafes, gyms, salons, D2C) discussing ad struggles or content creation — no pitching, just empathy or a relevant observation.",
-    "Reply to every story mention or comment on your own posts within 2 hours to signal activity to the algorithm."
+    "Update Instagram bio to: 'Websites, AI chatbots, animated ads & lead sheets for small businesses across India. Pay after approval. DM for honest advice.' (Removes niche, region, timeframe, free offer.)",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing lead gen or content struggles — add value, don't pitch.",
+    "Reply to every story mention or tag today with a genuine question about their workflow (not a sales reply)."
   ],
   "weak_signals": [
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 75% of viewers in the first 3 seconds across 27 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 75% of viewers in the first 3 seconds across 29 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",

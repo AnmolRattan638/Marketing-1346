@@ -4131,9 +4131,9 @@
         }
       },
       "latest": {
-        "impressions": 9,
+        "impressions": 12,
         "reach": 2,
-        "views": 9,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4515,8 +4515,8 @@
         }
       },
       "latest": {
-        "impressions": 1,
-        "views": 1,
+        "impressions": 3,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4587,6 +4587,13 @@
       "snap": {
         "48h": {
           "age_h": 53.8,
+          "source": "bluesky",
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        "7d": {
+          "age_h": 174.8,
           "source": "bluesky",
           "likes": 0,
           "comments": 0,
@@ -4711,9 +4718,9 @@
         }
       },
       "latest": {
-        "impressions": 11,
-        "reach": 5,
-        "views": 11,
+        "impressions": 15,
+        "reach": 6,
+        "views": 15,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4789,9 +4796,9 @@
         }
       },
       "latest": {
-        "impressions": 8,
+        "impressions": 10,
         "reach": 4,
-        "views": 8,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4882,7 +4889,101 @@
         "avg_watch_s": 3.785,
         "duration_s": 36
       }
+    },
+    "2026-12-21|instagram": {
+      "date": "2026-12-21",
+      "platform": "instagram",
+      "service": "chatbot",
+      "problem_id": "inability-to-respond-during-peak-service",
+      "angle_type": "question",
+      "hook_style": "question",
+      "format": "reel",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "desk-glow",
+      "carousel_flavor": "script:pain-poke-fix",
+      "slides": 7,
+      "structure": "retention-v2",
+      "vertical": "gym",
+      "hook_formula": "none",
+      "published_at": "2026-12-21T09:53:35.000Z",
+      "url": "https://www.instagram.com/reel/DhNM3ZzMBIn/",
+      "snap": {
+        "48h": {
+          "age_h": 52.0,
+          "source": "zernio",
+          "impressions": 24,
+          "reach": 19,
+          "views": 24,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0,
+          "skip_rate": 82.6,
+          "avg_watch_s": 3.621,
+          "duration_s": 34
+        }
+      },
+      "latest": {
+        "impressions": 24,
+        "reach": 19,
+        "views": 24,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "skip_rate": 82.6,
+        "avg_watch_s": 3.621,
+        "duration_s": 34
+      }
+    },
+    "2026-12-21|linkedin": {
+      "date": "2026-12-21",
+      "platform": "linkedin",
+      "service": "chatbot",
+      "problem_id": "inability-to-respond-during-peak-service",
+      "angle_type": "question",
+      "hook_style": "question",
+      "format": "text",
+      "cta": "none",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "desk-glow",
+      "carousel_flavor": "script:pain-poke-fix",
+      "slides": 7,
+      "structure": "retention-v2",
+      "vertical": "gym",
+      "hook_formula": "none",
+      "published_at": "2026-12-21T09:52:57.828Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540715928540315648/",
+      "snap": {
+        "48h": {
+          "age_h": 52.0,
+          "source": "zernio",
+          "impressions": 8,
+          "reach": 4,
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 8,
+        "reach": 4,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
     }
   },
-  "updated_at": "2026-12-22T23:08:59+00:00"
+  "updated_at": "2026-12-23T13:51:09+00:00"
 }

@@ -33,17 +33,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 24,
-        "reach": 16,
-        "views": 24,
+        "impressions": 34,
+        "reach": 24,
+        "views": 34,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 64.7,
-        "avg_watch_s": 4.988,
+        "skip_rate": 61.5,
+        "avg_watch_s": 5.283,
         "duration_s": 34
       },
       "matched": null
@@ -57,17 +57,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 12,
+        "impressions": 13,
         "reach": 9,
-        "views": 12,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 70,
-        "avg_watch_s": 5.077,
+        "skip_rate": 63.6,
+        "avg_watch_s": 4.936,
         "duration_s": 36
       },
       "matched": null
@@ -134,17 +134,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 1468,
-        "reach": 1339,
-        "views": 1468,
+        "impressions": 1472,
+        "reach": 1341,
+        "views": 1472,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saves": 3,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 78.3,
-        "avg_watch_s": 3.285,
+        "skip_rate": 78.1,
+        "avg_watch_s": 3.29,
         "duration_s": 44
       },
       "matched": null
@@ -245,9 +245,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 8,
+        "impressions": 10,
         "reach": 4,
-        "views": 8,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -303,9 +303,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 11,
-        "reach": 5,
-        "views": 11,
+        "impressions": 15,
+        "reach": 6,
+        "views": 15,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -385,17 +385,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 139,
-        "reach": 135,
-        "views": 139,
-        "likes": 1,
+        "impressions": 142,
+        "reach": 136,
+        "views": 142,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 64.1,
-        "avg_watch_s": 5.257,
+        "skip_rate": 63.6,
+        "avg_watch_s": 5.309,
         "duration_s": 32
       },
       "matched": null
@@ -491,17 +491,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 17,
+        "impressions": 18,
         "reach": 11,
-        "views": 17,
+        "views": 18,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 69.2,
-        "avg_watch_s": 5.812,
+        "skip_rate": 64.3,
+        "avg_watch_s": 5.763,
         "duration_s": 28
       },
       "matched": null
@@ -592,9 +592,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 1,
+        "impressions": 3,
         "reach": null,
-        "views": 1,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -674,17 +674,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 33,
-        "reach": 22,
-        "views": 33,
-        "likes": 0,
+        "impressions": 35,
+        "reach": 23,
+        "views": 35,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 79.3,
-        "avg_watch_s": 3.21,
+        "skip_rate": 80,
+        "avg_watch_s": 3.909,
         "duration_s": 29
       },
       "matched": null
@@ -1043,14 +1043,14 @@
         "impressions": 145,
         "reach": 124,
         "views": 145,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
         "skip_rate": 82,
-        "avg_watch_s": 2.884,
+        "avg_watch_s": 2.903,
         "duration_s": 35
       },
       "matched": null
@@ -1064,9 +1064,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 9,
+        "impressions": 12,
         "reach": 2,
-        "views": 9,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -1146,17 +1146,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 15,
-        "reach": 9,
-        "views": 15,
+        "impressions": 16,
+        "reach": 10,
+        "views": 16,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 80,
-        "avg_watch_s": 7.926,
+        "skip_rate": 81.8,
+        "avg_watch_s": 7.524,
         "duration_s": 44
       },
       "matched": null
@@ -2569,17 +2569,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 110,
+        "impressions": 111,
         "reach": 98,
-        "views": 110,
+        "views": 111,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 64.4,
-        "avg_watch_s": 3.513,
+        "skip_rate": 63.8,
+        "avg_watch_s": 3.532,
         "duration_s": 65
       },
       "matched": {
@@ -3814,7 +3814,7 @@
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 103,
+      "followers": 105,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -4422,12 +4422,12 @@
       "date": "2026-12-23",
       "followers": {
         "instagram": 10,
-        "linkedin": 103,
+        "linkedin": 105,
         "bluesky": 3
       }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-23T06:03:06+00:00"
+  "updated_at": "2026-12-23T13:51:06+00:00"
 }

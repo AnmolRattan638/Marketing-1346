@@ -2,7 +2,7 @@
   "id": "2026-12-23-ec17e0",
   "date": "2026-12-23",
   "created_at": "2026-12-23T09:47:09+00:00",
-  "status": "pending",
+  "status": "published",
   "service": "seo_blogs",
   "topic": "Does the thought of spending hours staring at a blank screen feel like a waste of your billable time?",
   "idea_id": null,
@@ -975,5 +975,15 @@
         "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3672, Req"
       }
     ]
+  },
+  "results": {
+    "linkedin": {
+      "ok": true,
+      "detail": "buffer: sent to Buffer 6b2ba114d2c51bc38259e560 (due 2026-12-23T10:23:16.308Z)"
+    },
+    "bluesky": {
+      "ok": true,
+      "detail": "bluesky: paused in config/services.json, nothing was posted"
+    }
   }
 }

@@ -34,7 +34,7 @@
       "source": "zernio",
       "metrics": {
         "impressions": 34,
-        "reach": 24,
+        "reach": 25,
         "views": 34,
         "likes": 1,
         "comments": 0,
@@ -42,8 +42,8 @@
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 61.5,
-        "avg_watch_s": 5.283,
+        "skip_rate": 65.4,
+        "avg_watch_s": 5.146,
         "duration_s": 34
       },
       "matched": null
@@ -60,14 +60,14 @@
         "impressions": 13,
         "reach": 9,
         "views": 13,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
         "skip_rate": 63.6,
-        "avg_watch_s": 4.936,
+        "avg_watch_s": 7.33,
         "duration_s": 36
       },
       "matched": null
@@ -409,9 +409,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 6,
+        "impressions": 7,
         "reach": 3,
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -794,9 +794,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
-        "reach": 1,
-        "views": 4,
+        "impressions": 11,
+        "reach": 2,
+        "views": 11,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -934,9 +934,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 3,
+        "impressions": 4,
         "reach": 1,
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -1026,7 +1026,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 89.5,
-        "avg_watch_s": 2.66,
+        "avg_watch_s": 2.632,
         "duration_s": 35
       },
       "matched": null
@@ -4429,5 +4429,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-23T13:51:06+00:00"
+  "updated_at": "2026-12-23T22:58:18+00:00"
 }

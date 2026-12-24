@@ -467,5 +467,12 @@
     "topic": "Does the thought of spending hours staring at a blank screen feel like a waste of your billable time?",
     "hook_style": "question",
     "status": "published"
+  },
+  {
+    "date": "2026-12-24",
+    "service": "lead_gen",
+    "topic": "How to shift your morning from 3 hours of Google Maps searching to 10 minutes of pitching.",
+    "hook_style": "comparison",
+    "status": "published"
   }
 ]

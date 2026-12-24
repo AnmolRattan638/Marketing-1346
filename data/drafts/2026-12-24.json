@@ -1,0 +1,721 @@
+{
+  "id": "2026-12-24-bdc5a6",
+  "date": "2026-12-24",
+  "created_at": "2026-12-24T09:24:31+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "How to shift your morning from 3 hours of Google Maps searching to 10 minutes of pitching.",
+  "idea_id": null,
+  "problem_id": "manual-lead-searching-exhaustion",
+  "angle_type": "how_to",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "angle_type",
+    "problem_id": "manual-lead-searching-exhaustion",
+    "angle_type": "how_to",
+    "hook_style": "comparison"
+  },
+  "hooks": [
+    {
+      "style": "comparison",
+      "text": "Small businesses: Save hours, 3 hours Maps vs 10 minutes pitching?"
+    },
+    {
+      "style": "myth",
+      "text": "Small businesses: Myth: Endless Maps searches needed. Fact: Lists deliver leads instantly."
+    },
+    {
+      "style": "top3",
+      "text": "Small businesses: Top 3 ways to swap Maps hunting for inbox leads."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "comparison",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "A manual Google Maps search typically takes between 5 and 15 minutes per search.",
+        "figure": "5–15",
+        "source": "leadthur.com",
+        "title": "LeadThur vs. Manual Research: The Real Hours You're Burning LeadThur",
+        "url": "https://www.leadthur.com/blog/leadthur-vs-manual-research-the-real-hours-you-re-burning-finding-nigerian-business-contacts",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Creating a list of 50 qualified leads manually can require 2 to 4 hours of work before writing any pitches.",
+        "figure": "2–4",
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Automated scanning with B2BLeadFinder returns results in seconds, compared with hours for manual searches.",
+        "figure": null,
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "In India, about 60% of small businesses still do not have a website.",
+        "figure": "60%",
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "46% of all Google searches in India have local intent, prompting consumers to check Google Maps before visiting a physical business.",
+        "figure": "46%",
+        "source": "orbixellabs.in",
+        "title": "Google Business Profile Setup for Indian Small Businesses — 2026 Guide",
+        "url": "https://orbixellabs.in/blog/google-business-profile-india-guide-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Setting up a Google Business Profile takes about 30 minutes.",
+        "figure": "30",
+        "source": "orbixellabs.in",
+        "title": "Google Business Profile Setup for Indian Small Businesses — 2026 Guide",
+        "url": "https://orbixellabs.in/blog/google-business-profile-india-guide-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Web Sarathi lets you manage your Google Business Profile in about ten minutes each day.",
+        "figure": "ten",
+        "source": "websarathi.com",
+        "title": "Google Business Profile Management Software for India · Web Sarathi",
+        "url": "https://www.websarathi.com/google-business-profile-management-software",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "dropped": 1,
+    "topic": "How to shift your morning from 3 hours of Google Maps searching to 10 minutes of pitching."
+  },
+  "master_script": {
+    "style": "product-walkthrough",
+    "hook": "Kya aapko 50 local leads dhundhne mein 4 ghante lagte hain?",
+    "hooks": [
+      {
+        "text": "Kya aapko 50 local leads dhundhne mein 4 ghante lagte hain?",
+        "score": 14.4,
+        "formula": ""
+      },
+      {
+        "text": "Freelancer raat 11 baje Google Maps par local business dhundh raha hai.",
+        "score": 11.9,
+        "formula": ""
+      },
+      {
+        "text": "Freelancer ko 50 local leads dhundhne mein 2 se 4 ghante lag jaate hain.",
+        "score": 11.9,
+        "formula": ""
+      },
+      {
+        "text": "Kaash mujhe local leads dhundhne ka ye tareeka pehle pata hota…",
+        "score": 11.4,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai, local businesses Google pe kitni jaldi mil jaati hain…",
+        "score": 11.4,
+        "formula": "noticed"
+      },
+      {
+        "text": "Bohot kam log local leads is tarah dhundhte hain…",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aapko 50 local leads dhundhne mein 4 ghante lagte hain?",
+        "screen": "50 leads 2-4 ghante",
+        "visual": "Freelancer searching Google Places on laptop, clock ticking on wall",
+        "emotion": "empathetic",
+        "steps": null,
+        "facts": [
+          "f2"
+        ],
+        "example": null
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko local cafe ko WhatsApp kiya. 23 November tak koi reply nahi aaya.",
+        "screen": "21 October koi reply nahi",
+        "visual": "Blurred WhatsApp chat with cafe, message delivered but no reply",
+        "emotion": "urgent",
+        "steps": null,
+        "facts": [],
+        "example": null,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Kya ho agar aapko har din local businesses ki sheet mile? Kaise? Step by step batata hoon.",
+        "screen": "Har din sheet mile?",
+        "visual": "Excel sheet appearing on phone screen",
+        "emotion": "curious",
+        "steps": null,
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "fix",
+        "line": "LocalSignal mera software hai. Maine ise freelancers aur agencies ke liye banaya hai.",
+        "screen": "LocalSignal for freelancers",
+        "visual": "Developer showing software dashboard on laptop",
+        "emotion": "calm",
+        "steps": [
+          "Website par jayein",
+          "Signup karein",
+          "Apni profession aur client type likhein"
+        ],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "payoff",
+        "line": "Website par jayein. Signup karein. Profession aur client type likhein.",
+        "screen": "3 steps to start",
+        "visual": "Finger tapping website, signup form, typing profession",
+        "emotion": "calm",
+        "steps": [
+          "Website par jayein",
+          "Signup karein",
+          "client type likhein"
+        ],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "recap",
+        "line": "Har din Excel sheet milti hai. Isme naam, address, phone, website aur pitch angle hota hai. Social links bhi milte hain. Ye ghante bachata hai.",
+        "screen": "Har din Excel sheet",
+        "visual": "Excel sheet with business name, address, phone, website and pitch angle columns",
+        "emotion": "warm",
+        "steps": null,
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS and I'll set you up personally.",
+        "screen": "Comment LEADS",
+        "visual": "Text overlay with keyword and cursor",
+        "emotion": "excited",
+        "steps": null,
+        "facts": [],
+        "example": null
+      }
+    ],
+    "cta": "Comment LEADS and I'll set you up personally.",
+    "linkedin_english": "Finding local business leads manually takes hours. LocalSignal sends you a daily Excel sheet of pre-qualified businesses so you can pitch without cold-searching. Comment LEADS and I will set you up personally.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "A manual Google Maps search typically takes between 5 and 15 minutes per search.",
+        "figure": "5–15",
+        "source": "leadthur.com",
+        "title": "LeadThur vs. Manual Research: The Real Hours You're Burning LeadThur",
+        "url": "https://www.leadthur.com/blog/leadthur-vs-manual-research-the-real-hours-you-re-burning-finding-nigerian-business-contacts",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Creating a list of 50 qualified leads manually can require 2 to 4 hours of work before writing any pitches.",
+        "figure": "2–4",
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Automated scanning with B2BLeadFinder returns results in seconds, compared with hours for manual searches.",
+        "figure": null,
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "In India, about 60% of small businesses still do not have a website.",
+        "figure": "60%",
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "46% of all Google searches in India have local intent, prompting consumers to check Google Maps before visiting a physical business.",
+        "figure": "46%",
+        "source": "orbixellabs.in",
+        "title": "Google Business Profile Setup for Indian Small Businesses — 2026 Guide",
+        "url": "https://orbixellabs.in/blog/google-business-profile-india-guide-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Setting up a Google Business Profile takes about 30 minutes.",
+        "figure": "30",
+        "source": "orbixellabs.in",
+        "title": "Google Business Profile Setup for Indian Small Businesses — 2026 Guide",
+        "url": "https://orbixellabs.in/blog/google-business-profile-india-guide-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Web Sarathi lets you manage your Google Business Profile in about ten minutes each day.",
+        "figure": "ten",
+        "source": "websarathi.com",
+        "title": "Google Business Profile Management Software for India · Web Sarathi",
+        "url": "https://www.websarathi.com/google-business-profile-management-software",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "topic": "How to shift your morning from 3 hours of Google Maps searching to 10 minutes of pitching.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "notes": [
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; ne"
+    ]
+  },
+  "script_style": "product-walkthrough",
+  "structure": {
+    "structure": "rehook-only",
+    "vertical": "none",
+    "context_first": false,
+    "rehook": true,
+    "open_loops": 1,
+    "style": "product-walkthrough",
+    "hook_formula": "none",
+    "series": false,
+    "words": 100
+  },
+  "posts": {
+    "instagram": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦 & 𝗔𝗚𝗘𝗡𝗖𝗜𝗘𝗦: 𝗠𝗔𝗣 𝗦𝗘𝗔𝗥𝗖𝗛 𝗞𝗢 𝗚𝗛𝗔𝗡𝗧𝗘 𝗟𝗔𝗚 𝗦𝗔𝗞𝗧𝗘 𝗛𝗔𝗜𝗡; 𝗥𝗘𝗔𝗗𝗬 𝗦𝗛𝗘𝗘𝗧 𝗠𝗜𝗡𝗨𝗧𝗘𝗦 𝗠𝗘𝗜𝗡\n\n→ Manual Google Maps hunting can waste billable time.\n→ Example: a bakery in Delhi, a clinic in Mumbai.\n→ LocalSignal – meri khud ki tool – daily Excel sheet with business name, address, phone, website, reviews and a pitch angle.\n→ Use it by visiting the website, signing up, and entering your profession and client type.\nComment 𝗟𝗘𝗔𝗗𝗦 aur main DM mein checklist bhejunga. Pay after approval.\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "",
+    "bluesky": "Freelancers & agencies: cut down the hours you spend on Google Maps. Visit the website, sign up, enter your profession and client type, and LocalSignal will email a daily Excel sheet with name, address, phone, website, reviews and a pitch angle. Comment LEADS for the checklist. Pay after approval."
+  },
+  "replies": [
+    {
+      "if_they_say": "How much?",
+      "reply": "Hi, thanks for messaging. I help freelancers and agencies get a daily sheet of local businesses to pitch, whatever you sell. For lead gen I don't list a price here. What do you want your clients to do-call, WhatsApp, or fill a form? DM me and I'll explain the scope."
+    },
+    {
+      "if_they_say": "Do you do this for my kind of business?",
+      "reply": "Hi, thanks for asking. LocalSignal is for any freelancer or agency selling to local businesses-marketing, design, video, SEO, ads, web, software, photography, accounting, consulting, coaching, anything. What do you sell and who is your ideal local client?"
+    },
+    {
+      "if_they_say": "What's in the sheet?",
+      "reply": "Hi, thanks for messaging. Each row has a local business found on Google Places: name, address, phone number, website if it has one, and a pitch angle from its website. It's ready to use for outreach. What service do you offer to local businesses?"
+    }
+  ],
+  "image": {
+    "prompt": "a brushed‑silver laptop with a black chassis and a deep‑blue screen displaying a clean lead spreadsheet over a ghostly map overlay with pin icons fading into the rows, the laptop occupies the upper two thirds, shot from a slight high angle, leaving a calm uncluttered lower forty percent for headline, warm left key light at 5600K washes the desk while a cool right rim light outlines the laptop with deep‑blue glow, foreground a white desk with a ceramic mug, background a blurred wall, palette of cool gray, white, brushed silver with deep‑blue accent, feeling focused, efficient, calm, captured with an 85mm lens at f/1.8, depth of field keeps the laptop razor‑sharp and the background creamy bokeh, highlighting brushed‑metal texture, glass reflections and dust motes. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-24.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "how_to",
+      "style": "bold",
+      "headline": "Trade 3 hours of Maps for 10 minutes pitching",
+      "highlight": [
+        "10 minutes pitching"
+      ],
+      "sub": "Stop wasting billable hours on manual lead vetting.",
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "silhouette"
+  },
+  "carousel": null,
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram post missing required coverage: product name LocalSignal, website, sign-up, profession, client type",
+      "Instagram post missing mention of agencies (only freelancers)",
+      "Instagram post contains absolute claim about reducing billable time; should be softened",
+      "Bluesky post missing required coverage: website, sign-up, profession, client type",
+      "Bluesky post missing mention of agencies (only freelancers)",
+      "Bluesky post contains absolute claim about stopping hours spent; should be softened"
+    ],
+    "revised": {
+      "instagram": "**FREELANCERS & AGENCIES: MAP SEARCH KO GHANTE LAG SAKTE HAIN; READY SHEET MINUTES MEIN**\n\n→ Manual Google Maps hunting can waste billable time.\n→ Example: a bakery in Delhi, a clinic in Mumbai.\n→ LocalSignal – meri khud ki tool – daily Excel sheet with business name, address, phone, website, reviews and a pitch angle.\n→ Use it by visiting the website, signing up, and entering your profession and client type.\nComment **LEADS** aur main DM mein checklist bhejunga. Pay after approval.\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "Freelancers & agencies: cut down the hours you spend on Google Maps. Visit the website, sign up, enter your profession and client type, and LocalSignal will email a daily Excel sheet with name, address, phone, website, reviews and a pitch angle. Comment LEADS for the checklist. Pay after approval."
+    }
+  },
+  "sources": [
+    {
+      "title": "Google Business Profile Management Software for India · Web Sarathi",
+      "url": "https://www.websarathi.com/google-business-profile-management-software",
+      "domain": "websarathi.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+      "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+      "domain": "b2bleadfinder.io",
+      "date": "2026-01-15",
+      "provider": "exa"
+    },
+    {
+      "title": "Google Business Profile Setup for Indian Small Businesses — 2026 Guide",
+      "url": "https://orbixellabs.in/blog/google-business-profile-india-guide-2026",
+      "domain": "orbixellabs.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Find Local Clients as a Freelancer: A Practical Guide",
+      "url": "https://buildverse.dev/guides/freelancer-find-clients-locally/",
+      "domain": "buildverse.dev",
+      "date": "2026-11-12",
+      "provider": "exa"
+    },
+    {
+      "title": "How to Get Your Business on Google Maps and Local Search in India (2026 Guide) Raaxo Technologies",
+      "url": "https://www.raaxotechnologies.com/blog/get-business-google-maps-india-2026",
+      "domain": "raaxotechnologies.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Google Maps Lead Generation for Agencies 2026 B2BLeadFinder",
+      "url": "https://b2bleadfinder.io/blog/google-maps-lead-generation-for-agencies-2026",
+      "domain": "b2bleadfinder.io",
+      "date": "2026-07-03",
+      "provider": "exa"
+    },
+    {
+      "title": "LeadThur vs. Manual Research: The Real Hours You're Burning LeadThur",
+      "url": "https://www.leadthur.com/blog/leadthur-vs-manual-research-the-real-hours-you-re-burning-finding-nigerian-business-contacts",
+      "domain": "leadthur.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "I Stopped Spending 2 Hours on Research Every Morning Revenue Velocity Lab",
+      "url": "https://optif.ai/media/articles/stopped-spending-2-hours-research/",
+      "domain": "optif.ai",
+      "date": "2026-03-19",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 10,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 6.8,
+        "breakout_probability": 0.0,
+        "reach_p10": 388.0,
+        "reach_p50": 779.0,
+        "reach_p90": 1698.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'language_exclusion', 'severity': 'low', 'description': 'The copy mixes Hindi and English (code‑switching)."
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 5.0,
+          "educational": 6.0,
+          "novelty": 3.0,
+          "controversy": 1.0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 360,
+            "share": 3,
+            "reply": 3,
+            "like": 3
+          },
+          "engagement_rate": 0.0244,
+          "by_role": {
+            "public": {
+              "n": 9,
+              "avg_sentiment": 0.574,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 3.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 4.3
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 4.0
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.8
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 212.0,
+        "reach_p50": 440.0,
+        "reach_p90": 927.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'class', 'severity': 'low', 'description': 'The marketing message targets freelancers and agencies, which a",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The copy explicitly addresses only \"Freelancers & agencies,",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'The phrase \"cut down the hours you spend on Google Maps"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 3.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 376,
+            "share": 2,
+            "like": 1,
+            "dislike": 1
+          },
+          "engagement_rate": 0.0105,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.388,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.11,
+          "lift_pct": -1.8,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "top3",
+          "p_beats_chosen": 0.11,
+          "lift_pct": -0.8,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "Instagram: Change the second arrow line to \"Manual Google Maps searching reduces your billable time.\" Add a concrete example arrow line, e.g., \"→ Example: a bakery in Delhi, a clinic in Mumbai.\"",
+      "LinkedIn: Write a plain‑sentence post describing the daily Excel sheet, the pay‑after‑approval offer and a DM call‑to‑action, avoiding ads and absolute claims.",
+      "Bluesky: Rephrase the hook to avoid absolute claims (e.g., \"FREELANCERS: Save mornings by cutting Google Maps searches\"), keep the DM line unchanged, and shorten the text to ≤260 characters as in the revised version."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 5.3
+    },
+    "after": {
+      "instagram": 6.8,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "FAILED openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free (HTTP 404)",
+      "groq.com:openai/gpt-oss-120b",
+      "google:gemma-4-31b-it",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)"
+    ],
+    "failures": [
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.3,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8521, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8350, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8271, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.2,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 12.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3884, Req"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.1,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10402, please reduce your message size and try again. Need more tokens? Upgra"
+      }
+    ]
+  }
+}

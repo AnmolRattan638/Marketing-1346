@@ -81,8 +81,8 @@
       "format": "text",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
-        "reach": 1,
+        "impressions": 5,
+        "reach": 2,
         "views": 2,
         "likes": 0,
         "comments": 0,
@@ -187,8 +187,8 @@
       "format": "text",
       "source": "zernio",
       "metrics": {
-        "impressions": 8,
-        "reach": 4,
+        "impressions": 9,
+        "reach": 5,
         "views": 3,
         "likes": 0,
         "comments": 0,
@@ -245,9 +245,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 10,
+        "impressions": 11,
         "reach": 4,
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3750,35 +3750,6 @@
       }
     },
     {
-      "platform": "instagram",
-      "id": "18000709817973261",
-      "url": "https://www.instagram.com/p/De37GRWjXP8/",
-      "published_at": "2026-10-24T10:31:19.000Z",
-      "text": "𝗧𝗢𝗣 𝟯 𝗥𝗘𝗔𝗦𝗢𝗡𝗦 𝗔 𝗖𝗨𝗦𝗧𝗢𝗠 𝗗𝗢𝗠𝗔𝗜𝗡 𝗖𝗔𝗡 𝗢𝗨𝗧𝗣𝗘𝗥𝗙𝗢𝗥𝗠 𝗔𝗡 𝗜𝗡𝗦𝗧𝗔𝗚𝗥𝗔𝗠 𝗕𝗜𝗢 𝗟𝗜𝗡𝗞.\n→ Instagram bio link kabhi break ho sakta hai, apna 𝗗𝗢𝗠𝗔𝗜𝗡 nahi.\n→ 𝗘𝗠𝗔𝗜𝗟 se customers ko tru",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 16,
-        "reach": 5,
-        "views": 16,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-24",
-        "service": "website",
-        "hook_style": "top3",
-        "topic": "3 ways a professional URL beats a social media bio"
-      }
-    },
-    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3mymigg2cyf2e",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3mymigg2cyf2e",
@@ -4425,9 +4396,17 @@
         "linkedin": 105,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-24",
+      "followers": {
+        "instagram": 10,
+        "linkedin": 105,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-23T22:58:18+00:00"
+  "updated_at": "2026-12-24T06:08:04+00:00"
 }

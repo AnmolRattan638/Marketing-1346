@@ -4718,9 +4718,9 @@
         }
       },
       "latest": {
-        "impressions": 15,
+        "impressions": 16,
         "reach": 6,
-        "views": 15,
+        "views": 16,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4983,7 +4983,51 @@
         "saves": 0,
         "clicks": 0
       }
+    },
+    "2026-12-22|linkedin": {
+      "date": "2026-12-22",
+      "platform": "linkedin",
+      "service": "animated_ads",
+      "problem_id": "lack-of-budget-for-professional-video-sh",
+      "angle_type": null,
+      "hook_style": "value",
+      "format": "text",
+      "cta": "none",
+      "mode": "exploit",
+      "variable": "hook_style",
+      "image_style": "bright-desk",
+      "carousel_flavor": "script:pain-poke-fix",
+      "slides": 6,
+      "structure": "retention-v2",
+      "vertical": "salon",
+      "hook_formula": "none",
+      "published_at": "2026-12-22T09:49:12.116Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541077369936207872/",
+      "snap": {
+        "48h": {
+          "age_h": 52.1,
+          "source": "zernio",
+          "impressions": 5,
+          "reach": 2,
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0
+        }
+      },
+      "latest": {
+        "impressions": 5,
+        "reach": 2,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0
+      }
     }
   },
-  "updated_at": "2026-12-24T06:08:07+00:00"
+  "updated_at": "2026-12-24T13:55:59+00:00"
 }

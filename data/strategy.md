@@ -1,4 +1,6 @@
-- Rotate hook styles: use **question** (1.26x, n=15) or **top3** (1.25x, n=8) next; avoid **contrast** (overused 5/13 recent posts, only 1.18x).
-- Favour **carousels** (myth-bust 1.75x, self-test-signs 1.75x) and **images** (desk-glow 1.25x) over reels (retention-v2 0.83x).
-- Stop repeating "walk-in customers vs WhatsApp" and "price quoting" scenarios — used in 4+ recent posts.
-- Every post must read like a developer sharing real work, never an ad. No promises, no demos, no niche targeting.
+- Hook: Capture attention in the first 3 seconds; rotate between contrast, question, myth‑bust, top‑3 hooks instead of repeating contrast.
+- Format: Use carousel (3 slides, desk‑glow) which outperforms reels on Instagram for lead‑gen.
+- Content: Talk about universal pain (manual lead vetting, wasted billable hours) and briefly list the LocalSignal sheet columns (name, phone, reviews, website). Avoid niche‑specific examples.
+- CTA: Simple ‘DM for a quick chat, pay after approval’ and use only national hashtags.
+- Visuals: Clean bright‑desk background; keep text concise.
+- Engagement: Add a quick self‑test question to prompt comments and reply promptly to DMs.

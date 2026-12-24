@@ -1,0 +1,213 @@
+{
+  "master_script": {
+    "style": "product-walkthrough",
+    "hook": "Kya aapko 50 local leads dhundhne mein 4 ghante lagte hain?",
+    "hooks": [
+      {
+        "text": "Kya aapko 50 local leads dhundhne mein 4 ghante lagte hain?",
+        "score": 14.4,
+        "formula": ""
+      },
+      {
+        "text": "Freelancer raat 11 baje Google Maps par local business dhundh raha hai.",
+        "score": 11.9,
+        "formula": ""
+      },
+      {
+        "text": "Freelancer ko 50 local leads dhundhne mein 2 se 4 ghante lag jaate hain.",
+        "score": 11.9,
+        "formula": ""
+      },
+      {
+        "text": "Kaash mujhe local leads dhundhne ka ye tareeka pehle pata hota…",
+        "score": 11.4,
+        "formula": "wish"
+      },
+      {
+        "text": "Kabhi dhyan diya hai, local businesses Google pe kitni jaldi mil jaati hain…",
+        "score": 11.4,
+        "formula": "noticed"
+      },
+      {
+        "text": "Bohot kam log local leads is tarah dhundhte hain…",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Kya aapko 50 local leads dhundhne mein 4 ghante lagte hain?",
+        "screen": "50 leads 2-4 ghante",
+        "visual": "Freelancer searching Google Places on laptop, clock ticking on wall",
+        "emotion": "empathetic",
+        "steps": null,
+        "facts": [
+          "f2"
+        ],
+        "example": null
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko local cafe ko WhatsApp kiya. 23 November tak koi reply nahi aaya.",
+        "screen": "21 October koi reply nahi",
+        "visual": "Blurred WhatsApp chat with cafe, message delivered but no reply",
+        "emotion": "urgent",
+        "steps": null,
+        "facts": [],
+        "example": null,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Kya ho agar aapko har din local businesses ki sheet mile? Kaise? Step by step batata hoon.",
+        "screen": "Har din sheet mile?",
+        "visual": "Excel sheet appearing on phone screen",
+        "emotion": "curious",
+        "steps": null,
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "fix",
+        "line": "LocalSignal mera software hai. Maine ise freelancers aur agencies ke liye banaya hai.",
+        "screen": "LocalSignal for freelancers",
+        "visual": "Developer showing software dashboard on laptop",
+        "emotion": "calm",
+        "steps": [
+          "Website par jayein",
+          "Signup karein",
+          "Apni profession aur client type likhein"
+        ],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "payoff",
+        "line": "Website par jayein. Signup karein. Profession aur client type likhein.",
+        "screen": "3 steps to start",
+        "visual": "Finger tapping website, signup form, typing profession",
+        "emotion": "calm",
+        "steps": [
+          "Website par jayein",
+          "Signup karein",
+          "client type likhein"
+        ],
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "recap",
+        "line": "Har din Excel sheet milti hai. Isme naam, address, phone, website aur pitch angle hota hai. Social links bhi milte hain. Ye ghante bachata hai.",
+        "screen": "Har din Excel sheet",
+        "visual": "Excel sheet with business name, address, phone, website and pitch angle columns",
+        "emotion": "warm",
+        "steps": null,
+        "facts": [],
+        "example": null
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS and I'll set you up personally.",
+        "screen": "Comment LEADS",
+        "visual": "Text overlay with keyword and cursor",
+        "emotion": "excited",
+        "steps": null,
+        "facts": [],
+        "example": null
+      }
+    ],
+    "cta": "Comment LEADS and I'll set you up personally.",
+    "linkedin_english": "Finding local business leads manually takes hours. LocalSignal sends you a daily Excel sheet of pre-qualified businesses so you can pitch without cold-searching. Comment LEADS and I will set you up personally.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "educate"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "A manual Google Maps search typically takes between 5 and 15 minutes per search.",
+        "figure": "5–15",
+        "source": "leadthur.com",
+        "title": "LeadThur vs. Manual Research: The Real Hours You're Burning LeadThur",
+        "url": "https://www.leadthur.com/blog/leadthur-vs-manual-research-the-real-hours-you-re-burning-finding-nigerian-business-contacts",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Creating a list of 50 qualified leads manually can require 2 to 4 hours of work before writing any pitches.",
+        "figure": "2–4",
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Automated scanning with B2BLeadFinder returns results in seconds, compared with hours for manual searches.",
+        "figure": null,
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "In India, about 60% of small businesses still do not have a website.",
+        "figure": "60%",
+        "source": "b2bleadfinder.io",
+        "title": "How to Find Businesses Without a Website in 2026 B2BLeadFinder",
+        "url": "https://b2bleadfinder.io/blog/how-to-find-businesses-without-websites",
+        "date": "2026-01-15",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "46% of all Google searches in India have local intent, prompting consumers to check Google Maps before visiting a physical business.",
+        "figure": "46%",
+        "source": "orbixellabs.in",
+        "title": "Google Business Profile Setup for Indian Small Businesses — 2026 Guide",
+        "url": "https://orbixellabs.in/blog/google-business-profile-india-guide-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Setting up a Google Business Profile takes about 30 minutes.",
+        "figure": "30",
+        "source": "orbixellabs.in",
+        "title": "Google Business Profile Setup for Indian Small Businesses — 2026 Guide",
+        "url": "https://orbixellabs.in/blog/google-business-profile-india-guide-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Web Sarathi lets you manage your Google Business Profile in about ten minutes each day.",
+        "figure": "ten",
+        "source": "websarathi.com",
+        "title": "Google Business Profile Management Software for India · Web Sarathi",
+        "url": "https://www.websarathi.com/google-business-profile-management-software",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "topic": "How to shift your morning from 3 hours of Google Maps searching to 10 minutes of pitching.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "notes": [
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY",
+      "style remark (not blocking): pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; ne"
+    ]
+  },
+  "service": "lead_gen"
+}

@@ -98,7 +98,7 @@
   ]
  },
  "abstract": {
-  "count": 53,
+  "count": 54,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -110,17 +110,17 @@
     "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-22",
+    "on": "2026-12-24",
     "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 72,
+  "count": 73,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-23",
+    "on": "2026-12-24",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -460,21 +460,21 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 58,
+  "count": 59,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
-    "on": "2026-12-23",
+    "on": "2026-12-24",
     "mistake": "poke: loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer; at least two of them"
    }
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 31,
+  "count": 32,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
-    "on": "2026-12-22",
+    "on": "2026-12-24",
     "mistake": "pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; never just 'business owners'"
    }
   ]
@@ -588,11 +588,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 49,
+  "count": 50,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-23",
+    "on": "2026-12-24",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -1132,20 +1132,20 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 403,
+  "count": 405,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
     "on": "2026-12-23",
-    "mistake": "payoff: sentences: 'Ek blog likhne mein 2.5-4 ghante...' has 15 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
-   },
-   {
-    "on": "2026-12-23",
-    "mistake": "recap: sentences: 'Google par nahi dikhna matlab customer...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
-   },
-   {
-    "on": "2026-12-23",
     "mistake": "recap: sentences: 'Raat 11 baje customer menu dhundhta...' has 15 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2026-12-24",
+    "mistake": "fix: sentences: 'LocalSignal mera software hai, jo maine...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2026-12-24",
+    "mistake": "recap: sentences: 'Har din Excel sheet milti hai...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },

@@ -9,20 +9,25 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 6,
-        "reach": null,
-        "views": 6,
-        "likes": 0,
+        "impressions": 39,
+        "reach": 30,
+        "views": 39,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
+        "skip_rate": 71.4,
+        "avg_watch_s": 4.915,
         "duration_s": 38
       },
-      "matched": null
+      "matched": {
+        "date": "2026-12-24",
+        "service": "lead_gen",
+        "hook_style": "comparison",
+        "topic": "How to shift your morning from 3 hours of Google Maps searching to 10 minutes of pitching."
+      }
     },
     {
       "platform": "instagram",
@@ -57,17 +62,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 34,
+        "impressions": 35,
         "reach": 25,
-        "views": 34,
+        "views": 35,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 65.4,
-        "avg_watch_s": 5.146,
+        "skip_rate": 63,
+        "avg_watch_s": 5.164,
         "duration_s": 34
       },
       "matched": null
@@ -81,17 +86,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 13,
+        "impressions": 14,
         "reach": 9,
-        "views": 13,
+        "views": 14,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 63.6,
-        "avg_watch_s": 7.33,
+        "skip_rate": 58.3,
+        "avg_watch_s": 7.106,
         "duration_s": 36
       },
       "matched": null
@@ -105,9 +110,9 @@
       "format": "text",
       "source": "zernio",
       "metrics": {
-        "impressions": 5,
+        "impressions": 6,
         "reach": 2,
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -211,7 +216,7 @@
       "format": "text",
       "source": "zernio",
       "metrics": {
-        "impressions": 9,
+        "impressions": 13,
         "reach": 5,
         "views": 3,
         "likes": 0,
@@ -746,17 +751,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 56,
-        "reach": 49,
-        "views": 56,
+        "impressions": 57,
+        "reach": 50,
+        "views": 57,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 2,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 80.8,
-        "avg_watch_s": 4.449,
+        "skip_rate": 81.1,
+        "avg_watch_s": 4.366,
         "duration_s": 32
       },
       "matched": null
@@ -794,17 +799,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 67,
+        "impressions": 68,
         "reach": 59,
-        "views": 67,
+        "views": 68,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 77.4,
-        "avg_watch_s": 3.089,
+        "skip_rate": 76.2,
+        "avg_watch_s": 3.44,
         "duration_s": 28
       },
       "matched": null
@@ -4432,5 +4437,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-24T13:55:57+00:00"
+  "updated_at": "2026-12-24T22:57:17+00:00"
 }

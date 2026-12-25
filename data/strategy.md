@@ -1,6 +1,6 @@
-- Hook: Capture attention in the first 3 seconds; rotate between contrast, question, myth‑bust, top‑3 hooks instead of repeating contrast.
-- Format: Use carousel (3 slides, desk‑glow) which outperforms reels on Instagram for lead‑gen.
-- Content: Talk about universal pain (manual lead vetting, wasted billable hours) and briefly list the LocalSignal sheet columns (name, phone, reviews, website). Avoid niche‑specific examples.
-- CTA: Simple ‘DM for a quick chat, pay after approval’ and use only national hashtags.
-- Visuals: Clean bright‑desk background; keep text concise.
-- Engagement: Add a quick self‑test question to prompt comments and reply promptly to DMs.
+- First 3 seconds lose ~76% of viewers; start with a bold visual hook (text overlay or striking image) to stop the scroll.
+- Average watch time is 7‑11 s; keep reels under 15 s and deliver the core message early.
+- Carousel posts outperform video on Instagram; use 3‑slide carousels for chatbot content.
+- Myth‑bust or curiosity hooks performed well in limited data; rotate away from repeated contrast phrasing for chatbots.
+- Keep captions short (<80 chars) and end with a clear CTA to DM for advice.
+- Use bright‑desk image style (best performing) and avoid niche‑specific language; present yourself as a developer, not an ad.

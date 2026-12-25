@@ -80,13 +80,9 @@
   "rule": "the ask ... is not in offers_allowed; fix to use an allowed offer like ..."
  },
  "number-unbacked": {
-  "count": 139,
+  "count": 140,
   "rule": "Every digit must come from a cited fact; if no fact has the number, say it in words with no digit.",
   "recent": [
-   {
-    "on": "2026-12-21",
-    "mistake": "fix: number(s) ['3'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
-   },
    {
     "on": "2026-12-22",
     "mistake": "payoff: number(s) ['27'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
@@ -94,6 +90,10 @@
    {
     "on": "2026-12-22",
     "mistake": "poke: number(s) ['30'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+   },
+   {
+    "on": "2026-12-25",
+    "mistake": "poke: number(s) ['1'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
    }
   ]
  },
@@ -116,11 +116,11 @@
   ]
  },
  "connectors": {
-  "count": 73,
+  "count": 74,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-24",
+    "on": "2026-12-25",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -144,7 +144,7 @@
   ]
  },
  "screen": {
-  "count": 53,
+  "count": 54,
   "rule": "`screen` text is a 2-6 word bold headline that works on mute; no full sentence.",
   "recent": [
    {
@@ -156,7 +156,7 @@
     "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 7)"
    },
    {
-    "on": "2026-12-23",
+    "on": "2026-12-25",
     "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 6)"
    }
   ]
@@ -238,11 +238,11 @@
   "rule": "line promises a result (time saved); rewrite to state capability, e.g., ..."
  },
  "other:payoff needs a cited verified fact": {
-  "count": 16,
+  "count": 17,
   "rule": "payoff needs a cited verified fact",
   "recent": [
    {
-    "on": "2026-12-16",
+    "on": "2026-12-25",
     "mistake": "payoff needs a cited verified fact"
    }
   ]
@@ -310,7 +310,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 90,
+  "count": 91,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -322,7 +322,7 @@
     "mistake": "rehook: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    },
    {
-    "on": "2026-12-23",
+    "on": "2026-12-25",
     "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    }
   ]
@@ -460,21 +460,21 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 59,
+  "count": 60,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
-    "on": "2026-12-24",
+    "on": "2026-12-25",
     "mistake": "poke: loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer; at least two of them"
    }
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 32,
+  "count": 33,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
-    "on": "2026-12-24",
+    "on": "2026-12-25",
     "mistake": "pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; never just 'business owners'"
    }
   ]
@@ -588,11 +588,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 50,
+  "count": 51,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-24",
+    "on": "2026-12-25",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -1132,20 +1132,20 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 405,
+  "count": 415,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
-    "on": "2026-12-23",
-    "mistake": "recap: sentences: 'Raat 11 baje customer menu dhundhta...' has 15 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-25",
+    "mistake": "fix: sentences: 'Pehle WhatsApp Business pe AI chatbot...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-24",
-    "mistake": "fix: sentences: 'LocalSignal mera software hai, jo maine...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-25",
+    "mistake": "payoff: sentences: 'Ek survey ke mutabiq, 91% online...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-24",
-    "mistake": "recap: sentences: 'Har din Excel sheet milti hai...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-25",
+    "mistake": "recap: sentences: 'Teesra step hai sab enquiries ko...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
@@ -1220,13 +1220,9 @@
   ]
  },
  "other:proof: cite a proof in ONE beat only; re": {
-  "count": 15,
+  "count": 16,
   "rule": "proof: cite a proof in ONE beat only; remove this proof and its id from `facts`",
   "recent": [
-   {
-    "on": "2026-12-10",
-    "mistake": "payoff: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
-   },
    {
     "on": "2026-12-19",
     "mistake": "poke: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
@@ -1234,6 +1230,10 @@
    {
     "on": "2026-12-22",
     "mistake": "recap: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
+   },
+   {
+    "on": "2026-12-25",
+    "mistake": "payoff: proof: cite a proof in ONE beat only; remove this proof and its id from `facts`"
    }
   ]
  },
@@ -1248,11 +1248,11 @@
   ]
  },
  "other:the hook must be a statement with a stak": {
-  "count": 26,
+  "count": 27,
   "rule": "the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
   "recent": [
    {
-    "on": "2026-12-19",
+    "on": "2026-12-25",
     "mistake": "sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question"
    }
   ]
@@ -1372,20 +1372,20 @@
   ]
  },
  "other:dangling reference (...): the viewer has": {
-  "count": 42,
+  "count": 46,
   "rule": "dangling reference (...): the viewer has not heard what list this is. Name the thing in the same sentence (...), or drop the ordin",
   "recent": [
    {
-    "on": "2026-12-19",
-    "mistake": "rehook: dangling reference ('Teesri'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
+    "on": "2026-12-25",
+    "mistake": "recap: dangling reference ('Teesri'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    },
    {
-    "on": "2026-12-19",
+    "on": "2026-12-25",
     "mistake": "fix: dangling reference ('Pehla'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    },
    {
-    "on": "2026-12-19",
-    "mistake": "recap: dangling reference ('Teesri'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
+    "on": "2026-12-25",
+    "mistake": "payoff: dangling reference ('Dusra'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    }
   ]
  },
@@ -1508,6 +1508,34 @@
    {
     "on": "2026-12-21",
     "mistake": "payoff: repeats the fix beat (same words: busine, message, reply); the hook already said that, so this beat must add something NEW: a different fact, the consequence, a number from the proof"
+   }
+  ]
+ },
+ "other:sentences: ...Hi... has N words; split i": {
+  "count": 1,
+  "rule": "sentences: ...Hi... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), nev",
+  "recent": [
+   {
+    "on": "2026-12-25",
+    "mistake": "payoff: sentences: 'AI 'Hi' ka reply ek minute...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+   }
+  ]
+ },
+ "linkedin-hook": {
+  "count": 3,
+  "rule": "The first line must be one curious sentence of 18 words or fewer that starts with a specific true detail, an admission or a real question; never 'Small businesses...' or another generic opener.",
+  "recent": [
+   {
+    "on": "2026-12-25",
+    "mistake": "linkedin[hook]: the first line is 28 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"A faceless marketing reel gets scrolled past in two seconds because no...\""
+   },
+   {
+    "on": "2026-12-25",
+    "mistake": "linkedin[hook]: the first line is 29 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"A faceless marketing reel gets scrolled past in seconds because nobody...\""
+   },
+   {
+    "on": "2026-12-25",
+    "mistake": "linkedin[hook]: the first line is 28 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"Viewers scroll right past a faceless marketing clip before your core m...\""
    }
   ]
  }

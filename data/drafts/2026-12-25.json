@@ -1,0 +1,693 @@
+{
+  "id": "2026-12-25-338252",
+  "date": "2026-12-25",
+  "created_at": "2026-12-25T09:44:29+00:00",
+  "status": "pending",
+  "service": "chatbot",
+  "topic": "Myth: Your WhatsApp chat list is a reliable way to track your new business leads.",
+  "idea_id": null,
+  "problem_id": "enquiries-getting-lost-in-chat-history",
+  "angle_type": "myth_bust",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "enquiries-getting-lost-in-chat-history",
+    "angle_type": null,
+    "hook_style": "Myth Bust"
+  },
+  "hooks": [
+    {
+      "style": "myth",
+      "text": "Three quick signs you need an AI WhatsApp chatbot"
+    },
+    {
+      "style": "top3",
+      "text": "Small businesses: 3 ways to stop leads disappearing in WhatsApp chats."
+    },
+    {
+      "style": "curiosity",
+      "text": "Entrepreneurs: Did you know a simple bot prevents lost WhatsApp leads?"
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "myth",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "A salon owner in Indore had to scroll back through eleven days of WhatsApp chats to find a client who asked about a bridal package.",
+        "figure": "eleven days",
+        "source": "bizmitra-ai.com",
+        "title": "What Is a WhatsApp CRM? A Plain-English Guide for India… BizMitra AI",
+        "url": "https://www.bizmitra-ai.com/blog/what-is-a-whatsapp-crm-a-plain-english-guide-for-indian-small-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "WhatsApp Business labels (e.g., New customer, Pending payment) must be applied manually to each chat in real time.",
+        "figure": null,
+        "source": "bizmitra-ai.com",
+        "title": "What Is a WhatsApp CRM? A Plain-English Guide for India… BizMitra AI",
+        "url": "https://www.bizmitra-ai.com/blog/what-is-a-whatsapp-crm-a-plain-english-guide-for-indian-small-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "A front‑desk coordinator at a Pune coaching institute missed three lead entries on the busiest day when copying WhatsApp contacts to a spreadsheet.",
+        "figure": "three",
+        "source": "bizmitra-ai.com",
+        "title": "What Is a WhatsApp CRM? A Plain-English Guide for India… BizMitra AI",
+        "url": "https://www.bizmitra-ai.com/blog/what-is-a-whatsapp-crm-a-plain-english-guide-for-indian-small-businesses",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "According to a Kantar study, 91% of online adults in India chat with a business every week.",
+        "figure": "91%",
+        "source": "conversion-matters.in",
+        "title": "WhatsApp Lead Tracking: 9 Proven Steps to Find Lead Source",
+        "url": "https://www.conversion-matters.in/whatsapp-lead-tracking",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      }
+    ],
+    "dropped": 4,
+    "topic": "Myth: Your WhatsApp chat list is a reliable way to track your new business leads."
+  },
+  "master_script": {
+    "style": "counted-list",
+    "opening": "slam",
+    "hook": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+    "hooks": [
+      {
+        "text": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a 3-point speed check of your website",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "id": "f4",
+        "claim": "If a mobile page takes longer than 3 seconds to load, 53% of visitors abandon before the page finishes loading.",
+        "figure": "53%",
+        "source": "dotcom-monitor.com",
+        "url": "https://www.dotcom-monitor.com/blog/website-speed-affect-seo",
+        "verdict": "verified"
+      }
+    ],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+        "screen": "Slow site, lost customers",
+        "visual": "Phone with a loading spinner and an empty cafe table",
+        "emotion": "warm",
+        "facts": [
+          "f4"
+        ]
+      },
+      {
+        "beat": "poke",
+        "line": "Grahak bhookha hai, menu dhoondh raha hai, aur page abhi tak load ho raha hai.",
+        "screen": "Menu still loading",
+        "visual": "Hungry customer staring at a half loaded menu",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein grahak ko bhagaati hain. Teesri sabse zyada ignore hoti hai.",
+        "screen": "3 things lose customers",
+        "visual": "Three warning cards, the third one hidden",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehli, bhaari photos. Unhe compress karo. Doosri, menu ki PDF. Usse seedha page par likho.",
+        "screen": "Heavy photos, PDF menu",
+        "visual": "Large photo shrinking, PDF turning into a menu page",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Teesri, call aur WhatsApp button neeche chhupa hua. Usse sabse upar rakho.",
+        "screen": "Button on top",
+        "visual": "WhatsApp and call buttons moving to the top of a phone screen",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "recap",
+        "line": "Aaj apni website phone par kholo aur seconds gino.",
+        "screen": "Count the seconds",
+        "visual": "Stopwatch beside a phone",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "Comment box with the word WEBSITE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "W1"
+  },
+  "script_style": "counted-list",
+  "structure": null,
+  "posts": {
+    "instagram": "𝗔𝗜 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 𝗞𝗘 𝟯 𝗤𝗨𝗜𝗖𝗞 𝗦𝗜𝗚𝗡𝗦\n-> 𝗖𝗛𝗔𝗧 𝗟𝗜𝗦𝗧 purane messages ke neeche leads chhup jate hain.\n-> 𝗦𝗖𝗥𝗢𝗟𝗟𝗜𝗡𝗚 roz kai chats dekhne mein time waste hota hai.\n-> 𝗔𝗜 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 turant ek structured 𝗘𝗡𝗤𝗨𝗜𝗥𝗬 𝗟𝗜𝗦𝗧 banata hai.\nComment 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 aur main DM mein ek quick checklist bhej dunga. 🙂\n\n#FreelanceIndia #SmallBusinessIndia #Chatbot #LeadGen #WhatsApp",
+    "linkedin": "",
+    "bluesky": "I often notice small business owners – shop, café, ya koi bhi service provider – lose enquiries as their WhatsApp chat list pushes new leads under old chats. A simple AI chatbot can log each query in a structured list, helping reduce missed leads. DM CHATBOT to learn how it works."
+  },
+  "replies": [
+    {
+      "if_they_say": "How much does it cost?",
+      "reply": "Hi, thanks for reaching out. I build AI WhatsApp chatbots that capture every enquiry and store them in one list. Could you share what main action you want customers to take – book, call or send a message? That helps me suggest a scope and price. You only pay after you approve the work."
+    },
+    {
+      "if_they_say": "Can this work for my bakery?",
+      "reply": "Hi, glad you asked. I create chatbots that answer FAQs like timings, menu, prices and collect customer details. What are the top three questions you get from bakery customers? Knowing that lets me design the right flow."
+    },
+    {
+      "if_they_say": "Is it hard to set up?",
+      "reply": "Hey, thanks for the question. The setup is straightforward – I need your business info and the common queries you receive. I’ll build the bot, you review it, and we make tweaks. Do you already use WhatsApp Business for your chats?"
+    }
+  ],
+  "image": {
+    "prompt": "a glossy pearl‑white smartphone with thin cyan trim, its glass front glowing cyan as it shows a long scrolling WhatsApp chat list. phone fills upper two‑thirds, shot from an elevated angle, leaving lower 40 % a desk for a headline. a key light from front‑right illuminates device, while a cyan rim light outlines edges and casts shadows. a matte‑white desk pad, brushed‑silver pen and clear glass tumbler sit near phone; dark glossy backdrop with cyan lines recedes. charcoal base with a cyan accent, feeling crisp. 85mm lens at f/1.8, shallow depth isolates phone, showing brushed‑metal grain and glass reflections. New element: a translucent broken‑chain motif hovers above screen, visualizing unreliable nature of chat list lead tracker. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-25.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "style": "bold",
+      "headline": "Your chat list is not a lead tracker",
+      "highlight": [
+        "lead tracker"
+      ],
+      "sub": "Important enquiries get buried under new messages.",
+      "problem_id": "enquiries-getting-lost-in-chat-history",
+      "angle_type": "Myth Bust",
+      "cta": "Comment \"CHATBOT\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "network"
+  },
+  "carousel": {
+    "flavor": "self-test-signs",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-25.jpg",
+      "data/media/2026-12-25-s2.jpg",
+      "data/media/2026-12-25-s3.jpg",
+      "data/media/2026-12-25-s4.jpg",
+      "data/media/2026-12-25-s5.jpg",
+      "data/media/2026-12-25-s6.jpg",
+      "data/media/2026-12-25-s7.jpg"
+    ],
+    "alts": [
+      "Three quick signs you need an AI WhatsApp chatbot",
+      "Slide 2 of 7: Leads disappear under newer chats. When a new message arrives, older enquiries get buried and you miss follow‑ups.",
+      "Slide 3 of 7: Finding a lead takes minutes of scrolling. You spend time scrolling through dozens of chats just to locate a single contact.",
+      "Slide 4 of 7: AI chatbot creates a structured enquiry list. The AI logs every new message instantly in a table, making each lead easy to see.",
+      "Slide 5 of 7: AI automation captures leads 24/7. Even when you’re busy or offline, the AI bot records the enquiry and replies instantly.",
+      "Slide 6 of 7: AI-powered view of all pending leads. The AI updates the list with status, contact, and message, letting you prioritize without scrolling.",
+      "Slide 7 of 7: Comment CHATBOT. Drop the word CHATBOT in the comments and I’ll DM you a checklist of 10 questions your WhatsApp AI bot should answer."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Three quick signs you need an AI WhatsApp chatbot",
+        "body": "Check if these fit your daily chat routine."
+      },
+      {
+        "role": "problem",
+        "headline": "Leads disappear under newer chats",
+        "body": "When a new message arrives, older enquiries get buried and you miss follow‑ups."
+      },
+      {
+        "role": "problem",
+        "headline": "Finding a lead takes minutes of scrolling",
+        "body": "You spend time scrolling through dozens of chats just to locate a single contact."
+      },
+      {
+        "role": "solution",
+        "headline": "AI chatbot creates a structured enquiry list",
+        "body": "The AI logs every new message instantly in a table, making each lead easy to see."
+      },
+      {
+        "role": "solution",
+        "headline": "AI automation captures leads 24/7",
+        "body": "Even when you’re busy or offline, the AI bot records the enquiry and replies instantly."
+      },
+      {
+        "role": "solution",
+        "headline": "AI-powered view of all pending leads",
+        "body": "The AI updates the list with status, contact, and message, letting you prioritize without scrolling."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment CHATBOT",
+        "body": "Drop the word CHATBOT in the comments and I’ll DM you a checklist of 10 questions your WhatsApp AI bot should answer."
+      }
+    ],
+    "scene_prompts": {
+      "2": "A matte‑black smartphone cradled in two fingertips, its screen lit by a cyan chat bubble that pushes older translucent white bubbles into shadow, visualizing leads buried under new messages; the device occupies the upper 55% of the frame from an elevated eye‑level view, leaving dark space across the lower 45% for overlay. A cyan key light from the front‑right creates a rim on the phone and shadows on a glossy black desk, while faint white network lines trace circuitry in the mid‑distance background. The palette of black, white, and cyan accent evokes an urgent, polished mood. Shot with an 85mm lens at f/1.8, shallow depth of field renders the phone in sharp detail, the brushed‑metal desk surface catching dust particles in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "A matte‑black desk holds a sleek silver mouse with a softly glowing cyan scroll wheel, a pale hand poised to scroll, occupying the upper 55% of the frame from a slight high angle, leaving the lower 45% a calm dark space for text. A left key light casts a cyan rim on the hand and mouse, with subtle right fill creating soft shadows. Brushed‑metal surface with dust catching the glow; midground a vertical cascade of white chat bubbles, one cyan‑highlighted lead bubble; background black with a constellation of white nodes linked by cyan lines. Jet black, charcoal, crisp white and cyan palette conveys a focused high‑tech mood. Shot with an 85mm lens at f/1.8, shallow depth keeps the hand sharp, bubbles blur into bokeh, desk shows brushed metal texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A matte‑black desk with metal edges occupies the upper 55% of the frame, its surface reflecting a cyan glow from a hovering AI sphere; hands rest on a glass tablet, fingertips over a lead icon that pulses cyan as the sphere continuously draws it in. Camera above eye level leaves a dark lower 45% for overlay. Front‑left light washes the scene in white, rim‑lighting the sphere cyan and casting shadows. Behind, a black void shows a constellation of white nodes linked by thin cyan lines and a flowing cyan wave. Palette: deep black, white, cyan accent; mood: relief, confidence. Shot with an 85 mm lens at f/1.8, depth of field keeps the sphere, hands and lead icon sharp while the background blurs, revealing metal surface glossy reflections illuminated by the glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "a matte‑black tablet with a soft cyan hologram cradled by light‑gray hands lifting floating lead icons; tablet and hands occupy the upper 55% from a slight high angle, leaving the lower 45% a calm dark area; cool cyan key light front‑right rim‑lights the hands, amber fill eases shadows, faint backlight outlines hologram; brushed‑metal desk foreground, midground a 3D constellation of bright cyan nodes linked by thin white lines, background pure black with flowing cyan light waves; deep black, crisp white, cyan accent for calm efficiency; 85mm lens at f/1.8, shallow depth of field keeps hands and tablet razor‑sharp; brushed metal reflects dust motes in the glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": [
+      "slide_prompt: none"
+    ]
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "showcase",
+  "linkedin_topic": "avatar-clips:person",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram caption is in English, but brand requires Hindi written in Hinglish (Roman script) for Instagram posts.",
+      "Bluesky caption contains an absolute outcome claim \"nothing slips through\" which is not allowed.",
+      "Bluesky caption targets only \"shop owners\" instead of a broader small business audience as required."
+    ],
+    "revised": {
+      "instagram": "**AI WHATSAPP CHATBOT KE 3 QUICK SIGNS**\n-> **CHAT LIST** purane messages ke neeche leads chhup jate hain.\n-> **SCROLLING** roz kai chats dekhne mein time waste hota hai.\n-> **AI CHATBOT** turant ek structured **ENQUIRY LIST** banata hai.\nComment **CHATBOT** aur main DM mein ek quick checklist bhej dunga. 🙂\n\n#FreelanceIndia #SmallBusinessIndia #Chatbot #LeadGen #WhatsApp",
+      "bluesky": "I often notice small business owners – shop, café, ya koi bhi service provider – lose enquiries as their WhatsApp chat list pushes new leads under old chats. A simple AI chatbot can log each query in a structured list, helping reduce missed leads. DM CHATBOT to learn how it works."
+    }
+  },
+  "sources": [
+    {
+      "title": "What Is a WhatsApp CRM? A Plain-English Guide for India… BizMitra AI",
+      "url": "https://www.bizmitra-ai.com/blog/what-is-a-whatsapp-crm-a-plain-english-guide-for-indian-small-businesses",
+      "domain": "bizmitra-ai.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Why Indian SMBs Run Sales on WhatsApp, Not a CRM SETITUP LABS",
+      "url": "https://setituplabs.in/research/why-indian-smbs-run-sales-on-whatsapp/",
+      "domain": "setituplabs.in",
+      "date": "2026-09-28",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Lead Tracking: 9 Proven Steps to Find Lead Source",
+      "url": "https://www.conversion-matters.in/whatsapp-lead-tracking",
+      "domain": "conversion-matters.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to stop losing leads in WhatsApp and Instagram chats",
+      "url": "https://www.intbox.ai/blog/stop-losing-leads-whatsapp-instagram",
+      "domain": "intbox.ai",
+      "date": "2026-07-24",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Marketing for Small Business India 2026: Complete Beginner Guide WhatSender",
+      "url": "https://whatsender.dev/blog/whatsapp-marketing-small-business-india-2026",
+      "domain": "whatsender.dev",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Top 10 Problems Businesses Face When Managing Leads on WhatsApp – Cleomitra Blog",
+      "url": "https://www.cleomitra.com/blog/top-10-problems-managing-leads-on-whatsapp",
+      "domain": "cleomitra.com",
+      "date": "2026-09-18",
+      "provider": "exa"
+    },
+    {
+      "title": "Is WhatsApp helping your business generate sales, or silently costing you valuable leads",
+      "url": "https://www.youtube.com/watch?v=TVT-WWx2_mY",
+      "domain": "youtube.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "WhatsApp Ads Leak Report: Where Paid Leads Slip Away Lithe",
+      "url": "https://litheagency.com/insights/whatsapp-ads-leak-report",
+      "domain": "litheagency.com",
+      "date": "2026-12-17",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 7.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 373.0,
+        "reach_p50": 733.0,
+        "reach_p90": 1532.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The copy mixes Hindi and English (e.g., \"purane messages ke"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 6.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 6.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 366,
+            "share": 2,
+            "like": 1,
+            "reply": 1
+          },
+          "engagement_rate": 0.0108,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.527,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.2
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.1
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 2.9
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 212.0,
+        "reach_p50": 439.0,
+        "reach_p90": 919.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'Cultural/Language Inclusion', 'severity': 'low', 'description': 'The phrase \"ya koi bhi service provider\" ",
+          "{'category': 'Class/Technology Access', 'severity': 'low', 'description': 'The copy assumes all small business owners us",
+          "{'category': 'Disability Inclusion', 'severity': 'low', 'description': 'No mention of accessibility features for users w"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 5.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 4.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 355,
+            "share": 1,
+            "like": 1
+          },
+          "engagement_rate": 0.0056,
+          "by_role": {
+            "public": {
+              "n": 2,
+              "avg_sentiment": 0.825,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "top3",
+          "p_beats_chosen": 0.03,
+          "lift_pct": -5.8,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "curiosity",
+          "p_beats_chosen": 0.01,
+          "lift_pct": -7.5,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace '→' with '->' arrows and change the DM line to invite a conversation instead of promising a free checklist.",
+      "bluesky: Remove the '24x7' claim and free checklist offer; rewrite the opening line to be sharper while keeping the post under 260 characters.",
+      "linkedin: Add a concise LinkedIn post showing a sample chatbot concept, using plain sentences, national hashtags, and a DM call‑to‑action.",
+      "replies: Remove all price figures; state that pricing is discussed after understanding needs and mention the 'pay after approval' offer."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 7.0,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "FAILED openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free (HTTP 404)",
+      "groq.com:openai/gpt-oss-120b",
+      "google:gemma-4-31b-it",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "google:gemini-3.8-flash"
+    ],
+    "failures": [
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.1,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5652, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6755, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 23.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7969, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4834, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 24.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7980, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9666, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9734, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 22.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7999, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5997, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9451, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.2,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.1,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9698, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2690, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2371, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3165, Req"
+      }
+    ]
+  }
+}

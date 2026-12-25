@@ -50,23 +50,24 @@ assert ls.choose_showcase(doc, [{"mode": "story", "topic": "24x7"}])[1] == ls.ch
 
 # 3. the gate
 TOPIC = "lead-finder:pitch"
-GOOD = (OPEN + "\n\n"
-        "Pitching a new website to a business that already has one is the quickest way to lose that lead, so I made my tool check its own pitch.\n\n"
+GOOD = ("Pitching a new website to a business that has one loses the lead.\nSo I made my tool check its own pitch.\n\n"
         "Lead Finder is a tool that finds local businesses that need a website, a chatbot or more customers. It reconciles its pitch with verified facts: it no longer pitches a new website to a business that already has a live one.\n\n"
         "It keeps the list honest in other ways too. Chains, international brands and government bodies are excluded, so the shortlist holds small local businesses only, and sellers and tutorials are filtered out as false positives.\n\n"
         "A lead is marked HOT only on grounded evidence: a complaint quoted from a customer review, or the buyer's own words.\n\n"
-        "If you lead an agency or a brand that sells to local businesses, I would be glad to show you how it works.")
+        "If you lead an agency or a brand that sells to local businesses, I would be glad to show you how it works.\n\n" + OPEN)
 assert ls.MIN_WORDS <= len(GOOD.split()) <= ls.MAX_WORDS, len(GOOD.split())
 def tags(text, topic=TOPIC, recent=()): return sorted({p.split("]")[0].split("[")[1] for p in ls.problems(text, "showcase", fx, (), topic, recent)})
 assert ls.problems(GOOD, "showcase", fx, (), TOPIC, ()) == [], ls.problems(GOOD, "showcase", fx, (), TOPIC, ())
-assert "opener" in tags(GOOD.replace("Founders, CEOs", "Founders and CEOs")) and "opener" in tags("Hello.\n\n" + GOOD)
+assert "signoff" in tags(GOOD.replace("Founders, CEOs", "Founders and CEOs")) and "signoff" in tags(GOOD + "\n\nBye.")
+assert {"signoff", "problem"} <= set(tags(OPEN + "\n\n" + GOOD.replace("\n\n" + OPEN, ""))), "the old shape (showcase line first) is refused"
+assert "problem" in tags("Lead Finder exists for a reason.\n\n" + GOOD)
 assert "invite" in tags(GOOD.replace("If you lead an agency or a brand that sells to local businesses, I would be glad to show you how it works.", "That is how it works."))
-assert "story" in tags(GOOD.replace("Pitching a new website", "I built a tool because pitching a new website"))
-assert "story" in tags(GOOD.replace("Pitching a new website to a business that already has one is the quickest way to lose that lead, so I made my tool check its own pitch.", "I made a tool today. Pitching a new website to a business that already has one loses the lead."))
+assert "story" in tags(GOOD.replace("So I made my tool check its own pitch.", "I built a tool to check the pitch."))
+assert "story" in tags(GOOD.replace("Pitching a new website to a business that has one loses the lead.\nSo I made my tool check its own pitch.", "I made a tool today. Pitching a new website to a business that already has one loses the lead."))
 assert "numbers" in tags(GOOD.replace("small local businesses only", "small local businesses only, 500 of them")), "a number outside the project's facts"
 assert "numbers" in tags(GOOD.replace("Chains,", "Chains, about 13,000 of them,")), "a number from another angle's facts is not allowed here"
 assert "depth" in tags(GOOD.replace("Chains, international brands and government bodies are excluded, so the shortlist holds small local businesses only, and sellers and tutorials are filtered out as false positives.", "It is quite thorough.").replace("A lead is marked HOT only on grounded evidence: a complaint quoted from a customer review, or the buyer's own words.", "It is reliable."))
-assert "pitchy" in tags(GOOD.replace("I would be glad to show you how it works.", "hire me for your website.")) and "pitchy" in tags(GOOD + "\n\nDM LEADS to start. Book a call. Pricing starts at ₹999.")
+assert "pitchy" in tags(GOOD.replace("I would be glad to show you how it works.", "hire me for your website.")) and "pitchy" in tags(GOOD.replace("\n\n" + OPEN, "") + "\n\nDM LEADS to start. Book a call. Pricing starts at ₹999.")
 assert "links" in tags(GOOD.replace("show you how it works", "show you how it works at anmolrattan.netlify.app"))
 assert "never" in tags(GOOD.replace("a brand", "Ratty"))
 assert "intro" in tags(GOOD.replace("I would be glad", "I am Anmol and I would be glad")), "no self-introduction"
@@ -88,7 +89,7 @@ def ask(prompt, system):
     return {"post": "Hello founders.\n\nI built a tool.", "pitch_sentences": []} if len(calls) == 1 else {"post": GOOD, "pitch_sentences": []}
 res = lw.run("showcase", TOPIC, fx, ask=ask, recent_posts=[])
 assert res["post"] == GOOD and res["attempts"] == 2 and res["mode"] == "showcase" and res["topic"] == TOPIC, res
-assert OPEN in calls[0] and "reconcile its pitch" in calls[0] and "linkedin[opener]" in calls[1]
+assert OPEN in calls[0] and "reconcile its pitch" in calls[0] and "linkedin[signoff]" in calls[1]
 assert "BOLA" not in calls[0] and "Entrackr" not in calls[0], "another project's facts must not leak into the prompt"
 assert "13,000" not in calls[0], "facts of another angle are not offered"
 assert "STORY ANGLE" in calls[0] and "never as an announcement" in calls[0] and "invitation" in calls[0]

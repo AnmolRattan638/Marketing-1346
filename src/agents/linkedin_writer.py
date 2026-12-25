@@ -16,11 +16,11 @@ BRIEF = {
     "build": "Show ONE thing you built by leading with what is DIFFERENT about it. The reader assumes anyone can build this kind of tool, so do not explain the category or the basics. Use the DIFFERENT points in the facts: the hook is the single most surprising one, then give 3 of them (most surprising first), each in one plain sentence with its concrete detail, then one line on what it means for a business owner. Do not mention what it cannot do; just never claim anything that is not in the facts (see never_imply). Teach; do not sell.",
     "question": "Say what you do or think about one situation in your work (your own working answer, one or two sentences), then ask the readers one genuine question about how they handle it. The post must END with that question. Do not say you are unsure, stuck or still learning.",
     "intro": "Introduce yourself the way you would at a meetup: who you are, what you have built so far, and that you want to meet people who build things. Warm and plain, no CV list.",
-    "showcase": ("A SHOWCASE post for founders, CEOs and creative marketing agencies. The FIRST LINE is fixed: copy it exactly, word for word, as the first line. Then tell the project as a STORY, never as an announcement: do not start a sentence with 'I built', 'I made' or 'I created' in the first two paragraphs. "
-                 "Open inside the situation or the problem the project began from (the second line is the real hook: make it concrete and curious), let the project enter as the answer, then walk through how it works in the order that keeps the reader leaning in, the most striking concrete detail first. "
+    "showcase": ("A SHOWCASE post for founders, CEOs and creative marketing agencies. The FIRST LINE is the READER's problem: a concrete moment a founder or agency owner recognises (lost time, lost customers, a lead gone cold), in 18 words or fewer, never about you or your tool. The LAST LINE is fixed: copy it exactly. Tell the project as a STORY, never as an announcement: do not start a sentence with 'I built', 'I made' or 'I created' in the first two paragraphs. "
+                 "Stay with the problem for the first short paragraph, then let the project enter as the answer, then walk through how it works in the order that keeps the reader leaning in, the most striking concrete detail first. "
                  "Make the reader SEE it: dramatise with vivid, concrete detail and strong plain verbs, but use every number exactly as written in the facts and add no fact, client, quote, result, date or event that is not there ('exaggerate' here means vivid, never inflated). "
                  "You may follow an unnamed record through the system in general terms (a lead starts as a line in a funding feed) but invent no company, person or figure. Use at least 3 of the facts with their detail. "
-                 "END with an invitation of one or two sentences, worded freshly, to founders, CEOs or agencies: to see it working, to talk it through, or to put it to use in their own business (see invite_for). No DM, no price, no link, no 'hire me', no urgency, no pitch_sentences."),
+                 "Before the fixed last line, END with an invitation of one or two sentences, worded freshly, to founders, CEOs or agencies: to see it working, to talk it through, or to put it to use in their own business (see invite_for). No DM, no price, no link, no 'hire me', no urgency, no pitch_sentences."),
     "pitch": "Write a story or build post as above, PLUS one short paragraph (at most 30% of the post, usually 1 to 2 sentences) saying what you can do for others, using the OFFER below. Calm and plain: no price, no DM, no 'pay after approval', no urgency. List those offer sentences exactly in pitch_sentences.",
 }
 
@@ -33,11 +33,12 @@ def showcase_prompt(fx: dict, topic_id: str, notes: str = "", recent_posts=(), t
     """The prompt of a showcase post: only this project's facts for today's story angle, the fixed opener, and what the recent posts said, so it is told differently."""
     doc = fx["showcase"]
     view = {k: v for k, v in story.showcase_view(doc, topic_id, fx.get("_stats")).items() if k != "_keys"}
-    firsts = [(p.strip().split("\n\n") + [""])[1].splitlines()[0] if len(p.strip().split("\n\n")) > 1 else "" for p in recent_posts if p and p.strip()][-5:]
-    lasts = [p.strip().splitlines()[-1] for p in recent_posts if p and p.strip()][-5:]
-    avoid = (("\nHOW RECENT POSTS BEGAN (after the fixed opener; do not reuse their wording or shape):\n- " + "\n- ".join(f for f in firsts if f) + "\n") if any(firsts) else "") + (("RECENT CLOSINGS (end differently):\n- " + "\n- ".join(lasts) + "\n") if lasts else "")
+    bodies = [b for b in (p.replace(doc["opener"], "").strip() for p in recent_posts if p) if b]      # older posts began with the fixed line, newer ones end with it
+    firsts = [b.splitlines()[0] for b in bodies][-5:]
+    lasts = [b.splitlines()[-1] for b in bodies][-5:]
+    avoid = (("\nHOW RECENT POSTS BEGAN (do not reuse their wording or shape):\n- " + "\n- ".join(f for f in firsts if f) + "\n") if any(firsts) else "") + (("RECENT CLOSINGS (end differently):\n- " + "\n- ".join(lasts) + "\n") if lasts else "")
     pic = "TODAY THE POST HAS NO PICTURE (text only): it must stand on its words alone; never refer to an image, card, screenshot or 'above'.\n" if text_only else ""
-    return f"""FIRST LINE (copy exactly): {doc['opener']}
+    return f"""LAST LINE (copy exactly, on its own after a blank line): {doc['opener']}
 
 PROJECT TO SHOW TODAY (the only facts you may use; add nothing):
 {json.dumps(view, ensure_ascii=False)}
@@ -47,7 +48,7 @@ STORY ANGLE for today: {view['story_angle']}
 {pic}CONTEXT FIRST: assume the reader has never heard of this project. Within the first two paragraphs say in one plain sentence what it is (see "what"), before the details.
 PLAIN DESCRIPTIONS you may use: {json.dumps({k: v["say"] for k, v in (fx.get("terms") or {}).items()}, ensure_ascii=False)}
 TONE: warm, calm and confident, like a capable professional showing his work to peers. Never admit weakness, doubt, failure or inexperience. No hype words (incredible, amazing, game-changing).
-SHAPE: {story.MIN_WORDS} to {story.MAX_WORDS} words in total including the fixed first line. Then 3 to 5 short paragraphs (1 to 3 sentences each) with a blank line between them. First person where natural. Plain English, short sentences. No hashtags, no links, no exclamation marks, no percentages, at most one emoji.
+SHAPE: {story.MIN_WORDS} to {story.MAX_WORDS} words in total including the fixed last line. Then 3 to 5 short paragraphs (1 to 3 sentences each) with a blank line between them. First person where natural. Plain English, short sentences. No hashtags, no links, no exclamation marks, no percentages, at most one emoji.
 Never introduce yourself: no name, job title or company; the profile already shows who you are.
 {scriptlessons.prompt_block(scope="linkedin")}{avoid}{notes}
 Return JSON: {{"post": "the full post text", "pitch_sentences": []}}"""

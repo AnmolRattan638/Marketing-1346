@@ -148,7 +148,7 @@ def _words(text: str) -> set[str]:
 def repeat_problems(text: str, opener: str, recent) -> list[str]:
     """The repeat gate: a post is refused when it reuses a sentence of one of the last 14 posts, or when its wording is mostly the same as one of them (the fixed opener and the closing paragraph are not counted)."""
     out = []
-    body = lambda s: "\n\n".join(p for p in re.split(r"\n\s*\n", (s or "").strip())[:-1] if p.strip() and p.strip() != opener)
+    body = lambda s: "\n\n".join([p for p in re.split(r"\n\s*\n", (s or "").strip()) if p.strip() and p.strip() != opener][:-1])
     sent = lambda s: {" ".join(re.findall(r"[a-z0-9']+", x.lower())) for x in re.split(r"(?<=[.?!])\s+|\n+", s) if len(x.split()) >= 6}
     mine, mine_w = sent(body(text)), _words(body(text))
     for old in list(recent)[-14:]:
@@ -166,13 +166,18 @@ def repeat_problems(text: str, opener: str, recent) -> list[str]:
 
 
 def showcase_problems(text: str, topic: str, fx: dict, paras: list[str]) -> list[str]:
-    """The showcase rules on top of the general ones: the fixed opener, a story and not an announcement, enough of the project's own facts, and an invitation at the end."""
+    """The showcase rules on top of the general ones: the reader's problem first, the fixed showcase line LAST, a story and not an announcement, enough of the project's own facts, and an invitation before the sign-off."""
     doc = fx["showcase"]
     out = []
     first = text.splitlines()[0].strip() if text else ""
-    if first != doc["opener"]:
-        out.append(f"linkedin[opener]: the first line must be exactly: {doc['opener']}")
-    for para in paras[1:3]:
+    end = text.strip().splitlines()[-1].strip() if text.strip() else ""
+    if end != doc["opener"] or text.count(doc["opener"]) != 1:
+        out.append(f"linkedin[signoff]: the LAST line, on its own after a blank line and used only once, must be exactly: {doc['opener']}")
+    name = next((p["name"] for p in doc["projects"] if p["id"] == topic.split(":", 1)[0]), "")
+    if first == doc["opener"] or (name and name.lower() in first.lower()) or re.match(r"(I\b|My\b|This (tool|system|project)\b)", first):
+        out.append("linkedin[problem]: the first line must be the READER's problem (a situation a founder or agency owner recognises), not you, your tool or the showcase line")
+    paras = [p for p in paras if p.strip() != doc["opener"]]
+    for para in paras[0:2]:
         m = ANNOUNCE.search(para)
         if m:
             out.append(f"linkedin[story]: \"{m[0].strip(' .?')}\" announces the project. Tell it as a story: start inside the situation or the problem it began from, and let the project enter as the answer")
@@ -251,9 +256,11 @@ def problems(text: str, mode: str, fx: dict, pitch=(), topic: str | None = None,
         m = SELF_INTRO.search(text) or (re.search(r"AR Designs", text) if mode != "pitch" else None)
         if m:
             out.append(f"linkedin[intro]: the post introduces the writer (\"{m[0]}\"); your profile already shows who you are. Leave out your name, job title and company and start with the story or the point")
-    closing = _last_para(text)
+    fixed = (fx.get("showcase") or {}).get("opener") if mode == SHOWCASE else None      # the showcase sign-off is the same every time: compare the paragraph before it
+    bare = lambda t: (t or "").replace(fixed, "") if fixed else t
+    closing = _last_para(bare(text))
     for old in list(recent)[-3:]:
-        if old and _alike(closing, _last_para(old)):
+        if old and _alike(closing, _last_para(bare(old))):
             out.append(f"linkedin[repeat]: the closing \"{closing[:70]}\" is almost the same as the closing of a recent post; end differently: the question, a specific closing thought, or a freshly worded invitation")
             break
     if mode == SHOWCASE:

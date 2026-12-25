@@ -474,5 +474,12 @@
     "topic": "How to shift your morning from 3 hours of Google Maps searching to 10 minutes of pitching.",
     "hook_style": "comparison",
     "status": "published"
+  },
+  {
+    "date": "2026-12-25",
+    "service": "chatbot",
+    "topic": "Myth: Your WhatsApp chat list is a reliable way to track your new business leads.",
+    "hook_style": "myth",
+    "status": "published"
   }
 ]

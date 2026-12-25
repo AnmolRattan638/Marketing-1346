@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": null,
-        "reach": null,
-        "views": null,
-        "likes": 0,
+        "impressions": 16,
+        "reach": 13,
+        "views": 16,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
+        "skip_rate": 80,
+        "avg_watch_s": 6.362,
         "duration_s": 35
       },
       "matched": {
@@ -467,9 +467,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 7,
-        "reach": 3,
-        "views": 7,
+        "impressions": 11,
+        "reach": 4,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -650,9 +650,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 3,
-        "reach": null,
-        "views": 3,
+        "impressions": 19,
+        "reach": 1,
+        "views": 19,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -735,14 +735,14 @@
         "impressions": 35,
         "reach": 23,
         "views": 35,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
         "skip_rate": 80,
-        "avg_watch_s": 3.909,
+        "avg_watch_s": 4.616,
         "duration_s": 29
       },
       "matched": null
@@ -1122,9 +1122,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 12,
+        "impressions": 14,
         "reach": 2,
-        "views": 12,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -1228,9 +1228,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 5,
-        "reach": 2,
-        "views": 5,
+        "impressions": 9,
+        "reach": 3,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4445,5 +4445,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-25T13:49:37+00:00"
+  "updated_at": "2026-12-25T22:57:26+00:00"
 }

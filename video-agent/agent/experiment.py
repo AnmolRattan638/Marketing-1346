@@ -44,8 +44,11 @@ def pick_arm(cfg: dict | None = None, state: Path = STATE, today: date | None = 
 def record(out_dir: Path, entry: dict, state: Path = STATE) -> None:
     from . import classic
     entry = {"date": date.today().isoformat(), "style": classic.style(), **entry}
+    offline = entry.get("topic") == "offline sample"       # test and offline runs must never count in the shared log
     try:
         (out_dir / "experiment.json").write_text(json.dumps(entry, indent=2, ensure_ascii=False), encoding="utf-8")
+        if offline and state == STATE:
+            return
         state.parent.mkdir(parents=True, exist_ok=True)
         state.write_text(json.dumps((_load(state) + [entry])[-200:], indent=2, ensure_ascii=False), encoding="utf-8")
     except OSError:

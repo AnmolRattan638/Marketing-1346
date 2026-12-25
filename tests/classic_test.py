@@ -20,7 +20,7 @@ os.environ.pop("REEL_STYLE")
 
 # the real config has the test on, and the experiment arm is an old opening (never proof) while it runs
 real = json.loads((ROOT / "video-agent" / "config.json").read_text())
-assert real["classic_test"] == {"enabled": True, "reels": 5}
+assert real["classic_test"] == {"enabled": False, "reels": 5}      # switched off 25 Dec: scripts now follow the winning reel
 arms = []
 for k in range(4):
     a = experiment.pick_arm(cfg, tmp / "fresh.json")

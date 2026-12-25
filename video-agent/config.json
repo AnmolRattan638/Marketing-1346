@@ -2,7 +2,7 @@
   "language": "en",
   "voice_engine": "sarvam",
   "voice_speed": 1.15,
-  "classic_test": {"enabled": true, "reels": 5},
+  "classic_test": {"enabled": false, "reels": 5},
   "reel_posting": {"enabled": true, "platforms": ["instagram", "youtube", "facebook", "threads", "bluesky"]},
   "voices": {
     "en": {

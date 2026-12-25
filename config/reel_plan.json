@@ -826,6 +826,281 @@
      "fixed_plan": "E2"
     }
    }
+  ],
+  "2026-12-25": [
+   {
+    "id": "W1",
+    "hook_type": "winner-list",
+    "service": "website",
+    "master_script": {
+     "style": "counted-list",
+     "opening": "slam",
+     "hook": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+     "hooks": [
+      {
+       "text": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment WEBSITE and I'll set you up personally.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a 3-point speed check of your website",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [
+      {
+       "id": "f4",
+       "claim": "If a mobile page takes longer than 3 seconds to load, 53% of visitors abandon before the page finishes loading.",
+       "figure": "53%",
+       "source": "dotcom-monitor.com",
+       "url": "https://www.dotcom-monitor.com/blog/website-speed-affect-seo",
+       "verdict": "verified"
+      }
+     ],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+       "screen": "Slow site, lost customers",
+       "visual": "Phone with a loading spinner and an empty cafe table",
+       "emotion": "warm",
+       "facts": [
+        "f4"
+       ]
+      },
+      {
+       "beat": "poke",
+       "line": "Grahak bhookha hai, menu dhoondh raha hai, aur page abhi tak load ho raha hai.",
+       "screen": "Menu still loading",
+       "visual": "Hungry customer staring at a half loaded menu",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Teen cheezein grahak ko bhagaati hain. Teesri sabse zyada ignore hoti hai.",
+       "screen": "3 things lose customers",
+       "visual": "Three warning cards, the third one hidden",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Pehli, bhaari photos. Unhe compress karo. Doosri, menu ki PDF. Usse seedha page par likho.",
+       "screen": "Heavy photos, PDF menu",
+       "visual": "Large photo shrinking, PDF turning into a menu page",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "payoff",
+       "line": "Teesri, call aur WhatsApp button neeche chhupa hua. Usse sabse upar rakho.",
+       "screen": "Button on top",
+       "visual": "WhatsApp and call buttons moving to the top of a phone screen",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "recap",
+       "line": "Aaj apni website phone par kholo aur seconds gino.",
+       "screen": "Count the seconds",
+       "visual": "Stopwatch beside a phone",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment WEBSITE and I'll set you up personally.",
+       "screen": "Comment WEBSITE",
+       "visual": "Comment box with the word WEBSITE",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "W1"
+    }
+   }
+  ],
+  "2026-12-28": [
+   {
+    "id": "W2",
+    "hook_type": "winner-list",
+    "service": "website",
+    "master_script": {
+     "style": "counted-list",
+     "opening": "slam",
+     "hook": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+     "hooks": [
+      {
+       "text": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment WEBSITE and I'll set you up personally.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a one-page reply plan for your business",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+       "screen": "33 days, no reply",
+       "visual": "WhatsApp chat with one delivered message and no reply",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Message 21 October ko gaya tha. 23 November tak chat khaali rahi.",
+       "screen": "Sent, never answered",
+       "visual": "Calendar pages flipping over a silent chat",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Teen cheezein ye rok sakti hain. Aur inke liye aapko phone pakad kar nahi baithna.",
+       "screen": "3 fixes, no extra staff",
+       "visual": "Three fix cards appearing one by one",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Pehli, turant jaane wala auto reply. Doosri, rate aur timing ki list website par.",
+       "screen": "Auto reply, clear rates",
+       "visual": "Instant reply bubble and a rate list on a phone",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "payoff",
+       "line": "Teesri, booking button, jisse grahak raat ko bhi apni jagah le sake.",
+       "screen": "Book any time",
+       "visual": "Night sky with a booking confirmed screen",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "recap",
+       "line": "Aaj apne hi number par message karke dekho, jawab kab aata hai.",
+       "screen": "Test your own number",
+       "visual": "Owner messaging own business and watching a clock",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment WEBSITE and I'll set you up personally.",
+       "screen": "Comment WEBSITE",
+       "visual": "Comment box with the word WEBSITE",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "W2"
+    }
+   }
+  ],
+  "2026-12-29": [
+   {
+    "id": "W3",
+    "hook_type": "winner-list",
+    "service": "website",
+    "master_script": {
+     "style": "counted-list",
+     "opening": "slam",
+     "hook": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+     "hooks": [
+      {
+       "text": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+       "score": 10.0,
+       "formula": ""
+      }
+     ],
+     "cta": "Comment WEBSITE and I'll set you up personally.",
+     "linkedin_english": "",
+     "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a 3-point check of your Google listing",
+      "pillar": "how_it_works"
+     },
+     "language": "hinglish",
+     "facts": [],
+     "beats": [
+      {
+       "beat": "pain",
+       "line": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+       "screen": "No website, lost customer",
+       "visual": "Google Maps listing with a missing website button",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "poke",
+       "line": "Usse rate dekhne hain, kaam ki photos dekhni hain, aur aapke paas dikhane ko jagah nahi.",
+       "screen": "Nowhere to see rates",
+       "visual": "Customer searching for a price list and finding nothing",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "rehook",
+       "line": "Teen cheezein us page par honi hi chahiye. Zyada kuch nahi.",
+       "screen": "Only 3 things needed",
+       "visual": "Simple phone page with three empty slots",
+       "emotion": "curious",
+       "facts": []
+      },
+      {
+       "beat": "fix",
+       "line": "Pehli, rate list. Doosri, aapke asli kaam ki photos.",
+       "screen": "Rates and real photos",
+       "visual": "Price list and a photo grid filling the slots",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "payoff",
+       "line": "Teesri, ek button jisse seedha WhatsApp khul jaye.",
+       "screen": "One tap WhatsApp",
+       "visual": "Thumb tapping a WhatsApp button and a chat opening",
+       "emotion": "excited",
+       "facts": []
+      },
+      {
+       "beat": "recap",
+       "line": "Apna naam Google karo aur dekho grahak ko kya milta hai.",
+       "screen": "Search your own name",
+       "visual": "Search bar typing a salon name",
+       "emotion": "warm",
+       "facts": []
+      },
+      {
+       "beat": "cta",
+       "line": "Comment WEBSITE and I'll set you up personally.",
+       "screen": "Comment WEBSITE",
+       "visual": "Comment box with the word WEBSITE",
+       "emotion": "urgent",
+       "facts": []
+      }
+     ],
+     "service": "website",
+     "fixed_plan": "W3"
+    }
+   }
   ]
  }
 }

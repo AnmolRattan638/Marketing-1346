@@ -86,6 +86,8 @@ def build(topic: str, offline: bool, no_render: bool, master: dict | None = None
     editor = Editor(cfg, offline, service) if hybrid_on else None
     from . import experiment
     arm = experiment.pick_arm(cfg)             # this reel's opening: the one variable that changes between reels
+    if master and master.get("opening") in experiment.ARMS:
+        arm = master["opening"]                  # a planned script can fix its opening (config/reel_plan.json)
     log(f"experiment: opening = {arm}")
     look = pick_look(f"{date.today().isoformat()}|{topic}", cfg) if not offline else {"caption": "cinematic", "transitions": "mixed", "palette": load_palette(cfg)}
     # with a master script the research is already done and fact-checked (its fact sheet), so the video does no research of its own

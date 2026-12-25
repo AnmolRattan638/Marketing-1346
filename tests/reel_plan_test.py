@@ -7,6 +7,12 @@ from src import reel_plan as R
 from src.agents import scriptwriter
 
 days = json.loads((ROOT / "config" / "reel_plan.json").read_text(encoding="utf-8"))["days"]
+winners = {k: days.pop(k) for k in ["2026-12-25", "2026-12-28", "2026-12-29"]}           # one reel a day, built like the 1.4k-view reel
+for day, (e,) in winners.items():
+    m = e["master_script"]
+    assert R.problems(e) == [] and R.get(day, 1)["id"] == e["id"] and R.get(day, 2) is None, (day, R.problems(e))
+    assert m["hook"] == m["beats"][0]["line"] and m["cta"] == m["beats"][-1]["line"] and m["opening"] == "slam"
+    assert 60 <= sum(len(b["line"].split()) for b in m["beats"]) <= 118, day
 assert list(days) == ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"], list(days)
 ids = []
 for day, reels in days.items():

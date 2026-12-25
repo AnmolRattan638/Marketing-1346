@@ -2,6 +2,35 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18118794995140383",
+      "url": "https://www.instagram.com/reel/DhXeKDnBgze/",
+      "published_at": "2026-12-25T09:37:12.000Z",
+      "text": "AAPKE CAFE KI WEBSITE 3 SECOND MEIN NAHI KHULTI, TO 53% MOBILE VISITORS CHALE JAATE HAIN. AAPKO PATA BHI HAI?\n\n→ Grahak bhookha hai, menu dhoondh raha hai, aur ",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": null,
+        "reach": null,
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": 35
+      },
+      "matched": {
+        "date": "2026-12-25",
+        "service": "chatbot",
+        "hook_style": "myth",
+        "topic": "Myth: Your WhatsApp chat list is a reliable way to track your new business leads."
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18157155244664997",
       "url": "https://www.instagram.com/reel/DhU5fJXtIg9/",
       "published_at": "2026-12-24T09:38:16.000Z",
@@ -9,17 +38,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 53,
-        "reach": 40,
-        "views": 53,
+        "impressions": 64,
+        "reach": 50,
+        "views": 64,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 60.4,
-        "avg_watch_s": 4.762,
+        "skip_rate": 61.4,
+        "avg_watch_s": 4.976,
         "duration_s": 38
       },
       "matched": {
@@ -274,9 +303,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 12,
+        "impressions": 13,
         "reach": 4,
-        "views": 12,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -4416,5 +4445,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-25T06:02:15+00:00"
+  "updated_at": "2026-12-25T13:49:37+00:00"
 }

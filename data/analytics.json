@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 39,
-        "reach": 30,
-        "views": 39,
+        "impressions": 53,
+        "reach": 40,
+        "views": 53,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 71.4,
-        "avg_watch_s": 4.915,
+        "skip_rate": 60.4,
+        "avg_watch_s": 4.762,
         "duration_s": 38
       },
       "matched": {
@@ -274,9 +274,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 11,
+        "impressions": 12,
         "reach": 4,
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -823,9 +823,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 11,
-        "reach": 2,
-        "views": 11,
+        "impressions": 13,
+        "reach": 3,
+        "views": 13,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -881,9 +881,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 5,
-        "reach": 3,
-        "views": 5,
+        "impressions": 12,
+        "reach": 5,
+        "views": 12,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -939,17 +939,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 106,
-        "reach": 99,
-        "views": 106,
-        "likes": 1,
+        "impressions": 107,
+        "reach": 100,
+        "views": 107,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 87,
-        "avg_watch_s": 1.961,
+        "skip_rate": 87.1,
+        "avg_watch_s": 2.121,
         "duration_s": 28
       },
       "matched": null
@@ -963,9 +963,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
-        "reach": 1,
-        "views": 4,
+        "impressions": 17,
+        "reach": 3,
+        "views": 17,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -1045,17 +1045,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 38,
+        "impressions": 39,
         "reach": 38,
-        "views": 38,
+        "views": 39,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 89.5,
-        "avg_watch_s": 2.632,
+        "skip_rate": 89.7,
+        "avg_watch_s": 2.597,
         "duration_s": 35
       },
       "matched": null
@@ -3750,35 +3750,6 @@
       }
     },
     {
-      "platform": "instagram",
-      "id": "17932440366164648",
-      "url": "https://www.instagram.com/p/De6qCY2iJjn/",
-      "published_at": "2026-10-25T12:00:02.000Z",
-      "text": "𝗕𝗨𝗦𝗬 𝗦𝗠𝗔𝗟𝗟 𝗕𝗨𝗦𝗜𝗡𝗘𝗦𝗦 𝗢𝗪𝗡𝗘𝗥𝗦: 𝟯 𝗖𝗢𝗠𝗠𝗢𝗡 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡𝗦 𝗕𝗢𝗧𝗦 𝗔𝗡𝗦𝗪𝗘𝗥 𝗜𝗡𝗦𝗧𝗔𝗡𝗧𝗟𝗬, 𝗡𝗢 𝗧𝗬𝗣𝗜𝗡𝗚.\n\n→ 𝗣𝗥𝗜𝗖𝗘, 𝗟𝗢𝗖𝗔𝗧𝗜𝗢𝗡 aur 𝗛𝗢𝗨𝗥𝗦 ke sawal baar‑baar aate hain.\n→ Bot turant jawab d",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 8,
-        "reach": 4,
-        "views": 8,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-25",
-        "service": "chatbot",
-        "hook_style": "top3",
-        "topic": "3 questions every customer asks. Could a bot answer them?"
-      }
-    },
-    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3mymigg2cyf2e",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3mymigg2cyf2e",
@@ -3810,11 +3781,11 @@
   ],
   "accounts": {
     "instagram": {
-      "followers": 10,
+      "followers": 9,
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 105,
+      "followers": 106,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -4433,9 +4404,17 @@
         "linkedin": 105,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-25",
+      "followers": {
+        "instagram": 9,
+        "linkedin": 106,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-24T22:57:17+00:00"
+  "updated_at": "2026-12-25T06:02:15+00:00"
 }

@@ -1,0 +1,95 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "opening": "slam",
+    "hook": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+    "hooks": [
+      {
+        "text": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a 3-point speed check of your website",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "id": "f4",
+        "claim": "If a mobile page takes longer than 3 seconds to load, 53% of visitors abandon before the page finishes loading.",
+        "figure": "53%",
+        "source": "dotcom-monitor.com",
+        "url": "https://www.dotcom-monitor.com/blog/website-speed-affect-seo",
+        "verdict": "verified"
+      }
+    ],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Aapke cafe ki website 3 second mein nahi khulti, to 53% mobile visitors chale jaate hain. Aapko pata bhi hai?",
+        "screen": "Slow site, lost customers",
+        "visual": "Phone with a loading spinner and an empty cafe table",
+        "emotion": "warm",
+        "facts": [
+          "f4"
+        ]
+      },
+      {
+        "beat": "poke",
+        "line": "Grahak bhookha hai, menu dhoondh raha hai, aur page abhi tak load ho raha hai.",
+        "screen": "Menu still loading",
+        "visual": "Hungry customer staring at a half loaded menu",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein grahak ko bhagaati hain. Teesri sabse zyada ignore hoti hai.",
+        "screen": "3 things lose customers",
+        "visual": "Three warning cards, the third one hidden",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehli, bhaari photos. Unhe compress karo. Doosri, menu ki PDF. Usse seedha page par likho.",
+        "screen": "Heavy photos, PDF menu",
+        "visual": "Large photo shrinking, PDF turning into a menu page",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Teesri, call aur WhatsApp button neeche chhupa hua. Usse sabse upar rakho.",
+        "screen": "Button on top",
+        "visual": "WhatsApp and call buttons moving to the top of a phone screen",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "recap",
+        "line": "Aaj apni website phone par kholo aur seconds gino.",
+        "screen": "Count the seconds",
+        "visual": "Stopwatch beside a phone",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "Comment box with the word WEBSITE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "W1"
+  },
+  "service": "website"
+}

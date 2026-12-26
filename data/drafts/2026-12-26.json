@@ -1,0 +1,672 @@
+{
+  "id": "2026-12-26-9f674a",
+  "date": "2026-12-26",
+  "created_at": "2026-12-26T09:25:01+00:00",
+  "status": "pending",
+  "service": "website",
+  "topic": "Your daily WhatsApp typing costs more than a website.",
+  "idea_id": null,
+  "problem_id": "repeatedly-answering-the-same-basic-ques",
+  "angle_type": null,
+  "experiment": {
+    "mode": "exploit",
+    "variable": "hook_style",
+    "problem_id": "repeatedly-answering-the-same-basic-ques",
+    "angle_type": null,
+    "hook_style": "value"
+  },
+  "hooks": [
+    {
+      "style": "value",
+      "text": "Stop typing rates in every WhatsApp chat. Start a simple website anywhere in India"
+    },
+    {
+      "style": "myth",
+      "text": "Myth: WhatsApp replies are free. Fact: Your time costs more."
+    },
+    {
+      "style": "contrast",
+      "text": "WhatsApp typing vs website link: Which wastes more of your day?"
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "value",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "A WhatsApp Business account can be set up at zero cost.",
+        "figure": "Zero",
+        "source": "sitesplaced.com",
+        "title": "WhatsApp vs a Website for Selling Online in India: Which Should You Use?",
+        "url": "https://sitesplaced.com/blog/whatsapp-vs-website-for-selling-online-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "WhatsApp-only selling is manageable up to three orders per day, but at fifteen orders per day it becomes a full-time job.",
+        "figure": "three orders per day; fifteen orders per",
+        "source": "sitesplaced.com",
+        "title": "WhatsApp vs a Website for Selling Online in India: Which Should You Use?",
+        "url": "https://sitesplaced.com/blog/whatsapp-vs-website-for-selling-online-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "A simple small-business website built by a small agency typically costs between ₹25,000 and ₹80,000.",
+        "figure": "₹25,000–₹80,000",
+        "source": "pakkawork.com",
+        "title": "WhatsApp Business vs a website: do you need both?",
+        "url": "https://pakkawork.com/blog/whatsapp-business-vs-website",
+        "date": "2026-10-30",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "A freelancer can create a template website for a small business for between ₹8,000 and ₹25,000.",
+        "figure": "₹8,000–₹25,000",
+        "source": "pakkawork.com",
+        "title": "WhatsApp Business vs a website: do you need both?",
+        "url": "https://pakkawork.com/blog/whatsapp-business-vs-website",
+        "date": "2026-10-30",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "A professional SEO-ready small business website in India costs between ₹60,000 and ₹1,50,000.",
+        "figure": "₹60,000–₹1,50,000",
+        "source": "smarterdigi.com",
+        "title": "Why WhatsApp Alone Is Not Enough to Grow Your Business in India in 2026",
+        "url": "https://www.smarterdigi.com/blog/why-whatsapp-alone-is-not-enough-india",
+        "date": "2026-08-29",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A WhatsApp store subscription can cost ₹2,000 to ₹10,000 per month, with total Year 1 costs ranging from ₹30,000 to ₹1,50,000.",
+        "figure": "₹2,000–₹10,000 per month; ₹30,000–₹1,50,",
+        "source": "watease.com",
+        "title": "WhatsApp Store vs Website: Which Wins in India WatEase",
+        "url": "https://watease.com/blog/whatsapp-vs-website-ecommerce",
+        "date": "2026-04-07",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "India has 535.8 million WhatsApp users, the largest user base in the world.",
+        "figure": "535.8 million",
+        "source": "smarterdigi.com",
+        "title": "Why WhatsApp Alone Is Not Enough to Grow Your Business in India in 2026",
+        "url": "https://www.smarterdigi.com/blog/why-whatsapp-alone-is-not-enough-india",
+        "date": "2026-08-29",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "91 % of online adults in India chat with a business on WhatsApp weekly.",
+        "figure": "91 %",
+        "source": "smarterdigi.com",
+        "title": "Why WhatsApp Alone Is Not Enough to Grow Your Business in India in 2026",
+        "url": "https://www.smarterdigi.com/blog/why-whatsapp-alone-is-not-enough-india",
+        "date": "2026-08-29",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "Your daily WhatsApp typing costs more than a website."
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗪𝗛𝗔𝗧 𝗜𝗙 𝗬𝗢𝗨𝗥 𝗖𝗨𝗦𝗧𝗢𝗠𝗘𝗥𝗦 𝗖𝗢𝗨𝗟𝗗 𝗦𝗘𝗘 𝗥𝗔𝗧𝗘𝗦 𝗪𝗜𝗧𝗛𝗢𝗨𝗧 𝗠𝗘𝗦𝗦𝗔𝗚𝗜𝗡𝗚?\n\n→ Har baar 𝗥𝗔𝗧𝗘𝗦 type karne ka waqt bacha sakte hain.\n→ 𝗪𝗘𝗕𝗦𝗜𝗧𝗘 par services, rates aur location hamesha dikhte hain.\n→ Customers ko 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 par pooche bina sab pata chalta hai. 📱\n\nComment 𝗪𝗘𝗕𝗦𝗜𝗧𝗘 and I will send the checklist to your DM. 🙂\n\n#SmallBusinessIndia #WebsiteForBusiness #SmallBusiness #IndiaBusiness #WhatsAppBusiness",
+    "linkedin": "",
+    "bluesky": "Customers keep asking for rates on WhatsApp? A simple mobile site can answer them instantly. Comment WEBSITE and I will send you a checklist in your DM. 📱 #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I help small businesses get more direct enquiries with a simple mobile-first website. Quick question: what do you want customers to do on your site - call, WhatsApp, or book? Packages start at INR 1,499 and go up to INR 3,599, plus INR 800 for domain setup. You pay only after you approve the work. Prefer a quick WhatsApp chat or details here?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for asking. I build websites for small businesses anywhere in India - shops, cafes, gyms, clinics, coaching centres, salons, so customers can find rates and contact you without waiting. What kind of business do you run, and what do customers keep asking you on WhatsApp?"
+    },
+    {
+      "if_they_say": "I'll think about it",
+      "reply": "Of course, no pressure. I can send a one-page summary with what's included, timeline, and price range. Is the hesitation budget, timing, or whether it will actually bring enquiries? You pay only after you approve the work."
+    }
+  ],
+  "image": {
+    "prompt": "a midnight‑blue smartphone with brushed‑metal frame, its glass front glowing warm‑gold as a scrolling WhatsApp chat fills the screen. the phone sits in the upper two‑thirds of a light‑oak desk, shot from an eye‑level angle, leaving a lower 40 % for the headline. a soft amber desk lamp on the right casts warm key light on the device, while a rim light outlines the edges and creates shadows on the wood. next to the phone a black ceramic mug, a closed notebook, and a potted succulent add depth. deep navy background, warm‑gold accent, confident and efficient. 85 mm lens at f/1.8, shallow depth of field keeps the phone sharp, showing brushed‑metal texture, glass reflections, and fine wood grain. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-26.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "repeatedly-answering-the-same-basic-ques",
+      "angle_type": "value",
+      "style": "bold",
+      "headline": "Typing rates daily costs more than a website.",
+      "highlight": [
+        "costs more"
+      ],
+      "sub": "Put your services and pricing on one simple link.",
+      "chat": [],
+      "cta": "Comment \"WEBSITE\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "desk-glow"
+  },
+  "carousel": {
+    "flavor": "contrarian",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-26.jpg",
+      "data/media/2026-12-26-s2.jpg",
+      "data/media/2026-12-26-s3.jpg",
+      "data/media/2026-12-26-s4.jpg",
+      "data/media/2026-12-26-s5.jpg",
+      "data/media/2026-12-26-s6.jpg",
+      "data/media/2026-12-26-s7.jpg"
+    ],
+    "alts": [
+      "Stop typing rates in every WhatsApp chat. Start a simple website anywhere in India",
+      "Slide 2 of 7: Every reply steals your billable minutes for any business in India. When a customer asks for price, you spend time typing instead of serving the next client.",
+      "Slide 3 of 7: Delays in replies make prospects think you’re unavailable anywhere in India. A waiting customer may look elsewhere, and you lose a possible booking.",
+      "Slide 4 of 7: A one‑page website shows everything at a glance for any business in India. List services, rates, contact buttons, and FAQs so visitors get instant info without a chat.",
+      "Slide 5 of 7: Set it up once, let it work 24/7 for customers across India. The site stays online, answers common questions, and directs chats only for special requests.",
+      "Slide 6 of 7: Pricing is a fraction of the time you lose. A basic mobile‑first site costs far less than the minutes spent typing each day.",
+      "Slide 7 of 7: Comment WEBSITE. I’ll DM you a one‑page checklist of 10 things customers judge on a website."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Stop typing rates in every WhatsApp chat. Start a simple website anywhere in India",
+        "body": "Your phone can do more than just send messages."
+      },
+      {
+        "role": "problem",
+        "headline": "Every reply steals your billable minutes for any business in India",
+        "body": "When a customer asks for price, you spend time typing instead of serving the next client."
+      },
+      {
+        "role": "problem",
+        "headline": "Delays in replies make prospects think you’re unavailable anywhere in India",
+        "body": "A waiting customer may look elsewhere, and you lose a possible booking."
+      },
+      {
+        "role": "solution",
+        "headline": "A one‑page website shows everything at a glance for any business in India",
+        "body": "List services, rates, contact buttons, and FAQs so visitors get instant info without a chat."
+      },
+      {
+        "role": "solution",
+        "headline": "Set it up once, let it work 24/7 for customers across India",
+        "body": "The site stays online, answers common questions, and directs chats only for special requests."
+      },
+      {
+        "role": "solution",
+        "headline": "Pricing is a fraction of the time you lose",
+        "body": "A basic mobile‑first site costs far less than the minutes spent typing each day."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment WEBSITE",
+        "body": "I’ll DM you a one‑page checklist of 10 things customers judge on a website."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black laptop with a glowing dark screen on a walnut desk, hands typing, a warm‑gold hourglass perched on its edge, sand spilling. laptop and hands fill the upper 55% of the frame, seen from an above eye‑level angle, leaving lower 45% for text. an amber lamp on the right casts light, left light adds a gold rim around the hourglass, shadows. foreground a clear glass of water and a silver pen; midground laptop and hands; background dark blurred wall with dust motes catching the lamp glow. charcoal base with a warm‑gold accent, feeling focused and urgent. 85mm lens at f/1.8, shallow depth isolates hands and hourglass, chassis, matte keyboard, reflections, dust motes. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "a matte-black laptop with a glowing screen rests on a dark walnut desk, its keyboard lit by gold, beside a sleek black ceramic mug and a golden hourglass with sand slowly falling. the laptop and hourglass fill the upper 55% of the frame, seen above eye level, while the lower 45% stays dark for overlay text. an amber desk lamp on the right casts a pool of light, rim‑lighting the hourglass in gold and casting gentle shadows under the laptop. brushed desk, a faint plant silhouette, and a charcoal wall with bokeh. muted charcoal and soft teal with a gold accent, conveying anticipation. Camera: 85mm f/1.8, depth of field keeps laptop and hourglass crisp; brushed texture and dust catch the lamp’s glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "matte‑black laptop with softly glowing dark screen and black ceramic mug. laptop occupies upper 55% of frame, seen from a slight high eye‑level angle; a floating translucent glass sheet hovers above, showing minimalist icons for services, rates, contact and FAQs in warm gold glow, while lower 45% stays calm dark for overlay. warm amber key light from left, subtle right rim light adds golden edge, soft shadows. dark matte desk foreground, midground with laptop and sheet, blurred charcoal wall with faint amber haze behind. deep charcoal and midnight blue base, single warm gold accent, organized confident calm. 85mm f/1.8, shallow depth of field keeps laptop and sheet sharp, bokeh smooth, brushed metal, glass reflections, dust motes catch light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "Matte-black laptop with a glowing screen occupies the upper half, its brushed metal body encircled by a gold halo outlining a silhouette of India, symbolizing service. It fills the 55% at eye level, leaving the lower area calm and dark. Warm amber key light from the right illuminates the laptop, a rim light traces its edges, and shadows fall across a brushed dark desk. A warm lamp casts a soft pool of light beside the laptop, and a sleek metal paperweight rests on the desk. The palette of charcoal, muted navy, and warm gold accent evokes organized relief. Shot with an 85mm lens at f/1.8, depth of field keeps the laptop crisp, the desk shows texture, and dust motes sparkle in the amber glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "a matte‑black laptop with a softly glowing dark screen, a relaxed figure seen from behind with eased shoulders and hands on the keyboard, a floating golden hourglass above the keys. the laptop and figure fill the upper 55% of the frame from an angle, while the lower 45% fades into a calm area for overlay. an amber desk lamp on the right casts key light in gold tones, with a subtle rim glow around the hourglass and shadows along the desk edge. brushed‑metal desk foreground, charcoal wall with faint bokeh and haze behind. deep charcoal slate base with a warm‑gold accent, conveying calm relief and efficiency. 85mm f/1.8 lens, shallow depth highlights laptop and hourglass, dust motes sparkle, brushed‑metal texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram: absolute outcome claim softened to avoid guarantee.",
+      "Bluesky platform is paused; post removed."
+    ],
+    "revised": {
+      "instagram": "**WHAT IF YOUR CUSTOMERS COULD SEE RATES WITHOUT MESSAGING?**\n\n→ Har baar **RATES** type karne ka waqt bacha sakte hain.\n→ **WEBSITE** par services, rates aur location hamesha dikhte hain.\n→ Customers ko **WHATSAPP** par pooche bina sab pata chalta hai. 📱\n\nComment **WEBSITE** and I will send the checklist to your DM. 🙂\n\n#SmallBusinessIndia #WebsiteForBusiness #SmallBusiness #IndiaBusiness #WhatsAppBusiness",
+      "bluesky": ""
+    }
+  },
+  "sources": [
+    {
+      "title": "WhatsApp vs a Website for Selling Online in India: Which Should You Use?",
+      "url": "https://sitesplaced.com/blog/whatsapp-vs-website-for-selling-online-india",
+      "domain": "sitesplaced.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Why WhatsApp Alone Is Not Enough to Grow Your Business in India in 2026",
+      "url": "https://www.smarterdigi.com/blog/why-whatsapp-alone-is-not-enough-india",
+      "domain": "smarterdigi.com",
+      "date": "2026-08-29",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp vs WhatsApp Business: 7 Powerful Differences Digital Startup India",
+      "url": "https://digitalstartupindia.com/blog/whatsapp-vs-whatsapp-business",
+      "domain": "digitalstartupindia.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "WhatsApp Business vs a website: do you need both?",
+      "url": "https://pakkawork.com/blog/whatsapp-business-vs-website",
+      "domain": "pakkawork.com",
+      "date": "2026-10-30",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Business API Pricing in India (Oct 2026 Update) College Wishlist",
+      "url": "https://www.collegewishlist.in/blog/whatsapp-business-api-pricing-india",
+      "domain": "collegewishlist.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "WhatsApp Store vs Website: Which Wins in India WatEase",
+      "url": "https://watease.com/blog/whatsapp-vs-website-ecommerce",
+      "domain": "watease.com",
+      "date": "2026-04-07",
+      "provider": "exa"
+    },
+    {
+      "title": "How to Run a Survey on WhatsApp (2026 Guide)",
+      "url": "https://www.askyazi.com/articles/how-to-run-a-survey-on-whatsapp",
+      "domain": "askyazi.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Medium",
+      "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
+      "domain": "medium.com",
+      "date": "2026-01-21",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 367.0,
+        "reach_p50": 733.0,
+        "reach_p90": 1517.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'language/exclusion', 'severity': 'medium', 'description': 'The content mixes English and Hindi translitera",
+          "{'category': 'platform assumption', 'severity': 'medium', 'description': 'The messaging assumes all customers use WhatsA",
+          "{'category': 'disability/accessibility', 'severity': 'low', 'description': 'No mention of accessibility features (e.g., "
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 375,
+            "share": 2,
+            "like": 1,
+            "reply": 1
+          },
+          "engagement_rate": 0.0106,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.505,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.7
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.2
+          },
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.1
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 12.3,
+        "breakout_probability": 0.0,
+        "reach_p10": 212.0,
+        "reach_p50": 440.0,
+        "reach_p90": 908.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 3.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 375,
+            "share": 2,
+            "like": 1,
+            "reply": 1
+          },
+          "engagement_rate": 0.0106,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.53,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.14,
+          "lift_pct": -0.5,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "contrast",
+          "p_beats_chosen": 0.81,
+          "lift_pct": 0.4,
+          "decisive": true
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: replace the capital hook line with a curiosity‑driven line (e.g., 'WHAT IF YOUR CUSTOMERS COULD SEE RATES WITHOUT MESSAGING?') and rewrite bullet points in consistent language to avoid tone‑deafness.",
+      "bluesky: rewrite the opening sentence to a curiosity gap (e.g., 'Customers keep asking for rates on WhatsApp? A simple mobile site can answer them instantly.') while staying under 260 characters.",
+      "linkedin: add a plain‑sentence LinkedIn post that explains the problem, offers a free 3‑point website review, includes 'pay after approval', and ends with the DM keyword and required hashtags."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "bluesky": 12.3
+    }
+  },
+  "llm": {
+    "answered": [
+      "FAILED openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free (HTTP 404)",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "FAILED google:gemma-4-26b-a4b-it (HTTP 503)",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED gemma: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "google:gemini-3.8-flash"
+    ],
+    "failures": [
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.3,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 81.8,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 5.7,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 135.6,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8446, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 22.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7991, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 22.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7989, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8932, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 22.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7989, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10450, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8831, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4039, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5243, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3443, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7957, Req"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.3,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.1,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8136, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 35.5,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 5.3,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    ]
+  }
+}

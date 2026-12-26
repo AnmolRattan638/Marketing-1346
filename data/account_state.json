@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-25",
-  "stage": "brand new (under 100 followers)",
-  "followers": 8,
-  "summary": "Account is in early stage with only 8 Instagram followers; bio mentions Himachal, specific price and free site check, which breaches brand rules. Focus on generic national audience and avoid free audit claims outside website posts.",
-  "guidance": "- First 3 seconds lose ~76% of viewers; start with a bold visual hook (text overlay or striking image) to stop the scroll.\n- Average watch time is 7‑11 s; keep reels under 15 s and deliver the core message early.\n- Carousel posts outperform video on Instagram; use 3‑slide carousels for chatbot content.\n- Myth‑bust or curiosity hooks performed well in limited data; rotate away from repeated contrast phrasing for chatbots.\n- Keep captions short (<80 chars) and end with a clear CTA to DM for advice.\n- Use bright‑desk image style (best performing) and avoid niche‑specific language; present yourself as a developer, not an ad.",
+  "date": "2026-12-26",
+  "stage": "brand new under 100 followers",
+  "followers": 9,
+  "summary": "Reel hooks are weak – 76% of viewers drop in the first 3 seconds, causing low watch time and engagement.",
+  "guidance": "- Use a myth‑bust or contrast hook in the first 3 seconds; avoid generic questions.\n- Test carousel format instead of reels to bypass the early‑drop issue.\n- Keep the opening visual high‑contrast (bright‑desk style) with bold text overlay.\n- Limit the hook to 2‑3 seconds, then show the benefit.\n- Rotate hook styles (myth‑bust, contrast) and drop the under‑performing “top 3” format.\n- Keep captions short; let the visual hook do the work.",
   "instructions": {
-    "research": "Identify 2‑3 generic repetitive customer queries (e.g., price, timing, location) that small businesses receive daily and note how an AI chatbot can answer them.",
-    "analysis": "Compare engagement of question vs contrast hooks for chatbot posts; recommend using a myth‑bust hook for today’s carousel.",
-    "writer": "Write a 3‑slide carousel with a myth‑bust hook: \"Myth: You need a person 24/7 to answer basic queries. Fact: An AI chatbot can handle them.\" End with \"DM me to see if a chatbot fits your business.\" Keep the caption under 80 characters.",
-    "image": "Design bright‑desk style graphics: slide 1 – phone with chat bubbles, slide 2 – clock showing 24/7, slide 3 – DM icon. Use brand colors, no client logos.",
-    "video": "If creating a reel, begin within 2 seconds with large text: \"Answer 100+ queries while you sleep\". Keep total length ≤15 seconds, use quick cuts, and add a caption inviting DMs."
+    "research": "Identify a single, common myth about small‑business websites that can be stated in five words.",
+    "analysis": "Pull skip‑rate and avg‑watch data from the last five reels; set a target to cut skip‑rate below 60% for the next post.",
+    "writer": "Write a myth‑bust hook: “Myth: You need a big budget for a website” and place it in the first three seconds.",
+    "image": "Create a bright‑desk carousel cover with bold, high‑contrast text of the myth‑bust hook.",
+    "video": "If using a reel, start with flashing text of the myth‑bust for 2‑3 seconds, then cut to a quick benefit slide; keep total length under 30 seconds."
   },
   "manual_tips": [
-    "Edit the Instagram bio: remove Himachal, price, and free site‑check language; replace with a generic description of AI chatbot, animated ads, lead‑gen, and website services and a simple DM CTA.",
-    "Engage with at least five recent posts from small business owners across different Indian cities (like and comment with a helpful remark) to increase organic reach.",
-    "Publish the new myth‑bust carousel today and share it to Instagram Stories with a poll \"Do you get many repeat questions?\" to encourage DMs."
+    "Edit the Instagram bio to remove location‑specific wording and the free‑check offer; keep it generic for all Indian businesses.",
+    "Comment thoughtfully on 5 recent posts from varied Indian business types (e.g., restaurant, gym, salon) to increase visibility.",
+    "Post a carousel using the myth‑bust hook about website budgets, include a CTA: “DM for a free 3‑point website quick look.”"
   ],
   "weak_signals": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'top3' earns 0% of what 'comparison' earns per person reached"
+      "detail": "by hook style, 'top3' earns 0% of what 'contrast' earns per person reached"
     },
     {
       "id": "weak_format",

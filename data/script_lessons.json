@@ -80,20 +80,20 @@
   "rule": "the ask ... is not in offers_allowed; fix to use an allowed offer like ..."
  },
  "number-unbacked": {
-  "count": 140,
+  "count": 143,
   "rule": "Every digit must come from a cited fact; if no fact has the number, say it in words with no digit.",
   "recent": [
    {
-    "on": "2026-12-22",
-    "mistake": "payoff: number(s) ['27'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+    "on": "2026-12-26",
+    "mistake": "payoff: number(s) ['25', '8'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
    },
    {
-    "on": "2026-12-22",
-    "mistake": "poke: number(s) ['30'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+    "on": "2026-12-26",
+    "mistake": "recap: number(s) ['7'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
    },
    {
-    "on": "2026-12-25",
-    "mistake": "poke: number(s) ['1'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
+    "on": "2026-12-26",
+    "mistake": "fix: number(s) ['7'] not backed by a cited fact (an invented figure is allowed only in an EXAMPLE beat: \"example\": true, a 'maan lo' line, nothing about our service)"
    }
   ]
  },
@@ -116,11 +116,11 @@
   ]
  },
  "connectors": {
-  "count": 74,
+  "count": 75,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-25",
+    "on": "2026-12-26",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -144,7 +144,7 @@
   ]
  },
  "screen": {
-  "count": 54,
+  "count": 55,
   "rule": "`screen` text is a 2-6 word bold headline that works on mute; no full sentence.",
   "recent": [
    {
@@ -156,7 +156,7 @@
     "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 7)"
    },
    {
-    "on": "2026-12-25",
+    "on": "2026-12-26",
     "mistake": "hook: `screen` is the first-frame headline, 3-5 bold words that work on mute (now 6)"
    }
   ]
@@ -310,7 +310,7 @@
   "rule": "line promises a result (“website answers customers until N”) which violates the claims_rules; rephrase to a capability like “A mob"
  },
  "hinglish": {
-  "count": 91,
+  "count": 92,
   "rule": "Every spoken line is everyday Hindi in Roman letters with English tech words.",
   "recent": [
    {
@@ -322,7 +322,7 @@
     "mistake": "rehook: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    },
    {
-    "on": "2026-12-25",
+    "on": "2026-12-26",
     "mistake": "pain: not Hinglish (needs everyday spoken Hindi in Roman letters, like talking to a shop owner)"
    }
   ]
@@ -460,11 +460,11 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 60,
+  "count": 61,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
-    "on": "2026-12-25",
+    "on": "2026-12-26",
     "mistake": "poke: loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer; at least two of them"
    }
   ]
@@ -588,11 +588,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 51,
+  "count": 52,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-25",
+    "on": "2026-12-26",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -616,16 +616,20 @@
   ]
  },
  "other:price [..., ...] is not in the price lis": {
-  "count": 2,
+  "count": 6,
   "rule": "price [..., ...] is not in the price list; copy a price only from the service's price note",
   "recent": [
    {
-    "on": "2026-11-24",
-    "mistake": "payoff: price ['100', '100'] is not in the price list; copy a price only from the service's price note"
+    "on": "2026-12-26",
+    "mistake": "payoff: price ['60000', '150000'] is not in the price list; copy a price only from the service's price note"
    },
    {
-    "on": "2026-11-24",
-    "mistake": "fix: price ['100', '100'] is not in the price list; copy a price only from the service's price note"
+    "on": "2026-12-26",
+    "mistake": "recap: price ['2000', '10000'] is not in the price list; copy a price only from the service's price note"
+   },
+   {
+    "on": "2026-12-26",
+    "mistake": "payoff: price ['8000', '25000'] is not in the price list; copy a price only from the service's price note"
    }
   ]
  },
@@ -1132,38 +1136,38 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 415,
+  "count": 425,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
-    "on": "2026-12-25",
-    "mistake": "fix: sentences: 'Pehle WhatsApp Business pe AI chatbot...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-26",
+    "mistake": "fix: sentences: 'Pehle website hamesha khuli rehti hai...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-25",
-    "mistake": "payoff: sentences: 'Ek survey ke mutabiq, 91% online...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-26",
+    "mistake": "payoff: sentences: 'Ek freelancer template website ₹8,000 se...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-25",
-    "mistake": "recap: sentences: 'Teesra step hai sab enquiries ko...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-26",
+    "mistake": "recap: sentences: 'Teesri, owners form ko booking system...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 95,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aapko, bhi, hai, hain); the body stays Hinglish",
+  "count": 97,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aapke, bhi, hai, karta); the body stays Hinglish",
   "recent": [
    {
     "on": "2026-12-19",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, ke); the body stays Hinglish"
-   },
-   {
-    "on": "2026-12-19",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hoti, jab, ki); the body stays Hinglish"
-   },
-   {
-    "on": "2026-12-19",
     "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapko, bhi, hai, hain); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-26",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aap, bhi, hain, ke); the body stays Hinglish"
+   },
+   {
+    "on": "2026-12-26",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, bhi, hai, karta); the body stays Hinglish"
    }
   ]
  },
@@ -1248,11 +1252,11 @@
   ]
  },
  "other:the hook must be a statement with a stak": {
-  "count": 27,
+  "count": 28,
   "rule": "the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
   "recent": [
    {
-    "on": "2026-12-25",
+    "on": "2026-12-26",
     "mistake": "sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question"
    }
   ]
@@ -1372,20 +1376,20 @@
   ]
  },
  "other:dangling reference (...): the viewer has": {
-  "count": 46,
+  "count": 51,
   "rule": "dangling reference (...): the viewer has not heard what list this is. Name the thing in the same sentence (...), or drop the ordin",
   "recent": [
    {
-    "on": "2026-12-25",
+    "on": "2026-12-26",
+    "mistake": "payoff: dangling reference ('Doosra'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
+   },
+   {
+    "on": "2026-12-26",
+    "mistake": "recap: dangling reference ('Teesra'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
+   },
+   {
+    "on": "2026-12-26",
     "mistake": "recap: dangling reference ('Teesri'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
-   },
-   {
-    "on": "2026-12-25",
-    "mistake": "fix: dangling reference ('Pehla'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
-   },
-   {
-    "on": "2026-12-25",
-    "mistake": "payoff: dangling reference ('Dusra'): the viewer has not heard what list this is. Name the thing in the same sentence (\"teen cheezein decide karti hain... teesri galti sabse zyada log karte hain\"), or drop the ordinal"
    }
   ]
  },
@@ -1536,6 +1540,44 @@
    {
     "on": "2026-12-25",
     "mistake": "linkedin[hook]: the first line is 28 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"Viewers scroll right past a faceless marketing clip before your core m...\""
+   }
+  ]
+ },
+ "other:this service speaks to business owners; ": {
+  "count": 1,
+  "rule": "this service speaks to business owners; do not address freelancers or agencies",
+  "recent": [
+   {
+    "on": "2026-12-26",
+    "mistake": "payoff: this service speaks to business owners; do not address freelancers or agencies"
+   }
+  ]
+ },
+ "other:price [..., ..., 'N', 'N...s price note": {
+  "count": 1,
+  "rule": "price [..., ..., 'N', 'N...s price note",
+  "recent": [
+   {
+    "on": "2026-12-26",
+    "mistake": "payoff: price ['8000', '25000', '8', '25'] is not in the price list; copy a price only from the service's price note"
+   }
+  ]
+ },
+ "other:price [..., ..., ..., ...] is not in the": {
+  "count": 4,
+  "rule": "price [..., ..., ..., ...] is not in the price list; copy a price only from the service's price note",
+  "recent": [
+   {
+    "on": "2026-12-26",
+    "mistake": "payoff: price ['60000', '150000', '60000', '150000'] is not in the price list; copy a price only from the service's price note"
+   },
+   {
+    "on": "2026-12-26",
+    "mistake": "recap: price ['2000', '10000', '2000', '10000'] is not in the price list; copy a price only from the service's price note"
+   },
+   {
+    "on": "2026-12-26",
+    "mistake": "payoff: price ['8000', '25000', '8000', '25000'] is not in the price list; copy a price only from the service's price note"
    }
   ]
  }

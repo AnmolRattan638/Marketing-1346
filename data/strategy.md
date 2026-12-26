@@ -1,6 +1,6 @@
-- First 3 seconds lose ~76% of viewers; start with a bold visual hook (text overlay or striking image) to stop the scroll.
-- Average watch time is 7‑11 s; keep reels under 15 s and deliver the core message early.
-- Carousel posts outperform video on Instagram; use 3‑slide carousels for chatbot content.
-- Myth‑bust or curiosity hooks performed well in limited data; rotate away from repeated contrast phrasing for chatbots.
-- Keep captions short (<80 chars) and end with a clear CTA to DM for advice.
-- Use bright‑desk image style (best performing) and avoid niche‑specific language; present yourself as a developer, not an ad.
+- Use a myth‑bust or contrast hook in the first 3 seconds; avoid generic questions.
+- Test carousel format instead of reels to bypass the early‑drop issue.
+- Keep the opening visual high‑contrast (bright‑desk style) with bold text overlay.
+- Limit the hook to 2‑3 seconds, then show the benefit.
+- Rotate hook styles (myth‑bust, contrast) and drop the under‑performing “top 3” format.
+- Keep captions short; let the visual hook do the work.

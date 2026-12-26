@@ -4228,9 +4228,9 @@
         }
       },
       "latest": {
-        "impressions": 12,
+        "impressions": 14,
         "reach": 5,
-        "views": 12,
+        "views": 14,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4422,9 +4422,9 @@
         }
       },
       "latest": {
-        "impressions": 13,
+        "impressions": 17,
         "reach": 3,
-        "views": 13,
+        "views": 17,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -5068,5 +5068,5 @@
       }
     }
   },
-  "updated_at": "2026-12-25T22:57:29+00:00"
+  "updated_at": "2026-12-26T05:55:17+00:00"
 }

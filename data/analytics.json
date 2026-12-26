@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 16,
-        "reach": 13,
-        "views": 16,
+        "impressions": 17,
+        "reach": 14,
+        "views": 17,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 80,
-        "avg_watch_s": 6.362,
+        "skip_rate": 81.3,
+        "avg_watch_s": 6.006,
         "duration_s": 35
       },
       "matched": {
@@ -852,9 +852,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 13,
+        "impressions": 17,
         "reach": 3,
-        "views": 13,
+        "views": 17,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -910,9 +910,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 12,
+        "impressions": 14,
         "reach": 5,
-        "views": 12,
+        "views": 14,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -3692,35 +3692,6 @@
       }
     },
     {
-      "platform": "instagram",
-      "id": "18129906883843490",
-      "url": "https://www.instagram.com/p/De810oujj1N/",
-      "published_at": "2026-10-26T08:21:25.000Z",
-      "text": "SMALL BUSINESS OWNERS: 3 REASONS AAPKA LONG CAPTION IGNORED HO RAHA HAI\n\n→ Log do line ke baad 𝗦𝗖𝗥𝗢𝗟𝗟 kar dete hain\n→ 𝗔𝗡𝗜𝗠𝗔𝗧𝗜𝗢𝗡 pehle offer dikhati hai, padhne ",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 10,
-        "reach": 4,
-        "views": 10,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-26",
-        "service": "animated_ads",
-        "hook_style": "top3",
-        "topic": "Top 3 reasons your detailed caption is being ignored"
-      }
-    },
-    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3myrc3yj4ue2k",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3myrc3yj4ue2k",
@@ -4441,9 +4412,17 @@
         "linkedin": 106,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-26",
+      "followers": {
+        "instagram": 9,
+        "linkedin": 106,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-25T22:57:26+00:00"
+  "updated_at": "2026-12-26T05:55:15+00:00"
 }

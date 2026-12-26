@@ -2,6 +2,30 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18115115849258260",
+      "url": "https://www.instagram.com/reel/DhaE99Yvsay/",
+      "published_at": "2026-12-26T09:55:04.000Z",
+      "text": "CAFE WEBSITE SIRF PHONE DIKHATI HAI? AATH BAJE GUESTS KAM HO JATE?\n\n→ Maine cafe ko WhatsApp bheja. Par November tak koi reply nahi aaya?\n→ Teen cheezein chahiy",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 4,
+        "reach": 2,
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 50,
+        "avg_watch_s": 2.717,
+        "duration_s": 33
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
       "id": "18118794995140383",
       "url": "https://www.instagram.com/reel/DhXeKDnBgze/",
       "published_at": "2026-12-25T09:37:12.000Z",
@@ -9,17 +33,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 17,
-        "reach": 14,
-        "views": 17,
+        "impressions": 20,
+        "reach": 16,
+        "views": 20,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 81.3,
-        "avg_watch_s": 6.006,
+        "skip_rate": 77.8,
+        "avg_watch_s": 5.894,
         "duration_s": 35
       },
       "matched": {
@@ -39,7 +63,7 @@
       "source": "zernio",
       "metrics": {
         "impressions": 64,
-        "reach": 50,
+        "reach": 51,
         "views": 64,
         "likes": 2,
         "comments": 0,
@@ -303,9 +327,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 13,
+        "impressions": 19,
         "reach": 4,
-        "views": 13,
+        "views": 19,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -3785,7 +3809,7 @@
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 106,
+      "followers": 108,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -4417,12 +4441,12 @@
       "date": "2026-12-26",
       "followers": {
         "instagram": 9,
-        "linkedin": 106,
+        "linkedin": 108,
         "bluesky": 3
       }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-26T05:55:15+00:00"
+  "updated_at": "2026-12-26T13:06:30+00:00"
 }

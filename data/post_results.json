@@ -4835,9 +4835,9 @@
         }
       },
       "latest": {
-        "impressions": 13,
+        "impressions": 19,
         "reach": 4,
-        "views": 13,
+        "views": 19,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -5066,7 +5066,57 @@
         "saves": 0,
         "clicks": 0
       }
+    },
+    "2026-12-24|instagram": {
+      "date": "2026-12-24",
+      "platform": "instagram",
+      "service": "lead_gen",
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "how_to",
+      "hook_style": "comparison",
+      "format": "reel",
+      "cta": "dm",
+      "mode": "exploit",
+      "variable": "angle_type",
+      "image_style": "silhouette",
+      "carousel_flavor": null,
+      "slides": 1,
+      "structure": "rehook-only",
+      "vertical": "none",
+      "hook_formula": "none",
+      "published_at": "2026-12-24T09:38:16.000Z",
+      "url": "https://www.instagram.com/reel/DhU5fJXtIg9/",
+      "snap": {
+        "48h": {
+          "age_h": 51.5,
+          "source": "zernio",
+          "impressions": 64,
+          "reach": 51,
+          "views": 64,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0,
+          "skip_rate": 61.4,
+          "avg_watch_s": 4.976,
+          "duration_s": 38
+        }
+      },
+      "latest": {
+        "impressions": 64,
+        "reach": 51,
+        "views": 64,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "skip_rate": 61.4,
+        "avg_watch_s": 4.976,
+        "duration_s": 38
+      }
     }
   },
-  "updated_at": "2026-12-26T05:55:17+00:00"
+  "updated_at": "2026-12-26T13:06:32+00:00"
 }

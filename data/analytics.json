@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 4,
-        "reach": 2,
-        "views": 4,
-        "likes": 0,
+        "impressions": 7,
+        "reach": 3,
+        "views": 7,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 50,
-        "avg_watch_s": 2.717,
+        "skip_rate": 60,
+        "avg_watch_s": 3.949,
         "duration_s": 33
       },
       "matched": null
@@ -216,17 +216,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 1473,
+        "impressions": 1474,
         "reach": 1343,
-        "views": 1473,
+        "views": 1474,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saves": 3,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 78.2,
-        "avg_watch_s": 3.289,
+        "skip_rate": 78.1,
+        "avg_watch_s": 3.292,
         "duration_s": 44
       },
       "matched": null
@@ -1146,9 +1146,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 14,
+        "impressions": 15,
         "reach": 2,
-        "views": 14,
+        "views": 15,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -1334,9 +1334,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 5,
-        "reach": 2,
-        "views": 5,
+        "impressions": 8,
+        "reach": 3,
+        "views": 8,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4448,5 +4448,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-26T13:06:30+00:00"
+  "updated_at": "2026-12-26T21:51:34+00:00"
 }

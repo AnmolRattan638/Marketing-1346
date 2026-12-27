@@ -4518,7 +4518,7 @@
         "impressions": 19,
         "reach": 1,
         "views": 19,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
@@ -5188,19 +5188,19 @@
         }
       },
       "latest": {
-        "impressions": 20,
+        "impressions": 21,
         "reach": 16,
-        "views": 20,
+        "views": 21,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
-        "skip_rate": 77.8,
-        "avg_watch_s": 5.894,
+        "skip_rate": 78.9,
+        "avg_watch_s": 5.671,
         "duration_s": 35
       }
     }
   },
-  "updated_at": "2026-12-27T13:20:32+00:00"
+  "updated_at": "2026-12-27T22:18:01+00:00"
 }

@@ -5150,7 +5150,57 @@
         "avg_watch_s": 4.976,
         "duration_s": 38
       }
+    },
+    "2026-12-25|instagram": {
+      "date": "2026-12-25",
+      "platform": "instagram",
+      "service": "chatbot",
+      "problem_id": "enquiries-getting-lost-in-chat-history",
+      "angle_type": "myth_bust",
+      "hook_style": "myth",
+      "format": "reel",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "network",
+      "carousel_flavor": "self-test-signs",
+      "slides": 7,
+      "structure": null,
+      "vertical": null,
+      "hook_formula": null,
+      "published_at": "2026-12-25T09:37:12.000Z",
+      "url": "https://www.instagram.com/reel/DhXeKDnBgze/",
+      "snap": {
+        "48h": {
+          "age_h": 51.7,
+          "source": "zernio",
+          "impressions": 20,
+          "reach": 16,
+          "views": 20,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0,
+          "skip_rate": 77.8,
+          "avg_watch_s": 5.894,
+          "duration_s": 35
+        }
+      },
+      "latest": {
+        "impressions": 20,
+        "reach": 16,
+        "views": 20,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "skip_rate": 77.8,
+        "avg_watch_s": 5.894,
+        "duration_s": 35
+      }
     }
   },
-  "updated_at": "2026-12-27T05:47:57+00:00"
+  "updated_at": "2026-12-27T13:20:32+00:00"
 }

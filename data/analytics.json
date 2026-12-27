@@ -9,17 +9,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 7,
-        "reach": 3,
-        "views": 7,
+        "impressions": 9,
+        "reach": 5,
+        "views": 9,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 60,
-        "avg_watch_s": 3.949,
+        "skip_rate": 57.1,
+        "avg_watch_s": 3.69,
         "duration_s": 33
       },
       "matched": {
@@ -4432,5 +4432,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-27T05:47:56+00:00"
+  "updated_at": "2026-12-27T13:20:29+00:00"
 }

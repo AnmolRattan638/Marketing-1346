@@ -1,6 +1,6 @@
-- Use a myth‑bust or contrast hook in the first 3 seconds; avoid generic questions.
-- Test carousel format instead of reels to bypass the early‑drop issue.
-- Keep the opening visual high‑contrast (bright‑desk style) with bold text overlay.
-- Limit the hook to 2‑3 seconds, then show the benefit.
-- Rotate hook styles (myth‑bust, contrast) and drop the under‑performing “top 3” format.
-- Keep captions short; let the visual hook do the work.
+- First‑3‑second hook is critical; current reels lose ~70% viewers. Use a striking visual or bold text immediately.
+- Contrast hook works best; rotate in myth‑bust or curiosity for variety.
+- Avoid reusing “cinematic‑looking ads” phrasing; keep language fresh.
+- Carousel format (bright‑desk style) outperforms video; stick to carousel for today’s AI animated ads.
+- Keep caption short, developer‑tone, include “pay after approval” and DM CTA, use national hashtags only.
+- Source most views from feed; limit reliance on collaborations.

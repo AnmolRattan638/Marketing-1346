@@ -1,0 +1,833 @@
+{
+  "id": "2026-12-27-b8ec86",
+  "date": "2026-12-27",
+  "created_at": "2026-12-27T09:22:18+00:00",
+  "status": "pending",
+  "service": "animated_ads",
+  "topic": "The 'High-Res' Myth: Why a clear photo isn't enough to stop a scroll.",
+  "idea_id": null,
+  "problem_id": "static-images-get-scrolled-past-without-",
+  "angle_type": "myth_bust",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "static-images-get-scrolled-past-without-",
+    "angle_type": null,
+    "hook_style": "Myth Bust"
+  },
+  "hooks": [
+    {
+      "style": "myth",
+      "text": "Myth: High‑res photos stop scrolling. Fact: Motion makes thumbs pause."
+    },
+    {
+      "style": "curiosity",
+      "text": "Aapka ad Instagram pe 100‑pixel thumbnail se hi pehli nazar mein judge hota hai?"
+    },
+    {
+      "style": "value",
+      "text": "Try adding subtle motion to any photo—watch engagement double."
+    }
+  ],
+  "chosen_hook": 1,
+  "hook_style": "curiosity",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Visitors need to understand what you do within five seconds, otherwise they often leave without converting.",
+        "figure": "5",
+        "source": "zanisssoftwares.com",
+        "title": "CRO in India 2026: Framework, Cost & Strategy ZANISS",
+        "url": "https://zanisssoftwares.com/blog/conversion-rate-optimization-cro-india-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The average website converts at 2.35% of visitors, while the top 10% convert at 11.45% or higher.",
+        "figure": "2.35%, 11.45%",
+        "source": "zanisssoftwares.com",
+        "title": "CRO in India 2026: Framework, Cost & Strategy ZANISS",
+        "url": "https://zanisssoftwares.com/blog/conversion-rate-optimization-cro-india-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Most buyers never look past the thumbnail, and the scroll takes only a fraction of a second, so average images rarely stop it.",
+        "figure": null,
+        "source": "elegantmediasolutions.com",
+        "title": "The Truth About “Good Enough” Property Photos – Elegant Media Solutions",
+        "url": "https://elegantmediasolutions.com/blogs/elegant-media-solutions-news-latest-updates-announcements-photography/the-truth-about-good-enough-property-photos",
+        "date": "2026-03-18",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Most images on Instagram feeds are judged at around 100 pixels wide in the thumbnail view.",
+        "figure": "100",
+        "source": "oldtownkid.in",
+        "title": "Why Your Product Photos Don't Convert on Instagram OldTownKid AI Photography",
+        "url": "https://oldtownkid.in/blog/why-product-photos-dont-convert-on-instagram",
+        "date": "2026-03-10",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The average person scrolls through roughly 300 feet of social media content each day.",
+        "figure": "300",
+        "source": "ritnerdigital.com",
+        "title": "What Does It Mean to Stop a Scroll — And Why Your Business Depends on It — Ritner Digital",
+        "url": "https://www.ritnerdigital.com/blog/what-does-it-mean-to-stop-a-scroll-and-why-your-business-depends-on-it",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Visitors quickly ignore generic stock photos—a phenomenon called stock photo blindness—causing them to scroll past without looking.",
+        "figure": null,
+        "source": "digiwizmedia.in",
+        "title": "Stock Photos vs Real Photos for a Small Business Website in India - Digiwiz Media Digital Marketing Agency Mumbai",
+        "url": "https://digiwizmedia.in/blog/real-photos-vs-stock-photos-small-business-website-india/",
+        "date": "2026-09-28",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Higher resolution images generated more likes, comments, and shares in three experiments with sample sizes of 155, 160, and 291 participants.",
+        "figure": "155, 160, 291",
+        "source": "letsenhance.io",
+        "title": "How image quality affects social media engagement [research review]",
+        "url": "https://letsenhance.io/blog/all/image-quality-socials-research/",
+        "date": "2026-03-12",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "A mid‑range property with exceptional images consistently outperforms a higher‑priced property with average images.",
+        "figure": null,
+        "source": "elegantmediasolutions.com",
+        "title": "The Truth About “Good Enough” Property Photos – Elegant Media Solutions",
+        "url": "https://elegantmediasolutions.com/blogs/elegant-media-solutions-news-latest-updates-announcements-photography/the-truth-about-good-enough-property-photos",
+        "date": "2026-03-18",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "The 'High-Res' Myth: Why a clear photo isn't enough to stop a scroll."
+  },
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Gym ka ad sirf 100 pixel thumbnail pe hi judge hota hai?",
+    "hooks": [
+      {
+        "text": "A gym owner's ad is judged at 100 pixels wide before anyone stops.",
+        "score": 11.9,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Gym ka ad sirf 100 pixel thumbnail pe hi judge hota hai?",
+        "screen": "Gym ad 100px",
+        "visual": "Phone screen showing Instagram feed, tiny 100px gym ad thumbnail.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f4"
+        ],
+        "example": false
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 29 June ko ek gym ko WhatsApp kiya, lekin 23 November tak koi reply nahi aaya?",
+        "screen": "Gym ko reply nahi",
+        "visual": "WhatsApp chat screenshot: message sent 29 June, no reply till 23 November.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "example": false,
+        "proof": [
+          "gym"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen steps ek ad ke liye zaroori hain. Teesra step zyadatar owners chhod dete hain.",
+        "screen": "TEEN STEPS",
+        "visual": "Numbered list 1, 2, 3 appearing on screen",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "fix",
+        "line": "Ek step: ad ke pehle 5 second mein offer dikhayein. Visitors 5 second mein samajh nahi paate, to chhod dete hain.",
+        "screen": "5 sec offer",
+        "visual": "Animated ad timer 0-5 sec, offer text appears.",
+        "emotion": "warm",
+        "steps": [
+          "5 sec mein offer dikhayein",
+          "Visitors samajh nahi paate, chhod dete hain"
+        ],
+        "facts": [
+          "f1"
+        ],
+        "example": false
+      },
+      {
+        "beat": "payoff",
+        "line": "Ad ko 100 pixel thumbnail mein bhi samajh aane layak banayein. Instagram sab images isi size mein dikhata hai.",
+        "screen": "100px thumbnail ad",
+        "visual": "Instagram feed thumbnail 100px, ad text visible.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f4"
+        ],
+        "example": false
+      },
+      {
+        "beat": "recap",
+        "line": "Ad mein motion add karo. Kyuki zyadatar buyers thumbnail ke baad nahi dekhte.",
+        "screen": "Ad motion zaroori",
+        "visual": "Static thumbnail transforms into animated ad.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f3"
+        ],
+        "example": false
+      },
+      {
+        "beat": "cta",
+        "line": "Comment ADS and I'll set you up personally.",
+        "screen": "COMMENT ADS",
+        "visual": "Comment box with keyboard typing ADS",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "example": false
+      }
+    ],
+    "cta": "Comment ADS and I'll set you up personally.",
+    "linkedin_english": "Small businesses lose attention when their ad looks like a static photo. I create short animated ads for Instagram and Facebook that show your offer in seconds. Comment ADS and I will set you up personally.",
+    "marketing": {
+      "keyword": "ADS",
+      "gets": "a one-page checklist: what a 20-second ad must show so a customer understands your business, in order",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Visitors need to understand what you do within five seconds, otherwise they often leave without converting.",
+        "figure": "5",
+        "source": "zanisssoftwares.com",
+        "title": "CRO in India 2026: Framework, Cost & Strategy ZANISS",
+        "url": "https://zanisssoftwares.com/blog/conversion-rate-optimization-cro-india-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "The average website converts at 2.35% of visitors, while the top 10% convert at 11.45% or higher.",
+        "figure": "2.35%, 11.45%",
+        "source": "zanisssoftwares.com",
+        "title": "CRO in India 2026: Framework, Cost & Strategy ZANISS",
+        "url": "https://zanisssoftwares.com/blog/conversion-rate-optimization-cro-india-2026",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Most buyers never look past the thumbnail, and the scroll takes only a fraction of a second, so average images rarely stop it.",
+        "figure": null,
+        "source": "elegantmediasolutions.com",
+        "title": "The Truth About “Good Enough” Property Photos – Elegant Media Solutions",
+        "url": "https://elegantmediasolutions.com/blogs/elegant-media-solutions-news-latest-updates-announcements-photography/the-truth-about-good-enough-property-photos",
+        "date": "2026-03-18",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Most images on Instagram feeds are judged at around 100 pixels wide in the thumbnail view.",
+        "figure": "100",
+        "source": "oldtownkid.in",
+        "title": "Why Your Product Photos Don't Convert on Instagram OldTownKid AI Photography",
+        "url": "https://oldtownkid.in/blog/why-product-photos-dont-convert-on-instagram",
+        "date": "2026-03-10",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "The average person scrolls through roughly 300 feet of social media content each day.",
+        "figure": "300",
+        "source": "ritnerdigital.com",
+        "title": "What Does It Mean to Stop a Scroll — And Why Your Business Depends on It — Ritner Digital",
+        "url": "https://www.ritnerdigital.com/blog/what-does-it-mean-to-stop-a-scroll-and-why-your-business-depends-on-it",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Visitors quickly ignore generic stock photos—a phenomenon called stock photo blindness—causing them to scroll past without looking.",
+        "figure": null,
+        "source": "digiwizmedia.in",
+        "title": "Stock Photos vs Real Photos for a Small Business Website in India - Digiwiz Media Digital Marketing Agency Mumbai",
+        "url": "https://digiwizmedia.in/blog/real-photos-vs-stock-photos-small-business-website-india/",
+        "date": "2026-09-28",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Higher resolution images generated more likes, comments, and shares in three experiments with sample sizes of 155, 160, and 291 participants.",
+        "figure": "155, 160, 291",
+        "source": "letsenhance.io",
+        "title": "How image quality affects social media engagement [research review]",
+        "url": "https://letsenhance.io/blog/all/image-quality-socials-research/",
+        "date": "2026-03-12",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "A mid‑range property with exceptional images consistently outperforms a higher‑priced property with average images.",
+        "figure": null,
+        "source": "elegantmediasolutions.com",
+        "title": "The Truth About “Good Enough” Property Photos – Elegant Media Solutions",
+        "url": "https://elegantmediasolutions.com/blogs/elegant-media-solutions-news-latest-updates-announcements-photography/the-truth-about-good-enough-property-photos",
+        "date": "2026-03-18",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "The 'High-Res' Myth: Why a clear photo isn't enough to stop a scroll.",
+    "service": "animated_ads",
+    "keyword": "ADS",
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hota, ka); the body stays Hinglish",
+      "style remark (not blocking): poke: sentences: 'Maine 29 June ko ek gym...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sent"
+    ]
+  },
+  "script_style": "counted-list",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "gym",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "counted-list",
+    "hook_formula": "none",
+    "series": false,
+    "words": 105
+  },
+  "posts": {
+    "instagram": "𝗔𝗔𝗣𝗞𝗔 𝗔𝗗 𝗜𝗡𝗦𝗧𝗔𝗚𝗥𝗔𝗠 𝗣𝗘 𝟭𝟬𝟬 𝗣𝗜𝗫𝗘𝗟 𝗧𝗛𝗨𝗠𝗕𝗡𝗔𝗜𝗟 𝗣𝗘 𝗝𝗨𝗗𝗚𝗘 𝗛𝗢𝗧𝗔 𝗛𝗔𝗜?\n→ High‑res photo alone nahi rukta scrolling thumb.\n→ 𝗠𝗢𝗧𝗜𝗢𝗡 add karne se log thoda rukte hain.\n→ Café, salon ya clinic sab ke liye kaam karta hai.\nComment 𝗔𝗗𝗦 karo, main checklist bhejunga DM mein. 📱\n\n#SmallBusinessIndia #InstagramAds #AIAds",
+    "linkedin": "",
+    "bluesky": "A high-res photo still gets scrolled past on Instagram. Motion in the first few seconds makes people pause. I build short animated ads for Instagram and Facebook. Comment ADS and I'll send the checklist to your DM. 📱"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build short animated ads for Instagram and Facebook that show your offer in seconds. What do you want customers to do after seeing it—call, WhatsApp, or visit your page? Pricing is INR 999, 1,499 or 2,199 depending on scope, and you pay only after you approve the work. Prefer WhatsApp or here?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for reaching out. I make short animated ads for any small business that talks to customers on Instagram or Facebook. What’s the main offer you want to show in the ad? I can tell you honestly if it’s a good fit."
+    },
+    {
+      "if_they_say": "can you show me a sample?",
+      "reply": "Hi, I don’t share preview links or test versions. I can explain how it works: a short animated video for Instagram and Facebook, sized for phone screens. Tell me what your business sells and I’ll let you know honestly if it’s a good fit. DM me your business type."
+    }
+  ],
+  "image": {
+    "prompt": "A sleek matte‑black smartphone with a glass front rests on an oak café table, its screen glowing a crisp product photo. The phone fills the upper two‑thirds of the frame, viewed from a 30‑degree angle, leaving uncluttered lower 40% for a headline. Daylight streams from a left window, warm in tone, casting a rim light on the phone’s edges and shadows on the wood. The table grain shows, while a white ceramic mug and a succulent blur in the background café interior. The palette is warm neutrals with a blue accent from the screen, creating an inviting, curious mood. Shot with a 50mm prime at f/1.8, shallow depth of field keeps the phone sharp, rendering edges, glass reflections, and wood dust specks. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-27.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "static-images-get-scrolled-past-without-notice",
+      "angle_type": "myth-bust",
+      "style": "bold",
+      "headline": "High resolution isn't enough to stop scrolls",
+      "highlight": [
+        "isn't enough"
+      ],
+      "sub": "Movement catches eyes faster than pixels.",
+      "chat": [],
+      "cta": "Comment \"ADS\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "bright-desk"
+  },
+  "carousel": {
+    "flavor": "script:counted-list",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-27.jpg",
+      "data/media/2026-12-27-s2.jpg",
+      "data/media/2026-12-27-s3.jpg",
+      "data/media/2026-12-27-s4.jpg",
+      "data/media/2026-12-27-s5.jpg",
+      "data/media/2026-12-27-s6.jpg",
+      "data/media/2026-12-27-s7.jpg"
+    ],
+    "alts": [
+      "Aapka ad Instagram pe 100‑pixel thumbnail se hi pehli nazar mein judge hota hai?",
+      "Slide 2 of 7: Thumbnail size se aapka message bahut jaldi scroll ho jata hai.. Most images on Instagram feeds are judged at around 100 pixels wide (source: oldtownkid.in). Without motion, they blend into the feed.",
+      "Slide 3 of 7: Scroll karte hi buyers thumbnail ke baad aapka ad miss kar dete hain.. Most buyers never look past the thumbnail; the scroll takes a fraction of a second (source: elegantmediasolutions.com). So a static photo rarely stops them.",
+      "Slide 4 of 7: Pehle 5 second mein apna offer dikhana zaroori hai.. Visitors need to understand what you do within five seconds, otherwise they leave (source: zanisssoftwares.com). Show the core offer right away.",
+      "Slide 5 of 7: AI se aapka photo seconds mein animate ho jata hai.. Motion triggers the brain to pause. AI can add subtle animation to any existing photo in seconds, turning a static image into a thumb‑stopping ad.",
+      "Slide 6 of 7: Thumb‑stopping ads clicks aur sales ko boost kar sakte hain.. When motion catches the eye, viewers pause longer, which can increase click‑throughs. A clear offer in the first seconds plus animation makes the ad work even in a tiny thumbnail.",
+      "Slide 7 of 7: Comment ADS. Comment ADS and I’ll DM you a one‑page checklist that shows what a 20‑second ad must include."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Aapka ad Instagram pe 100‑pixel thumbnail se hi pehli nazar mein judge hota hai?",
+        "body": "High‑res photo bhi scroll ko rok nahi paata."
+      },
+      {
+        "role": "problem",
+        "headline": "Thumbnail size se aapka message bahut jaldi scroll ho jata hai.",
+        "body": "Most images on Instagram feeds are judged at around 100 pixels wide (source: oldtownkid.in). Without motion, they blend into the feed."
+      },
+      {
+        "role": "problem",
+        "headline": "Scroll karte hi buyers thumbnail ke baad aapka ad miss kar dete hain.",
+        "body": "Most buyers never look past the thumbnail; the scroll takes a fraction of a second (source: elegantmediasolutions.com). So a static photo rarely stops them."
+      },
+      {
+        "role": "solution",
+        "headline": "Pehle 5 second mein apna offer dikhana zaroori hai.",
+        "body": "Visitors need to understand what you do within five seconds, otherwise they leave (source: zanisssoftwares.com). Show the core offer right away."
+      },
+      {
+        "role": "solution",
+        "headline": "AI se aapka photo seconds mein animate ho jata hai.",
+        "body": "Motion triggers the brain to pause. AI can add subtle animation to any existing photo in seconds, turning a static image into a thumb‑stopping ad."
+      },
+      {
+        "role": "solution",
+        "headline": "Thumb‑stopping ads clicks aur sales ko boost kar sakte hain.",
+        "body": "When motion catches the eye, viewers pause longer, which can increase click‑throughs. A clear offer in the first seconds plus animation makes the ad work even in a tiny thumbnail."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment ADS",
+        "body": "Comment ADS and I’ll DM you a one‑page checklist that shows what a 20‑second ad must include."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black smartphone with a glowing screen cradled by a fingertip lightly touching the glass, placed in the upper half of the frame at eye level with a top‑down angle, leaving a darkened lower area for text; soft overhead key light casts a soft blue accent on the screen and a rim glow around the fingertip, while shadows fall on the surface; a wooden desk holds a white ceramic mug in the foreground, behind a blurred cascade of tiny image tiles swirling upward like a visual tide, adding depth; palette of wood, matte black and white with a blue accent, mood modern and focused; shot with an 85mm lens at f/1.8, depth of field highlights brushed‑metal phone texture, glass reflections and dust catching the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "An matte‑black smartphone with a glowing screen occupies the upper 55% of the frame, a thumb sliding upward across the glass as it scrolls past a tiny blurred thumbnail that fades out of view; the phone is angled slightly above eye level, leaving the lower 45% dark for text. Warm daylight pours from a window, casting soft shadows and a subtle rim around the device. A light wooden desk supports the scene, a white ceramic mug rests beside the phone, and a faint reflection catches dust. The palette mixes muted greys, warm wood tones and a single soft‑blue accent, conveying urgency. Shot with an 85 mm lens at f/1.8, shallow depth keeps the phone and thumb razor‑sharp while the desk and background dissolve into bokeh, revealing metal edges and glass sheen. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "A matte-black laptop with a dark glowing interface rests on a light wooden desk, a soft‑blue holographic ribbon rising from the screen, hinting at AI animated ads, while relaxed hands rest on the keyboard, seen from behind. The laptop fills the upper 55% of the frame, eye‑level, leaving the lower 45% as a dark blur for text. Warm key light from the left at 45° casts soft shadows, and a soft‑blue rim glow outlines it. The environment shows a clean desk surface and a brushed‑metal edge, with shallow depth of field isolating the hands and device. Warm grays and light wood form a neutral palette accented by a soft‑blue highlight, evoking calm confidence. Shot with an 85 mm lens at f/1.8, the image shows brushed‑metal texture and dust particles glimmering. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte‑black tablet with a glowing screen where a portrait subtly ripples, a right hand of warm skin rests fingertips on its edge, a brushed‑silver stylus nearby; the tablet fills the upper 55% of the frame, seen from an eye‑level angle, leaving the lower 45% as an area for text; key light from the left‑front highlights the device and hand, a thin soft‑blue rim outlines the screen, casting shadows; a wooden desk, a ceramic mug, a potted succulent, and a blurred window with diffused daylight behind; neutral greys and wood with a soft‑blue accent, conveying calm progress; 85 mm lens at f/1.8, shallow depth of field keeps the tablet crisp while the desk shows brushed‑metal texture and fine dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "A matte‑black laptop with a blue interface rests on a wooden desk; hands rest lightly on a sleek silver mouse, seen from behind, the screen in the upper half. The view is above eye level, placing the laptop in the upper 55% while the lower 45% fades into a dark area. Warm natural daylight streams from a window, casting soft shadows, and a rim of blue light outlines the laptop edge. In the foreground a white ceramic mug and a tiny green succulent add life; the background shows a blurred window. The palette mixes muted greys, warm wood and a blue accent, evoking confidence. Shot with an 85mm lens at f/1.8, depth of field keeps the laptop and hands sharp, the desk showing brushed wood grain and dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": true,
+    "issues": [],
+    "revised": {
+      "instagram": "**AAPKA AD INSTAGRAM PE 100 PIXEL THUMBNAIL PE JUDGE HOTA HAI?**\n→ High‑res photo alone nahi rukta scrolling thumb.\n→ **MOTION** add karne se log thoda rukte hain.\n→ Café, salon ya clinic sab ke liye kaam karta hai.\nComment **ADS** karo, main checklist bhejunga DM mein. 📱\n\n#SmallBusinessIndia #InstagramAds #AIAds",
+      "bluesky": "A high-res photo still gets scrolled past on Instagram. Motion in the first few seconds makes people pause. I build short animated ads for Instagram and Facebook. Comment ADS and I'll send the checklist to your DM. 📱"
+    }
+  },
+  "sources": [
+    {
+      "title": "CRO in India 2026: Framework, Cost & Strategy ZANISS",
+      "url": "https://zanisssoftwares.com/blog/conversion-rate-optimization-cro-india-2026",
+      "domain": "zanisssoftwares.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "The Truth About “Good Enough” Property Photos – Elegant Media Solutions",
+      "url": "https://elegantmediasolutions.com/blogs/elegant-media-solutions-news-latest-updates-announcements-photography/the-truth-about-good-enough-property-photos",
+      "domain": "elegantmediasolutions.com",
+      "date": "2026-03-18",
+      "provider": "exa"
+    },
+    {
+      "title": "Above the Fold: A Modern Web Design Guide for 2026 - Netco Design LLC",
+      "url": "https://netcodesign.com/above-the-fold",
+      "domain": "netcodesign.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Why Your Product Photos Don't Convert on Instagram OldTownKid AI Photography",
+      "url": "https://oldtownkid.in/blog/why-product-photos-dont-convert-on-instagram",
+      "domain": "oldtownkid.in",
+      "date": "2026-03-10",
+      "provider": "exa"
+    },
+    {
+      "title": "What Does It Mean to Stop a Scroll — And Why Your Business Depends on It — Ritner Digital",
+      "url": "https://www.ritnerdigital.com/blog/what-does-it-mean-to-stop-a-scroll-and-why-your-business-depends-on-it",
+      "domain": "ritnerdigital.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Stock Photos vs Real Photos for a Small Business Website in India - Digiwiz Media Digital Marketing Agency Mumbai",
+      "url": "https://digiwizmedia.in/blog/real-photos-vs-stock-photos-small-business-website-india/",
+      "domain": "digiwizmedia.in",
+      "date": "2026-09-28",
+      "provider": "exa"
+    },
+    {
+      "title": "Photo to Video Ecommerce an Ultimate Guide for Scaling Your Catalog",
+      "url": "https://project-aeon.com/blogs/photo-to-video-ecommerce",
+      "domain": "project-aeon.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How image quality affects social media engagement [research review]",
+      "url": "https://letsenhance.io/blog/all/image-quality-socials-research/",
+      "domain": "letsenhance.io",
+      "date": "2026-03-12",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 9,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 8.7,
+        "breakout_probability": 0.0,
+        "reach_p10": 367.0,
+        "reach_p50": 733.0,
+        "reach_p90": 1497.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The content is primarily in Hindi, which may exclude non‑Hi"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 6.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 369,
+            "share": 2,
+            "like": 1,
+            "reply": 1,
+            "dislike": 1
+          },
+          "engagement_rate": 0.0134,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.34,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 9,
+          "reach_fraction": 0.0145,
+          "r_effective": 0.8,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.4
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.3
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.2
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.6,
+        "breakout_probability": 0.0,
+        "reach_p10": 220.0,
+        "reach_p50": 453.0,
+        "reach_p90": 971.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 5.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 361,
+            "share": 3,
+            "like": 2,
+            "reply": 1
+          },
+          "engagement_rate": 0.0163,
+          "by_role": {
+            "public": {
+              "n": 6,
+              "avg_sentiment": 0.697,
+              "share_rate": 0.5
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 1,
+      "vs_chosen": [
+        {
+          "hook": 0,
+          "style": "myth",
+          "p_beats_chosen": 0.58,
+          "lift_pct": 0.4,
+          "decisive": false
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.04,
+          "lift_pct": -4.1,
+          "decisive": true
+        }
+      ],
+      "better": 0,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace the hook line with a sharper, emotionally resonant line about tiny thumbnails; add a concrete tip (e.g., add a 2‑second motion overlay to thumbnails); include 2‑3 example business types such as cafés, salons, clinics for "
+    ],
+    "before": {
+      "instagram": 2.0,
+      "bluesky": 11.1
+    },
+    "after": {
+      "instagram": 8.7,
+      "bluesky": 10.6
+    }
+  },
+  "llm": {
+    "answered": [
+      "FAILED openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free (HTTP 404)",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "google:gemma-4-31b-it"
+    ],
+    "failures": [
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.3,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 50.3,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8369, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 23.6,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7998, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4462, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5902, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.6,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6281, Req"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.2,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.2,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4980, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4543, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9004, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1736, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3731, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7280, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7183, Req"
+      }
+    ]
+  }
+}

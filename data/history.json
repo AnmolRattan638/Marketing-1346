@@ -488,5 +488,12 @@
     "topic": "Your daily WhatsApp typing costs more than a website.",
     "hook_style": "value",
     "status": "published"
+  },
+  {
+    "date": "2026-12-27",
+    "service": "animated_ads",
+    "topic": "The 'High-Res' Myth: Why a clear photo isn't enough to stop a scroll.",
+    "hook_style": "curiosity",
+    "status": "published"
   }
 ]

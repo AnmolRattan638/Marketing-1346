@@ -22,7 +22,12 @@
         "avg_watch_s": 3.949,
         "duration_s": 33
       },
-      "matched": null
+      "matched": {
+        "date": "2026-12-26",
+        "service": "website",
+        "hook_style": "value",
+        "topic": "Your daily WhatsApp typing costs more than a website."
+      }
     },
     {
       "platform": "instagram",
@@ -3687,35 +3692,6 @@
       }
     },
     {
-      "platform": "instagram",
-      "id": "18139302175731594",
-      "url": "https://www.instagram.com/p/De_dIOhijet/",
-      "published_at": "2026-10-27T08:43:24.000Z",
-      "text": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦: 𝗦𝗣𝗥𝗔𝗬-𝗔𝗡𝗗-𝗣𝗥𝗔𝗬 𝗩𝗦 𝗦𝗨𝗥𝗚𝗜𝗖𝗔𝗟 𝗟𝗘𝗔𝗗𝗦—𝗖𝗛𝗢𝗢𝗦𝗘 𝗘𝗙𝗙𝗜𝗖𝗜𝗘𝗡𝗖𝗬\n\n→ Google Maps par ghanton khoj ke baad bhi dead-end 𝗟𝗘𝗔𝗗𝗦 milte hain.\n\n→ 𝗦𝗛𝗘𝗘𝗧 mein contact, re",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 7,
-        "reach": 4,
-        "views": 7,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-27",
-        "service": "lead_gen",
-        "hook_style": "comparison",
-        "topic": "The 'Spray and Pray' Method vs. The 'Surgical' Approach"
-      }
-    },
-    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3myrc3yj4ue2k",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3myrc3yj4ue2k",
@@ -4444,9 +4420,17 @@
         "linkedin": 108,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-27",
+      "followers": {
+        "instagram": 9,
+        "linkedin": 108,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-26T21:51:34+00:00"
+  "updated_at": "2026-12-27T05:47:56+00:00"
 }

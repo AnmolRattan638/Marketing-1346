@@ -481,5 +481,12 @@
     "topic": "Myth: Your WhatsApp chat list is a reliable way to track your new business leads.",
     "hook_style": "myth",
     "status": "published"
+  },
+  {
+    "date": "2026-12-26",
+    "service": "website",
+    "topic": "Your daily WhatsApp typing costs more than a website.",
+    "hook_style": "value",
+    "status": "published"
   }
 ]

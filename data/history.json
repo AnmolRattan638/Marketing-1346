@@ -495,5 +495,12 @@
     "topic": "The 'High-Res' Myth: Why a clear photo isn't enough to stop a scroll.",
     "hook_style": "curiosity",
     "status": "published"
+  },
+  {
+    "date": "2026-12-28",
+    "service": "lead_gen",
+    "topic": "Myth: A longer list of raw names is always better than a short, ready-to-pitch sheet.",
+    "hook_style": "myth",
+    "status": "published"
   }
 ]

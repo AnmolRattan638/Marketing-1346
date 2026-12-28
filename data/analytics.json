@@ -3781,11 +3781,11 @@
   ],
   "accounts": {
     "instagram": {
-      "followers": 9,
+      "followers": 10,
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 108,
+      "followers": 110,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -4428,9 +4428,17 @@
         "linkedin": 108,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-28",
+      "followers": {
+        "instagram": 10,
+        "linkedin": 110,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-27T22:17:58+00:00"
+  "updated_at": "2026-12-28T06:39:04+00:00"
 }

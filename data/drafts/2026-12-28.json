@@ -1,0 +1,795 @@
+{
+  "id": "2026-12-28-1e3810",
+  "date": "2026-12-28",
+  "created_at": "2026-12-28T10:49:27+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "Myth: A longer list of raw names is always better than a short, ready-to-pitch sheet.",
+  "idea_id": null,
+  "problem_id": "procrastination-due-to-search-friction",
+  "angle_type": "myth_bust",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "procrastination-due-to-search-friction",
+    "angle_type": null,
+    "hook_style": "Myth Bust"
+  },
+  "hooks": [
+    {
+      "style": "myth",
+      "text": "Kya aapke WhatsApp par message ka koi jawab nahi aata?"
+    },
+    {
+      "style": "top3",
+      "text": "Freelancers: 3 reasons short lead sheets beat massive raw lists."
+    },
+    {
+      "style": "value",
+      "text": "Freelancers: Pitch faster—use ready‑to‑contact leads, close deals quicker."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "myth",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Sending the same pitch deck to hundreds of investors usually produces poor results; a smaller, researched list leads to better conversations and clearer feedback.",
+        "figure": "hundreds",
+        "source": "raisemoney.ventures",
+        "title": "How to Find Investors Network for Funding Your Startup in India",
+        "url": "https://www.raisemoney.ventures/resources/blog/how-to-find-investors-for-startup-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Thirty well-matched companies beat two hundred guesses.",
+        "figure": "Thirty",
+        "source": "thesimranjain.com",
+        "title": "How to Build a B2B Prospect List in India Without Paying for Tools",
+        "url": "https://thesimranjain.com/how-to-build-b2b-prospect-list-india/",
+        "date": "2026-10-02",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "A small, targeted list of named journalists and outlets works better than a long, generic list.",
+        "figure": null,
+        "source": "pressfudge.com",
+        "title": "Small Business Media Coverage: How to Get Covered Locally",
+        "url": "https://pressfudge.com/blog/how-to-get-media-coverage-for-a-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Targeting twenty specific companies is more effective than applying to thousands of vacancies.",
+        "figure": "twenty",
+        "source": "indianangel.in",
+        "title": "Chapter 9. Twenty companies, not two thousand vacancies - Musings of an Indian Angel Investor",
+        "url": "https://www.indianangel.in/chapter-9-twenty-companies-not-two-thousand-vacancies/",
+        "date": "2026-10-06",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Five excellent targets beat fifty random names every time.",
+        "figure": "Five",
+        "source": "ascendlymarketing.com",
+        "title": "Small Business PR: Objectives, Stories, and Press Materials",
+        "url": "https://ascendlymarketing.com/public-relations-for-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "A list of 100 well-chosen, well-researched names beats 1,000 random ones.",
+        "figure": "100",
+        "source": "gautammalhotra.com",
+        "title": "Build a Prospect List and Make First Contact That Converts",
+        "url": "https://gautammalhotra.com/blog/build-prospect-list-first-contact.html",
+        "date": "2026-06-24",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Press releases sent to 1,500 or more recipients were picked up more often by the media.",
+        "figure": "1,500",
+        "source": "medianet.com.au",
+        "title": "Medianet Debunking 5 Myths with the State of the Press Release report.",
+        "url": "https://www.medianet.com.au/blog/debunking-5-myths-with-the-state-of-the-press-release-report",
+        "date": "2026-11-01",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "dropped": 1,
+    "topic": "Myth: A longer list of raw names is always better than a short, ready-to-pitch sheet."
+  },
+  "master_script": {
+    "style": "counted-list",
+    "opening": "slam",
+    "hook": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+    "hooks": [
+      {
+        "text": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a one-page reply plan for your business",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+        "screen": "33 days, no reply",
+        "visual": "WhatsApp chat with one delivered message and no reply",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Message 21 October ko gaya tha. 23 November tak chat khaali rahi.",
+        "screen": "Sent, never answered",
+        "visual": "Calendar pages flipping over a silent chat",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein ye rok sakti hain. Aur inke liye aapko phone pakad kar nahi baithna.",
+        "screen": "3 fixes, no extra staff",
+        "visual": "Three fix cards appearing one by one",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehli, turant jaane wala auto reply. Doosri, rate aur timing ki list website par.",
+        "screen": "Auto reply, clear rates",
+        "visual": "Instant reply bubble and a rate list on a phone",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Teesri, booking button, jisse grahak raat ko bhi apni jagah le sake.",
+        "screen": "Book any time",
+        "visual": "Night sky with a booking confirmed screen",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "recap",
+        "line": "Aaj apne hi number par message karke dekho, jawab kab aata hai.",
+        "screen": "Test your own number",
+        "visual": "Owner messaging own business and watching a clock",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "Comment box with the word WEBSITE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "W2"
+  },
+  "script_style": "counted-list",
+  "structure": {
+    "structure": "rehook-only",
+    "vertical": "none",
+    "context_first": false,
+    "rehook": true,
+    "open_loops": 1,
+    "style": "product-walkthrough",
+    "hook_formula": "none",
+    "series": false,
+    "words": 109
+  },
+  "posts": {
+    "instagram": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦 & 𝗔𝗚𝗘𝗡𝗖𝗜𝗘𝗦: 𝗚𝗛𝗔𝗡𝗧𝗢𝗡 𝗟𝗘𝗔𝗗𝗦 𝗞𝗛𝗢𝗝𝗡𝗔 𝗭𝗔𝗥𝗨𝗥𝗜 𝗡𝗔𝗛𝗜 𝗛𝗔𝗜\n→ LocalSignal ke website pe jaake, sign‑up karo, apna profession aur client type likho\n→ Har row mein naam, phone, website aur 𝗣𝗜𝗧𝗖𝗛 angle hota hai – café, clinic ya salon jaise local business ke liye\n→ Ghantein bacha ke seedha pitch karo, koi cold outreach nahi\n\nComment 𝗟𝗘𝗔𝗗𝗦 aur main DM mein checklist bhejunga: 20 businesses kaise chunein aur pehla message kya likhein. Pay after approval. 📱\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "Your client signs up for a plan you reviewed, only to see a different price.\n\nYou quote a CRM price in a proposal. The client clicks through and the number has moved. That gap costs trust before the call even starts.\n\nStackPilot is a software review and comparison website I built, to help small businesses and creators pick the right tool across email marketing, CRM, AI productivity and course platforms.\n\nA weekly research agent checks vendor plans and affiliate terms. It searches with Exa and Tavily, extracts each fact with an exact quote, and runs code that verifies the quote exists on the page before comparing two sources.\n\nThe agent never touches live pages itself. Proposed changes wait in an admin queue, and Telegram sends me Approve and Reject buttons. It signs in as a dedicated admin user instead of using a master key, so the database's security rules still apply to it.\n\nWhen one language model hits a rate limit or is retired, the agent falls back across the other models by itself. If you are a founder or agency and want a content site that keeps its own facts current, I would be glad to show you how it works or talk it through.\n\nFounders, CEOs and Creative Marketing Agencies, I have something to showcase to you.",
+    "bluesky": "Freelancers and agencies spend hours searching for local prospects. On the LocalSignal website you can sign up, enter your profession and client type, and receive a daily Excel sheet with pre‑qualified business names, phone numbers, websites and a pitch angle. DM LEADS for the checklist."
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I help freelancers and agencies get local business leads without manual searching. For lead sheets I don't quote a number before knowing your goal. What do you want customers to do—call, WhatsApp, or book? I can share a fixed scope and you pay only after you approve the work."
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for messaging. LocalSignal works for any freelancer or agency selling to local businesses, whatever the service—marketing, design, video, SEO, coaching, or anything else. What do you sell, and who is your ideal client?"
+    },
+    {
+      "if_they_say": "I'll think about it",
+      "reply": "Of course. No pressure. I'll send a one-page summary: what's included, timeline, and how the sheet works. Is the hesitation budget, timing, or whether it will actually bring enquiries?"
+    }
+  ],
+  "image": {
+    "prompt": "Matte‑black laptop with a glowing screen rests on a café table, its metal edges catching an electric‑cyan rim glow; it fills the upper two‑thirds of the frame, angled slightly above eye level, leaving a calm lower 40 % for headline. Warm amber light from a pendant lamp washes the left side, casting soft shadows, with a cyan backlight rim on the display. The screen shows a concise lead sheet with three rows of icons – briefcase, phone, globe – for ready‑to‑pitch contacts, with a blurred coffee cup and muted café behind. Deep navy, amber and electric cyan palette feels focused. 85 mm lens at f/1.8, shallow depth of field renders the laptop’s metal and glass texture in crisp detail, with gentle tabletop reflections. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-28.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "procrastination-due-to-search-friction",
+      "angle_type": "myth-bust",
+      "style": "bold",
+      "headline": "Big lists often lead to zero outreach",
+      "highlight": [
+        "zero outreach"
+      ],
+      "sub": "Remove the search friction and just pitch.",
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "glass-ui"
+  },
+  "carousel": {
+    "flavor": "script:product-walkthrough",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-28.jpg",
+      "data/media/2026-12-28-s2.jpg",
+      "data/media/2026-12-28-s3.jpg",
+      "data/media/2026-12-28-s4.jpg",
+      "data/media/2026-12-28-s5.jpg",
+      "data/media/2026-12-28-s6.jpg",
+      "data/media/2026-12-28-s7.jpg"
+    ],
+    "alts": [
+      "Kya aapke WhatsApp par message ka koi jawab nahi aata?",
+      "Slide 2 of 7: Message bhejne ke baad koi response nahi milta.. WhatsApp par aapka outreach silent ho jata hai, business opportunities miss hoti hain.",
+      "Slide 3 of 7: Ek local cafe ko 21 Oct ko message kiya, 23 Nov tak reply nahi.. Ek mahine ki wait, aapke time aur effort ka waste ho raha tha.",
+      "Slide 4 of 7: LocalSignal mera personal software hai, freelancers aur agencies ke liye design kiya.. Ye tool daily pre‑verified local business sheets generate karta hai, aapko khud search karne ki zaroorat nahi.",
+      "Slide 5 of 7: Sirf website par signup, profession aur client type select karna hai.. Har row mein naam, address, phone, website, pitch angle aur social links milte hain, ghanton ki khoch bachti hai.",
+      "Slide 6 of 7: Ready‑to‑pitch leads aapke haath mein, minutes mein outreach shuru.. ✅ Leads pre‑verified with phone/email, ✅ Daily fresh sheets for any Indian city, ✅ Pitch in minutes, no manual search.",
+      "Slide 7 of 7: Comment LEADS. DM me for a one‑page checklist on picking the first 20 local businesses and what to say. Billing only after you approve the work. #FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia"
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Kya aapke WhatsApp par message ka koi jawab nahi aata?",
+        "body": "Har din aise hi messages pending rehte hain."
+      },
+      {
+        "role": "problem",
+        "headline": "Message bhejne ke baad koi response nahi milta.",
+        "body": "WhatsApp par aapka outreach silent ho jata hai, business opportunities miss hoti hain."
+      },
+      {
+        "role": "problem",
+        "headline": "Ek local cafe ko 21 Oct ko message kiya, 23 Nov tak reply nahi.",
+        "body": "Ek mahine ki wait, aapke time aur effort ka waste ho raha tha."
+      },
+      {
+        "role": "solution",
+        "headline": "LocalSignal mera personal software hai, freelancers aur agencies ke liye design kiya.",
+        "body": "Ye tool daily pre‑verified local business sheets generate karta hai, aapko khud search karne ki zaroorat nahi."
+      },
+      {
+        "role": "solution",
+        "headline": "Sirf website par signup, profession aur client type select karna hai.",
+        "body": "Har row mein naam, address, phone, website, pitch angle aur social links milte hain, ghanton ki khoch bachti hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Ready‑to‑pitch leads aapke haath mein, minutes mein outreach shuru.",
+        "body": "✅ Leads pre‑verified with phone/email, ✅ Daily fresh sheets for any Indian city, ✅ Pitch in minutes, no manual search."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment LEADS",
+        "body": "DM me for a one‑page checklist on picking the first 20 local businesses and what to say. Billing only after you approve the work. #FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia"
+      }
+    ],
+    "scene_prompts": {
+      "2": "A matte‑black smartphone with a screen held in fingertips from eye level occupies the upper 55% of the frame, its display showing an electric‑cyan chat bubble with a check‑mark, the surrounding chat area a darkness suggesting silence after a sent message; the phone rests on a desk catching a light at 5600K, while a cyan rim light outlines the device and casts shadows on a navy wall behind which floating glass‑like interface cards drift, their blank bars and thin line‑charts reflecting on a polished floor; the lower 45% of the frame remains a calm dark space, the palette of charcoal, navy and electric cyan creates a mood of anticipation; captured with an 85mm lens at f/1.8, depth of field keeps the phone sharp as particles catch the rim glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "An matte‑black smartphone with an electric cyan glow rests in hands beside a ceramic coffee cup steaming on a metal desk. The phone and cup occupy the upper 55% of the frame from an eye‑level view; the lower 45% stays dark for overlay. Cool front‑left key light rims the phone in electric cyan, while amber fill from the right casts soft shadows and a rim on the hands. The desk reflects light; two floating glass cards angled show blank bars and an electric cyan line chart; a navy wall with haze lies behind. Palette of navy, metal, amber, accented by electric cyan conveys tension. Shot with an 85mm lens at f/1.8, shallow depth of field blurs the cards, highlighting metal texture, glass reflections and dust catching the electric cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a matte‑black laptop with a glowing electric‑cyan screen, brushed‑metal chassis, and relaxed hands resting on the trackpad; the laptop fills the upper 55% of the frame, viewed from an above eye‑level angle, leaving a calm lower 45% for text; white key light from front‑left casts gentle shadows, while an electric‑cyan rim outlines the laptop and floating cards, adding a subtle glow on the floor; dark brushed‑metal desk, three translucent glass‑like interface cards floating with blank bars and simple line icons, a cyan signal orb hovering nearby, and a navy wall with a faint neon strip; navy palette with electric‑cyan accent, conveying organized calm and quiet confidence; 85mm lens at f/1.8, shallow depth of field, brushed‑metal texture visible. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte‑black laptop with an electric‑cyan glow, hands in a charcoal sweater gently selecting profession and client type; laptop occupies the upper 55% of the frame, camera above eye level, lower 45% left calm and dark for overlay; left‑side key light in electric cyan rim‑lighting the laptop edges, warm amber fill creating subtle shadows; brushed‑metal desk with a ceramic mug foreground, midground of floating glass‑like interface cards showing blank bars and icons, deep navy wall behind with a faint neon cyan strip, dust motes catching the glow; deep navy and charcoal palette with electric cyan accent, conveying organized relief; 85mm lens at f/1.8, shallow depth of field, focus on laptop and hands, metal surface gleam, illuminated dust particles. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "An matte‑black laptop with an electric‑cyan glow on its keys and screen fills the upper half, relaxed hands from behind rest lightly on the keyboard, while two translucent glass cards hover above the lid, each showing faint cyan bars and a minimalist curve; a spray of cyan phone‑and‑envelope icons streams outward, visualizing ready‑to‑pitch leads. Shot from an eye‑level angle, the lower 45 % stays a calm dark matte space for text. Cool left key light bathes the laptop in cyan, rim light outlines the hands, and shadows fall on a glass desk and reflective floor. Deep navy background with a neon‑cyan edge line adds high‑contrast premium tech mood. Captured with an 85 mm lens at f/1.8, shallow depth of field keeps the laptop crisp, with metal edges and dust catching the glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "showcase",
+  "linkedin_topic": "stackpilot:self-checking",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram lead‑gen post missing the product name \"LocalSignal\"",
+      "Instagram post does not mention going to the website, signing up, or writing profession and client type",
+      "Instagram post only addresses freelancers, not agencies as required",
+      "Bluesky lead‑gen post does not explicitly state it is for freelancers and agencies",
+      "Bluesky post does not include steps: go to the website, sign up, and write profession and client type"
+    ],
+    "revised": {
+      "instagram": "**FREELANCERS & AGENCIES: GHANTON LEADS KHOJNA ZARURI NAHI HAI**\n→ LocalSignal ke website pe jaake, sign‑up karo, apna profession aur client type likho\n→ Har row mein naam, phone, website aur **PITCH** angle hota hai – café, clinic ya salon jaise local business ke liye\n→ Ghantein bacha ke seedha pitch karo, koi cold outreach nahi\n\nComment **LEADS** aur main DM mein checklist bhejunga: 20 businesses kaise chunein aur pehla message kya likhein. Pay after approval. 📱\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "Freelancers and agencies spend hours searching for local prospects. On the LocalSignal website you can sign up, enter your profession and client type, and receive a daily Excel sheet with pre‑qualified business names, phone numbers, websites and a pitch angle. DM LEADS for the checklist."
+    }
+  },
+  "sources": [
+    {
+      "title": "How to Find Investors Network for Funding Your Startup in India",
+      "url": "https://www.raisemoney.ventures/resources/blog/how-to-find-investors-for-startup-india",
+      "domain": "raisemoney.ventures",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Build a B2B Prospect List in India Without Paying for Tools",
+      "url": "https://thesimranjain.com/how-to-build-b2b-prospect-list-india/",
+      "domain": "thesimranjain.com",
+      "date": "2026-10-02",
+      "provider": "exa"
+    },
+    {
+      "title": "Small Business Media Coverage: How to Get Covered Locally",
+      "url": "https://pressfudge.com/blog/how-to-get-media-coverage-for-a-small-business",
+      "domain": "pressfudge.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Chapter 9. Twenty companies, not two thousand vacancies - Musings of an Indian Angel Investor",
+      "url": "https://www.indianangel.in/chapter-9-twenty-companies-not-two-thousand-vacancies/",
+      "domain": "indianangel.in",
+      "date": "2026-10-06",
+      "provider": "exa"
+    },
+    {
+      "title": "Small Business PR: Objectives, Stories, and Press Materials",
+      "url": "https://ascendlymarketing.com/public-relations-for-small-business",
+      "domain": "ascendlymarketing.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Build a Prospect List and Make First Contact That Converts",
+      "url": "https://gautammalhotra.com/blog/build-prospect-list-first-contact.html",
+      "domain": "gautammalhotra.com",
+      "date": "2026-06-24",
+      "provider": "exa"
+    },
+    {
+      "title": "Why Good Tech Products Still Get Ignored by the Press - TechBullion",
+      "url": "https://techbullion.com/why-good-tech-products-still-get-ignored-by-the-press",
+      "domain": "techbullion.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Medianet Debunking 5 Myths with the State of the Press Release report.",
+      "url": "https://www.medianet.com.au/blog/debunking-5-myths-with-the-state-of-the-press-release-report",
+      "domain": "medianet.com.au",
+      "date": "2026-11-01",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 9,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 384.0,
+        "reach_p50": 778.0,
+        "reach_p90": 1723.0,
+        "risk": "high",
+        "risk_issues": [
+          "{'category': 'Exclusion (Language)', 'severity': 'medium', 'description': 'The content mixes Hindi and English, which ma",
+          "{'category': 'Class', 'severity': 'low', 'description': 'The copy assumes freelancers have reliable internet access, dev",
+          "{'category': 'Tone‑deafness (Consent & Privacy)', 'severity': 'high', 'description': 'The post promotes sharing leads th"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 6.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 6.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 353,
+            "share": 3,
+            "like": 3,
+            "reply": 4
+          },
+          "engagement_rate": 0.0275,
+          "by_role": {
+            "public": {
+              "n": 10,
+              "avg_sentiment": 0.609,
+              "share_rate": 0.3
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.3
+          },
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.2
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.1
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "linkedin": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 280.0,
+        "reach_p50": 550.0,
+        "reach_p90": 1174.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'medium', 'description': 'The call‑to‑action specifically addresses \"Founders, CEO",
+          "{'category': 'class', 'severity': 'low', 'description': 'The language emphasizes high‑status roles (founders, CEOs) and "
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 5.0,
+          "educational": 6.0,
+          "novelty": 7.0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 2.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Long post",
+            "impact": "medium"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "No image or video",
+            "impact": "low"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 357,
+            "share": 3,
+            "reply": 1,
+            "like": 1
+          },
+          "engagement_rate": 0.0138,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.744,
+              "share_rate": 0.6
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.4,
+        "breakout_probability": 0.0,
+        "reach_p10": 210.0,
+        "reach_p50": 436.0,
+        "reach_p90": 894.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 3.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 3.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 364,
+            "share": 1
+          },
+          "engagement_rate": 0.0027,
+          "by_role": {
+            "public": {
+              "n": 1,
+              "avg_sentiment": 1.0,
+              "share_rate": 1.0
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "top3",
+          "p_beats_chosen": 0.14,
+          "lift_pct": -0.8,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.05,
+          "lift_pct": -2.8,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: add a brief English line after the hook and include 2‑3 example business types in the bullet points.",
+      "linkedin: replace the exclusive audience phrase with inclusive wording (e.g., freelancers, agencies, anyone selling services) and add a clear DM call‑to‑action.",
+      "bluesky: shorten the post to ≤260 characters and rewrite the opening line for a stronger curiosity hook."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "linkedin": 0.0,
+      "bluesky": 10.4
+    }
+  },
+  "llm": {
+    "answered": [
+      "FAILED openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free (HTTP 404)",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "FAILED google:gemma-4-26b-a4b-it (HTTP 503)",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED gemma: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "FAILED google:gemini-3.7-flash (HTTP 429)",
+      "FAILED gemini: all its models",
+      "google:gemma-4-31b-it",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)"
+    ],
+    "failures": [
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.2,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 57.9,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemma-4-26b-a4b-it",
+        "status": "503",
+        "seconds": 5.6,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 163.3,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 22.4,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 18974, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8128, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8223, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8164, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8368, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 65.1,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "429",
+        "seconds": 18.4,
+        "error": "HTTP 429 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.3,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.2,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.9,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8485, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9944, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3020, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5214, Req"
+      }
+    ]
+  }
+}

@@ -98,7 +98,7 @@
   ]
  },
  "abstract": {
-  "count": 54,
+  "count": 56,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -106,21 +106,21 @@
     "mistake": "poke: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-22",
-    "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "on": "2026-12-28",
+    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-24",
-    "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
+    "on": "2026-12-28",
+    "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 75,
+  "count": 76,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-26",
+    "on": "2026-12-28",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -178,7 +178,7 @@
   "rule": "CTA asks for keyword BLOG but offers setup step-by-step explanation instead of the one ask (honest advice on which questions your "
  },
  "other:script is only N words (min N); the reel": {
-  "count": 10,
+  "count": 11,
   "rule": "script is only N words (min N); the reel is too thin, add one concrete detail and its reason",
   "recent": [
    {
@@ -190,7 +190,7 @@
     "mistake": "poke: script is only 78 words (min 80); the reel is too thin, add one concrete detail and its reason"
    },
    {
-    "on": "2026-12-23",
+    "on": "2026-12-28",
     "mistake": "poke: script is only 72 words (min 80); the reel is too thin, add one concrete detail and its reason"
    }
   ]
@@ -460,21 +460,21 @@
   ]
  },
  "other:loops: end the hook and the poke (or the": {
-  "count": 62,
+  "count": 63,
   "rule": "loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer;",
   "recent": [
    {
-    "on": "2026-12-27",
+    "on": "2026-12-28",
     "mistake": "poke: loops: end the hook and the poke (or the rehook) on a question or an unfinished thought (... or ?) so the next beat has to answer; at least two of them"
    }
   ]
  },
  "other:context: the hook must name the viewer..": {
-  "count": 33,
+  "count": 34,
   "rule": "context: the hook must name the viewer...business owners'",
   "recent": [
    {
-    "on": "2026-12-25",
+    "on": "2026-12-28",
     "mistake": "pain: context: the hook must name the viewer's business type (clinic, salon, cafe, coaching centre, homestay, gym, shop...) so it is clear in 2 seconds who this is for; never just 'business owners'"
    }
   ]
@@ -588,11 +588,11 @@
   ]
  },
  "other:needs a number, a time, a question or a ": {
-  "count": 52,
+  "count": 53,
   "rule": "needs a number, a time, a question or a named situation (a concrete stake)",
   "recent": [
    {
-    "on": "2026-12-26",
+    "on": "2026-12-28",
     "mistake": "hook: needs a number, a time, a question or a named situation (a concrete stake)"
    }
   ]
@@ -1136,38 +1136,38 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 429,
+  "count": 434,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
-    "on": "2026-12-27",
-    "mistake": "payoff: sentences: 'Doosra, ad 100 pixels wide thumbnail...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-28",
+    "mistake": "fix: sentences: 'LocalSignal mera personal software hai, jo...' has 16 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-27",
-    "mistake": "recap: sentences: 'Teesra, ad mein motion ho, kyunki...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-28",
+    "mistake": "payoff: sentences: 'Aapko bas website par jana hai,...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    },
    {
-    "on": "2026-12-27",
-    "mistake": "poke: sentences: 'Maine 29 June ko ek gym...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+    "on": "2026-12-28",
+    "mistake": "recap: sentences: 'Har row mein naam, address, phone,...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },
  "other:language: the hook must be plain, simple": {
-  "count": 98,
-  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (hai, hota, ka); the body stays Hinglish",
+  "count": 101,
+  "rule": "language: the hook must be plain, simple English (professional), no Hindi words (aapke, ka, kya, nahi); the body stays Hinglish",
   "recent": [
    {
-    "on": "2026-12-26",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aap, bhi, hain, ke); the body stays Hinglish"
+    "on": "2026-12-28",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (ke, mein); the body stays Hinglish"
    },
    {
-    "on": "2026-12-26",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, bhi, hai, karta); the body stays Hinglish"
+    "on": "2026-12-28",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, ki, ye); the body stays Hinglish"
    },
    {
-    "on": "2026-12-27",
-    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (hai, hota, ka); the body stays Hinglish"
+    "on": "2026-12-28",
+    "mistake": "pain: language: the hook must be plain, simple English (professional), no Hindi words (aapke, ka, kya, nahi); the body stays Hinglish"
    }
   ]
  },
@@ -1578,6 +1578,40 @@
    {
     "on": "2026-12-26",
     "mistake": "payoff: price ['8000', '25000', '8000', '25000'] is not in the price list; copy a price only from the service's price note"
+   }
+  ]
+ },
+ "other:the walkthrough is missing that you go t": {
+  "count": 1,
+  "rule": "the walkthrough is missing that you go to the website; say it in plain words in the rehook, fix, payoff or recap line",
+  "recent": [
+   {
+    "on": "2026-12-28",
+    "mistake": "fix: the walkthrough is missing that you go to the website; say it in plain words in the rehook, fix, payoff or recap line"
+   }
+  ]
+ },
+ "other:the walkthrough is missing that you sign": {
+  "count": 1,
+  "rule": "the walkthrough is missing that you sign up; say it in plain words in the rehook, fix, payoff or recap line",
+  "recent": [
+   {
+    "on": "2026-12-28",
+    "mistake": "fix: the walkthrough is missing that you sign up; say it in plain words in the rehook, fix, payoff or recap line"
+   }
+  ]
+ },
+ "other:the walkthrough is missing that you writ": {
+  "count": 2,
+  "rule": "the walkthrough is missing that you write your client type; say it in plain words in the rehook, fix, payoff or recap line",
+  "recent": [
+   {
+    "on": "2026-12-28",
+    "mistake": "fix: the walkthrough is missing that you write your profession and client type; say it in plain words in the rehook, fix, payoff or recap line"
+   },
+   {
+    "on": "2026-12-28",
+    "mistake": "fix: the walkthrough is missing that you write your client type; say it in plain words in the rehook, fix, payoff or recap line"
    }
   ]
  }

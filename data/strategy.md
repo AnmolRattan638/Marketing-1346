@@ -1,6 +1,5 @@
-- First‑3‑second hook is critical; current reels lose ~70% viewers. Use a striking visual or bold text immediately.
-- Contrast hook works best; rotate in myth‑bust or curiosity for variety.
-- Avoid reusing “cinematic‑looking ads” phrasing; keep language fresh.
-- Carousel format (bright‑desk style) outperforms video; stick to carousel for today’s AI animated ads.
-- Keep caption short, developer‑tone, include “pay after approval” and DM CTA, use national hashtags only.
-- Source most views from feed; limit reliance on collaborations.
+- Hook within the first 3 seconds; use bold myth‑bust or contrast statements.
+- Prefer carousel format over video; carousel posts have higher reach.
+- Rotate hook styles (myth‑bust, top‑3, contrast) instead of repeating the same phrasing about "manual lead searching".
+- Keep the tone as a developer sharing a real project, not a sales ad.
+- Include a clear CTA to DM, mention pay‑after‑approval, and use only the allowed hashtags.

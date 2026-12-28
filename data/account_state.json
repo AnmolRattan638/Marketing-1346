@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-27",
-  "stage": "brand new (under 100 followers)",
-  "followers": 8,
-  "summary": "Instagram bio mentions Himachal and a free site check, breaching the all‑India, no‑free‑audit rule. Engagement is low; reels drop >70% in first 3 s and carousel outperforms video. Repeating “cinematic‑looking ads” phrasing may cause fatigue.",
-  "guidance": "- First‑3‑second hook is critical; current reels lose ~70% viewers. Use a striking visual or bold text immediately.\n- Contrast hook works best; rotate in myth‑bust or curiosity for variety.\n- Avoid reusing “cinematic‑looking ads” phrasing; keep language fresh.\n- Carousel format (bright‑desk style) outperforms video; stick to carousel for today’s AI animated ads.\n- Keep caption short, developer‑tone, include “pay after approval” and DM CTA, use national hashtags only.\n- Source most views from feed; limit reliance on collaborations.",
+  "date": "2026-12-28",
+  "stage": "brand new under 100 followers",
+  "followers": 10,
+  "summary": "The biggest issue is the high skip rate on Instagram reels, meaning the first 3 seconds aren’t capturing attention and limiting reach.",
+  "guidance": "- Hook within the first 3 seconds; use bold myth‑bust or contrast statements.\n- Prefer carousel format over video; carousel posts have higher reach.\n- Rotate hook styles (myth‑bust, top‑3, contrast) instead of repeating the same phrasing about \"manual lead searching\".\n- Keep the tone as a developer sharing a real project, not a sales ad.\n- Include a clear CTA to DM, mention pay‑after‑approval, and use only the allowed hashtags.",
   "instructions": {
-    "research": "Find 3 fresh contrast‑style hook ideas for AI animated ads, each paired with a simple visual concept for a carousel slide.",
-    "analysis": "Calculate average skip rate (~70%) and watch time (~9 s) from recent reels; flag video as underperforming and note carousel’s higher reach.",
-    "writer": "Draft a 4‑slide carousel caption using the contrast hook: ‘Static photo vs. subtle zoom – which gets clicks?’ End with ‘DM for a quick look, pay after approval.’",
-    "image": "Design carousel slides in bright‑desk style: slide 1 bold contrast text, slide 2 split static vs. zoomed placeholder, slide 3 three bullet benefits, slide 4 CTA with DM prompt.",
-    "video": "Skip a full reel; create a 3‑second teaser clip showing the zoom effect with overlay text ‘Static vs. Animated – which wins?’ Ensure hook appears in first second."
+    "research": "Pull a fresh list of 30 local businesses from varied sectors (e.g., cafe, clinic, D2C brand) via Google Places, noting contact, review count, website status, and flag newly opened ones.",
+    "analysis": "Select the three most compelling data points (e.g., high reviews, no website, new opening) to highlight and draft a concise bullet summary.",
+    "writer": "Craft a 3‑slide carousel using a myth‑bust hook: \"Myth: You must spend hours hunting leads manually.\" Follow with benefits of the LocalSignal sheet, a pay‑after‑approval line, CTA to DM, and the required hashtags.",
+    "image": "Design three simple slides: 1) bold myth‑bust text with a minimal spreadsheet mockup; 2) icons for contact, reviews, website columns; 3) call‑to‑action \"DM for your custom list\" in brand colors.",
+    "video": "Skip video today; focus on carousel to avoid the high skip‑rate issue on reels."
   },
   "manual_tips": [
-    "Edit Instagram bio to remove Himachal‑specific language and free site‑check offer; make it generic for all Indian small businesses.",
-    "Comment thoughtfully on 5 recent posts from Indian small‑business pages about marketing or visual content, adding value about animated ads.",
-    "Repurpose today’s carousel on LinkedIn with a concise caption, national hashtags, and tag relevant industry groups."
+    "Update Instagram bio to remove niche, region, and free‑offer language; use a generic description like \"Freelance developer helping Indian small businesses grow online.\"",
+    "Comment thoughtfully on at least five posts from other freelancers or local business owners to increase visibility.",
+    "Post a short LinkedIn text update summarizing the lead‑gen carousel (no link) to drive cross‑platform traffic."
   ],
   "weak_signals": [
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 76% of viewers in the first 3 seconds across 29 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 75% of viewers in the first 3 seconds across 28 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'website' earns 0% of what 'animated_ads' earns per person reached"
+      "detail": "by service, 'chatbot' earns 39% of what 'lead_gen' earns per person reached"
     },
     {
       "id": "weak_hook_style",

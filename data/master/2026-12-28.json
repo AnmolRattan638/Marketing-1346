@@ -1,0 +1,84 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "opening": "slam",
+    "hook": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+    "hooks": [
+      {
+        "text": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a one-page reply plan for your business",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Maine ek cafe ko WhatsApp kiya, 33 din tak koi reply nahi aaya. Aapke grahak kitna rukenge?",
+        "screen": "33 days, no reply",
+        "visual": "WhatsApp chat with one delivered message and no reply",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Message 21 October ko gaya tha. 23 November tak chat khaali rahi.",
+        "screen": "Sent, never answered",
+        "visual": "Calendar pages flipping over a silent chat",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein ye rok sakti hain. Aur inke liye aapko phone pakad kar nahi baithna.",
+        "screen": "3 fixes, no extra staff",
+        "visual": "Three fix cards appearing one by one",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehli, turant jaane wala auto reply. Doosri, rate aur timing ki list website par.",
+        "screen": "Auto reply, clear rates",
+        "visual": "Instant reply bubble and a rate list on a phone",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Teesri, booking button, jisse grahak raat ko bhi apni jagah le sake.",
+        "screen": "Book any time",
+        "visual": "Night sky with a booking confirmed screen",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "recap",
+        "line": "Aaj apne hi number par message karke dekho, jawab kab aata hai.",
+        "screen": "Test your own number",
+        "visual": "Owner messaging own business and watching a clock",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "Comment box with the word WEBSITE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "W2"
+  },
+  "service": "website"
+}

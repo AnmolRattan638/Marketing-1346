@@ -1,13 +1,13 @@
 {
   "platforms": {
     "instagram": {
-      "n": 52,
-      "spearman": 0.42,
+      "n": 53,
+      "spearman": 0.4,
       "p_value": 0.0,
       "score_spread": 13.6,
-      "llm_scored": 38,
+      "llm_scored": 39,
       "median_actual_reach": 4.0,
-      "median_predicted_reach": 713.0,
+      "median_predicted_reach": 714.0,
       "reach_ratio": 0.006,
       "verdict": "some signal"
     },

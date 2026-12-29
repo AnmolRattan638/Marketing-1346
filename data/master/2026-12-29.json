@@ -1,0 +1,84 @@
+{
+  "master_script": {
+    "style": "counted-list",
+    "opening": "slam",
+    "hook": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+    "hooks": [
+      {
+        "text": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a 3-point check of your Google listing",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+        "screen": "No website, lost customer",
+        "visual": "Google Maps listing with a missing website button",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Usse rate dekhne hain, kaam ki photos dekhni hain, aur aapke paas dikhane ko jagah nahi.",
+        "screen": "Nowhere to see rates",
+        "visual": "Customer searching for a price list and finding nothing",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein us page par honi hi chahiye. Zyada kuch nahi.",
+        "screen": "Only 3 things needed",
+        "visual": "Simple phone page with three empty slots",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehli, rate list. Doosri, aapke asli kaam ki photos.",
+        "screen": "Rates and real photos",
+        "visual": "Price list and a photo grid filling the slots",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Teesri, ek button jisse seedha WhatsApp khul jaye.",
+        "screen": "One tap WhatsApp",
+        "visual": "Thumb tapping a WhatsApp button and a chat opening",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "recap",
+        "line": "Apna naam Google karo aur dekho grahak ko kya milta hai.",
+        "screen": "Search your own name",
+        "visual": "Search bar typing a salon name",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "Comment box with the word WEBSITE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "W3"
+  },
+  "service": "website"
+}

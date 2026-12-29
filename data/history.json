@@ -502,5 +502,12 @@
     "topic": "Myth: A longer list of raw names is always better than a short, ready-to-pitch sheet.",
     "hook_style": "myth",
     "status": "published"
+  },
+  {
+    "date": "2026-12-29",
+    "service": "chatbot",
+    "topic": "Myth: You have to manually ask for a customer's name and number to keep the conversation 'personal'.",
+    "hook_style": "myth",
+    "status": "rejected"
   }
 ]

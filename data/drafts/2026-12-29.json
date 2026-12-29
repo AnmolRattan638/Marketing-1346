@@ -1,0 +1,720 @@
+{
+  "id": "2026-12-29-504a1a",
+  "date": "2026-12-29",
+  "created_at": "2026-12-29T10:29:43+00:00",
+  "status": "pending",
+  "service": "chatbot",
+  "topic": "Myth: You have to manually ask for a customer's name and number to keep the conversation 'personal'.",
+  "idea_id": null,
+  "problem_id": "difficulty-collecting-lead-contact-infor",
+  "angle_type": "myth_bust",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "difficulty-collecting-lead-contact-infor",
+    "angle_type": null,
+    "hook_style": "Myth Bust"
+  },
+  "hooks": [
+    {
+      "style": "myth",
+      "text": "Myth: You must ask for name & number yourself. Fact: Bot can collect them."
+    },
+    {
+      "style": "question",
+      "text": "Entrepreneurs: Which saves more time—manual name asks or bots?"
+    },
+    {
+      "style": "value",
+      "text": "Small businesses: Try this to capture leads while chatting—no extra steps."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "myth",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "The free WhatsApp Business App gives small businesses a business profile, catalogue, quick replies, labels, away messages and greeting messages.",
+        "figure": null,
+        "source": "tbbn.in",
+        "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+        "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Small businesses should use a dedicated phone number for WhatsApp Business, not a personal number, to keep personal and business communications separate.",
+        "figure": null,
+        "source": "tbbn.in",
+        "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+        "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Collect only the customer's name and mobile number at the billing counter; asking for additional details slows the queue and reduces willingness to share.",
+        "figure": null,
+        "source": "vaniyo.com",
+        "title": "How to build a customer list from your billing counter Vaniyo",
+        "url": "https://www.vaniyo.com/blog/build-customer-list-from-billing-counter",
+        "date": "2026-12-15",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "When asking for a customer's number, give a clear one‑sentence reason, such as “Shall I send your bill on WhatsApp? Just your number, please.”",
+        "figure": null,
+        "source": "vaniyo.com",
+        "title": "How to build a customer list from your billing counter Vaniyo",
+        "url": "https://www.vaniyo.com/blog/build-customer-list-from-billing-counter",
+        "date": "2026-12-15",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "India has over 500 million active WhatsApp users, making it the top marketing channel in the country.",
+        "figure": "over 500 million",
+        "source": "jigsawkraft.com",
+        "title": "WhatsApp Marketing Automation for Indian Businesses: Complete 2026 Guide",
+        "url": "https://www.jigsawkraft.com/post/whatsapp-marketing-automation-for-indian-businesses-complete-2026-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Email open rates in India hover around 15‑20%, whereas WhatsApp open rates are significantly higher.",
+        "figure": "15-20%",
+        "source": "jigsawkraft.com",
+        "title": "WhatsApp Marketing Automation for Indian Businesses: Complete 2026 Guide",
+        "url": "https://www.jigsawkraft.com/post/whatsapp-marketing-automation-for-indian-businesses-complete-2026-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Customer service agents only ask for a customer's name about 21% of the time, even though it is a simple personalization touch.",
+        "figure": "21%",
+        "source": "emailanalytics.com",
+        "title": "Customer Service Statistics 2026: Sourced and Dated",
+        "url": "https://emailanalytics.com/customer-service-statistics/",
+        "date": "2026-02-04",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "84% of customers say being treated like a person rather than a number improves their experience.",
+        "figure": "84%",
+        "source": "zonkafeedback.com",
+        "title": "NPS Follow-Up Emails for Promoters, Passives & Detractors (With Examples)",
+        "url": "https://www.zonkafeedback.com/blog/nps-follow-up-emails",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "Myth: You have to manually ask for a customer's name and number to keep the conversation 'personal'."
+  },
+  "master_script": {
+    "style": "counted-list",
+    "opening": "slam",
+    "hook": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+    "hooks": [
+      {
+        "text": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+        "score": 10.0,
+        "formula": ""
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a 3-point check of your Google listing",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [],
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Google par aapka salon dikhta hai, par website button gayab hai? Grahak agle salon par chala jayega.",
+        "screen": "No website, lost customer",
+        "visual": "Google Maps listing with a missing website button",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "poke",
+        "line": "Usse rate dekhne hain, kaam ki photos dekhni hain, aur aapke paas dikhane ko jagah nahi.",
+        "screen": "Nowhere to see rates",
+        "visual": "Customer searching for a price list and finding nothing",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein us page par honi hi chahiye. Zyada kuch nahi.",
+        "screen": "Only 3 things needed",
+        "visual": "Simple phone page with three empty slots",
+        "emotion": "curious",
+        "facts": []
+      },
+      {
+        "beat": "fix",
+        "line": "Pehli, rate list. Doosri, aapke asli kaam ki photos.",
+        "screen": "Rates and real photos",
+        "visual": "Price list and a photo grid filling the slots",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "payoff",
+        "line": "Teesri, ek button jisse seedha WhatsApp khul jaye.",
+        "screen": "One tap WhatsApp",
+        "visual": "Thumb tapping a WhatsApp button and a chat opening",
+        "emotion": "excited",
+        "facts": []
+      },
+      {
+        "beat": "recap",
+        "line": "Apna naam Google karo aur dekho grahak ko kya milta hai.",
+        "screen": "Search your own name",
+        "visual": "Search bar typing a salon name",
+        "emotion": "warm",
+        "facts": []
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "Comment box with the word WEBSITE",
+        "emotion": "urgent",
+        "facts": []
+      }
+    ],
+    "service": "website",
+    "fixed_plan": "W3"
+  },
+  "script_style": "counted-list",
+  "structure": null,
+  "posts": {
+    "instagram": "𝗠𝗬𝗧𝗛: 𝗬𝗢𝗨 𝗠𝗨𝗦𝗧 𝗔𝗦𝗞 𝗙𝗢𝗥 𝗡𝗔𝗠𝗘 & 𝗡𝗨𝗠𝗕𝗘𝗥 𝗬𝗢𝗨𝗥𝗦𝗘𝗟𝗙\\n\\n→ Bot 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 par apne aap naam aur number record karta hai 📱\\n\\n→ Customer ko baar-baar details dene ki zaroorat kam ho sakti hai\\n\\n→ Pay after approval\\n\\nComment 𝗖𝗛𝗔𝗧𝗕𝗢𝗧 aur main aapke DM mein one-page checklist bhejunga 💬\\n\\n#SmallBusinessIndia #WhatsAppBusiness #ChatbotIndia #LeadGeneration #IndiaSmallBusiness",
+    "linkedin": "",
+    "bluesky": "A bot can collect a customer's name and number during the chat and save it automatically, which can reduce the need to ask manually each time. It works on WhatsApp, your website and DMs. DM CHATBOT if you want to talk about whether it fits your business. 💬"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build AI chatbots that answer customer questions and collect details on WhatsApp, your website and DMs. What do you want customers to do — call, WhatsApp, book, or fill a form? The setup is INR 2,999 or INR 4,999, plus INR 299/month maintenance, and you pay only after you approve the work. Prefer a quick WhatsApp chat or details here?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for messaging. I build simple AI chatbots for small businesses that talk to customers on WhatsApp, Instagram or phone. What kind of business do you run, and what questions do customers ask most? I can tell you honestly if a chatbot fits before we discuss next steps."
+    },
+    {
+      "if_they_say": "will customers find it annoying to use?",
+      "reply": "Hi, good question. The bot only asks for name and number once, during the conversation, and confirms it — most customers find it quicker than repeating details to a person. What kind of business do you run, and what do customers usually ask you? I can share how it would work for your setup."
+    }
+  ],
+  "image": {
+    "prompt": "a matte-black smartphone with cyan trim, its glass front glowing violet as a chatbot bubble hovers, showing a user silhouette and phone icon auto‑filled, resting on a walnut shop counter. phone placed in the upper two‑thirds, shot from an angle, leaving lower 40% as a blurred wood surface for headline space. light from the left rimmed with violet, screen glow spilling blue onto the wood, gentle shadows. foreground walnut plank, a ceramic mug, midground the glowing phone, background a silhouette of a shopkeeper’s profile against a back wall. indigo background, accent blue‑violet glow, calm futuristic confidence. 85mm lens at f/1.8, depth of field keeping phone sharp, wood texture, glass reflections and dust particles illuminated. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-29.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "difficulty-collecting-lead-contact-infor",
+      "angle_type": "myth-bust",
+      "style": "bold",
+      "headline": "Myth: You must ask for lead details yourself",
+      "highlight": [
+        "ask for lead details"
+      ],
+      "sub": "Your bot can handle the intake process.",
+      "cta": "Comment \"CHATBOT\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "silhouette"
+  },
+  "carousel": {
+    "flavor": "before-after-example",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-29.jpg",
+      "data/media/2026-12-29-s2.jpg",
+      "data/media/2026-12-29-s3.jpg",
+      "data/media/2026-12-29-s4.jpg",
+      "data/media/2026-12-29-s5.jpg"
+    ],
+    "alts": [
+      "Myth: You must ask for name & number yourself. Fact: Bot can collect them.",
+      "Slide 2 of 5: Manual ask repeats, wastes time, feels robotic.. You type: 'May I have your name and number?' for each new customer. The ask feels repetitive and slows the queue.",
+      "Slide 3 of 5: Bot asks, records, confirms details automatically.. When a customer says hi, the bot politely asks for name and number, saves them in a contact list, and repeats back to confirm. No extra typing needed.",
+      "Slide 4 of 5: Save time, focus on closing sales.. With details captured by the bot, you spend less time on data entry and more time on conversations that lead to bookings or orders.",
+      "Slide 5 of 5: Comment CHATBOT. I'll DM you a one‑page list of key questions every WhatsApp bot should answer for your business."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Myth: You must ask for name & number yourself. Fact: Bot can collect them.",
+        "body": "No need to repeat the same question for every chat."
+      },
+      {
+        "role": "problem",
+        "headline": "Manual ask repeats, wastes time, feels robotic.",
+        "body": "You type: 'May I have your name and number?' for each new customer. The ask feels repetitive and slows the queue."
+      },
+      {
+        "role": "solution",
+        "headline": "Bot asks, records, confirms details automatically.",
+        "body": "When a customer says hi, the bot politely asks for name and number, saves them in a contact list, and repeats back to confirm. No extra typing needed."
+      },
+      {
+        "role": "solution",
+        "headline": "Save time, focus on closing sales.",
+        "body": "With details captured by the bot, you spend less time on data entry and more time on conversations that lead to bookings or orders."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment CHATBOT",
+        "body": "I'll DM you a one‑page list of key questions every WhatsApp bot should answer for your business."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a matte‑black desk holds a metal keyboard glowing blue, a silhouette seen from behind hovers hands above the keys, while a robotic arm on the right delivers paper forms; translucent violet question‑mark icons hover above the hands. the silhouette and arm occupy the upper 55% of the frame, captured from an eye‑level angle, leaving a lower area. blue light from the left rim‑lights the silhouette, and the icons emit a violet rim glow, casting shadows. foreground shows the desk’s matte surface, a tray and a reflective floor; a monitor glows in the background; an indigo wall fades to violet haze behind. indigo, blue, violet palette conveys fatigue and monotony. shot with an 85mm lens at f/1.8, depth isolates hands, keyboard, arm, texture crisp, glass reflections, dust motes in blue light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "An ultra‑sleek matte‑black smart speaker rests on a metal desk in the top portion, a translucent holographic contact card hovers above, pulsing deep blue and showing a glowing violet checkmark to confirm the entry; a dark silhouette of a relaxed person is seen from behind, hands lightly on the desk, shoulders eased; the subject occupies the top portion at eye‑level, leaving a dark space below for text; key light from left‑front cool blue, rim‑light adds violet, shadows fall into indigo; foreground metal edge catches glow, background deep indigo; indigo, deep blue and violet accent give organized relief; captured with an 85 mm lens at f/1.8, shallow depth of field makes hologram crisp, glossy desk, dust specks glint. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "On a matte‑black desk, a brushed‑metal tablet glows deep‑blue, its surface catching violet highlights; a dark silhouette from behind hovers hands above the glass, guiding a floating holographic sales funnel with a rising arrow that pulses in blue accent, hinting at closed deals. The camera looks slightly above eye level, placing the silhouette and tablet in the top 55% while the lower 45% fades into a dark area for text. Cool blue key light from the left rim‑lights the figure, with a violet glow from the tablet. Foreground shows a dark‑wood top with brushed‑metal edge, background an indigo wall. Palette: indigo with deep‑blue accent, feeling focused and efficient. Shot with an 85 mm lens at f/1.8, shallow depth keeps hands and hologram sharp, revealing brushed‑metal texture, reflections and dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram post contains an absolute outcome claim ('Customer ko baar-baar details dene ki zaroorat nahi') which should be softened.",
+      "Bluesky post contains an absolute outcome claim ('so you don't have to ask manually every time') which should be softened."
+    ],
+    "revised": {
+      "instagram": "**MYTH: YOU MUST ASK FOR NAME & NUMBER YOURSELF**\\n\\n→ Bot **WHATSAPP** par apne aap naam aur number record karta hai 📱\\n\\n→ Customer ko baar-baar details dene ki zaroorat kam ho sakti hai\\n\\n→ Pay after approval\\n\\nComment **CHATBOT** aur main aapke DM mein one-page checklist bhejunga 💬\\n\\n#SmallBusinessIndia #WhatsAppBusiness #ChatbotIndia #LeadGeneration #IndiaSmallBusiness",
+      "bluesky": "A bot can collect a customer's name and number during the chat and save it automatically, which can reduce the need to ask manually each time. It works on WhatsApp, your website and DMs. DM CHATBOT if you want to talk about whether it fits your business. 💬"
+    }
+  },
+  "sources": [
+    {
+      "title": "WhatsApp Business Marketing in India — 2026 Guide TBBN",
+      "url": "https://tbbn.in/blog/whatsapp-business-marketing-india.html",
+      "domain": "tbbn.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to build a customer list from your billing counter Vaniyo",
+      "url": "https://www.vaniyo.com/blog/build-customer-list-from-billing-counter",
+      "domain": "vaniyo.com",
+      "date": "2026-12-15",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Marketing Automation for Indian Businesses: Complete 2026 Guide",
+      "url": "https://www.jigsawkraft.com/post/whatsapp-marketing-automation-for-indian-businesses-complete-2026-guide",
+      "domain": "jigsawkraft.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Collect Customer Data at Your Shop, 2026, appico",
+      "url": "https://appico.in/blog/how-to-collect-and-use-customer-data-at-your-shop",
+      "domain": "appico.in",
+      "date": "2026-10-18",
+      "provider": "exa"
+    },
+    {
+      "title": "WhatsApp Business API vs App for Small Retail Shop India",
+      "url": "https://nofeck.in/whatsapp-business-app-vs-api-for-indian-retail",
+      "domain": "nofeck.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Your customer list is your most valuable asset: how to build one from WhatsApp and Instagram orders Vyakti",
+      "url": "https://vyakti.app/blog/build-customer-list-small-business/",
+      "domain": "vyakti.app",
+      "date": "2026-10-10",
+      "provider": "exa"
+    },
+    {
+      "title": "NPS Follow-Up Emails for Promoters, Passives & Detractors (With Examples)",
+      "url": "https://www.zonkafeedback.com/blog/nps-follow-up-emails",
+      "domain": "zonkafeedback.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Customer Service Statistics 2026: Sourced and Dated",
+      "url": "https://emailanalytics.com/customer-service-statistics/",
+      "domain": "emailanalytics.com",
+      "date": "2026-02-04",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 9,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 375.0,
+        "reach_p50": 746.0,
+        "reach_p90": 1581.0,
+        "risk": "high",
+        "risk_issues": [
+          "{'category': 'tone-deafness', 'severity': 'high', 'description': \"The content claims the bot automatically records a cus",
+          "{'category': 'exclusion', 'severity': 'medium', 'description': 'The post mixes Hindi and English (e.g., \"par apne aap\", "
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 4.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 371,
+            "share": 2,
+            "like": 2,
+            "reply": 2
+          },
+          "engagement_rate": 0.0159,
+          "by_role": {
+            "public": {
+              "n": 6,
+              "avg_sentiment": 0.637,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.0
+          },
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.0
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 2.9
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 205.0,
+        "reach_p50": 420.0,
+        "reach_p90": 859.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 2.0,
+          "educational": 3.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 3.0,
+          "practical_value": 5.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 363,
+            "share": 1,
+            "like": 3
+          },
+          "engagement_rate": 0.0109,
+          "by_role": {
+            "public": {
+              "n": 4,
+              "avg_sentiment": 0.902,
+              "share_rate": 0.25
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 6,
+          "reach_fraction": 0.0065,
+          "r_effective": 0.2,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "question",
+          "p_beats_chosen": 0.75,
+          "lift_pct": 0.3,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.06,
+          "lift_pct": -2.5,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "Instagram: Add a Hinglish '→' line with varied business examples and a 'Pay after approval' line before the DM call‑to‑action.",
+      "LinkedIn: Create a plain‑sentence post with a capital hook, mention diverse business types, include 'pay after approval', and end with the exact DM line.",
+      "Bluesky: Insert a concrete business example (e.g., tea stall in Mumbai) before the DM line, keeping total characters ≤260."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "bluesky": 10.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "FAILED openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free (HTTP 404)",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "google:gemma-4-31b-it"
+    ],
+    "failures": [
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.2,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 65.9,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9864, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8353, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10119, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8439, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4920, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4943, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6809, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7970, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2898, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4007, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.2,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4423, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.0,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7156, Req"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.2,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "404",
+        "seconds": 0.1,
+        "error": "HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvid"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9922, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8295, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.6,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8253, please reduce your message size and try again. Need more tokens? Upgrad"
+      }
+    ]
+  }
+}

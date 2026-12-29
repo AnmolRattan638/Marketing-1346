@@ -1,22 +1,27 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stage": "brand new under 100 followers",
   "followers": 10,
-  "summary": "The biggest issue is the high skip rate on Instagram reels, meaning the first 3 seconds aren’t capturing attention and limiting reach.",
-  "guidance": "- Hook within the first 3 seconds; use bold myth‑bust or contrast statements.\n- Prefer carousel format over video; carousel posts have higher reach.\n- Rotate hook styles (myth‑bust, top‑3, contrast) instead of repeating the same phrasing about \"manual lead searching\".\n- Keep the tone as a developer sharing a real project, not a sales ad.\n- Include a clear CTA to DM, mention pay‑after‑approval, and use only the allowed hashtags.",
+  "summary": "Account has 10 Instagram followers and 110 LinkedIn followers. Data shows reels lose 75% viewers early, carousel outperforms video, and question/comparison hooks work best. Bio mentions Himachal and 24‑hr delivery, violating brand rules.",
+  "guidance": "- Hook: First 3 seconds must grab attention; current reels drop 75 % early. Start with a bold visual or a short question that directly addresses a pain point.\n- Rotate hook styles: use question, comparison, and myth‑bust; avoid over‑using “top 3” for chatbot content as it underperforms.\n- Format: carousel beats video for reach. Use a 5‑slide carousel (hook + common FAQs + simple bot flow) with bright‑desk or desk‑glow visuals.\n- Topics: Don’t repeat the same phrasing (“basic timing and location queries”). Introduce fresh examples (price, booking, product details) across varied industries.\n- Tone: Show your developer process, not a sales pitch. Keep captions short and end with “DM for a quick chat – pay after approval”.",
   "instructions": {
-    "research": "Pull a fresh list of 30 local businesses from varied sectors (e.g., cafe, clinic, D2C brand) via Google Places, noting contact, review count, website status, and flag newly opened ones.",
-    "analysis": "Select the three most compelling data points (e.g., high reviews, no website, new opening) to highlight and draft a concise bullet summary.",
-    "writer": "Craft a 3‑slide carousel using a myth‑bust hook: \"Myth: You must spend hours hunting leads manually.\" Follow with benefits of the LocalSignal sheet, a pay‑after‑approval line, CTA to DM, and the required hashtags.",
-    "image": "Design three simple slides: 1) bold myth‑bust text with a minimal spreadsheet mockup; 2) icons for contact, reviews, website columns; 3) call‑to‑action \"DM for your custom list\" in brand colors.",
-    "video": "Skip video today; focus on carousel to avoid the high skip‑rate issue on reels."
+    "research": "Identify the top 5 repetitive WhatsApp questions Indian small businesses receive (price, timing, location, booking, product details) and note them in a bullet list.",
+    "analysis": "Estimate the minutes saved per day if a simple chatbot answers those 5 questions automatically; present the estimate as a range, no guarantees.",
+    "writer": "Create a carousel caption that starts with a hook question, lists the 5 FAQs, explains the chatbot benefit in one line, and ends with ‘DM for a quick chat – pay after approval.’ Keep it under 150 characters per slide.",
+    "image": "Design a 5‑slide carousel using bright‑desk style: slide 1 hook text, slides 2‑4 each show one FAQ with an icon, slide 5 shows a generic chatbot flow diagram (no client branding).",
+    "video": "Record a 5‑second Reel showing a flood of WhatsApp notifications, then overlay the hook text ‘Tired of answering the same 5 questions?’ Ensure the hook appears within the first 2 seconds."
   },
   "manual_tips": [
-    "Update Instagram bio to remove niche, region, and free‑offer language; use a generic description like \"Freelance developer helping Indian small businesses grow online.\"",
-    "Comment thoughtfully on at least five posts from other freelancers or local business owners to increase visibility.",
-    "Post a short LinkedIn text update summarizing the lead‑gen carousel (no link) to drive cross‑platform traffic."
+    "Comment with a helpful FAQ‑automation tip on recent posts from diverse Indian small‑business accounts (e.g., gyms, salons, D2C brands).",
+    "Like and reply to at least 5 posts using the hashtags #SmallBusinessIndia, #FreelanceIndia, #LeadGeneration to increase visibility.",
+    "Edit Instagram bio to remove region‑specific and 24‑hour delivery claims; replace with a neutral statement: ‘AI chatbots, animated ads, lead sheets & websites for Indian businesses. Pay after approval. DM for a quick chat.’"
   ],
   "weak_signals": [
+    {
+      "id": "follower_stall",
+      "platform": "instagram",
+      "detail": "7 posts in 7 days and followers changed by +0"
+    },
     {
       "id": "high_skip_rate",
       "platform": "instagram",

@@ -2,6 +2,30 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18463956373127915",
+      "url": "https://www.instagram.com/reel/Dhh1n2LTpWc/",
+      "published_at": "2026-12-29T10:14:40.000Z",
+      "text": "GOOGLE PAR AAPKA SALON DIKHTA HAI, PAR WEBSITE BUTTON GAYAB HAI? GRAHAK AGLE SALON PAR CHALA JAYEGA.\n\n→ Usse rate dekhne hain, kaam ki photos dekhni hain, aur a",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 10,
+        "reach": 10,
+        "views": 10,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 77.8,
+        "avg_watch_s": 5.525,
+        "duration_s": 32
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
       "id": "18144342955647544",
       "url": "https://www.instagram.com/reel/DhfSJd_hHqS/",
       "published_at": "2026-12-28T10:26:21.000Z",
@@ -10,7 +34,7 @@
       "source": "zernio",
       "metrics": {
         "impressions": 14,
-        "reach": 8,
+        "reach": 9,
         "views": 14,
         "likes": 3,
         "comments": 0,
@@ -419,9 +443,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 16,
-        "reach": 6,
-        "views": 16,
+        "impressions": 17,
+        "reach": 7,
+        "views": 17,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4477,5 +4501,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-29T07:10:42+00:00"
+  "updated_at": "2026-12-29T19:59:01+00:00"
 }

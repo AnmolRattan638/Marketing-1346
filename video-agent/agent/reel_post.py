@@ -32,7 +32,7 @@ def settings(cfg: dict) -> dict | None:
     c = (cfg or {}).get("reel_posting") or {}
     if not c.get("enabled") or os.getenv("REEL_POST") == "off":
         return None
-    return {"platforms": [p for p in (c.get("platforms") or DEFAULT) if p not in NEVER]}
+    return {"platforms": [p for p in (c.get("platforms") or DEFAULT) if p not in NEVER], "ai_label": c.get("ai_label", True)}
 
 
 def clip(text: str, n: int) -> str:
@@ -86,7 +86,7 @@ def connected(http, key: str) -> dict[str, str]:
     return acc
 
 
-def post_all(http, key: str, video: Path, caption: str, hook: str, ask: str, platforms, run_key: str, state: Path = STATE, dry: bool = False) -> dict:
+def post_all(http, key: str, video: Path, caption: str, hook: str, ask: str, platforms, run_key: str, state: Path = STATE, dry: bool = False, ai_label: bool = True) -> dict:
     """-> {platform: "posted <id>" | "skipped: ..." | "failed: ..."}"""
     if already(state, run_key):
         return {"all": "skipped: this reel was already posted"}
@@ -103,9 +103,9 @@ def post_all(http, key: str, video: Path, caption: str, hook: str, ask: str, pla
         t = text_for(p, caption, hook, ask)
         body["content"] = t["content"]
         if p == "youtube":
-            body["platforms"][0]["platformSpecificData"] = {"title": t["title"], "visibility": "public"}
+            body["platforms"][0]["platformSpecificData"] = {"title": t["title"], "visibility": "public", **({"containsSyntheticMedia": True} if ai_label else {})}
         elif p == "instagram":
-            body["platforms"][0]["platformSpecificData"] = {"shareToFeed": True}
+            body["platforms"][0]["platformSpecificData"] = {"shareToFeed": True, **({"isAiGenerated": True} if ai_label else {})}      # the voice is AI: Instagram stops recommending unlabelled realistic AI media
         try:
             r = http.post(f"{BASE}/posts", headers={"Authorization": f"Bearer {key}"}, json=body, timeout=180)
             if r.ok:
@@ -148,7 +148,7 @@ def run(cfg: dict, video: Path, plan: dict, master: dict | None, service: str, w
         import requests as http
     run_key = f"{date.today().isoformat()}|{os.environ.get('REEL_SLOT', '1')}"
     try:
-        res = post_all(http, key, video, caption, hook, ask, s["platforms"], run_key, state, dry=os.getenv("REEL_POST") == "dry")
+        res = post_all(http, key, video, caption, hook, ask, s["platforms"], run_key, state, dry=os.getenv("REEL_POST") == "dry", ai_label=s["ai_label"])
     except Exception as e:
         log(f"reel posting failed: {e}")
         send(f"Reel posting failed before anything went out: {str(e)[:200]}. Sending the reel here to post yourself.")

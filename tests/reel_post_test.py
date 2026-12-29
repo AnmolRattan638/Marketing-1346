@@ -32,7 +32,9 @@ assert "linkedin" not in res and res["facebook"].startswith("skipped") and res["
 assert "tiktok" not in res and all(b["mediaItems"] == [{"url": "https://pub/x.mp4", "type": "video"}] for b in http.posts)
 by = {b["platforms"][0]["platform"]: b for b in http.posts}
 assert len(by["bluesky"]["content"]) <= 300 and by["youtube"]["platforms"][0]["platformSpecificData"]["title"].startswith("Cafe owners")
-assert by["instagram"]["platforms"][0]["platformSpecificData"] == {"shareToFeed": True}
+assert by["instagram"]["platforms"][0]["platformSpecificData"] == {"shareToFeed": True, "isAiGenerated": True} and by["youtube"]["platforms"][0]["platformSpecificData"]["containsSyntheticMedia"] is True
+h4 = Http(["instagram"]); rp.post_all(h4, "k", video, cap, hook, ask, ["instagram"], "d|4", state, ai_label=False); assert h4.posts[0]["platforms"][0]["platformSpecificData"] == {"shareToFeed": True}
+assert rp.settings({"reel_posting": {"enabled": True}})["ai_label"] is True
 # never twice
 assert rp.post_all(http, "k", video, cap, hook, ask, list(rp.DEFAULT), "d|1", state) == {"all": "skipped: this reel was already posted"}
 # nothing connected = nothing uploaded; dry run sends nothing

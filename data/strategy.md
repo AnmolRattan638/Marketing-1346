@@ -1,5 +1,6 @@
-- Hook: First 3 seconds must grab attention; current reels drop 75 % early. Start with a bold visual or a short question that directly addresses a pain point.
-- Rotate hook styles: use question, comparison, and myth‑bust; avoid over‑using “top 3” for chatbot content as it underperforms.
-- Format: carousel beats video for reach. Use a 5‑slide carousel (hook + common FAQs + simple bot flow) with bright‑desk or desk‑glow visuals.
-- Topics: Don’t repeat the same phrasing (“basic timing and location queries”). Introduce fresh examples (price, booking, product details) across varied industries.
-- Tone: Show your developer process, not a sales pitch. Keep captions short and end with “DM for a quick chat – pay after approval”.
+- Rotate to myth-bust or comparison hooks (question hooks overused, 0% of contrast performance)
+- Use rehook-only reel structure (1.16x) not retention-v2 (0.79x)
+- Carousels beat video; if reel, front-load visual proof in first 1s
+- Avoid niche examples (hotels, cafes, gyms) — use 2-3 varied types max
+- Posts must read as developer showing work, never as ad
+- Only offer: pay after approval + short DM conversation

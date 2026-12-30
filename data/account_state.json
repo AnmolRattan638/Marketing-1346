@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stage": "brand new under 100 followers",
   "followers": 10,
-  "summary": "Account has 10 Instagram followers and 110 LinkedIn followers. Data shows reels lose 75% viewers early, carousel outperforms video, and question/comparison hooks work best. Bio mentions Himachal and 24‑hr delivery, violating brand rules.",
-  "guidance": "- Hook: First 3 seconds must grab attention; current reels drop 75 % early. Start with a bold visual or a short question that directly addresses a pain point.\n- Rotate hook styles: use question, comparison, and myth‑bust; avoid over‑using “top 3” for chatbot content as it underperforms.\n- Format: carousel beats video for reach. Use a 5‑slide carousel (hook + common FAQs + simple bot flow) with bright‑desk or desk‑glow visuals.\n- Topics: Don’t repeat the same phrasing (“basic timing and location queries”). Introduce fresh examples (price, booking, product details) across varied industries.\n- Tone: Show your developer process, not a sales pitch. Keep captions short and end with “DM for a quick chat – pay after approval”.",
+  "summary": "Reels lose 75% viewers in first 3 seconds — hooks are failing. Instagram bio violates brand rules (niche/region targeting, unauthorized free offer). Lead gen and website posts outperform chatbot/animated_ads. Myth-bust and comparison hooks show best learning-loop multipliers.",
+  "guidance": "- Rotate to myth-bust or comparison hooks (question hooks overused, 0% of contrast performance)\n- Use rehook-only reel structure (1.16x) not retention-v2 (0.79x)\n- Carousels beat video; if reel, front-load visual proof in first 1s\n- Avoid niche examples (hotels, cafes, gyms) — use 2-3 varied types max\n- Posts must read as developer showing work, never as ad\n- Only offer: pay after approval + short DM conversation",
   "instructions": {
-    "research": "Identify the top 5 repetitive WhatsApp questions Indian small businesses receive (price, timing, location, booking, product details) and note them in a bullet list.",
-    "analysis": "Estimate the minutes saved per day if a simple chatbot answers those 5 questions automatically; present the estimate as a range, no guarantees.",
-    "writer": "Create a carousel caption that starts with a hook question, lists the 5 FAQs, explains the chatbot benefit in one line, and ends with ‘DM for a quick chat – pay after approval.’ Keep it under 150 characters per slide.",
-    "image": "Design a 5‑slide carousel using bright‑desk style: slide 1 hook text, slides 2‑4 each show one FAQ with an icon, slide 5 shows a generic chatbot flow diagram (no client branding).",
-    "video": "Record a 5‑second Reel showing a flood of WhatsApp notifications, then overlay the hook text ‘Tired of answering the same 5 questions?’ Ensure the hook appears within the first 2 seconds."
+    "research": "List 3 common reel script mistakes Indian small businesses make (e.g. no hook, generic CTA, wrong aspect ratio) — keep generic, no niche focus",
+    "analysis": "Check last 5 reel retention curves: note exact second where drop exceeds 50%; compare hook text vs visual start",
+    "writer": "Write reel script post using myth-bust hook: 'Myth: A good reel script is just a caption read aloud.' Show 1-line before/after script example (labelled example). End with pay-after-approval + DM offer",
+    "image": "Desk-glow style: screen recording of code editor with script template blurred, warm lamp light, phone mockup showing reel preview",
+    "video": "Rehook-only structure: 0-1s visual of bad vs good script side-by-side, 1-3s voiceover myth-bust, 3-7s one concrete tip, 7-10s DM CTA"
   },
   "manual_tips": [
-    "Comment with a helpful FAQ‑automation tip on recent posts from diverse Indian small‑business accounts (e.g., gyms, salons, D2C brands).",
-    "Like and reply to at least 5 posts using the hashtags #SmallBusinessIndia, #FreelanceIndia, #LeadGeneration to increase visibility.",
-    "Edit Instagram bio to remove region‑specific and 24‑hour delivery claims; replace with a neutral statement: ‘AI chatbots, animated ads, lead sheets & websites for Indian businesses. Pay after approval. DM for a quick chat.’"
+    "Update Instagram bio: remove 'hotels, cafes, gyms & homestays in Himachal' and 'Free 2-min site check' — keep only 'Websites, AI chatbots, animated ads, lead gen for small businesses across India. Pay after approval. DM to chat.'",
+    "Comment on 5 posts from Indian freelancers/agencies discussing lead gen or content struggles — add genuine insight, no self-promo",
+    "Reply to any story mentions or tags from past collaborators (editorxyz_official, shiven_xyz) to maintain relationship"
   ],
   "weak_signals": [
     {
       "id": "follower_stall",
       "platform": "instagram",
-      "detail": "7 posts in 7 days and followers changed by +0"
+      "detail": "5 posts in 7 days and followers changed by +0"
     },
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 75% of viewers in the first 3 seconds across 28 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 75% of viewers in the first 3 seconds across 29 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'chatbot' earns 39% of what 'lead_gen' earns per person reached"
+      "detail": "by service, 'chatbot' earns 36% of what 'lead_gen' earns per person reached"
     },
     {
       "id": "weak_hook_style",

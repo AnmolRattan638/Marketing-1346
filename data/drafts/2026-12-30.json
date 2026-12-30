@@ -1,0 +1,680 @@
+{
+  "id": "2026-12-30-7e2049",
+  "date": "2026-12-30",
+  "created_at": "2026-12-30T10:24:13+00:00",
+  "status": "pending",
+  "service": "reel_scripts",
+  "topic": "Myth: 'Writing my own script is faster than paying someone else.'",
+  "idea_id": null,
+  "problem_id": "not-knowing-what-to-say-on-camera-and-st",
+  "angle_type": "myth_bust",
+  "experiment": {
+    "mode": "explore",
+    "variable": "problem",
+    "problem_id": "not-knowing-what-to-say-on-camera-and-st",
+    "angle_type": null,
+    "hook_style": "Myth Bust"
+  },
+  "hooks": [
+    {
+      "style": "myth",
+      "text": "Here is how Reel script writing works"
+    },
+    {
+      "style": "value",
+      "text": "Value: Record in one take using a ready Hinglish script."
+    },
+    {
+      "style": "curiosity",
+      "text": "Curiosity: Ever wonder why blank pages stall your camera confidence?"
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "myth",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "A done‑for‑you AI agency typically delivers a script in 24 to 48 hours.",
+        "figure": "24 to 48 hours",
+        "source": "bolo-media.com",
+        "title": "AI Video Ad Agency or DIY for a Small Business Bolo",
+        "url": "https://www.bolo-media.com/blog/ai-video-ad-agency-or-diy",
+        "date": "2026-11-03",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Using a DIY tool, script creation can be as fast as you work.",
+        "figure": null,
+        "source": "bolo-media.com",
+        "title": "AI Video Ad Agency or DIY for a Small Business Bolo",
+        "url": "https://www.bolo-media.com/blog/ai-video-ad-agency-or-diy",
+        "date": "2026-11-03",
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Manual script writing for a 10‑minute video takes about 2 hours writing plus 30 minutes editing.",
+        "figure": "2 hours writing + 30 minutes editing",
+        "source": "channel.farm",
+        "title": "AI Script Generator vs. Writing Your Own YouTube Scripts: Which Gets Better Results? Channel Farm",
+        "url": "https://channel.farm/blog/ai-script-generator-vs-writing-your-own-youtube-scripts",
+        "date": "2026-02-27",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "AI‑generated script for a 10‑minute video takes about 5 minutes generating plus 20 minutes editing.",
+        "figure": "5 minutes generating + 20 minutes editin",
+        "source": "channel.farm",
+        "title": "AI Script Generator vs. Writing Your Own YouTube Scripts: Which Gets Better Results? Channel Farm",
+        "url": "https://channel.farm/blog/ai-script-generator-vs-writing-your-own-youtube-scripts",
+        "date": "2026-02-27",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Freelance scriptwriting rates in India range from ₹950 to ₹4,800 per script.",
+        "figure": "₹950 to ₹4,800",
+        "source": "justshoot.ai",
+        "title": "YouTube Script Writer Charges in India (2026) — JustShoot",
+        "url": "https://justshoot.ai/blog/youtube-script-writer-charges-india-2026",
+        "date": "2026-09-11",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "The Screenwriters Association’s 2019 proposal sets a minimum fee of Rs 12 lakh for scripts of films with budgets under Rs 5 crore.",
+        "figure": "Rs 12 lakh",
+        "source": "scriptlix.com",
+        "title": "How Much Does a Movie Script Sell For in India? Guide",
+        "url": "https://scriptlix.com/blog/how-much-does-a-movie-script-sell-for-in-india",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "A pay‑per‑video DIY tool can produce a finished video for as little as ₹49.",
+        "figure": "₹49",
+        "source": "bolo-media.com",
+        "title": "AI Video Ad Agency or DIY for a Small Business Bolo",
+        "url": "https://www.bolo-media.com/blog/ai-video-ad-agency-or-diy",
+        "date": "2026-11-03",
+        "verdict": "verified",
+        "id": "f7"
+      }
+    ],
+    "dropped": 1,
+    "topic": "Myth: 'Writing my own script is faster than paying someone else.'"
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "𝗞𝗛𝗨𝗗 𝗟𝗜𝗞𝗛𝗡𝗔 𝗧𝗘𝗭 𝗡𝗔𝗛𝗜 𝗛𝗔𝗜\n\n→ Blank screen pe 45 minute nikal jate hain\n→ Pehle se likha 𝗛𝗜𝗡𝗚𝗟𝗜𝗦𝗛 script ek take mein record hota hai\n→ Payment sirf 𝗔𝗣𝗣𝗥𝗢𝗩𝗘 karne ke baad hoti hai\n\nComment 𝗦𝗖𝗥𝗜𝗣𝗧 aur main DM mein aapke business ke liye reel script sahi hai ya nahi, ispar advice dunga. Pay after approval.\n\n#SmallBusinessIndia #ReelScript #Hinglish #SmallBusinessTips",
+    "linkedin": "",
+    "bluesky": "Stuck on a blank screen writing a reel script? A ready bilingual (Hindi‑English) script can let you record in one take. Comment 𝗦𝗖𝗥𝗜𝗣𝗧 and I'll DM you to discuss if a script fits your business. Pay after approval. 🙂"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I write reel scripts in Hinglish or English for small businesses across India. What do you want customers to do after watching, call, WhatsApp, or book? Prices are INR 299, 499 or 999 depending on script length, and you pay only after approving the work. Prefer a quick WhatsApp chat?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Yes, I write scripts for any small business that talks to customers on Instagram or WhatsApp, shop, clinic, salon, whatever you sell. What does your business do, and what's the one action you want viewers to take?"
+    },
+    {
+      "if_they_say": "can I see a sample?",
+      "reply": "I don't share samples or demos, but I can explain how it works: a short hook, the body, and a clear call to action, written the way you speak. What kind of reel are you planning to make?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black smartphone with a cyan‑glowing screen rests on a light‑oak kitchen counter beside a bright yellow sticky‑note bearing a handwritten script; the phone and note fill the upper two‑thirds, captured from an elevated eye‑level view, leaving a soft‑focused lower 40% for the headline; warm amber key light from the left casts gentle shadows while a cool cyan rim outlines the phone; a smooth wooden surface foreground, the devices midground, and a blurred pastel‑white tile backsplash background with faint haze; dark charcoal base, crisp white, cyan accent and amber, feeling focused and modern; 85 mm lens at f/1.8, shallow depth of field highlights brushed‑metal edges, glass reflections and textured paper, with fine dust catching the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-30.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "not-knowing-what-to-say-on-camera-and-staring-at-a-blank-screen",
+      "angle_type": "myth-bust",
+      "style": "bold",
+      "headline": "Writing your own scripts isn't faster",
+      "highlight": [
+        "isn't faster"
+      ],
+      "sub": "Stop staring at blank screens. Pay after you approve.",
+      "chat": [],
+      "cta": "Comment \"SCRIPT\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "network"
+  },
+  "carousel": {
+    "flavor": "how-it-works",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2026-12-30.jpg",
+      "data/media/2026-12-30-s2.jpg",
+      "data/media/2026-12-30-s3.jpg",
+      "data/media/2026-12-30-s4.jpg",
+      "data/media/2026-12-30-s5.jpg",
+      "data/media/2026-12-30-s6.jpg",
+      "data/media/2026-12-30-s7.jpg",
+      "data/media/2026-12-30-s8.jpg"
+    ],
+    "alts": [
+      "Here is how Reel script writing works",
+      "Slide 2 of 8: DIY scripts feel quicker but waste precious hours. Staring at a blank screen leads to endless revisions, loss of confidence, and missed posting windows.",
+      "Slide 3 of 8: Your voice matters, yet scripts feel foreign. A pre‑written Hinglish script mirrors your natural speaking style, so you sound authentic on camera.",
+      "Slide 4 of 8: Step 1: Share your brief in a quick DM chat. Tell us your product, audience, and key message in a short message. We keep it simple.",
+      "Slide 5 of 8: Step 2: Receive a ready‑to‑record Hinglish script. The script reads like you, includes hook, body, call‑to‑action, fits a 30‑second reel, and lets you record in one take for minimal editing.",
+      "Slide 6 of 8: Process at a glance. You DM brief → We craft Hinglish script → You record in one take → You give final approval → Project wraps.",
+      "Slide 7 of 8: how Reel script writing works. Comment SCRIPT to get the checklist.",
+      "Slide 8 of 8: Comment SCRIPT. I’ll DM you a one‑page checklist and a fill‑in template to get your reel script started."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "diagram",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Here is how Reel script writing works",
+        "body": "A ready Hinglish script lets you record fast, without staring at a blank page."
+      },
+      {
+        "role": "problem",
+        "headline": "DIY scripts feel quicker but waste precious hours",
+        "body": "Staring at a blank screen leads to endless revisions, loss of confidence, and missed posting windows."
+      },
+      {
+        "role": "problem",
+        "headline": "Your voice matters, yet scripts feel foreign",
+        "body": "A pre‑written Hinglish script mirrors your natural speaking style, so you sound authentic on camera."
+      },
+      {
+        "role": "solution",
+        "headline": "Step 1: Share your brief in a quick DM chat",
+        "body": "Tell us your product, audience, and key message in a short message. We keep it simple."
+      },
+      {
+        "role": "solution",
+        "headline": "Step 2: Receive a ready‑to‑record Hinglish script",
+        "body": "The script reads like you, includes hook, body, call‑to‑action, fits a 30‑second reel, and lets you record in one take for minimal editing."
+      },
+      {
+        "role": "solution",
+        "headline": "Process at a glance",
+        "body": "You DM brief → We craft Hinglish script → You record in one take → You give final approval → Project wraps."
+      },
+      {
+        "role": "diagram",
+        "headline": "How Reel script writing works",
+        "body": ""
+      },
+      {
+        "role": "cta",
+        "headline": "Comment SCRIPT",
+        "body": "I’ll DM you a one‑page checklist and a fill‑in template to get your reel script started."
+      }
+    ],
+    "scene_prompts": {
+      "2": "A matte‑black laptop with a glowing blank screen rests on a brushed‑metal desk; two poised hands hover over the keyboard beside a stack of crumpled script pages and a coffee mug. The laptop and hands fill the upper 55% of the frame, shot from an eye‑level angle, leaving a calm dark lower 45% area. Cool cyan key light from the left rim‑lights the hands, casts shadows, and a faint cyan glow outlines an analog clock with glowing hands on the desk. The black background is punctuated by white geometric shapes and a constellation of cyan nodes. Palette: black, white, cyan accent, mood tense and hurried. Captured with an 85mm lens at f/1.8, shallow depth of field shows the laptop’s glossy surface, textured paper, and fine dust catching the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "A matte‑black microphone with brushed‑metal grip and cyan‑lit capsule is held by hands, positioned in the upper 55% of the frame; eye‑level view leaves the lower 45% as a dark space for text. A left light washes the mic in cyan and adds a glow on the wrists, while shadows shape the scene. In front, a desk supports a laptop and an open notebook whose pages emit a cyan hologram of swirling Hinglish glyphs. Behind, a charcoal wall features a constellation of nodes linked by thin lines and flowing cyan light waves. The palette blends charcoal, gray, white and accent cyan, evoking focused tension. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the mic and hands sharp, brushed metal catching motes in the cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "A matte‑black tablet with a brushed‑metal frame rests on a dark reflective desk; its glass screen emits a soft cyan chat bubble while a pair of hands tap the edge, seen from above eye level and filling the upper 55% of the frame. Cool white key light from the left washes the scene, rim‑lighting the hands in cyan and casting subtle shadows, while the lower 45% stays calm and dark. Behind, a black void holds faint white geometric angles and a sparse constellation of cyan nodes linked by thin lines, suggesting a quiet network. The palette of black, crisp white and cyan accent creates calm confidence. Shot with an 85mm lens at f/1.8, depth of field captures brushed metal texture, glass reflections and dust motes illuminated by the cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A matte‑black tablet cradled by hands shows a glowing cyan holographic sheet of flowing glyphs. The tablet and hands occupy the upper 55% of the frame, shot from eye level, while the lower 45% fades into a focus area. Cool cyan key light from the left front highlights the surface, a white rim glow outlines the holographic sheet, and shadows fall behind the hands. A desk edge, a glass stand with a minimalist microphone, and a black void background dotted with cyan nodes linked by thin white lines complete the scene. Black, white, cyan palette creates a calm, organized, confident vibe. Captured with an 85mm lens at f/1.8, shallow depth of field keeps the hands and script sharp while the background blurs into bokeh, glass surfaces catch the cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "a matte-black laptop with a cyan glow, a silver stylus in a right hand guiding a floating cyan line that connects five luminous cyan spheres, each indicating a workflow step. the laptop and hand occupy the upper 55% from a slight high eye‑level view, leaving a calm dark area below for overlay. cool cyan key light from front‑left rims the hand in white, casting soft shadows and a halo around the line. metal desk reflects highlights, a black background with faint white geometric shapes and a constellation of cyan nodes linked by lines, dust catching the glow. black, white, cyan accent, calm organized confidence. 85mm lens at f/1.8, depth of field isolates hand and laptop, metal texture, glass reflections, illuminated dust. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "manual_reel",
+  "linkedin_format": "text",
+  "linkedin_mode": "showcase",
+  "linkedin_topic": "lead-finder:pitch",
+  "video": {
+    "hook_first_3s": "Small biz myth: DIY script | Think writing yourself is faster? Think again.",
+    "concept": "A hand erases a stiff script on a laptop, turning cold blue light to warm amber as a natural Hinglish line appears, then closes the laptop, showing a ready script.",
+    "parts": [
+      {
+        "time": "0-10s",
+        "voiceover": "Think writing yourself is faster? Think again. A pro can turn stiff words into a natural conversation in minutes. DM SCRIPT – pay after approval.",
+        "story": "Screen splits: left shows robotic script in cold blue, right shows natural Hinglish line glowing warm. Hand highlights right, deletes left, lamp light shifts to amber.",
+        "flow_prompt": "A deeply relatable non-commercial indie-film style cinematic micro-story for 'AR Designs', shot on ARRI Alexa Mini LF with a 100mm Macro Anamorphic lens, 4K resolution, 60fps, Kodak Vision3 500T film emulation with rich halation, a warm 3200K tungsten architectural desk lamp casting soft diffused shadows, in a minimalist white workspace with a Nordic oak wood desk, featuring a Space Silver MacBook Pro.\n[00:00-00:03 / Story 0-3s] Locked‑off architectural wide shot using an 85mm macro lens at f/1.4 frames the Space Silver MacBook Pro on a Nordic oak desk. The laptop screen emits a harsh cold blue, displaying a robotic English sentence. Brushed aluminium edges reflect the glow, and crisp glass shows faint dust motes. The 3200K matte‑white lamp casts soft amber shadows behind, untouched.\n[00:03-00:06 / Story 3-6s] Micro‑dolly push‑in with a 50mm anamorphic lens at f/2.0 follows a fingertip pressing delete. The delete‑key thud is heard as the cold blue recedes, and the 3200K lamp’s amber light spreads across the screen, turning the left half warm gold. Brushed aluminium catches a soft flare, and dust motes catch the new amber glow.\n[00:06-00:08 / Story 6-8s] Horizontal slider tracking shot alongside the cursor using a 100mm macro anamorphic lens at f/2.0 reveals a natural Hinglish line glowing amber with teal pacing tags on the right side. The 3200K lamp now dominates, casting diffused shadows on the Nordic oak desk, while creamy bokeh reflects off the screen’s glass.\n[00:08-00:10 / Story 8-10s] Crane‑style pull‑back with a 35mm anamorphic lens at f/2.8 captures the hand closing the Space Silver MacBook Pro lid. The magnetic thock echoes as the lid meets the base. Warm amber from the lamp fills the frame, brushed aluminium gleams, and a faint bokeh lingers at the screen edge, leaving empty space for typography.\nAudio & Voiceover Sync: tense silence, single heavy key click, decisive delete‑key thud, rhythmic ASMR mechanical keystrokes, relieved exhale, satisfying magnetic lid‑close thock, warm lo‑fi ambient synth pad fade, lingering vinyl tail. Intimate, grounded, conversational voiceover: \"Think writing yourself is faster? Think again. A pro can turn stiff words into a natural conversation in minutes. DM SCRIPT – pay after approval.\"",
+        "beat_sheet": "[00:00 - 00:01] Frame 1-60: Cold Script Reveal\nVisual: A Space Silver MacBook Pro sits on a Nordic oak desk. The laptop screen glows a harsh cold blue, illuminating a robotic English sentence in a white document. Brushed aluminium edges reflect the blue; crisp glass shows faint volumetric dust motes in the glow. The 3200K matte-white lamp casts soft amber shadows in the background, untouched.\nStory Feel: Cold ka tension, script ka jam\nCamera & Lens: locked-off architectural wide shot with 85mm macro lens at f/1.4, razor‑sharp focus on screen\nAudio Cue: tense silence\n\n[00:01 - 00:03] Frame 61-180: Hand Enters Frame\nVisual: A fingertip of a hand, skin tone neutral, hovers above the Space Silver MacBook Pro keyboard. The 3200K lamp light kisses the hand, creating a soft rim of amber. The cold blue from the screen still dominates, but a subtle warm halo begins around the fingertip. Brushed aluminium of the chassis catches a soft lens flare.\nStory Feel: Mann mein curiosity ka spark\nCamera & Lens: slow gimbal ease-out with 35mm anamorphic lens at f/2.8, slight tilt‑up to keep screen centre sharp\nAudio Cue: single heavy key click\n\n[00:03 - 00:05] Frame 181-300: Delete Decision\nVisual: The fingertip presses the delete key; a decisive delete‑key thud echoes. The cold blue glow flickers, then recedes as the robotic sentence disappears. The 3200K lamp’s amber light spreads, touching the screen surface, turning the left half of the split into warm gold. Brushed aluminium glints, dust motes catch the new amber.\nStory Feel: Ek hi swipe se tension melt ho raha\nCamera & Lens: micro‑dolly push‑in with 50mm anamorphic lens at f/2.0, focus rack‑focus from pixels to hand\nAudio Cue: decisive delete‑key thud\n\n[00:05 - 00:07] Frame 301-420: Warm Hinglish Appears\nVisual: On the right side of the split, a natural Hinglish line glows warm amber, with teal pacing tags. The 3200K lamp now dominates, casting soft diffused shadows on the Nordic oak desk. The Space Silver MacBook Pro screen reflects creamy bokeh from the lamp, and the brushed aluminium frame radiates a gentle halo.\nStory Feel: Warm conversation ka flow start\nCamera & Lens: horizontal slider tracking shot alongside the cursor with 100mm macro anamorphic lens at f/2.0, steady focus on text\nAudio Cue: rhythmic ASMR mechanical keystrokes\n\n[00:07 - 00:09] Frame 421-540: Hand Relaxes\nVisual: The hand lifts, fingertips resting lightly on the Space Silver MacBook Pro lid. The amber light bathes the hand, creating a soft glow on skin. Volumetric dust motes swirl lazily in the warm light; the Nordic oak desk shows subtle grain texture illuminated by the lamp.\nStory Feel: Relaxed sigh, confidence ka feel\nCamera & Lens: slow gimbal ease-out with 85mm macro lens at f/1.4, slight tilt‑up to capture hand and screen\nAudio Cue: relieved exhale\n\n[00:09 - 00:10] Frame 541-600: Lid Close Closure\nVisual: The hand closes the Space Silver MacBook Pro lid in one smooth motion. The magnetic thock resonates as the lid meets the base. The warm amber from the 3200K lamp fills the frame, while the cold blue is gone. Brushed aluminium edges gleam, and a faint creamy bokeh lingers at the screen’s edge.\nStory Feel: Completion ka satisfying moment\nCamera & Lens: crane‑style pull‑back with 35mm anamorphic lens at f/2.8, focus pulls back to show full desk\nAudio Cue: satisfying magnetic lid‑close thock"
+      },
+      {
+        "time": "10-20s",
+        "voiceover": "DIY edits still leave you stuck. Delete the robot line, replace with real talk that feels authentic. DM SCRIPT – pay after approval.",
+        "story": "Hand selects stiff sentence, presses delete, blue glow fades, warm amber spreads. New Hinglish line appears, hand relaxes, breathes out.",
+        "flow_prompt": "Continuing the non-commercial indie-film style cinematic micro-story for 'AR Designs', shot on ARRI Alexa Mini LF with a 100mm Macro Anamorphic lens, 4K resolution, 60fps, Kodak Vision3 500T film emulation with rich halation, a warm 3200K tungsten architectural desk lamp casting soft diffused shadows, in a minimalist white workspace with a Nordic oak wood desk, featuring a Space Silver MacBook Pro.\n[00:00-00:03 / Story 10-13s] A micro‑dolly push‑in with a 35mm anamorphic lens at f/2.8 follows the fingertip resting on the closed Space Silver MacBook Pro on the Nordic oak desk, warm 3200K light from the matte‑white architectural lamp spilling amber across brushed aluminium. The hand double‑clicks the blue‑glowing robotic sentence, a crisp selection box appears, and a decisive delete‑key thud silences the cold glow.\n[00:03-00:06 / Story 13-16s] A slow gimbal ease‑out with a 100mm macro anamorphic lens at f/2.0 captures amber flooding the screen as the robotic line disappears, replaced by a natural Hinglish sentence and teal pacing tag. The fingertip relaxes, a soft exhale is heard, and warm amber light creates creamy bokeh and dust‑mote halation across the matte‑white lamp and brushed aluminium.\n[00:06-00:08 / Story 16-18s] A dolly zoom‑out with a 35mm anamorphic lens at f/2.8 follows the hand pressing the power button and lifting to close the Space Silver MacBook Pro. Warm amber intensifies, a subtle studio light‑switch click occurs, and a warm lo‑fi synth pad swells as the lid prepares to snap shut.\n[00:08-00:10 / Story 18-20s] A micro‑dolly push‑in with the same 35mm anamorphic lens at f/2.8 captures the magnetic lid‑close thock, amber light spilling onto the Nordic oak desk, creamy bokeh from the matte‑white lamp, and the closed laptop leaving an empty black canvas ready for typography. The vinyl tail fades back into silence.\nAudio & Voiceover Sync: tense silence at start, subtle studio light-switch click, single heavy key click, decisive delete-key thud, rhythmic ASMR mechanical keystrokes, soft relieved exhale, warm lo‑fi ambient synth pad builds, magnetic lid-close thock, lingering vinyl tail fades into silence. Intimate, grounded, conversational voiceover: \"DIY edits still leave you stuck. Delete the robot line, replace with real talk that feels authentic. DM SCRIPT – pay after approval.\"",
+        "beat_sheet": "[00:10 - 00:11] Frame 1-60: Amber Continuation\nVisual: The Space Silver MacBook Pro sits closed on the Nordic oak desk. Warm 3200K tungsten light from the matte-white architectural lamp spills amber across brushed aluminium edges, casting soft shadows and volumetric dust motes that catch a gentle halo. A fingertip rests on the trackpad, its blurred reflection glints in the glass.\nStory Feel: Thoda sa sukoon, jaise lamp ki roshni ne sab ghumraah ko mita diya.\nCamera & Lens: micro-dolly push-in with 35mm anamorphic lens at f/2.8, shallow depth pulls focus from desk surface to fingertip.\nAudio Cue: tense silence then a subtle studio light-switch click as the lamp glows.\n\n[00:11 - 00:12] Frame 61-120: Spot the Stiff Line\nVisual: A faint blue glow from the laptop screen reveals a robotic English sentence in white text. A crisp selection box outlines the line as the fingertip double‑clicks, causing a sharp glass reflection to ripple. Amber from the lamp still kisses the brushed aluminium frame.\nStory Feel: Ek nazar mein problem ka pata chal jaata hai, bilkul clear.\nCamera & Lens: rack-focus from the blue pixels to the glass reflection using 85mm macro lens at f/1.4, focus shift emphasizes the selection.\nAudio Cue: a single heavy key click as the line is selected.\n\n[00:12 - 00:13] Frame 121-180: Deliberate Rejection\nVisual: The fingertip presses the Delete key; a decisive delete‑key thud reverberates. The cold blue flickers, then recedes, letting warm amber flood the screen. The robotic sentence vanishes, leaving a clean, empty space on the crisp glass surface.\nStory Feel: Dil se nikal jaata hai wo robot ka jhanjhat, ek dum se.\nCamera & Lens: slight tilt‑up with centre in razor‑sharp focus using 50mm anamorphic lens at f/2.0, tilting up as the blue fades.\nAudio Cue: decisive delete‑key thud, voiceover: \"DIY edits still leave you stuck.\"\n\n[00:13 - 00:14] Frame 181-240: Warm Transition\nVisual: Amber light now dominates the screen, creating a soft halation around the lamp. A new Hinglish line appears in amber text, accompanied by a teal pacing tag. The fingertip relaxes, hovering slightly above the trackpad, dust motes swirl in the warm glow.\nStory Feel: Ab sab kuch natural lag raha hai, jaise apni baat ho.\nCamera & Lens: slow gimbal ease‑out with 100mm macro anamorphic lens at f/2.0, gliding to capture the emerging text and relaxed hand.\nAudio Cue: rhythmic ASMR mechanical keystrokes as the new line types, voiceover: \"Delete the robot line, replace with real talk that feels authentic.\"\n\n[00:14 - 00:15] Frame 241-300: Breath Out\nVisual: The hand lifts gently, a relieved exhale audible. The Space Silver MacBook Pro screen glows fully amber, reflecting on brushed aluminium. The matte‑white architectural lamp casts creamy bokeh at the screen edge, while the Nordic oak desk shows a subtle, warm shadow.\nStory Feel: Ek lambi saans, tension ka nikalna, bilkul fresh.\nCamera & Lens: overhead top‑down glide with 35mm anamorphic lens at f/2.8, centered on the relaxed fingertip and glowing screen.\nAudio Cue: soft relieved exhale, voiceover: \"DM SCRIPT – pay after approval.\"\n\n[00:15 - 00:16] Frame 301-360: Ready Gesture\nVisual: The fingertip moves toward the laptop hinge, amber light spilling onto the Nordic oak surface. The brushed aluminium chassis catches a soft lens flare. The matte‑white lamp’s glow creates delicate moving shadows across the desk.\nStory Feel: Ab sab set hai, bas ek click ki doori par.\nCamera & Lens: macro probe‑lens tracking shot with 85mm macro lens at f/1.4, following the hand to the hinge.\nAudio Cue: warm lo‑fi ambient synth pad begins, subtle and steady.\n\n[00:16 - 00:17] Frame 361-420: Magnetic Thock Prep\nVisual: The hand presses the power button, then lifts to close the lid. Warm amber intensifies, dust motes glitter in the light. The Space Silver MacBook Pro’s brushed aluminium edge glints as the lid rises.\nStory Feel: Kuch bhi rukne wala nahi, sab aage badh raha hai.\nCamera & Lens: dolly zoom‑out with 35mm anamorphic lens at f/2.8, expanding the sense of space as the lid lifts.\nAudio Cue: ambient synth pad continues, faint studio light‑switch click as power toggles.\n\n[00:17 - 00:18] Frame 421-480: Closing Moment\nVisual: The lid snaps shut; a satisfying magnetic lid‑close thock echoes. Amber light spills onto the Nordic oak desk, creating creamy bokeh and a faint halo around the matte‑white lamp. The screen goes dark, leaving a clean black canvas for future typography.\nStory Feel: Ek poora closure, jaise kahani ka perfect end.\nCamera & Lens: micro‑dolly push‑in with 35mm anamorphic lens at f/2.8, capturing the thock and lingering light.\nAudio Cue: satisfying magnetic lid‑close thock followed by a lingering vinyl tail.\n\n[00:18 - 00:20] Frame 481-600: Empty Frame Ready\nVisual: The closed Space Silver MacBook Pro rests on the Nordic oak desk, warm amber fading to darkness. Brushed aluminium reflects a soft rim of light; dust motes linger in the still air. The frame is empty, primed for on‑screen text.\nStory Feel: Silence mein anticipation, ready for the next line.\nCamera & Lens: locked‑off architectural wide shot with 35mm anamorphic lens at f/2.8, static composition holds the empty space.\nAudio Cue: vinyl tail fades into the original tense silence, completing the loop."
+      },
+      {
+        "time": "20-30s",
+        "voiceover": "Still think DIY is quicker? One clean edit gives you a ready‑to‑record script. DM SCRIPT – pay after approval.",
+        "story": "Final script displayed, warm light fills screen, hand closes laptop lid, signaling ready‑to‑record script. Text loops back to opening question.",
+        "flow_prompt": "The final act of a non-commercial indie-film style cinematic micro-story for 'AR Designs', shot on ARRI Alexa Mini LF with a 50mm Anamorphic lens, 4K resolution, 60fps, Kodak Vision3 500T film emulation with rich halation, a warm 3200K tungsten architectural desk lamp casting soft diffused shadows, in a minimalist white workspace with a Nordic oak wood desk, featuring a Space Silver MacBook Pro.\n[00:00-00:03 / Story 20-23s] The clip opens on the closed Space Silver MacBook Pro resting on the Nordic oak desk, amber light from the 3200K tungsten architectural desk lamp spilling across its brushed aluminium lid while the matte-white lamp glows with creamy bokeh in the background and volumetric dust motes drift in the golden light. A fingertip lifts the lid to reveal the final script on screen, warm amber light filling the display with a natural conversational Hinglish line inside a selection box and soft amber and teal pacing tags, crisp glass reflections shimmering. Camera: slow gimbal ease-out with 50mm anamorphic lens at f/2.0.\n[00:03-00:06 / Story 23-26s] Rack-focus moves from the screen pixels showing the Hinglish line 'Yeh script ready hai' to the soft blurred reflection of a hand in the screen glass, rich halation ringing around the 3200K lamp and warm tungsten gold relief replacing the cold blue. The hand closes the Space Silver MacBook Pro lid with a magnetic thock, amber light spilling onto the Nordic oak desk, leaving an empty black canvas ready for typography. Camera: micro-dolly push-in with 35mm anamorphic lens at f/2.8.\n[00:06-00:08 / Story 26-28s] Locked-off architectural wide shot holds on the closed Space Silver MacBook Pro centered on the Nordic oak desk, empty black canvas awaiting typography under steady 3200K tungsten light that casts soft diffused shadows across the wood. The matte-white lamp provides creamy bokeh behind the laptop, volumetric dust motes hang in the air, and soft lens flare touches the edge of the screen glass. Camera: locked-off architectural wide shot with 35mm anamorphic lens at f/2.8.\n[00:08-00:10 / Story 28-30s] The clean wide frame remains static with empty space for typography as the warm light fills the screen edges and volumetric dust motes settle slowly. No movement occurs except the gentle drift of particles in the golden lamp light, the scene holding still and quiet. The sound fades back into the tense silence that opened clip 1, preparing the reel to loop seamlessly. Camera: locked-off architectural wide shot with 35mm anamorphic lens at f/2.8.\nAudio & Voiceover Sync: Tense silence opens the clip, followed by a crisp trackpad swipe and a relieved exhale. A warm lo-fi ambient synth pad enters as the rhythm builds, then stops at the decisive magnetic lid-close thock. The pad swells gently beneath the voiceover, then fades out. The tail dissolves into silence, matching the opening stillness of clip 1. Warm, intimate, grounded, conversational delivery voiceover: \"Still think DIY is quicker? One clean edit gives you a ready‑to‑record script. DM SCRIPT – pay after approval.\"",
+        "beat_sheet": "[00:20 - 00:21] Frame 1-60: Closed Lid Opens\nVisual: The closed Space Silver MacBook Pro rests on the Nordic oak desk, amber light from the 3200K tungsten architectural desk lamp spilling across its brushed aluminium lid. The matte-white lamp glows in the background with creamy bokeh. Volumetric dust motes float in the golden lamp light. The screen is dark, an empty black canvas continuing from the previous clip.\nStory Feel: Script ready hua, ab bas record karna baki hai.\nCamera & Lens: locked-off architectural wide shot with 35mm anamorphic lens at f/2.8, capturing the desk and lamp in sharp focus.\nAudio Cue: Tense silence, lingering vinyl tail fading out.\n\n[00:21 - 00:22] Frame 61-120: Fingertip Lifts Lid\nVisual: Only a fingertip touches the edge of the Space Silver MacBook Pro and lifts the lid. The screen illuminates with warm amber light, displaying the final script: a natural conversational Hinglish line inside a selection box, with soft amber and teal pacing tags. The 3200K lamp fills the screen with tungsten gold relief. Crisp glass reflections shimmer on the display.\nStory Feel: Ab koi kathin English nahi, bas asaan Hinglish script.\nCamera & Lens: slow gimbal ease-out with 50mm anamorphic lens at f/2.0, keeping the screen and fingertip in razor-sharp focus.\nAudio Cue: Crisp trackpad swipe, relieved exhale.\n\n[00:22 - 00:23] Frame 121-180: Hinglish Line Glows\nVisual: Close-up on the MacBook Pro screen pixels showing the Hinglish line 'Yeh script ready hai' inside a soft selection box. Amber and teal pacing tags pulse gently beneath the text. Warm 3200K tungsten light washes over the brushed aluminium frame. Rich halation rings around the desk lamp. Volumetric dust motes drift in the foreground.\nStory Feel: Script ready hua, ab bas record karna baki hai.\nCamera & Lens: rack-focus from the screen pixels to the glass reflection with 85mm macro lens at f/1.4, shallow depth of field.\nAudio Cue: Warm lo-fi ambient synth pad begins, soft and steady.\n\n[00:23 - 00:24] Frame 181-240: Hand Hovers Near\nVisual: A hand, only fingers visible, hovers near the trackpad of the Space Silver MacBook Pro. A soft blurred reflection of the hand appears in the screen glass. The matte-white lamp casts creamy bokeh behind the laptop. Soft moving shadows slide across the Nordic oak desk as the warm light settles.\nStory Feel: Ab script ready hai, bas record karna baki hai.\nCamera & Lens: slight tilt-up with the centre in razor-sharp focus using 100mm macro anamorphic lens at f/2.0.\nAudio Cue: Pad continues, subtle studio light-switch click.\n\n[00:24 - 00:25] Frame 241-300: Lid Closes Shut\nVisual: The hand closes the lid of the Space Silver MacBook Pro in one smooth motion. The magnetic lid-close thock echoes as amber light spills onto the Nordic oak desk. The screen goes dark, leaving an empty black canvas ready for typography. The matte-white lamp glows with rich halation around its edges.\nStory Feel: Script ready hua, ab bas record karna baki hai.\nCamera & Lens: micro-dolly push-in with 35mm anamorphic lens at f/2.8, emphasizing the lid closure.\nAudio Cue: Satisfying magnetic lid-close thock, decisive stop.\n\n[00:25 - 00:26] Frame 301-360: Ready Canvas Waits\nVisual: Locked wide frame of the closed Space Silver MacBook Pro centered on the Nordic oak desk. Empty black canvas of the lid awaits typography. Warm 3200K tungsten light casts soft diffused shadows across the desk. The matte-white lamp provides creamy bokeh in the background. Volumetric dust motes hang in the golden air.\nStory Feel: Ab script ready hai, bas record karna baki hai.\nCamera & Lens: locked-off architectural wide shot with 35mm anamorphic lens at f/2.8, static and clean.\nAudio Cue: Voiceover: Still think DIY is quicker? One clean edit gives you a ready-to-record script. DM SCRIPT – pay after approval.\n\n[00:26 - 00:27] Frame 361-420: Question Lingers\nVisual: Same locked wide frame. The closed laptop leaves an empty black canvas, ready for the opening question to return as typography. Warm light fills the edges of the frame. Soft lens flare appears on the edge of the screen glass. Dust motes settle slowly.\nStory Feel: Script ready hua, ab bas record karna baki hai.\nCamera & Lens: locked-off architectural wide shot with 35mm anamorphic lens at f/2.8, no movement.\nAudio Cue: Voiceover ends, warm lo-fi ambient synth pad swells gently.\n\n[00:27 - 00:28] Frame 421-480: Silence Returns\nVisual: Clean wide shot of the Nordic oak desk with the closed Space Silver MacBook Pro. Empty space above for typography. The 3200K lamp glows steadily. Rich halation surrounds the lamp. The scene is still, waiting for the loop.\nStory Feel: Ab script ready hai, bas record karna baki hai.\nCamera & Lens: locked-off architectural wide shot with 35mm anamorphic lens at f/2.8, static.\nAudio Cue: Pad fades out, silence begins to return.\n\n[00:28 - 00:29] Frame 481-540: Empty Frame Holds\nVisual: The locked frame holds on the closed laptop and oak desk. Warm tungsten light fills the screen edges. No movement except slow-drifting volumetric dust motes. The matte-white lamp bokeh remains soft in the background.\nStory Feel: Script ready hua, ab bas record karna baki hai.\nCamera & Lens: locked-off architectural wide shot with 35mm anamorphic lens at f/2.8.\nAudio Cue: Tense silence, matching the opening of clip 1.\n\n[00:29 - 00:30] Frame 541-600: Loop Back Silence\nVisual: Final clean wide frame with empty space for typography. The closed Space Silver MacBook Pro sits on the Nordic oak desk under the 3200K lamp. The scene is still and quiet, ready to replay from the beginning.\nStory Feel: Ab script ready hai, bas record karna baki hai.\nCamera & Lens: locked-off architectural wide shot with 35mm anamorphic lens at f/2.8.\nAudio Cue: Silence, fading back into the silence of clip 1."
+      }
+    ],
+    "voiceover": "Think writing yourself is faster? Think again. A pro can turn stiff words into a natural conversation in minutes. DM SCRIPT – pay after approval. DIY edits still leave you stuck. Delete the robot line, replace with real talk that feels authentic. DM SCRIPT – pay after approval. Still think DIY is quicker? One clean edit gives you a ready‑to‑record script. DM SCRIPT – pay after approval.",
+    "warnings": []
+  },
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram post offers a free checklist, which is not allowed (only pay after approval or conversation offers permitted).",
+      "Bluesky post offers a free checklist, which is not allowed (only pay after approval or conversation offers permitted)."
+    ],
+    "revised": {
+      "instagram": "**KHUD LIKHNA TEZ NAHI HAI**\n\n→ Blank screen pe 45 minute nikal jate hain\n→ Pehle se likha **HINGLISH** script ek take mein record hota hai\n→ Payment sirf **APPROVE** karne ke baad hoti hai\n\nComment **SCRIPT** aur main DM mein aapke business ke liye reel script sahi hai ya nahi, ispar advice dunga. Pay after approval.\n\n#SmallBusinessIndia #ReelScript #Hinglish #SmallBusinessTips",
+      "bluesky": "Stuck on a blank screen writing a reel script? A ready bilingual (Hindi‑English) script can let you record in one take. Comment **SCRIPT** and I'll DM you to discuss if a script fits your business. Pay after approval. 🙂"
+    }
+  },
+  "sources": [
+    {
+      "title": "From Classroom to Creator Economy: Side Skills That Pay While You Study - Campus Reality",
+      "url": "https://campusreality.in/from-classroom-to-creator-economy-side-skills-that-pay-while-you-study",
+      "domain": "campusreality.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "AI Video Ad Agency or DIY for a Small Business Bolo",
+      "url": "https://www.bolo-media.com/blog/ai-video-ad-agency-or-diy",
+      "domain": "bolo-media.com",
+      "date": "2026-11-03",
+      "provider": "exa"
+    },
+    {
+      "title": "How Much Does a Movie Script Sell For in India? Guide",
+      "url": "https://scriptlix.com/blog/how-much-does-a-movie-script-sell-for-in-india",
+      "domain": "scriptlix.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Hire, Outsource or DIY: Building a One-Person Channel Team Under ₹20K a Month - New Money Matrix",
+      "url": "https://newmoneymatrix.org/youtube-channel-team-budget-india/",
+      "domain": "newmoneymatrix.org",
+      "date": "2026-09-25",
+      "provider": "exa"
+    },
+    {
+      "title": "How Homemakers Can Earn From Home Using AI (2026)",
+      "url": "https://blog.ipleaders.in/homemakers-earn-from-home-ai-chatgpt-2026",
+      "domain": "blog.ipleaders.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "YouTube Script Writer Charges in India (2026) — JustShoot",
+      "url": "https://justshoot.ai/blog/youtube-script-writer-charges-india-2026",
+      "domain": "justshoot.ai",
+      "date": "2026-09-11",
+      "provider": "exa"
+    },
+    {
+      "title": "Travel writing’s biggest myth (and why everyone is lying) - Denise Cullen",
+      "url": "https://denisecullen.com.au/travel-writings-biggest-myth-and-why-everyone-is-lying",
+      "domain": "denisecullen.com.au",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "AI Script Generator vs. Writing Your Own YouTube Scripts: Which Gets Better Results? Channel Farm",
+      "url": "https://channel.farm/blog/ai-script-generator-vs-writing-your-own-youtube-scripts",
+      "domain": "channel.farm",
+      "date": "2026-02-27",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 7,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 376.0,
+        "reach_p50": 751.0,
+        "reach_p90": 1577.0,
+        "risk": "high",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'high', 'description': 'The content is primarily in Hindi/Hinglish, which may excl",
+          "{'category': 'culture', 'severity': 'low', 'description': \"Use of Indian‑specific hashtags (#SmallBusinessIndia) and the",
+          "{'category': 'class', 'severity': 'low', 'description': \"The phrasing 'KHUD LIKHNA TEZ NAHI HAI' could be perceived as c"
+        ],
+        "dims": {
+          "humor": 3.0,
+          "curiosity": 4.0,
+          "educational": 3.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 5.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 364,
+            "share": 3,
+            "like": 2,
+            "reply": 2
+          },
+          "engagement_rate": 0.0189,
+          "by_role": {
+            "public": {
+              "n": 7,
+              "avg_sentiment": 0.589,
+              "share_rate": 0.429
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.3
+          },
+          {
+            "title": "Add something actionable",
+            "lift_pct": 3.1
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.0
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 12.1,
+        "breakout_probability": 0.0,
+        "reach_p10": 224.0,
+        "reach_p50": 465.0,
+        "reach_p90": 999.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 4.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Conversation starter",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 353,
+            "share": 2,
+            "reply": 1,
+            "like": 3
+          },
+          "engagement_rate": 0.0167,
+          "by_role": {
+            "public": {
+              "n": 6,
+              "avg_sentiment": 0.8,
+              "share_rate": 0.333
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "value",
+          "p_beats_chosen": 0.07,
+          "lift_pct": -2.0,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "curiosity",
+          "p_beats_chosen": 0.96,
+          "lift_pct": 5.1,
+          "decisive": true
+        }
+      ],
+      "better": 2,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Capitalize hook line; use gender‑neutral Hindi (e.g., 'likhna' not 'likhta'); replace 'Namaste' with 'Hello'; make example a labelled illustrative script snippet.",
+      "bluesky: Replace 'Hinglish' with 'bilingual (Hindi‑English)'; rephrase 'staring at a blank screen' to 'stuck on a blank screen'; keep under 260 chars.",
+      "linkedin: Add a post with capital hook, -> lines, DM line with keyword SCRIPT, and national hashtags."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "bluesky": 12.1
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED google:gemini-3.8-flash (HTTP 503)",
+      "FAILED google:gemini-3.7-flash (HTTP 503)",
+      "FAILED gemini: all its models"
+    ],
+    "failures": [
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 17.2,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8034, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.8,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8286, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8323, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8326, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4135, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5255, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5141, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7147, Req"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 162.5,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.7-flash",
+        "status": "503",
+        "seconds": 91.3,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 134.9,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "google:gemini-3.8-flash",
+        "status": "503",
+        "seconds": 15.8,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.8,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8208, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.8,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8232, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 93.2,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 21.5,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10246, please reduce your message size and try again. Need more tokens? Upgra"
+      }
+    ]
+  }
+}

@@ -7,7 +7,7 @@
       "score_spread": 13.7,
       "llm_scored": 39,
       "median_actual_reach": 4.0,
-      "median_predicted_reach": 713.0,
+      "median_predicted_reach": 714.0,
       "reach_ratio": 0.006,
       "verdict": "some signal"
     },
@@ -18,7 +18,7 @@
       "score_spread": 9.5,
       "llm_scored": 1,
       "median_actual_reach": 54.5,
-      "median_predicted_reach": 559.0,
+      "median_predicted_reach": 560.5,
       "reach_ratio": 0.097,
       "verdict": "too early"
     }

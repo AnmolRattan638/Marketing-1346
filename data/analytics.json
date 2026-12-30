@@ -3658,35 +3658,6 @@
       }
     },
     {
-      "platform": "instagram",
-      "id": "17977547352157130",
-      "url": "https://www.instagram.com/p/DfHPZJXDAXL/",
-      "published_at": "2026-10-30T09:17:16.000Z",
-      "text": "𝗩𝗜𝗗𝗘𝗢 𝗦𝗛𝗢𝗢𝗧 𝗞𝗔 𝗕𝗨𝗗𝗚𝗘𝗧 𝗡𝗔𝗛𝗜 𝗛𝗔𝗜 𝗣𝗔𝗥 𝗙𝗘𝗘𝗗 𝗠𝗘𝗜𝗡 𝗦𝗧𝗔𝗡𝗗 𝗢𝗨𝗧 𝗞𝗔𝗥𝗡𝗔 𝗛𝗔𝗜?\n\n→ Ek simple 𝗣𝗛𝗢𝗡𝗘 𝗣𝗛𝗢𝗧𝗢 se smooth motion layers bante hain.\n→ Heavy camera setup ke bina 𝗖𝗟𝗘𝗔",
-      "format": "carousel",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 30,
-        "reach": 8,
-        "views": 30,
-        "likes": 3,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-30",
-        "service": "animated_ads",
-        "hook_style": "question",
-        "topic": "Want high-end video ads but don't have the budget for a camera crew?"
-      }
-    },
-    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3mywidaikrl2p",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3mywidaikrl2p",
@@ -3838,7 +3809,7 @@
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 110,
+      "followers": 111,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -4497,9 +4468,17 @@
         "linkedin": 110,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-30",
+      "followers": {
+        "instagram": 10,
+        "linkedin": 111,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-29T19:59:01+00:00"
+  "updated_at": "2026-12-30T06:32:20+00:00"
 }

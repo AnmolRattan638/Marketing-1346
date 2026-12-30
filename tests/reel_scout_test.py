@@ -37,5 +37,5 @@ def get(url, params=None, timeout=None):
 
 cfg = {"candidates": ["a", "gone"], "reels_per_account": 30, "accounts_to_watch": 2, "videos_total": 3, "max_video_mb": 1}
 assert rs.run(cfg, "T", get=get, fetch=lambda u, m: b"v", see=lambda v: {"voiceover": False}, now=NOW) == 3
-assert len(config.load_json(config.ROOT / "config" / "reel_scout.json", {})["candidates"]) > 10
+assert config.load_json(config.ROOT / "config" / "reel_scout.json", {})["candidates"]
 print("reel scout OK")

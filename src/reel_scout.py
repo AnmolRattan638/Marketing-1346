@@ -6,6 +6,7 @@ import json
 import os
 import re
 import statistics
+import time
 
 from . import config, llm, reel_watch as rw, vision
 
@@ -47,6 +48,16 @@ def picks(reels):
     return list({m["id"]: m for m in order}.values())
 
 
+def patient(see, video, waits=(20, 40), sleep=time.sleep):
+    """Gemini answers 503 when busy: wait and ask again before giving up on a video."""
+    for wait in waits:
+        try:
+            return see(video)
+        except RuntimeError:
+            sleep(wait)
+    return see(video)
+
+
 def emit(kind, row):
     print(f"SCOUT {kind} {json.dumps(row, ensure_ascii=True)}", flush=True)
 
@@ -77,9 +88,10 @@ def run(cfg, token, get=rw.requests.get, fetch=rw.download, see=None, now=None):
                 break
             video = fetch(m.get("media_url"), cfg["max_video_mb"] * 1024 * 1024)
             if not video:
+                emit("skip", {"account": row["account"], "why": "no video file from Meta" if not m.get("media_url") else "video too large or not downloadable"})
                 continue
             try:
-                seen = see(video)
+                seen = patient(see, video)
                 if not isinstance(seen, dict):
                     continue
             except Exception as e:

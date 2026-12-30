@@ -155,7 +155,7 @@ def main():
     if not token:
         raise SystemExit("META_DISCOVERY_TOKEN is not set")
     try:
-        report, watched, problems = run(config.load_json(config.ROOT / "config" / "reel_watch.json"), token)
+        report, watched, problems = run(config.load_json(config.ROOT / "config" / "reel_watch.json", {}), token)
     except RuntimeError as e:
         tg.send(f"Reel research failed: {e}")
         raise SystemExit(f"reel research failed: {e}")

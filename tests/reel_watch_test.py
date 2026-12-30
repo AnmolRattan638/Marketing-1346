@@ -48,3 +48,13 @@ assert len(problems) == 1 and TOKEN not in report and "***" in report, report
 assert "expires in" in rw.expiry_warning(TOKEN, get, now=1000) and rw.expiry_warning(TOKEN, get, now=1000 - 30 * 86400) == ""
 assert rw.download("http://insecure/x.mp4", 10) is None
 print("reel watch OK")
+
+# main() itself: loads the real settings file and sends the report
+import os
+sent = []
+os.environ["META_DISCOVERY_TOKEN"] = TOKEN
+rw.tg.send = sent.append
+rw.run = lambda cfg, token: (f"{len(cfg['accounts'])} accounts", 0, [])
+rw.main()
+assert sent == ["4 accounts"], sent
+print("reel watch main OK")

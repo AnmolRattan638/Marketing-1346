@@ -1,0 +1,6 @@
+{
+  "accounts": ["webspry", "smartduke_technologies", "wixnova.official", "aiwebsiteselling"],
+  "reels_per_account": 25,
+  "watch_per_account": 2,
+  "max_video_mb": 18
+}

@@ -4750,9 +4750,9 @@
         }
       },
       "latest": {
-        "impressions": 17,
+        "impressions": 19,
         "reach": 7,
-        "views": 17,
+        "views": 19,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -5289,7 +5289,57 @@
         "avg_watch_s": 4.185,
         "duration_s": 33
       }
+    },
+    "2026-12-28|instagram": {
+      "date": "2026-12-28",
+      "platform": "instagram",
+      "service": "lead_gen",
+      "problem_id": "procrastination-due-to-search-friction",
+      "angle_type": "myth_bust",
+      "hook_style": "myth",
+      "format": "reel",
+      "cta": "dm",
+      "mode": "explore",
+      "variable": "problem",
+      "image_style": "glass-ui",
+      "carousel_flavor": "script:product-walkthrough",
+      "slides": 7,
+      "structure": "rehook-only",
+      "vertical": "none",
+      "hook_formula": "none",
+      "published_at": "2026-12-28T10:26:21.000Z",
+      "url": "https://www.instagram.com/reel/DhfSJd_hHqS/",
+      "snap": {
+        "48h": {
+          "age_h": 57.1,
+          "source": "zernio",
+          "impressions": 16,
+          "reach": 10,
+          "views": 16,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0,
+          "skip_rate": 66.7,
+          "avg_watch_s": 13.527,
+          "duration_s": 34
+        }
+      },
+      "latest": {
+        "impressions": 16,
+        "reach": 10,
+        "views": 16,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "skip_rate": 66.7,
+        "avg_watch_s": 13.527,
+        "duration_s": 34
+      }
     }
   },
-  "updated_at": "2026-12-29T19:59:04+00:00"
+  "updated_at": "2026-12-30T19:34:09+00:00"
 }

@@ -1,15 +1,117 @@
 {
- "url": "https://ironforge-gym-anmolrattan.netlify.app/",
+ "url": "https://ironforge-gym-anmolrattan.netlify.app/gym.html",
  "phone": {
-  "height": 844,
-  "shot_height": 844,
-  "headings": [],
-  "text": ""
+  "height": 12403,
+  "shot_height": 7800,
+  "headings": [
+   {
+    "tag": "H1",
+    "text": "FORGE YOUR STRENGTH",
+    "top": 264
+   },
+   {
+    "tag": "H2",
+    "text": "MORE THAN A GYM",
+    "top": 1690
+   },
+   {
+    "tag": "H2",
+    "text": "OUR FACILITY",
+    "top": 2227
+   },
+   {
+    "tag": "H2",
+    "text": "WHAT MEMBERS SAY",
+    "top": 4728
+   },
+   {
+    "tag": "H2",
+    "text": "CHOOSE YOUR PLAN",
+    "top": 5902
+   },
+   {
+    "tag": "H3",
+    "text": "BASIC",
+    "top": 6061
+   },
+   {
+    "tag": "H3",
+    "text": "PRO",
+    "top": 6634
+   },
+   {
+    "tag": "H3",
+    "text": "ELITE",
+    "top": 7253
+   },
+   {
+    "tag": "H2",
+    "text": "MEET OUR TRAINERS",
+    "top": 7986
+   },
+   {
+    "tag": "H2",
+    "text": "GET IN TOUCH",
+    "top": 10401
+   }
+  ],
+  "text": "IRONFORGE\nHome\nAbout\nGallery\nPricing\nTrainers\nContact\nFORGE YOUR\nSTRENGTH\n\nPush beyond limits. Transform your body and mind with world-class training, cutting-edge equipment, and a community that never quits.\n\nJOIN NOW\n5000+\nACTIVE MEMBERS\n50+\nEXPERT TRAINERS\n15+\nYEARS OF EXCELLENCE\nMORE THAN A GYM\n\nAt IRONFORGE, we believe fitness is not just about lifting weights — it's about building an unbreakable version of yourself. Our 25,000 sq ft facility is equipped with state-of-the-art machines, Olympic platforms, and dedicated zones for every discipline.\n\nFrom beginners to elite athletes, our certified trainers craft personalized programs that deliver real, measurable results. Join a community of over 5,000 members who've already started their transformation.\n\nOUR FACILITY\n🏋️\nFree Weights Zone\n🥊\nBoxing Ring\n🚴\nSpin Studio\n🧘\nYoga & Recovery\n💪\nStrength Training\n🏃\nCardio Floor\nWHAT MEMBERS SAY\n★★★★★\n\nIRONFORGE completely changed my life. I lost 30kg in 8 months with their personalized training program. The trainers are incredibly supportive!\n\nMK\nMarcus King\nMember since 2021\n★★★★★\n\nBest gym in the city, hands down. The equipment is always clean and modern, and the atmosphere pushes you to give 110% every session.\n\nSL\nSarah Lopez\nMember since 2020\n★★★★★\n\nThe community here is what sets IRONFORGE apart. Everyone motivates each other. I've made friends for life and got the body I always dreamed of.\n\nJT\nJames Turner\nMember since 2022\nCHOOSE YOUR PLAN\n\nNo hidden fees. Cancel anytime. Start your transformation today.\n\nBASIC\n$29/mo\nPerfect for beginners\nFull gym access\nLocker room & showers\n2 group classes/week\nFree WiFi\nGET STARTED\nPRO\n$59/mo\nMost popular choice\nEverything in Basic\nUnlimited group classes\n1 personal training/month\nNutrition consultation\nSauna & steam room\nGET STARTED\nELITE\n$99/mo\nFor serious athletes\nEverything in Pro\n4 personal trainings/month\nCustom meal plan\nRecovery & physio access\nPriority booking\nGuest passes (2/month)\nGET STARTED\nMEET OUR TRAINERS\n💪\nALEX RIVERA\nSTRENGTH & CONDITIONING\n𝕏\n📷\n🥊\nMIA CHEN\nBOXING & HIIT\n𝕏\n📷\n🧘\nDAVID OKAFOR\nYOGA & MOBILITY\n𝕏\n📷\n🏃\nEMMA FROST\nCARDIO & ENDURANCE\n𝕏\n📷\nGET IN TOUCH\n📞\nPHONE\n\n+1 (555) 123-4567\n\n📍\nADDRESS\n\n742 Iron Street, Fitness District\nNew York, NY 10001\n\n⏰\nHOURS\n\nMon–Fri: 5AM–11PM\nSat–Sun: 7AM–9PM\n\n💬 Chat on WhatsApp\n📷\n𝕏\nSEND MESSAGE\nIRONFORGE\n\nForging champions since 2009. IRONFORGE is your premium fitness destination with world-class facilities, expert trainers, and an unstoppable community.\n\nQUICK LINKS\nHome\nAbout\nPricing\nContact\nPROGRAMS\nStrength Training\nBoxing & MMA\nYoga & Pilates\nPersonal Training\n\n© 2024 IRONFORGE GYM. All rights reserved.\n\n📷\n𝕏"
  },
  "desk": {
-  "height": 800,
-  "shot_height": 800,
-  "headings": [],
-  "text": ""
+  "height": 6170,
+  "shot_height": 4800,
+  "headings": [
+   {
+    "tag": "H1",
+    "text": "FORGE YOUR STRENGTH",
+    "top": 182
+   },
+   {
+    "tag": "H2",
+    "text": "MORE THAN A GYM",
+    "top": 1207
+   },
+   {
+    "tag": "H2",
+    "text": "OUR FACILITY",
+    "top": 1778
+   },
+   {
+    "tag": "H2",
+    "text": "WHAT MEMBERS SAY",
+    "top": 2695
+   },
+   {
+    "tag": "H2",
+    "text": "CHOOSE YOUR PLAN",
+    "top": 3303
+   },
+   {
+    "tag": "H3",
+    "text": "BASIC",
+    "top": 3462
+   },
+   {
+    "tag": "H3",
+    "text": "PRO",
+    "top": 3462
+   },
+   {
+    "tag": "H3",
+    "text": "ELITE",
+    "top": 3462
+   },
+   {
+    "tag": "H2",
+    "text": "MEET OUR TRAINERS",
+    "top": 4255
+   },
+   {
+    "tag": "H2",
+    "text": "GET IN TOUCH",
+    "top": 5020
+   }
+  ],
+  "text": "IRONFORGE\nHome\nAbout\nGallery\nPricing\nTrainers\nContact\nFORGE YOUR\nSTRENGTH\n\nPush beyond limits. Transform your body and mind with world-class training, cutting-edge equipment, and a community that never quits.\n\nJOIN NOW\n5000+\nACTIVE MEMBERS\n50+\nEXPERT TRAINERS\n15+\nYEARS OF EXCELLENCE\nMORE THAN A GYM\n\nAt IRONFORGE, we believe fitness is not just about lifting weights — it's about building an unbreakable version of yourself. Our 25,000 sq ft facility is equipped with state-of-the-art machines, Olympic platforms, and dedicated zones for every discipline.\n\nFrom beginners to elite athletes, our certified trainers craft personalized programs that deliver real, measurable results. Join a community of over 5,000 members who've already started their transformation.\n\nOUR FACILITY\n🏋️\nFree Weights Zone\n🥊\nBoxing Ring\n🚴\nSpin Studio\n🧘\nYoga & Recovery\n💪\nStrength Training\n🏃\nCardio Floor\nWHAT MEMBERS SAY\n★★★★★\n\nIRONFORGE completely changed my life. I lost 30kg in 8 months with their personalized training program. The trainers are incredibly supportive!\n\nMK\nMarcus King\nMember since 2021\n★★★★★\n\nBest gym in the city, hands down. The equipment is always clean and modern, and the atmosphere pushes you to give 110% every session.\n\nSL\nSarah Lopez\nMember since 2020\n★★★★★\n\nThe community here is what sets IRONFORGE apart. Everyone motivates each other. I've made friends for life and got the body I always dreamed of.\n\nJT\nJames Turner\nMember since 2022\nCHOOSE YOUR PLAN\n\nNo hidden fees. Cancel anytime. Start your transformation today.\n\nBASIC\n$29/mo\nPerfect for beginners\nFull gym access\nLocker room & showers\n2 group classes/week\nFree WiFi\nGET STARTED\nPRO\n$59/mo\nMost popular choice\nEverything in Basic\nUnlimited group classes\n1 personal training/month\nNutrition consultation\nSauna & steam room\nGET STARTED\nELITE\n$99/mo\nFor serious athletes\nEverything in Pro\n4 personal trainings/month\nCustom meal plan\nRecovery & physio access\nPriority booking\nGuest passes (2/month)\nGET STARTED\nMEET OUR TRAINERS\n💪\nALEX RIVERA\nSTRENGTH & CONDITIONING\n𝕏\n📷\n🥊\nMIA CHEN\nBOXING & HIIT\n𝕏\n📷\n🧘\nDAVID OKAFOR\nYOGA & MOBILITY\n𝕏\n📷\n🏃\nEMMA FROST\nCARDIO & ENDURANCE\n𝕏\n📷\nGET IN TOUCH\n📞\nPHONE\n\n+1 (555) 123-4567\n\n📍\nADDRESS\n\n742 Iron Street, Fitness District\nNew York, NY 10001\n\n⏰\nHOURS\n\nMon–Fri: 5AM–11PM\nSat–Sun: 7AM–9PM\n\n💬 Chat on WhatsApp\n📷\n𝕏\nSEND MESSAGE\nIRONFORGE\n\nForging champions since 2009. IRONFORGE is your premium fitness destination with world-class facilities, expert trainers, and an unstoppable community.\n\nQUICK LINKS\nHome\nAbout\nPricing\nContact\nPROGRAMS\nStrength Training\nBoxing & MMA\nYoga & Pilates\nPersonal Training\n\n© 2024 IRONFORGE GYM. All rights reserved.\n\n📷\n𝕏"
  }
 }

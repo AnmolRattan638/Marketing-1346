@@ -40,6 +40,10 @@ def shoot(browser, url: str, screen: str, out: Path) -> dict:
     height = page.evaluate("document.documentElement.scrollHeight")
     width = SCREENS[screen]["viewport"]["width"]
     page.screenshot(path=str(out), type="jpeg", quality=86, full_page=True, clip={"x": 0, "y": 0, "width": width, "height": min(height, LIMIT[screen])})
+    if not page.inner_text("body").strip():          # nothing readable: say how the page is built
+        print("empty page:", url, "frames:", [f.url for f in page.frames], "html:", page.content()[:1500].replace("\n", " "))
+    broken = page.evaluate("[...document.images].filter(i => !i.currentSrc.startsWith('data:') && i.complete && !i.naturalWidth).map(i => i.src)")
+    print(screen, url, "images:", page.evaluate("[...document.images].map(i => i.getAttribute('src').slice(0, 120))")[:8], "broken:", broken[:5])
     info = {"height": height, "shot_height": min(height, LIMIT[screen]), "headings": page.evaluate(OUTLINE), "text": page.inner_text("body")[:6000]}
     page.close()
     return info

@@ -19,14 +19,18 @@ def test_every_concept_follows_the_research():
         beats = script.beats(c)
         starts, total = script.timeline(beats, [0] * len(beats))
         assert total <= rules["max_seconds"]
-        payoff = starts[[b["id"] for b in beats].index("dark")]
+        payoff = starts[[b["id"] for b in beats].index("desk")]
         assert payoff / total >= rules["late_payoff_after_fraction"]
         assert rules["comment_word"] in beats[-1]["head"]
-        assert len(c["moods"]) == 3 and len(c["items"]) == 3 and c["domain"].endswith(".example")
+        assert c["domain"].endswith("-anmolrattan.netlify.app")           # only his own samples
+        shots = ROOT / "video-agent" / "showcase" / "shots"
+        meta = json.loads((shots / f"{c['kind']}.json").read_text(encoding="utf-8"))
+        assert all((shots / f"{c['kind']}_{n}.jpg").exists() for n in ("hero", "list", "contact", "desk"))
+        assert meta["button"] and meta["whatsapp"]                      # the reel says "one button" and "one tap to WhatsApp"
         for voiced in (True, False):
             first = script.post_caption(c, voiced)[:160]          # analytics keeps only this much
             assert script.MARK in first and (script.NO_VOICE in first) is not voiced
-            assert "Not a real business" in script.post_caption(c, voiced)
+            assert "not a client project" in script.post_caption(c, voiced)
 
 
 def test_a_long_line_stretches_its_beat():
@@ -38,7 +42,7 @@ def test_rotation_and_voice():
     tue, thu = dt.date(2027, 1, 5), dt.date(2027, 1, 7)
     assert script.voiced(tue) and not script.voiced(thu)
     for offset in (0, 2):
-        assert {script.pick(tue + dt.timedelta(days=offset, weeks=w)) for w in range(4)} == set(script.ORDER)
+        assert {script.pick(tue + dt.timedelta(days=offset, weeks=w)) for w in range(3)} == set(script.ORDER)
 
 
 def test_only_listed_days_use_the_new_design():

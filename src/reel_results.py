@@ -5,7 +5,7 @@ import statistics
 
 from . import config
 
-MARK, NO_VOICE = "Concept design by AR Designs", "(no voice)"      # written by video-agent/showcase/script.py
+MARK, NO_VOICE = "Sample website by AR Designs", "(no voice)"      # written by video-agent/showcase/script.py
 NEEDED = 4            # fewer reels than this in a group is noise, so no verdict is given
 
 

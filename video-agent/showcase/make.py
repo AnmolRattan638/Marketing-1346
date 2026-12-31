@@ -1,4 +1,4 @@
-"""Make (and optionally post) one showcase reel: a fixed, hand-designed motion graphic with a Sarvam voice.
+"""Make (and optionally post) one showcase reel: real pictures of a live sample site, moved by a fixed, hand-built layout, with a Sarvam voice.
 
     python -m showcase.make                      # render, sent to Telegram, nothing posted (voice on Mon-Wed, off from Thu)
     python -m showcase.make --post               # also posted to the connected channels (agent/reel_post.py)
@@ -68,7 +68,7 @@ def soundtrack(beats, starts, total, lines, path: Path) -> None:
     c = np.arange(int(.08 * RATE)) / RATE
     click = np.sin(2 * np.pi * 1300 * c) * np.exp(-c * 65)
     at = dict(zip((b["id"] for b in beats), starts))
-    for k in (at["book"] + 1.35, at["book"] + 2.35, at["dark"] + .55):
+    for k in (at["first"] + 1.4, at["contact"] + 1.8, at["cta"] + 2.3):
         add(k, click, .3)
     for line, s in zip(lines, starts):
         add(s + .08, line)
@@ -85,7 +85,8 @@ def render(concept: dict, beats, starts, total, out: Path, audio: Path | None = 
         page.on("pageerror", lambda e: errors.append(str(e)))
         page.goto((HERE / "template.html").as_uri())
         page.evaluate("async()=>{await Promise.all(['800 40px Poppins','600 40px Poppins','700 40px Poppins','400 40px Poppins','700 40px Lora'].map(f=>document.fonts.load(f)))}")
-        page.evaluate("([c,b,s,t])=>setup(c,b,s,t)", [concept, beats, starts, total])
+        shots = json.loads((HERE / "shots" / f"{concept['kind']}.json").read_text(encoding="utf-8"))
+        page.evaluate("([c,m,b,s,t])=>setup(c,m,b,s,t)", [concept, shots, beats, starts, total])
         if stills:
             for s in stills:
                 page.evaluate(f"render({s})")

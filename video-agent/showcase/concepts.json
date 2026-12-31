@@ -1,206 +1,26 @@
 {
  "cafe": {
   "kind": "cafe",
-  "brand": "Ember & Oat",
-  "domain": "emberandoat.example",
-  "nav": "Menu · Visit · Book",
-  "title": "Slow coffee, warm room.",
-  "sub": "Fresh roasts and bakes, from 8 in the morning.",
-  "button": "Book a table",
-  "list": "Today's counter",
-  "items": [
-   [
-    "Flat white",
-    "₹180",
-    "cup"
-   ],
-   [
-    "Cinnamon bun",
-    "₹140",
-    "bun"
-   ],
-   [
-    "Cold brew",
-    "₹220",
-    "glass"
-   ]
-  ],
-  "book": "Save your seat",
-  "slots": [
-   "10:00",
-   "4:30",
-   "7:00"
-  ],
-  "confirm": "Confirm table",
-  "done": "Table saved",
-  "menu_word": "Menu with prices",
-  "moods": [
-   [
-    "#E2733F",
-    "#33201A"
-   ],
-   [
-    "#4F8A68",
-    "#14291F"
-   ],
-   [
-    "#A8436F",
-    "#2E1524"
-   ]
-  ],
-  "toast": "See you at 4:30"
- },
- "salon": {
-  "kind": "salon",
-  "brand": "Velvet Comb",
-  "domain": "velvetcomb.example",
-  "nav": "Services · Visit · Book",
-  "title": "Good hair, no waiting.",
-  "sub": "Cuts, colour and care by appointment.",
-  "button": "Book a slot",
-  "list": "Popular services",
-  "items": [
-   [
-    "Haircut",
-    "₹350",
-    "scissors"
-   ],
-   [
-    "Hair spa",
-    "₹900",
-    "drop"
-   ],
-   [
-    "Styling",
-    "₹500",
-    "comb"
-   ]
-  ],
-  "book": "Pick your time",
-  "slots": [
-   "11:00",
-   "2:30",
-   "6:00"
-  ],
-  "confirm": "Confirm slot",
-  "done": "Slot booked",
-  "menu_word": "Services with prices",
-  "moods": [
-   [
-    "#C0567A",
-    "#301B26"
-   ],
-   [
-    "#7A68B8",
-    "#211C36"
-   ],
-   [
-    "#B4813F",
-    "#2D2216"
-   ]
-  ],
-  "toast": "See you at 2:30"
+  "list_word": "Menu",
+  "list_say": "पूरा menu, दाम के साथ।",
+  "domain": "cozycafe-anmolrattan.netlify.app",
+  "accent": "#B4742B",
+  "bar": "#3A251F"
  },
  "gym": {
   "kind": "gym",
-  "brand": "Iron Ridge",
-  "domain": "ironridge.example",
-  "nav": "Plans · Coaches · Join",
-  "title": "Stronger every week.",
-  "sub": "Coached sessions, open from 6 in the morning.",
-  "button": "Free trial",
-  "list": "Membership plans",
-  "items": [
-   [
-    "Monthly",
-    "₹1,200",
-    "dumbbell"
-   ],
-   [
-    "Quarterly",
-    "₹3,000",
-    "heart"
-   ],
-   [
-    "Coaching",
-    "₹2,500",
-    "watch"
-   ]
-  ],
-  "book": "Try one session",
-  "slots": [
-   "6 AM",
-   "8 AM",
-   "7 PM"
-  ],
-  "confirm": "Book trial",
-  "done": "Trial booked",
-  "menu_word": "Plans with prices",
-  "moods": [
-   [
-    "#E0462F",
-    "#191B20"
-   ],
-   [
-    "#2F7DE0",
-    "#101C30"
-   ],
-   [
-    "#7FA51E",
-    "#1B2210"
-   ]
-  ],
-  "toast": "See you at 8 AM"
+  "list_word": "Plans",
+  "list_say": "सारे plans, दाम के साथ।",
+  "domain": "ironforge-gym-anmolrattan.netlify.app",
+  "accent": "#E4432F",
+  "bar": "#120B0B"
  },
- "homestay": {
-  "kind": "homestay",
-  "brand": "Cedar Nest",
-  "domain": "cedarnest.example",
-  "nav": "Rooms · Location · Book",
-  "title": "Wake up to the hills.",
-  "sub": "Quiet rooms and home food, away from the rush.",
-  "button": "Check dates",
-  "list": "Choose your room",
-  "items": [
-   [
-    "Double room",
-    "₹2,400",
-    "bed"
-   ],
-   [
-    "Hill view",
-    "₹3,200",
-    "peak"
-   ],
-   [
-    "With meals",
-    "₹3,900",
-    "plate"
-   ]
-  ],
-  "book": "Book your stay",
-  "slots": [
-   "Fri",
-   "Sat",
-   "Sun"
-  ],
-  "confirm": "Send enquiry",
-  "done": "Enquiry sent",
-  "menu_word": "Rooms with prices",
-  "moods": [
-   [
-    "#C9702E",
-    "#14302B"
-   ],
-   [
-    "#3F7FA8",
-    "#122537"
-   ],
-   [
-    "#8A5FA0",
-    "#251A33"
-   ]
-  ],
-  "toast": "We will call you back"
+ "resort": {
+  "kind": "resort",
+  "list_word": "Rooms",
+  "list_say": "हर room, दाम के साथ।",
+  "domain": "luxuryresort-anmolrattan.netlify.app",
+  "accent": "#9C7A28",
+  "bar": "#3B2A1E"
  }
 }

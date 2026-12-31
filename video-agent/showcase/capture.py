@@ -30,6 +30,11 @@ BUTTON = """() => { const e = [...document.querySelectorAll('a,button')].find(b 
   if (!e) return null; const r = e.getBoundingClientRect(); return {x: r.left + r.width / 2, y: r.top + r.height / 2, text: e.innerText.trim()} }"""
 
 
+WHATSAPP = """top => { const e = [...document.querySelectorAll('a,button')].find(b => { const r = b.getBoundingClientRect();
+  return r.width > 90 && r.height > 25 && r.top + scrollY > top && /whatsapp/i.test(b.innerText) });
+  if (!e) return null; const r = e.getBoundingClientRect(); return {x: r.left + r.width / 2, y: r.top + scrollY - top + r.height / 2} }"""
+
+
 def open_page(browser, url: str, screen: dict):
     page = browser.new_page(**screen)
     page.goto(url, wait_until="load", timeout=60000)
@@ -62,12 +67,14 @@ def main() -> None:
                 tall = min(STRIP[name], height - top)
                 page.screenshot(path=str(SHOTS / f"{kind}_{name}.jpg"), type="jpeg", quality=88, full_page=True, clip={"x": 0, "y": top, "width": 390, "height": tall})
                 info["strips"][name] = tall
+                if name == "contact":
+                    info["whatsapp"] = page.evaluate(WHATSAPP, top)
             page.close()
             page = open_page(browser, url, DESK)
             page.screenshot(path=str(SHOTS / f"{kind}_desk.jpg"), type="jpeg", quality=88)
             page.close()
             (SHOTS / f"{kind}.json").write_text(json.dumps(info, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-            print(f"{kind}: button {info['button']}, strips {info['strips']}")
+            print(f"{kind}: button {info['button']}, whatsapp {info['whatsapp']}, strips {info['strips']}")
         browser.close()
 
 

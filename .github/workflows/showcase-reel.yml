@@ -1,12 +1,12 @@
 name: Showcase reel
 
-# The fixed motion-graphics design (video-agent/showcase/). Run by hand it posts nothing and sends the video to Telegram.
+# Reels of the real sample sites (video-agent/showcase/; pictures come from the Showcase capture workflow). Run by hand it posts nothing and sends the video to Telegram.
 # The daily draft starts it with post=true only on the days listed in config/services.json instagram.showcase_weekdays (none until Anmol turns it on).
 on:
   workflow_dispatch:
     inputs:
       concept:
-        description: "cafe / salon / gym / homestay (blank = this week's turn)"
+        description: "cafe / gym / resort (blank = this week's turn)"
         required: false
         default: ""
       voice:

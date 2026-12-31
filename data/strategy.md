@@ -1,6 +1,7 @@
-- Rotate to myth-bust or comparison hooks (question hooks overused, 0% of contrast performance)
-- Use rehook-only reel structure (1.16x) not retention-v2 (0.79x)
-- Carousels beat video; if reel, front-load visual proof in first 1s
-- Avoid niche examples (hotels, cafes, gyms) — use 2-3 varied types max
-- Posts must read as developer showing work, never as ad
-- Only offer: pay after approval + short DM conversation
+- Hook: rotate to myth_bust or comparison (question hooks overused, lower yield); avoid curiosity (n=1).
+- Format: carousels beat video (video earns 0% of carousel per reach); use bold-slow-reveal or myth-bust carousel taste.
+- Angle: mistake or myth_bust angles outperform; avoid story.
+- Image: desk-glow or bright-desk styles lead.
+- Service: lead_gen and website outperform; animated_ads middle.
+- Never read like an ad; show developer's real work.
+- Fix bio to remove niche, region, timeframe, and non-website free offer.

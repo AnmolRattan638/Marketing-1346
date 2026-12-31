@@ -1,0 +1,606 @@
+{
+  "id": "2026-12-31-9b4165",
+  "date": "2026-12-31",
+  "created_at": "2026-12-31T10:04:46+00:00",
+  "status": "pending",
+  "service": "animated_ads",
+  "topic": "A 10-line caption explaining a discount vs. a 5-second animated ad showing the offer.",
+  "idea_id": null,
+  "problem_id": "long-captions-are-ignored-by-customers",
+  "angle_type": "mistake",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "hook_style",
+    "problem_id": "long-captions-are-ignored-by-customers",
+    "angle_type": "mistake",
+    "hook_style": "comparison"
+  },
+  "hooks": [
+    {
+      "style": "comparison",
+      "text": "Long captions are stealing your customers' attention."
+    },
+    {
+      "style": "myth",
+      "text": "Shop owners: stop believing long captions sell—visual ads boost urgency instantly."
+    },
+    {
+      "style": "value",
+      "text": "Shop owners: replace 10‑line captions with 5‑second videos, see sales rise."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "comparison",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "A 5‑second promo video should be built in three beats: seconds 0–1 for the hook, seconds 1–4 to show the product, and seconds 4–5 for the call‑to‑action.",
+        "figure": "5",
+        "source": "tryetch.online",
+        "title": "How to Make a 5-Second Promo Video That Actually Gets Watched Etch Blog",
+        "url": "https://tryetch.online/blog/five-second-promo-video-how-to",
+        "date": "2026-10-10",
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Instagram only displays the first 125 characters of a caption before the “more” cut, so include the item, current price, and end date within that limit.",
+        "figure": "125",
+        "source": "buzzlab.in",
+        "title": "89 Sale Captions for Instagram (Hindi Too) Buzzlab",
+        "url": "https://www.buzzlab.in/post/sale-captions-for-instagram",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "For a poster caption, keep the text to five or six words, with one price and one date.",
+        "figure": "5–6",
+        "source": "buzzlab.in",
+        "title": "89 Sale Captions for Instagram (Hindi Too) Buzzlab",
+        "url": "https://www.buzzlab.in/post/sale-captions-for-instagram",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Visitors have about five seconds on a homepage to understand what you do, who it’s for, and what to do next.",
+        "figure": "5",
+        "source": "goodfellastech.com",
+        "title": "Small Business Value Proposition: The 5-Second Fix",
+        "url": "https://www.goodfellastech.com/blog/the-5-second-test-why-your-homepage-is-losing-customers-before-they-read-a-word",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "A sufficiently slow animated discount display significantly boosts purchase intention compared with a fast animation.",
+        "figure": null,
+        "source": "doi.org",
+        "title": "How animated discount display increases online purchase intention: Moderated mediation via perceived discount depth and curiosity",
+        "url": "https://doi.org/10.1080/19368623.2026.2664119",
+        "date": "2026-04-27",
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Moving the popup timing from 0 to 5 seconds reduces sign‑ups by between minus 15 percent and minus 2 percent.",
+        "figure": "-15 to -2",
+        "source": "retaindtc.com",
+        "title": "Best Timing for Popup in 2027: Proven Data, 5-Second Start",
+        "url": "https://retaindtc.com/blog/best-timing-for-popup",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Delaying a popup to 20 seconds cuts sign‑ups by between 27 percent and 50 percent.",
+        "figure": "27 to 50",
+        "source": "retaindtc.com",
+        "title": "Best Timing for Popup in 2027: Proven Data, 5-Second Start",
+        "url": "https://retaindtc.com/blog/best-timing-for-popup",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Meta reports that 91 percent of Indian adults who are online chat with a business each week.",
+        "figure": "91",
+        "source": "bolo-media.com",
+        "title": "AI Video Maker for Gujarati Shops & Small Businesses Bolo",
+        "url": "https://www.bolo-media.com/for/small-businesses",
+        "date": "2026-11-03",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "A 10-line caption explaining a discount vs. a 5-second animated ad showing the offer."
+  },
+  "master_script": null,
+  "script_style": null,
+  "structure": null,
+  "posts": {
+    "instagram": "🛠️ Main short animated ads banata hoon jo static images se zyada dhyan attract karne mein madad kar sakte hain. 5‑second ad se customer ruk kar offer dekh sakta hai. Pay after approval – aap sirf tab pay karenge jab final ad pasand aaye. Comment 𝗔𝗗𝗦 – main DM mein aapke liye kaise kaam kar sakta hoon, discuss karunga. #SmallBusinessIndia #IndiaBusiness #AnimatedAds #InstagramAds #SmallBusiness",
+    "linkedin": "",
+    "bluesky": "Long captions get scrolled past. A five‑second animated ad can catch attention before users scroll. I create short animated ads for Instagram and Facebook. DM 𝗔𝗗𝗦 to discuss how it could work for your business. 📱 #SmallBusinessIndia"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build short animated ads for Instagram and Facebook. Quick question: what do you want customers to do after seeing it, call, WhatsApp, or place an order? The price range is INR 999, 1,499 or 2,199, and you pay only after approving the work."
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "It works for any small business that talks to customers, like a shop, cafe, or clinic. The ad shows your offer in a few seconds with motion and text. What do you sell?"
+    },
+    {
+      "if_they_say": "can a five second video explain my whole service?",
+      "reply": "It shows one offer or service in a few seconds with motion and text, not the whole service. It can be used as an ad, a reel or a story sized for a phone screen. What is the one offer you want people to remember?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with brushed‑metal edges, its screen glowing amber with a 5‑second discount loop, beside a white A4 sheet with faint grey lines suggesting a ten‑line caption. the laptop occupies the upper two‑thirds of the frame, seen from an eye‑level view, leaving a calm, softly blurred lower 40 % for text. amber key light from the right highlights the left edge, while blue rim light outlines the screen and casts soft shadows. oak desk with ceramic mug and closed notebook, a dim wall behind. muted slate, warm wood with warm‑gold UI accent, focused. 85 mm lens at f/1.8, shallow depth of field blurs the lower desk, showing fine wood grain, brushed‑metal texture, dust motes. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2026-12-31.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "style": "bold",
+      "headline": "Long captions vs. 5-second ads.",
+      "highlight": [
+        "5-second ads"
+      ],
+      "sub": "Visuals deliver your message faster.",
+      "chat": [],
+      "problem_id": "long-captions-are-ignored-by-customers",
+      "angle_type": "mistake",
+      "cta": "Comment \"ADS\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "desk-glow"
+  },
+  "carousel": {
+    "flavor": "bold-slow-reveal",
+    "fact_id": null,
+    "checked": true,
+    "paths": [
+      "data/media/2026-12-31.jpg",
+      "data/media/2026-12-31-s2.jpg",
+      "data/media/2026-12-31-s3.jpg",
+      "data/media/2026-12-31-s4.jpg",
+      "data/media/2026-12-31-s5.jpg",
+      "data/media/2026-12-31-s6.jpg",
+      "data/media/2026-12-31-s7.jpg"
+    ],
+    "alts": [
+      "Long captions are stealing your customers' attention.",
+      "Slide 2 of 7: Your sale text gets lost in a sea of words.. When you write a paragraph, the scroll stops before the key point.",
+      "Slide 3 of 7: The real issue: captions don’t capture the eye quickly.. Customers need the offer in a flash, not a long read.",
+      "Slide 4 of 7: I can generate a 5‑second AI animated ad that shows your sale instantly.. Using AI, I produce a short video that pops up while they scroll, delivering the offer in a flash.",
+      "Slide 5 of 7: Motion adds urgency and grabs clicks.. A moving visual signals something new, prompting viewers to act faster than static text.",
+      "Slide 6 of 7: Switch to short video, keep copy minimal.. You can pair the ad with a brief line, reducing effort while still delivering the message.",
+      "Slide 7 of 7: Comment ADS. Leave ADS in the comments and I’ll DM you a one‑page checklist that shows what a short ad should include for any sale."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Long captions are stealing your customers' attention.",
+        "body": "Most shoppers skim and miss the offer."
+      },
+      {
+        "role": "problem",
+        "headline": "Your sale text gets lost in a sea of words.",
+        "body": "When you write a paragraph, the scroll stops before the key point."
+      },
+      {
+        "role": "problem",
+        "headline": "The real issue: captions don’t capture the eye quickly.",
+        "body": "Customers need the offer in a flash, not a long read."
+      },
+      {
+        "role": "solution",
+        "headline": "I can generate a 5‑second AI animated ad that shows your sale instantly.",
+        "body": "Using AI, I produce a short video that pops up while they scroll, delivering the offer in a flash."
+      },
+      {
+        "role": "solution",
+        "headline": "Motion adds urgency and grabs clicks.",
+        "body": "A moving visual signals something new, prompting viewers to act faster than static text."
+      },
+      {
+        "role": "solution",
+        "headline": "Switch to short video, keep copy minimal.",
+        "body": "You can pair the ad with a brief line, reducing effort while still delivering the message."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment ADS",
+        "body": "Leave ADS in the comments and I’ll DM you a one‑page checklist that shows what a short ad should include for any sale."
+      }
+    ],
+    "scene_prompts": {
+      "2": "A matte‑black laptop with a softly glowing dark screen and brushed‑aluminum chassis rests under a pair of hands lightly poised on the keys, beside a black ceramic mug with a matte finish. The laptop and hands occupy the upper 55% of the frame, shot from an elevated eye‑level view, leaving a dark lower area for overlay. Amber key light from the left casts shadows, while a warm‑gold glow highlights a swirling vortex of translucent typographic glyphs that rise like a tide around the device. A brushed‑metal desk glints and a charcoal wall lies behind. Palette: charcoal, slate, warm‑gold accent, suggesting information overload and focus. 85mm lens at f/1.8, shallow depth of field keeps hands and laptop sharp, background blurs, dust catches gold light, surfaces show brushed metal, matte ceramic texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "hands on a matte‑black laptop with a softly glowing dark screen, placed in the upper half. laptop angled slightly, viewed from low eye‑level, leaving the lower forty‑five percent open and dim for overlay. warm amber desk lamp on the right creates a pool, while a key light from the left adds a warm‑gold rim on the laptop edge, deepening shadows on the dark desk. brushed‑metal desk with a sleek metal pen holder. charcoal‑gray palette with warm‑gold accent on a cluster of semi‑transparent caption bubbles drifting upward from the laptop, golden outlines soft and blurred, hinting at fleeting attention. 85 mm lens at f/1.8, shallow depth of field, brushed metal and glass surface reflect highlights. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "Matte-black laptop with a softly glowing dark screen, relaxed hands on the keyboard, fingertips hovering over a floating holographic golden play button pulsing warm gold, suggesting a 5‑second AI ad preview. Laptop occupies the upper 55% of the frame, seen from slightly above eye level; lower 45% stays calm, soft‑focus for overlay text. Warm amber key light from the right casts shadows, cool blue fill from the left adds depth, and a warm‑gold rim outlines the button. A black ceramic mug rests on a brushed‑metal desk in the foreground; midground a dark surface; background a deep charcoal glow. Palette of charcoal, slate, warm amber, accent warm gold; mood serene, confident, progressive. Shot with an 85mm lens at f/1.8, shallow depth of field blurs background, laptop reflections, dust catches rim light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "An matte‑black laptop with a glowing dark screen rests on a brushed‑metal desk, a left hand hovering over the touchpad as if cueing a swipe, while a warm amber lamp casts a pool of light on the device; the laptop fills the upper 55 % of the frame, seen from a high angle that leaves the lower 45 % clear for text. A gold rim trails from the fingertips, and a motion‑blurred golden arrow loops around the laptop, showing urgent animated ads. A cool‑blue glow fades into a blurred cityscape, adding depth. Palette: deep charcoal, cool slate, with a single warm‑gold accent, conveying calm confidence. Shot with an 85 mm lens at f/1.8, shallow depth of field highlights the brushed texture and fine dust in the light, while the background softens into bokeh. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "a matte‑black laptop with a glowing dark screen on a metal desk, a gold play icon hovers above the keyboard while hands rest on palm‑rest. the laptop and hands fill the upper 55% of the frame, seen from eye‑level, leaving the lower 45% in shadow for text. an amber key light from the right casts a gentle gold rim on the hands and a subtle glow on the laptop edge, with shadows. a black ceramic mug sits beside the laptop, a metal coaster rests nearby, and a faint reflection on the desk adds depth. Colour & mood: charcoal slate with a warm‑gold accent, calm relief. Camera & texture: 85mm lens at f/1.8, depth keeps the laptop and hands sharp, background in bokeh, surface catching amber light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram caption offered a free one-page checklist, which is not allowed under the \"Only offers allowed\" rule.",
+      "Instagram caption was promotional rather than developer-focused, violating the tone requirement.",
+      "Instagram caption used an absolute claim about attracting more attention; should be softened.",
+      "Bluesky caption offered a free one-page checklist, violating the \"Only offers allowed\" rule."
+    ],
+    "revised": {
+      "instagram": "🛠️ Main short animated ads banata hoon jo static images se zyada dhyan attract karne mein madad kar sakte hain. 5‑second ad se customer ruk kar offer dekh sakta hai. Pay after approval – aap sirf tab pay karenge jab final ad pasand aaye. Comment **ADS** – main DM mein aapke liye kaise kaam kar sakta hoon, discuss karunga. #SmallBusinessIndia #IndiaBusiness #AnimatedAds #InstagramAds #SmallBusiness",
+      "bluesky": "Long captions get scrolled past. A five‑second animated ad can catch attention before users scroll. I create short animated ads for Instagram and Facebook. DM **ADS** to discuss how it could work for your business. 📱 #SmallBusinessIndia"
+    }
+  },
+  "sources": [
+    {
+      "title": "How to Make a Small Business Video Ad Without a Camera or Agency",
+      "url": "https://www.youtube.com/watch?v=IzCGiSXhExg",
+      "domain": "youtube.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Make a 5-Second Promo Video That Actually Gets Watched Etch Blog",
+      "url": "https://tryetch.online/blog/five-second-promo-video-how-to",
+      "domain": "tryetch.online",
+      "date": "2026-10-10",
+      "provider": "exa"
+    },
+    {
+      "title": "Small Business Value Proposition: The 5-Second Fix",
+      "url": "https://www.goodfellastech.com/blog/the-5-second-test-why-your-homepage-is-losing-customers-before-they-read-a-word",
+      "domain": "goodfellastech.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Video Ad Script Writing: Hindi & Regional Templates Motu Patlu Ads",
+      "url": "https://motupatluads.shop/blog/video-ad-script-writing-hindi-regional-languages",
+      "domain": "motupatluads.shop",
+      "date": "2026-10-08",
+      "provider": "exa"
+    },
+    {
+      "title": "89 Sale Captions for Instagram (Hindi Too) Buzzlab",
+      "url": "https://www.buzzlab.in/post/sale-captions-for-instagram",
+      "domain": "buzzlab.in",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "AI Video Maker for Gujarati Shops & Small Businesses Bolo",
+      "url": "https://www.bolo-media.com/for/small-businesses",
+      "domain": "bolo-media.com",
+      "date": "2026-11-03",
+      "provider": "exa"
+    },
+    {
+      "title": "How animated discount display increases online purchase intention: Moderated mediation via perceived discount depth and curiosity",
+      "url": "https://doi.org/10.1080/19368623.2026.2664119",
+      "domain": "doi.org",
+      "date": "2026-04-27",
+      "provider": "exa"
+    },
+    {
+      "title": "Best Timing for Popup in 2027: Proven Data, 5-Second Start",
+      "url": "https://retaindtc.com/blog/best-timing-for-popup",
+      "domain": "retaindtc.com",
+      "date": "",
+      "provider": "tavily"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 6.4,
+        "breakout_probability": 0.0,
+        "reach_p10": 359.0,
+        "reach_p50": 703.0,
+        "reach_p90": 1458.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'Exclusion', 'severity': 'low', 'description': 'The content is primarily in Hindi, which may exclude non‑Hi"
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 2.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 4.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 339,
+            "like": 4,
+            "reply": 2,
+            "share": 1
+          },
+          "engagement_rate": 0.0202,
+          "by_role": {
+            "public": {
+              "n": 7,
+              "avg_sentiment": 0.641,
+              "share_rate": 0.143
+            }
+          },
+          "cascade_size": 2,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 8,
+          "reach_fraction": 0.013,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Teach one concrete thing",
+            "lift_pct": 3.5
+          },
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.2
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.2
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 204.0,
+        "reach_p50": 420.0,
+        "reach_p90": 866.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 0,
+          "controversy": 0,
+          "emotional_intensity": 0,
+          "relatability": 4.0,
+          "practical_value": 4.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          },
+          {
+            "title": "Make it worth saving",
+            "impact": "low"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 351,
+            "like": 4,
+            "reply": 1
+          },
+          "engagement_rate": 0.014,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.64,
+              "share_rate": 0.0
+            }
+          },
+          "cascade_size": 1,
+          "r_effective": 0.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 5,
+          "reach_fraction": 0.007,
+          "r_effective": 0.0,
+          "polarization": 0.481,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.95,
+          "lift_pct": 4.1,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.93,
+          "lift_pct": 3.5,
+          "decisive": true
+        }
+      ],
+      "better": 1,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Change hook to 'LAMBE CAPTIONS GRAHAKO KO SCROLL KARWA DETE HAI' and soften 'static se zyada attention milti hai' to 'static ke mukaable zyada attention mil sakti hai'",
+      "bluesky: Replace 'before the thumb moves' with 'before they scroll past'",
+      "linkedin: Create a plain-sentence animated ad post with capital hook, arrow lines, DM keyword ADS, and national hashtags",
+      "replies: In 'do you do this for my kind of business?' reply, list only 2-3 example business types"
+    ],
+    "before": {
+      "instagram": 6.6,
+      "bluesky": 0.4
+    },
+    "after": {
+      "instagram": 6.4,
+      "bluesky": 10.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8196, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8401, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8217, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8394, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3095, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4831, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 1964, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7967, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8049, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 136.7,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    ]
+  }
+}

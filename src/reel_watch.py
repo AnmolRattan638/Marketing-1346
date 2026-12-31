@@ -9,7 +9,7 @@ import time
 
 import requests
 
-from . import config, llm, tg, vision
+from . import config, llm, reel_eyes, tg, vision
 
 GRAPH = "https://graph.facebook.com/v27.0"
 HANDLE = re.compile(r"^[A-Za-z0-9._]{1,30}$")
@@ -85,7 +85,13 @@ def download(url, max_bytes, get=requests.get):
 
 
 def watch(video):
-    raw = llm.parse_json(vision._vision_call(video, "video/mp4", WATCH_PROMPT))
+    try:
+        raw = llm.parse_json(vision._vision_call(video, "video/mp4", WATCH_PROMPT))
+    except RuntimeError as e:
+        if "429" not in str(e):      # only a spent allowance moves on to the second watcher
+            raise
+        raw = reel_eyes.watch(video)
+        raw["first_3s"] = "; ".join(str(x.get("visual", "")) for x in (raw.get("scenes") or [])[:2] if isinstance(x, dict))
     raw = raw if isinstance(raw, dict) else {}
     return {k: str(raw.get(k) or "")[:250] for k in ("hook_text", "first_3s", "structure", "pace", "text_and_sound", "cta", "seconds")}
 

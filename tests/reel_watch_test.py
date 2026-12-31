@@ -56,5 +56,16 @@ os.environ["META_DISCOVERY_TOKEN"] = TOKEN
 rw.tg.send = sent.append
 rw.run = lambda cfg, token: (f"{len(cfg['accounts'])} accounts", 0, [])
 rw.main()
-assert sent == ["4 accounts"], sent
+assert sent == ["6 accounts"], sent
 print("reel watch main OK")
+
+# Gemini out of allowance: the second watcher takes over
+def spent(*a):
+    raise RuntimeError("HTTP 429")
+
+
+rw.vision._vision_call = spent
+rw.reel_eyes.watch = lambda v: {"hook_text": "hi", "scenes": [{"visual": "a page"}], "cta": "comment"}
+out = rw.watch(b"v")
+assert out["hook_text"] == "hi" and out["first_3s"] == "a page" and out["cta"] == "comment", out
+print("reel watch fallback OK")

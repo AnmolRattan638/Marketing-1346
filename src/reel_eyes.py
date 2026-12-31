@@ -22,7 +22,7 @@ Return ONLY JSON:
 {{"face": true if a real person is on camera, "motion_graphics": true if mainly animated graphics or screen designs,
 "hook_text": "exact words on screen in the first frames", "caption_style": "how on-screen words are laid out, one sentence",
 "scenes": [{{"at": seconds, "visual": "what is shown", "motion": "what changes from the frame before"}}],
-"palette": "main colours", "type": "lettering style", "why_it_holds": "one sentence"}}
+"palette": "main colours", "type": "lettering style", "why_it_holds": "one sentence", "cta": "what the viewer is asked to do, or none"}}
 At most 8 scenes. Describe only what the frames show."""
 
 

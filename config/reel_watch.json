@@ -1,5 +1,12 @@
 {
-  "accounts": ["webspry", "smartduke_technologies", "wixnova.official", "aiwebsiteselling"],
+  "accounts": [
+    "webspry",
+    "smartduke_technologies",
+    "wixnova.official",
+    "aiwebsiteselling",
+    "anfisign",
+    "brand0ngr0ce"
+  ],
   "reels_per_account": 25,
   "watch_per_account": 2,
   "max_video_mb": 18

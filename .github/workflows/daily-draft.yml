@@ -113,7 +113,9 @@ jobs:
           REEL2_WITH_REEL1: ${{ vars.REEL2_WITH_REEL1 }}      # set the repository variable to 0 to start reel 2 only from its own timer
         run: |
           python -m src.channels reel-today || { echo "rest day: no reel"; exit 0; }     # days with no master script used to slip past the reel-day cap here
-          gh workflow run video-agent-fast.yml -R "$GITHUB_REPOSITORY"
+          wf=$(python -m src.channels reel-workflow)
+          if [ "$wf" = showcase-reel.yml ]; then gh workflow run "$wf" -R "$GITHUB_REPOSITORY" -f post=true; exit 0; fi
+          gh workflow run "$wf" -R "$GITHUB_REPOSITORY"
           case "${REEL2_WITH_REEL1:-1}" in 0|false|off|no) ;; *) gh workflow run second-reel.yml -R "$GITHUB_REPOSITORY" || true ;; esac
 
       - name: Wait for your Approve tap and publish

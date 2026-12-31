@@ -89,6 +89,21 @@ def hand_off_to_video(master, focus) -> bool:
         return True
     if FIXED_REEL and master is not FIXED_REEL[0]["master_script"]:      # the plan's script is already the reel: the pipeline's own script must not overwrite it
         return False
+    if channels.reel_workflow(config.services()) == channels.SHOWCASE:      # a fixed design day: it has its own script, so the master script is not handed over
+        try:
+            r = requests.post(f"https://api.github.com/repos/{config.REPO}/actions/workflows/{channels.SHOWCASE}/dispatches", timeout=30,
+                              headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
+                              json={"ref": os.getenv("GITHUB_REF_NAME") or "main", "inputs": {"post": "true"}})
+            if r.status_code != 204:
+                WARNINGS.append(f"showcase reel start: HTTP {r.status_code}; it will start after the draft instead")
+                return False
+            if os.getenv("GITHUB_OUTPUT"):
+                with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                    f.write("reel_started=1\n")
+            return True
+        except Exception as e:
+            WARNINGS.append(f"showcase reel start: {str(e)[:120]}; it will start after the draft instead")
+            return False
     try:
         (config.DATA / "master").mkdir(parents=True, exist_ok=True)
         config.save_json(config.DATA / "master" / f"{today}.json", {"master_script": master, "service": focus.get("id")})

@@ -9,7 +9,7 @@ import time
 
 import requests
 
-from . import config, llm, reel_eyes, tg, vision
+from . import config, llm, reel_eyes, reel_results, tg, vision
 
 GRAPH = "https://graph.facebook.com/v27.0"
 HANDLE = re.compile(r"^[A-Za-z0-9._]{1,30}$")
@@ -157,6 +157,7 @@ def run(cfg, token, get=requests.get, fetch=download, see=watch, think=ideas):
 
 
 def main():
+    tg.send(reel_results.report())          # his own numbers first: they need no Meta token
     token = os.getenv("META_DISCOVERY_TOKEN", "").strip()
     if not token:
         raise SystemExit("META_DISCOVERY_TOKEN is not set")

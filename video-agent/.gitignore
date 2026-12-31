@@ -11,3 +11,4 @@ state/
 # the private character: clips and poses come from a private repo at run time and must never be committed here
 assets/avatar-private/
 assets/avatar/clips/
+runs/showcase/

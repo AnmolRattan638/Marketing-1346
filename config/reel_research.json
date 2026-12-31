@@ -1,0 +1,17 @@
+{
+ "updated": "2026-12-31",
+ "sample": {"videos_watched": 63, "accounts": 9, "with_voice": 58, "without_voice": 5},
+ "caution": "Small sample. Views can include paid views. These are patterns seen together with high views, not proof of cause.",
+ "one_design_account_top_8_vs_other_21": {
+  "median_views": [174967, 8222], "median_seconds": [29, 27], "median_big_scene_changes": [4, 9], "comments_per_1000_views": [8.3, 4.3]
+ },
+ "design_rules": {"max_seconds": 35, "one_continuous_design": true, "late_payoff_after_fraction": 0.6, "comment_word": "SITE"},
+ "seen_in_the_hits": [
+  "one promise on screen from the first frame",
+  "light background, bold short headline, one central browser mockup",
+  "the same design keeps transforming instead of cutting to new scenes",
+  "numbered build-up with the payoff late",
+  "colour choices and a dark mode switch",
+  "the caption asks for one comment word"
+ ]
+}

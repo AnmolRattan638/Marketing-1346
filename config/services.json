@@ -197,7 +197,8 @@
       3,
       4
     ],
-    "second_reel": false
+    "second_reel": false,
+    "showcase_weekdays": []
   },
   "linkedin": {
     "weekdays": [

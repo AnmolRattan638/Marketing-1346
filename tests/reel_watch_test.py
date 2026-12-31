@@ -56,7 +56,7 @@ os.environ["META_DISCOVERY_TOKEN"] = TOKEN
 rw.tg.send = sent.append
 rw.run = lambda cfg, token: (f"{len(cfg['accounts'])} accounts", 0, [])
 rw.main()
-assert sent == ["6 accounts"], sent
+assert len(sent) == 2 and sent[0].startswith("Your Instagram reels") and sent[1] == "6 accounts", sent
 print("reel watch main OK")
 
 # Gemini out of allowance: the second watcher takes over

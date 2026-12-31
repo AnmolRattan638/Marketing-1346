@@ -37,5 +37,17 @@ def reel_day(brand: dict, day: dt.date | None = None) -> bool:
     return True if not days else (day or dt.date.today()).weekday() in days
 
 
+SHOWCASE, STANDARD = "showcase-reel.yml", "video-agent-fast.yml"
+
+
+def reel_workflow(brand: dict, day: dt.date | None = None) -> str:
+    """Which workflow makes today's reel: the fixed motion-graphics design on instagram.showcase_weekdays (none by default), otherwise the usual video agent."""
+    return SHOWCASE if (day or dt.date.today()).weekday() in (_ig(brand).get("showcase_weekdays") or []) else STANDARD
+
+
 if __name__ == "__main__":
-    raise SystemExit(0 if len(sys.argv) > 1 and sys.argv[1] == "reel-today" and reel_day(config.services()) else 1)
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "reel-workflow":
+        print(reel_workflow(config.services()))
+        raise SystemExit(0)
+    raise SystemExit(0 if cmd == "reel-today" and reel_day(config.services()) else 1)

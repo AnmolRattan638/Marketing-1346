@@ -1,0 +1,91 @@
+name: Showcase reel
+
+# The fixed motion-graphics design (video-agent/showcase/). Run by hand it posts nothing and sends the video to Telegram.
+# The daily draft starts it with post=true only on the days listed in config/services.json instagram.showcase_weekdays (none until Anmol turns it on).
+on:
+  workflow_dispatch:
+    inputs:
+      concept:
+        description: "cafe / salon / gym / homestay (blank = this week's turn)"
+        required: false
+        default: ""
+      voice:
+        description: "auto = voice Mon-Wed, motion graphics only from Thu"
+        type: choice
+        options: [auto, "on", "off"]
+        default: auto
+      post:
+        description: "Post to the connected channels"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: showcase-reel
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: video-agent
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt "playwright>=1.50,<2"
+          python -m playwright install --with-deps chromium
+      - name: Posted-reels memory (so one reel never goes out twice)
+        uses: actions/cache/restore@v4
+        with:
+          path: video-agent/state/posted_reels.json
+          key: showcase-state-${{ github.run_id }}
+          restore-keys: showcase-state-
+      - name: Make the reel
+        env:
+          PYTHONUNBUFFERED: "1"
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_API_KEY_2: ${{ secrets.SARVAM_API_KEY_2 }}
+          SARVAM_API_KEY_3: ${{ secrets.SARVAM_API_KEY_3 }}
+          SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
+          SARVAM_API_KEYS: ${{ secrets.SARVAM_API_KEYS }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CONCEPT: ${{ inputs.concept }}
+          VOICE: ${{ inputs.voice }}
+          POST: ${{ inputs.post }}
+        run: |
+          args=(--voice "${VOICE:-auto}")
+          if [ -n "$CONCEPT" ]; then args+=(--concept "$CONCEPT"); fi
+          if [ "$POST" = "true" ]; then args+=(--post); fi
+          python -m showcase.make "${args[@]}"
+      - name: Tell me on Telegram when the reel did not finish
+        if: failure() || cancelled()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" -d chat_id="$TELEGRAM_CHAT_ID" \
+            --data-urlencode text="The showcase reel did NOT finish. Check before posting anything: $RUN_URL" > /dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: showcase-reel
+          path: video-agent/runs/showcase/*.mp4
+          if-no-files-found: ignore
+          retention-days: 14
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('video-agent/state/posted_reels.json') != ''
+        with:
+          path: video-agent/state/posted_reels.json
+          key: showcase-state-${{ github.run_id }}

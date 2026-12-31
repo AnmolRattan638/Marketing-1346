@@ -5174,6 +5174,21 @@
           "skip_rate": 61.4,
           "avg_watch_s": 4.976,
           "duration_s": 38
+        },
+        "7d": {
+          "age_h": 178.2,
+          "source": "zernio",
+          "impressions": 64,
+          "reach": 51,
+          "views": 64,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0,
+          "skip_rate": 61.4,
+          "avg_watch_s": 4.976,
+          "duration_s": 38
         }
       },
       "latest": {
@@ -5341,5 +5356,5 @@
       }
     }
   },
-  "updated_at": "2026-12-30T19:34:09+00:00"
+  "updated_at": "2026-12-31T19:52:45+00:00"
 }

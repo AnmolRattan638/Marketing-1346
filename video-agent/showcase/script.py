@@ -11,7 +11,7 @@ def beats(c: dict) -> list[dict]:
         {"id": "list", "eyebrow": c["list_word"].upper(), "head": f"{c['list_word']} with *prices*", "say": c["list_say"], "min": 4.4},
         {"id": "contact", "eyebrow": "ENQUIRY", "head": "One tap to *WhatsApp*", "say": "और एक tap में WhatsApp पर बात।", "min": 3.4},
         {"id": "desk", "eyebrow": "ANY SCREEN", "head": "Phone and *laptop*", "say": "Phone पर भी, laptop पर भी।", "min": 3.0},
-        {"id": "cta", "eyebrow": "", "head": "Want yours? Comment *SITE*", "say": "अपने business के लिए चाहिए? Comment कीजिए SITE।", "min": 3.2},
+        {"id": "cta", "eyebrow": "", "head": "Want yours? | Comment *SITE*", "say": "अपने business के लिए चाहिए? Comment कीजिए SITE।", "min": 3.2},
     ]
 
 

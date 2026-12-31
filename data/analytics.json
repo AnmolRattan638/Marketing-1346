@@ -2,6 +2,54 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "18381567190244518",
+      "url": "https://www.instagram.com/stories/ardesignstech/4063970840996543777",
+      "published_at": "2026-12-31T02:11:39.000Z",
+      "text": "",
+      "format": "video",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 2,
+        "reach": null,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "duration_s": null
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
+      "id": "18092641901333717",
+      "url": "https://www.instagram.com/reel/DhmH3G0phSz/",
+      "published_at": "2026-12-31T02:11:29.000Z",
+      "text": "#WebDesignerIndia#websitedesign #localbusiness",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 10,
+        "reach": 9,
+        "views": 10,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 1,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": 70,
+        "avg_watch_s": 3.27,
+        "duration_s": 12
+      },
+      "matched": null
+    },
+    {
+      "platform": "instagram",
       "id": "18463956373127915",
       "url": "https://www.instagram.com/reel/Dhh1n2LTpWc/",
       "published_at": "2026-12-29T10:14:40.000Z",
@@ -3571,35 +3619,6 @@
       }
     },
     {
-      "platform": "instagram",
-      "id": "18021243776953895",
-      "url": "https://www.instagram.com/p/DfJy3o_kbgb/",
-      "published_at": "2026-10-31T09:05:44.000Z",
-      "text": "𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 𝗖𝗛𝗔𝗧𝗦 𝗩𝗦 𝗔 𝟭-𝗣𝗔𝗚𝗘 𝗪𝗘𝗕𝗦𝗜𝗧𝗘: 𝗪𝗛𝗜𝗖𝗛 𝗦𝗔𝗩𝗘𝗦 𝗠𝗢𝗥𝗘 𝗧𝗜𝗠𝗘?\n\n→ Har customer ko baar‑baar 𝗣𝗥𝗜𝗖𝗜𝗡𝗚 aur service details bhejna band kijiye.\n→ Page par clear rates a",
-      "format": "image",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 22,
-        "reach": 4,
-        "views": 22,
-        "likes": 0,
-        "comments": 1,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-10-31",
-        "service": "website",
-        "hook_style": "comparison",
-        "topic": "The 3 things a customer checks on your page before messaging"
-      }
-    },
-    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3mz5wvzd5n32g",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3mz5wvzd5n32g",
@@ -4476,9 +4495,17 @@
         "linkedin": 111,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2026-12-31",
+      "followers": {
+        "instagram": 10,
+        "linkedin": 111,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-30T19:34:07+00:00"
+  "updated_at": "2026-12-31T06:25:04+00:00"
 }

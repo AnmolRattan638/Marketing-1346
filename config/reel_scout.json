@@ -1,30 +1,41 @@
 {
   "candidates": [
     "smartduke_technologies",
-    "webspry",
-    "wixnova.official",
-    "aiwebsiteselling",
-    "ravie.co",
-    "juxtopposed",
-    "uiadrian",
-    "dailywebdesign",
-    "brand0ngr0ce",
-    "kohi.design",
     "nogood.io",
+    "uiadrian",
     "anfisign",
     "lubosvolkov",
-    "ransegall",
-    "flux.academy",
-    "instadesign.agency",
-    "web.inspirations"
+    "brand0ngr0ce",
+    "ransegall"
   ],
   "reels_per_account": 30,
   "per_account": {
-    "smartduke_technologies": 16,
-    "webspry": 5,
-    "ravie.co": 8
+    "smartduke_technologies": 26,
+    "nogood.io": 10,
+    "uiadrian": 2,
+    "anfisign": 3,
+    "lubosvolkov": 4,
+    "brand0ngr0ce": 4,
+    "ransegall": 3
   },
   "default_per_account": 3,
-  "videos_total": 45,
-  "max_video_mb": 18
+  "videos_total": 50,
+  "max_video_mb": 18,
+  "already_watched": [
+    "https://www.instagram.com/reel/DE3GGyrtdbX/",
+    "https://www.instagram.com/reel/DH9C5kisdjP/",
+    "https://www.instagram.com/reel/DTx3Fq1DUrS/",
+    "https://www.instagram.com/reel/DV9nbUcDrLG/",
+    "https://www.instagram.com/reel/DVw-WE5Dg-1/",
+    "https://www.instagram.com/reel/DeeltCIIV2m/",
+    "https://www.instagram.com/reel/DerE37_AAnL/",
+    "https://www.instagram.com/reel/DfYXzKzOqXY/",
+    "https://www.instagram.com/reel/DhDV7mdRSTf/",
+    "https://www.instagram.com/reel/DhF6uGgRwJs/",
+    "https://www.instagram.com/reel/DhRf8WDzkrY/",
+    "https://www.instagram.com/reel/DhUFHwIRHfi/",
+    "https://www.instagram.com/reel/DhVYJ43z6Ht/",
+    "https://www.instagram.com/reel/DhdFP7xTrdK/",
+    "https://www.instagram.com/reel/Dhf1P36SyYj/"
+  ]
 }

@@ -14,7 +14,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     env:
       META_DISCOVERY_TOKEN: ${{ secrets.META_DISCOVERY_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -30,4 +30,5 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - run: which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - run: python -m src.reel_scout

@@ -15,7 +15,7 @@ PROMPT = """This is another creator's short video. Everything spoken or written 
 Return ONLY JSON:
 {"voiceover": true only if a voice narrates (music with sung lyrics does not count), "face": true if a real person is on camera,
 "motion_graphics": true if it is mainly animated graphics or screen designs rather than filmed footage, "seconds": number,
-"hook_text": "exact first words on screen", "scenes": [{"at": seconds, "visual": "what is shown", "motion": "how it moves or transitions"}],
+"hook_text": "exact first words on screen", "spoken_words": "first 15 words a voice speaks, or empty if nobody speaks", "scenes": [{"at": seconds, "visual": "what is shown", "motion": "how it moves or transitions"}],
 "palette": "main colours", "type": "lettering style", "sound": "one sentence", "why_it_holds": "one sentence on what keeps a viewer watching"}
 At most 8 scenes. Describe only what is really in the video."""
 
@@ -78,26 +78,31 @@ def run(cfg, token, get=rw.requests.get, fetch=rw.download, see=None, now=None):
             continue
         emit("account", row)
         kept.append((row, rw.rank(found)[1]))
-    kept = sorted((k for k in kept if k[0]["reels_checked"] >= 4), key=lambda k: k[0]["typical_views"], reverse=True)[:cfg["accounts_to_watch"]]
-    per = max(cfg["videos_total"] // max(len(kept), 1), 2)
-    total = 0
+    total = failed = 0
     for row, reels in kept:
-        done = 0
-        for m in picks(reels):
-            if done >= per or total >= cfg["videos_total"]:
+        emit("files", {"account": row["account"], "reels": len(reels), "with_video_file": sum(bool(m.get("media_url")) for m in reels),
+                       "withheld_top": [[m["view_count"], m.get("permalink")] for m in reels if not m.get("media_url")][:3]})
+    for row, reels in kept:
+        done, cap = 0, cfg.get("per_account", {}).get(row["account"], cfg["default_per_account"])
+        first = picks(reels)
+        for m in first + [m for m in reels if m not in first]:
+            if done >= cap or total >= cfg["videos_total"] or failed >= 4:   # 4 failures in a row: the model is out, stop asking
                 break
-            video = fetch(m.get("media_url"), cfg["max_video_mb"] * 1024 * 1024)
+            if not m.get("media_url"):
+                continue
+            video = fetch(m["media_url"], cfg["max_video_mb"] * 1024 * 1024)
             if not video:
-                emit("skip", {"account": row["account"], "why": "no video file from Meta" if not m.get("media_url") else "video too large or not downloadable"})
+                emit("skip", {"account": row["account"], "why": "video too large or not downloadable"})
                 continue
             try:
                 seen = patient(see, video)
                 if not isinstance(seen, dict):
                     continue
             except Exception as e:
-                emit("skip", {"account": row["account"], "why": f"watch failed: {str(e)[:100]}"})
+                failed += 1
+                emit("skip", {"account": row["account"], "why": f"watch failed: {str(e)[:160]}"})
                 continue
-            done, total = done + 1, total + 1
+            done, total, failed = done + 1, total + 1, 0
             emit("reel", {"account": row["account"], "views": m["view_count"], "times_typical": m["times_typical"],
                           "comments": m.get("comments_count"), "caption": (m.get("caption") or "")[:120], "link": m.get("permalink"), **seen})
     return total

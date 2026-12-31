@@ -35,7 +35,16 @@ def get(url, params=None, timeout=None):
     return R({"business_discovery": found})
 
 
-cfg = {"candidates": ["a", "gone"], "reels_per_account": 30, "accounts_to_watch": 2, "videos_total": 3, "max_video_mb": 1}
+cfg = {"candidates": ["a", "gone"], "reels_per_account": 30, "default_per_account": 3, "videos_total": 3, "max_video_mb": 1}
 assert rs.run(cfg, "T", get=get, fetch=lambda u, m: b"v", see=lambda v: {"voiceover": False}, now=NOW) == 3
 assert config.load_json(config.ROOT / "config" / "reel_scout.json", {})["candidates"]
+
+
+def broken(video):
+    raise ValueError("quota")
+
+
+calls = []
+assert rs.run({**cfg, "default_per_account": 9, "videos_total": 9}, "T", get=get, fetch=lambda u, m: calls.append(u) or b"v", see=broken, now=NOW) == 0
+assert len(calls) == 4, calls
 print("reel scout OK")

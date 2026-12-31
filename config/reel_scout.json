@@ -3,11 +3,28 @@
     "smartduke_technologies",
     "webspry",
     "wixnova.official",
+    "aiwebsiteselling",
     "ravie.co",
-    "aiwebsiteselling"
+    "juxtopposed",
+    "uiadrian",
+    "dailywebdesign",
+    "brand0ngr0ce",
+    "kohi.design",
+    "nogood.io",
+    "anfisign",
+    "lubosvolkov",
+    "ransegall",
+    "flux.academy",
+    "instadesign.agency",
+    "web.inspirations"
   ],
   "reels_per_account": 30,
-  "accounts_to_watch": 5,
-  "videos_total": 25,
+  "per_account": {
+    "smartduke_technologies": 16,
+    "webspry": 5,
+    "ravie.co": 8
+  },
+  "default_per_account": 3,
+  "videos_total": 45,
   "max_video_mb": 18
 }

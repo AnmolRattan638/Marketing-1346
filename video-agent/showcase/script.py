@@ -1,5 +1,7 @@
 """The fixed story of a showcase reel, told over real pictures of the live sample sites. On-screen headlines are English, the voice is Hinglish
 in Devanagari for Sarvam. The order follows what the watched hits had in common: one promise up front, one site that keeps moving, a late payoff."""
+import datetime as dt
+
 ORDER = ["cafe", "gym", "resort"]          # the portfolio samples that are finished enough to show
 
 

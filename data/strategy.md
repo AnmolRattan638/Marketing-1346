@@ -1,7 +1,4 @@
-- Hook: rotate to myth_bust or comparison (question hooks overused, lower yield); avoid curiosity (n=1).
-- Format: carousels beat video (video earns 0% of carousel per reach); use bold-slow-reveal or myth-bust carousel taste.
-- Angle: mistake or myth_bust angles outperform; avoid story.
-- Image: desk-glow or bright-desk styles lead.
-- Service: lead_gen and website outperform; animated_ads middle.
-- Never read like an ad; show developer's real work.
-- Fix bio to remove niche, region, timeframe, and non-website free offer.
+- Use comparison or myth-bust hooks for reels; pause top3 hooks (weak signal shows contrast outperforms).
+- Lead gen carousels outperform video per reach; favor carousel format.
+- Avoid repeating "Myth:" phrasing across consecutive posts; rotate angle types (mistake, how-to).
+- Posts must read as a developer sharing real work, never as an ad.

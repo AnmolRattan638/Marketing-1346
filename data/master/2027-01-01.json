@@ -1,0 +1,217 @@
+{
+  "master_script": {
+    "style": "product-walkthrough",
+    "hook": "If you sell to cafes, where do you find clients?",
+    "hooks": [
+      {
+        "text": "If you sell to cafes, where do you find clients?",
+        "score": 15.6,
+        "formula": ""
+      },
+      {
+        "text": "Cafe owner ne raat 11 baje message padha hi nahi…",
+        "score": 13.4,
+        "formula": ""
+      },
+      {
+        "text": "Shayad aap agree na karo, par har enquiry ek lead nahi hoti…",
+        "score": 11.4,
+        "formula": "disagree"
+      },
+      {
+        "text": "Ye aapko hairan kar sakta hai: leads kahan kho jaati hain…",
+        "score": 11.4,
+        "formula": "surprise"
+      },
+      {
+        "text": "Follow-up ki kami hi wajah hai ki leads thandi pad jaati hain…",
+        "score": 11.3,
+        "formula": "reason"
+      },
+      {
+        "text": "Kya aap roz ghanton local businesses khojne mein bitaate hain…",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "If you sell to cafes, where do you find clients?",
+        "screen": "Where are your clients?",
+        "visual": "A freelancer scrolling Google Maps on a phone, looking tired.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko ek cafe ko WhatsApp kiya. 23 November tak reply nahi aaya, kya aapke saath bhi hua hai?",
+        "screen": "No reply for over a month",
+        "visual": "Blurred WhatsApp chat screenshot showing a delivered message with no reply and dates visible.",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [],
+        "example": false,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Kya ho agar aapko har din cafe ki sheet mile? Kaise? Step by step batata hoon.",
+        "screen": "Daily cafe leads sheet?",
+        "visual": "Excel sheet icon appearing on screen.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "fix",
+        "line": "LocalSignal mera software hai jo maine freelancers aur agencies ke liye design kiya hai.",
+        "screen": "LocalSignal for freelancers and agencies",
+        "visual": "Developer speaking, screen recording of software interface.",
+        "emotion": "calm",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "payoff",
+        "line": "Website par jayein, signup karein, aur profession aur client type likhein.",
+        "screen": "Sign up in 3 steps",
+        "visual": "Screen recording: website, signup form, profession field.",
+        "emotion": "calm",
+        "steps": [
+          "Website par jayein.",
+          "Signup karein.",
+          "Profession aur client type likhein."
+        ],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "recap",
+        "line": "Har roz ek Excel sheet milti hai jisme naam, address, phone, website, pitch angle aur links hain.",
+        "screen": "Daily Excel sheet with details",
+        "visual": "Excel sheet rows with business details.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS and I'll set you up personally.",
+        "screen": "Comment LEADS",
+        "visual": "Text overlay with keyword.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [],
+        "example": false
+      }
+    ],
+    "cta": "Comment LEADS and I'll set you up personally.",
+    "linkedin_english": "LocalSignal is my software for freelancers and agencies that sell to local businesses. It sends a daily Excel sheet of pre-qualified businesses with names, addresses, phone numbers, websites, and social links. Comment LEADS and I will set you up personally.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "More than 2 billion people use Google Maps each month.",
+        "figure": "2 billion",
+        "source": "maplift.app",
+        "title": "Google Maps Marketing: 15 Strategies That Hold Up",
+        "url": "https://www.maplift.app/blog/google-maps-marketing-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Implementing the basic Google Maps marketing steps typically requires 2‑3 hours of work.",
+        "figure": "2‑3 hours",
+        "source": "maplift.app",
+        "title": "Google Maps Marketing: 15 Strategies That Hold Up",
+        "url": "https://www.maplift.app/blog/google-maps-marketing-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Google Maps does not pay users directly for writing reviews, making edits, or contributing as a Local Guide.",
+        "figure": null,
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Part‑time users of location‑based gig apps that rely on Google Maps can earn roughly $50–$200 per month.",
+        "figure": "$50–$200 per month",
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Providing Google Business Profile optimization as a retainer service usually generates $150–$600 per month per client.",
+        "figure": "$150–$600 per month per client",
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "In a study of 15 small businesses, the average time spent on core billable work was 2.7 hours per day, or 27 % of the workday.",
+        "figure": "2.7 hours",
+        "source": "medium.com",
+        "title": "Medium",
+        "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
+        "date": "2026-01-21",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The same study found that employees spent about 3.8 hours per day, or 38 %, answering WhatsApp messages.",
+        "figure": "3.8 hours",
+        "source": "medium.com",
+        "title": "Medium",
+        "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
+        "date": "2026-01-21",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Hubstaff’s analysis of tracked time shows that 49 % of hours are spent on core work while 43 % go to non‑core activities.",
+        "figure": "49 %",
+        "source": "hubstaff.com",
+        "title": "How Companies Track Time: Data from 84M+ Hours (2026)",
+        "url": "https://hubstaff.com/blog/how-companies-track-time-insights/",
+        "date": "2026-03-24",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "POV: You think spending 4 hours on Google Maps is 'productive work,' but your actual billable hours for the day are still zero.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "notes": [
+      "style remark (not blocking): pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
+    ]
+  },
+  "service": "lead_gen"
+}

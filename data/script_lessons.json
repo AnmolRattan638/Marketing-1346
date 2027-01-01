@@ -98,7 +98,7 @@
   ]
  },
  "abstract": {
-  "count": 58,
+  "count": 60,
   "rule": "Name a concrete moment or thing (11 pm message, unanswered enquiry) in pain and poke.",
   "recent": [
    {
@@ -106,21 +106,21 @@
     "mistake": "poke: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-28",
+    "on": "2027-01-01",
     "mistake": "pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    },
    {
-    "on": "2026-12-31",
+    "on": "2027-01-01",
     "mistake": "fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)"
    }
   ]
  },
  "connectors": {
-  "count": 79,
+  "count": 80,
   "rule": "Use helping words (kyunki, isliye, jaise ki, phir) so each line gives its reason.",
   "recent": [
    {
-    "on": "2026-12-31",
+    "on": "2027-01-01",
     "mistake": "lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
    }
   ]
@@ -1136,20 +1136,20 @@
   ]
  },
  "other:sentences: ... has N words; split it int": {
-  "count": 463,
+  "count": 465,
   "rule": "sentences: ... has N words; split it into short COMPLETE sentences of at most N words each (every one with its own verb), never cu",
   "recent": [
    {
     "on": "2026-12-31",
-    "mistake": "poke: sentences: 'Maine ikkis October ko cafe ko...' has 19 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
-   },
-   {
-    "on": "2026-12-31",
-    "mistake": "rehook: sentences: 'Animated ad mein teen cheezein hoti...' has 18 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
-   },
-   {
-    "on": "2026-12-31",
     "mistake": "fix: sentences: 'Pehli cheez: offer ko do second...' has 13 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2027-01-01",
+    "mistake": "fix: sentences: 'LocalSignal mera software hai jo maine...' has 14 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
+   },
+   {
+    "on": "2027-01-01",
+    "mistake": "recap: sentences: 'Har roz ek Excel sheet milti...' has 17 words; split it into short COMPLETE sentences of at most 12 words each (every one with its own verb), never cut a sentence in the middle"
    }
   ]
  },

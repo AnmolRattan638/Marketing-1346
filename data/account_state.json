@@ -1,36 +1,31 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stage": "brand new under 100 followers",
   "followers": 10,
-  "summary": "Instagram at 10 followers with 0 growth in 7 days despite 6 posts; reels lose 75% viewers in first 3 seconds (hook failure). Bio violates rules: niche/region targeting, timeframe claim, free offer outside website posts. Primary goal (DMs) not met: 0 DMs from Instagram.",
-  "guidance": "- Hook: rotate to myth_bust or comparison (question hooks overused, lower yield); avoid curiosity (n=1).\n- Format: carousels beat video (video earns 0% of carousel per reach); use bold-slow-reveal or myth-bust carousel taste.\n- Angle: mistake or myth_bust angles outperform; avoid story.\n- Image: desk-glow or bright-desk styles lead.\n- Service: lead_gen and website outperform; animated_ads middle.\n- Never read like an ad; show developer's real work.\n- Fix bio to remove niche, region, timeframe, and non-website free offer.",
+  "summary": "Reels lose 75% viewers in first 3s across 29 reels. Instagram bio violates rules: targets niches/region, claims 24hr delivery, offers free site check outside website posts.",
+  "guidance": "- Use comparison or myth-bust hooks for reels; pause top3 hooks (weak signal shows contrast outperforms).\n- Lead gen carousels outperform video per reach; favor carousel format.\n- Avoid repeating \"Myth:\" phrasing across consecutive posts; rotate angle types (mistake, how-to).\n- Posts must read as a developer sharing real work, never as an ad.",
   "instructions": {
-    "research": "Find 3 Indian small-business animated ad examples (cafe, gym, D2C) that use only phone photos with simple motion (zoom/pan/text reveal) — no stock footage. Note the first-frame visual hook.",
-    "analysis": "Compare the top 3 performing animated_ads posts (by engagement/reach) for hook style, format, and first-frame composition. Identify what stopped the scroll.",
-    "writer": "Write a carousel post (5 slides) for animated_ads using myth_bust hook: 'Myth: You need video footage for motion ads.' Show how a single phone photo + slow zoom + price tag becomes a scroll-stopping ad. End with 'Pay after approval — DM to discuss.' No demo offer.",
-    "image": "Design 5-slide carousel: slide 1 myth statement bold; slides 2-4 show same photo static → zoom → text overlay (generic product/service); slide 5 pay-after-approval CTA. Use bright-desk style (light bg, code snippet accent).",
-    "video": "Skip reel today; carousel format earns more per reach. If making reel later, use rehook-only structure (1.25x) with visual change at 3s and 6s."
+    "research": "Find 3 common lead-gen pain points freelancers/agencies mention in Indian LinkedIn groups (not niche-specific).",
+    "analysis": "Compare last 5 lead-gen post metrics (reach, engagement) to identify which hook style drove most DMs.",
+    "writer": "Draft a comparison-style carousel post: morning manual Maps search vs. ready-to-pitch sheet, using 'Freelancers' opener, no niche examples.",
+    "image": "Create a 5-slide carousel with desk-glow style: problem slide, signal slide, sheet example (blurred), pay-after-approval note, DM CTA.",
+    "video": "Skip reel today; carousel format earns more per reach for lead gen. If making reel later, use rehook-only structure (1.25x)."
   },
   "manual_tips": [
-    "Update Instagram bio to: 'Websites, AI chatbots, animated ads & lead sheets for small businesses across India. Pay after approval. DM for honest advice.' (Removes niche, region, timeframe, non-website free offer.)",
-    "Comment thoughtfully on 5 posts from Indian small business pages (cafe, gym, salon, D2C, coaching) — ask about their ad creative process, don't pitch.",
-    "Reply to any story mentions or tags within 2 hours; keep replies conversational, not promotional."
+    "Update Instagram bio to: 'Websites, chatbots, animated ads & lead sheets for small businesses across India. Pay after approval. DM for honest advice.' (remove niche, region, timeframe, free offer).",
+    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition (no self-promo).",
+    "Reply to any existing DMs/comments within 2 hours to boost algorithm signals."
   ],
   "weak_signals": [
     {
-      "id": "follower_stall",
-      "platform": "instagram",
-      "detail": "6 posts in 7 days and followers changed by +0"
-    },
-    {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 75% of viewers in the first 3 seconds across 30 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 75% of viewers in the first 3 seconds across 29 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
       "platform": "instagram",
-      "detail": "by service, 'chatbot' earns 37% of what 'lead_gen' earns per person reached"
+      "detail": "by service, 'chatbot' earns 32% of what 'lead_gen' earns per person reached"
     },
     {
       "id": "weak_hook_style",

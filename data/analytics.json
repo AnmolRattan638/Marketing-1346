@@ -2,6 +2,35 @@
   "posts": [
     {
       "platform": "instagram",
+      "id": "17975550585237781",
+      "url": "https://www.instagram.com/reel/DhplJ2AhoMN/",
+      "published_at": "2027-01-01T10:24:56.000Z",
+      "text": "IF YOU SELL TO CAFES, WHERE DO YOU FIND CLIENTS?\n\n→ Maine 21 October ko ek cafe ko WhatsApp kiya. 23 November tak reply nahi aaya, kya aapke saath bhi hua hai?\n",
+      "format": "reel",
+      "source": "zernio",
+      "metrics": {
+        "impressions": 1,
+        "reach": null,
+        "views": 1,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "clicks": 0,
+        "reposts": null,
+        "skip_rate": null,
+        "avg_watch_s": 14.504,
+        "duration_s": 37
+      },
+      "matched": {
+        "date": "2027-01-01",
+        "service": "lead_gen",
+        "hook_style": "pov",
+        "topic": "POV: You think spending 4 hours on Google Maps is 'productive work,' but your actual billable hours for the day are still zero."
+      }
+    },
+    {
+      "platform": "instagram",
       "id": "18381567190244518",
       "url": "https://www.instagram.com/stories/ardesignstech/4063970840996543777",
       "published_at": "2026-12-31T02:11:39.000Z",
@@ -67,7 +96,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 81.8,
-        "avg_watch_s": 4.744,
+        "avg_watch_s": 4.643,
         "duration_s": 32
       },
       "matched": null
@@ -433,9 +462,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 19,
-        "reach": 4,
-        "views": 19,
+        "impressions": 23,
+        "reach": 5,
+        "views": 23,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -491,9 +520,9 @@
       "format": "carousel",
       "source": "zernio",
       "metrics": {
-        "impressions": 19,
+        "impressions": 23,
         "reach": 7,
-        "views": 19,
+        "views": 23,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4486,5 +4515,5 @@
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2027-01-01T06:57:29+00:00"
+  "updated_at": "2027-01-01T19:53:40+00:00"
 }

@@ -4750,9 +4750,9 @@
         }
       },
       "latest": {
-        "impressions": 19,
+        "impressions": 23,
         "reach": 7,
-        "views": 19,
+        "views": 23,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -4847,9 +4847,9 @@
         }
       },
       "latest": {
-        "impressions": 19,
-        "reach": 4,
-        "views": 19,
+        "impressions": 23,
+        "reach": 5,
+        "views": 23,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -5239,6 +5239,21 @@
           "skip_rate": 77.8,
           "avg_watch_s": 5.894,
           "duration_s": 35
+        },
+        "7d": {
+          "age_h": 178.3,
+          "source": "zernio",
+          "impressions": 21,
+          "reach": 16,
+          "views": 21,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "clicks": 0,
+          "skip_rate": 78.9,
+          "avg_watch_s": 5.671,
+          "duration_s": 35
         }
       },
       "latest": {
@@ -5356,5 +5371,5 @@
       }
     }
   },
-  "updated_at": "2026-12-31T19:52:45+00:00"
+  "updated_at": "2027-01-01T19:53:43+00:00"
 }

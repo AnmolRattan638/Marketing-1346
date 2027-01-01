@@ -1,0 +1,792 @@
+{
+  "id": "2027-01-01-837e00",
+  "date": "2027-01-01",
+  "created_at": "2027-01-01T10:15:03+00:00",
+  "status": "pending",
+  "service": "lead_gen",
+  "topic": "POV: You think spending 4 hours on Google Maps is 'productive work,' but your actual billable hours for the day are still zero.",
+  "idea_id": null,
+  "problem_id": "manual-lead-searching-exhaustion",
+  "angle_type": "mistake",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "hook_style",
+    "problem_id": "manual-lead-searching-exhaustion",
+    "angle_type": "mistake",
+    "hook_style": "pov"
+  },
+  "hooks": [
+    {
+      "style": "pov",
+      "text": "If you sell to cafes, where do you find clients?"
+    },
+    {
+      "style": "comparison",
+      "text": "Freelancers: Maps vs. Leads—what's draining your billable time?"
+    },
+    {
+      "style": "value",
+      "text": "Freelancers: Try this: One-click lead list, start pitching at 9am."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "pov",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "More than 2 billion people use Google Maps each month.",
+        "figure": "2 billion",
+        "source": "maplift.app",
+        "title": "Google Maps Marketing: 15 Strategies That Hold Up",
+        "url": "https://www.maplift.app/blog/google-maps-marketing-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Implementing the basic Google Maps marketing steps typically requires 2‑3 hours of work.",
+        "figure": "2‑3 hours",
+        "source": "maplift.app",
+        "title": "Google Maps Marketing: 15 Strategies That Hold Up",
+        "url": "https://www.maplift.app/blog/google-maps-marketing-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Google Maps does not pay users directly for writing reviews, making edits, or contributing as a Local Guide.",
+        "figure": null,
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Part‑time users of location‑based gig apps that rely on Google Maps can earn roughly $50–$200 per month.",
+        "figure": "$50–$200 per month",
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Providing Google Business Profile optimization as a retainer service usually generates $150–$600 per month per client.",
+        "figure": "$150–$600 per month per client",
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "In a study of 15 small businesses, the average time spent on core billable work was 2.7 hours per day, or 27 % of the workday.",
+        "figure": "2.7 hours",
+        "source": "medium.com",
+        "title": "Medium",
+        "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
+        "date": "2026-01-21",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The same study found that employees spent about 3.8 hours per day, or 38 %, answering WhatsApp messages.",
+        "figure": "3.8 hours",
+        "source": "medium.com",
+        "title": "Medium",
+        "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
+        "date": "2026-01-21",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Hubstaff’s analysis of tracked time shows that 49 % of hours are spent on core work while 43 % go to non‑core activities.",
+        "figure": "49 %",
+        "source": "hubstaff.com",
+        "title": "How Companies Track Time: Data from 84M+ Hours (2026)",
+        "url": "https://hubstaff.com/blog/how-companies-track-time-insights/",
+        "date": "2026-03-24",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "POV: You think spending 4 hours on Google Maps is 'productive work,' but your actual billable hours for the day are still zero."
+  },
+  "master_script": {
+    "style": "product-walkthrough",
+    "hook": "If you sell to cafes, where do you find clients?",
+    "hooks": [
+      {
+        "text": "If you sell to cafes, where do you find clients?",
+        "score": 15.6,
+        "formula": ""
+      },
+      {
+        "text": "Cafe owner ne raat 11 baje message padha hi nahi…",
+        "score": 13.4,
+        "formula": ""
+      },
+      {
+        "text": "Shayad aap agree na karo, par har enquiry ek lead nahi hoti…",
+        "score": 11.4,
+        "formula": "disagree"
+      },
+      {
+        "text": "Ye aapko hairan kar sakta hai: leads kahan kho jaati hain…",
+        "score": 11.4,
+        "formula": "surprise"
+      },
+      {
+        "text": "Follow-up ki kami hi wajah hai ki leads thandi pad jaati hain…",
+        "score": 11.3,
+        "formula": "reason"
+      },
+      {
+        "text": "Kya aap roz ghanton local businesses khojne mein bitaate hain…",
+        "score": 9.4,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "If you sell to cafes, where do you find clients?",
+        "screen": "Where are your clients?",
+        "visual": "A freelancer scrolling Google Maps on a phone, looking tired.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "poke",
+        "line": "Maine 21 October ko ek cafe ko WhatsApp kiya. 23 November tak reply nahi aaya, kya aapke saath bhi hua hai?",
+        "screen": "No reply for over a month",
+        "visual": "Blurred WhatsApp chat screenshot showing a delivered message with no reply and dates visible.",
+        "emotion": "empathetic",
+        "steps": [],
+        "facts": [],
+        "example": false,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Kya ho agar aapko har din cafe ki sheet mile? Kaise? Step by step batata hoon.",
+        "screen": "Daily cafe leads sheet?",
+        "visual": "Excel sheet icon appearing on screen.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "fix",
+        "line": "LocalSignal mera software hai jo maine freelancers aur agencies ke liye design kiya hai.",
+        "screen": "LocalSignal for freelancers and agencies",
+        "visual": "Developer speaking, screen recording of software interface.",
+        "emotion": "calm",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "payoff",
+        "line": "Website par jayein, signup karein, aur profession aur client type likhein.",
+        "screen": "Sign up in 3 steps",
+        "visual": "Screen recording: website, signup form, profession field.",
+        "emotion": "calm",
+        "steps": [
+          "Website par jayein.",
+          "Signup karein.",
+          "Profession aur client type likhein."
+        ],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "recap",
+        "line": "Har roz ek Excel sheet milti hai jisme naam, address, phone, website, pitch angle aur links hain.",
+        "screen": "Daily Excel sheet with details",
+        "visual": "Excel sheet rows with business details.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "cta",
+        "line": "Comment LEADS and I'll set you up personally.",
+        "screen": "Comment LEADS",
+        "visual": "Text overlay with keyword.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [],
+        "example": false
+      }
+    ],
+    "cta": "Comment LEADS and I'll set you up personally.",
+    "linkedin_english": "LocalSignal is my software for freelancers and agencies that sell to local businesses. It sends a daily Excel sheet of pre-qualified businesses with names, addresses, phone numbers, websites, and social links. Comment LEADS and I will set you up personally.",
+    "marketing": {
+      "keyword": "LEADS",
+      "gets": "a one-page checklist: how to pick the 20 local businesses worth contacting first and what to say in the first message",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "More than 2 billion people use Google Maps each month.",
+        "figure": "2 billion",
+        "source": "maplift.app",
+        "title": "Google Maps Marketing: 15 Strategies That Hold Up",
+        "url": "https://www.maplift.app/blog/google-maps-marketing-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "Implementing the basic Google Maps marketing steps typically requires 2‑3 hours of work.",
+        "figure": "2‑3 hours",
+        "source": "maplift.app",
+        "title": "Google Maps Marketing: 15 Strategies That Hold Up",
+        "url": "https://www.maplift.app/blog/google-maps-marketing-guide",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "Google Maps does not pay users directly for writing reviews, making edits, or contributing as a Local Guide.",
+        "figure": null,
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Part‑time users of location‑based gig apps that rely on Google Maps can earn roughly $50–$200 per month.",
+        "figure": "$50–$200 per month",
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Providing Google Business Profile optimization as a retainer service usually generates $150–$600 per month per client.",
+        "figure": "$150–$600 per month per client",
+        "source": "alidropship.com",
+        "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+        "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "In a study of 15 small businesses, the average time spent on core billable work was 2.7 hours per day, or 27 % of the workday.",
+        "figure": "2.7 hours",
+        "source": "medium.com",
+        "title": "Medium",
+        "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
+        "date": "2026-01-21",
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "The same study found that employees spent about 3.8 hours per day, or 38 %, answering WhatsApp messages.",
+        "figure": "3.8 hours",
+        "source": "medium.com",
+        "title": "Medium",
+        "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
+        "date": "2026-01-21",
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "Hubstaff’s analysis of tracked time shows that 49 % of hours are spent on core work while 43 % go to non‑core activities.",
+        "figure": "49 %",
+        "source": "hubstaff.com",
+        "title": "How Companies Track Time: Data from 84M+ Hours (2026)",
+        "url": "https://hubstaff.com/blog/how-companies-track-time-insights/",
+        "date": "2026-03-24",
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "POV: You think spending 4 hours on Google Maps is 'productive work,' but your actual billable hours for the day are still zero.",
+    "service": "lead_gen",
+    "keyword": "LEADS",
+    "notes": [
+      "style remark (not blocking): pain: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): fix: too abstract; name a concrete moment or thing (a 11 pm message, an unanswered enquiry, the WhatsApp reply)",
+      "style remark (not blocking): lines are bare statements; use helping words that give the reason or an example (kyunki, isliye, matlab, jaise ki, phir, taaki) so the viewer understands WHY"
+    ]
+  },
+  "script_style": "product-walkthrough",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "restaurant",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "product-walkthrough",
+    "hook_formula": "none",
+    "series": false,
+    "words": 97
+  },
+  "posts": {
+    "instagram": "𝗙𝗥𝗘𝗘𝗟𝗔𝗡𝗖𝗘𝗥𝗦, 𝗠𝗔𝗣𝗦 𝗣𝗘 𝟰 𝗚𝗛𝗔𝗡𝗧𝗘 𝗞𝗛𝗢𝗝𝗡𝗘 𝗦𝗘 𝗕𝗜𝗟𝗟𝗔𝗕𝗟𝗘 𝗚𝗛𝗔𝗡𝗧𝗘 𝗭𝗘𝗥𝗢\n\n→ Manual search se billable ghante zero ho jate hain.\n→ 𝗟𝗼𝗰𝗮𝗹𝗦𝗶𝗴𝗻𝗮𝗹 har roz Google Places se ek ready sheet bhejta hai.\n→ Sheet mein naam, phone, website aur pitch angle hota hai.\n→ Sheet pane ke liye website pe jao, sign‑up karo, apna profession aur client type likho.\n\nComment 𝗟𝗘𝗔𝗗𝗦 aur main DM mein checklist bhejunga: pehle 20 business aur pehla message. 🙂\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+    "linkedin": "",
+    "bluesky": "Freelancers, manual Google Maps searches eat your billable time. LocalSignal gives a daily Excel sheet of local businesses from Google Places with contact details and website checks. Visit the website, sign up, tell your profession & client type. DM LEADS for the checklist. #Freelancers"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi [Name], thanks for messaging. I help freelancers and agencies get a daily list of local businesses to pitch, whatever they sell. For lead gen I don't quote a price here - let's talk in DM/WhatsApp. What kind of clients do you want to reach?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi [Name], thanks for asking. LocalSignal is for any freelancer or agency selling to local businesses - marketing, design, video, SEO, ads, web, software, photography, accounting, consulting, coaching, anything. What service do you offer?"
+    },
+    {
+      "if_they_say": "what's in the sheet?",
+      "reply": "Hi [Name], thanks for messaging. Each row has the business name, address, phone number, website if it has one, a pitch angle, and social page links from Google Places plus website checks. Who are you trying to reach with your service?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with an amber screen showing a city map with a soft‑blue route, next to a white mug, open notebook, and succulent on an oak desk. the laptop occupies the upper two‑thirds, shot from a high eye‑level angle, leaving lower space clear for headline. natural daylight from a left window casts warm highlights, a rim light outlines the laptop edges, soft shadows. oak surface foreground, mug and notebook midground, blurred window background. warm wood and ivory with a soft‑blue accent, calm but frustrated vibe. 85mm lens at f/1.8, shallow depth of field, crisp laptop, creamy bokeh, brushed metal edges, glass reflections, fine dust motes. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2027-01-01.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "problem_id": "manual-lead-searching-exhaustion",
+      "angle_type": "mistake",
+      "style": "bold",
+      "headline": "POV: You think Google Maps searching is work",
+      "highlight": [
+        "is work"
+      ],
+      "sub": "Your billable hours are still at zero.",
+      "chat": [],
+      "cta": "Comment \"LEADS\"",
+      "tag": "FOR FREELANCERS & AGENCIES"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "bright-desk"
+  },
+  "carousel": {
+    "flavor": "script:product-walkthrough",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2027-01-01.jpg",
+      "data/media/2027-01-01-s2.jpg",
+      "data/media/2027-01-01-s3.jpg",
+      "data/media/2027-01-01-s4.jpg",
+      "data/media/2027-01-01-s5.jpg",
+      "data/media/2027-01-01-s6.jpg"
+    ],
+    "alts": [
+      "If you sell to cafes, where do you find clients?",
+      "Slide 2 of 6: Map hunting eats your billable hours. Implementing basic Google Maps steps takes 2‑3 hrs (source: maplift.app). That time disappears before you can bill.",
+      "Slide 3 of 6: No reply even after weeks?. Maine 21 Oct ko ek cafe ko WhatsApp kiya, 23 Nov tak reply nahi aaya. Small businesses spend only 2.7 hrs on billable work (source: medium.com).",
+      "Slide 4 of 6: LocalSignal creates daily lead sheets. Designed for freelancers and agencies, it pulls local businesses from Google Places, checks websites, and adds contact details and pitch angles. You get a ready list without hunting.",
+      "Slide 5 of 6: Spend minutes, not hours, on outreach. Each Excel sheet has name, address, phone, website, review count, and a pitch angle. Hubstaff shows a large part of the day goes to non‑core tasks (source: hubstaff.com).",
+      "Slide 6 of 6: Comment LEADS. and I'll set you up personally with a simple checklist in your DM."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "If you sell to cafes, where do you find clients?",
+        "body": "Finding local prospects manually takes hours you could bill."
+      },
+      {
+        "role": "problem",
+        "headline": "Map hunting eats your billable hours",
+        "body": "Implementing basic Google Maps steps takes 2‑3 hrs (source: maplift.app). That time disappears before you can bill."
+      },
+      {
+        "role": "problem",
+        "headline": "No reply even after weeks?",
+        "body": "Maine 21 Oct ko ek cafe ko WhatsApp kiya, 23 Nov tak reply nahi aaya. Small businesses spend only 2.7 hrs on billable work (source: medium.com)."
+      },
+      {
+        "role": "solution",
+        "headline": "LocalSignal creates daily lead sheets",
+        "body": "Designed for freelancers and agencies, it pulls local businesses from Google Places, checks websites, and adds contact details and pitch angles. You get a ready list without hunting."
+      },
+      {
+        "role": "solution",
+        "headline": "Spend minutes, not hours, on outreach",
+        "body": "Each Excel sheet has name, address, phone, website, review count, and a pitch angle. Hubstaff shows a large part of the day goes to non‑core tasks (source: hubstaff.com)."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment LEADS",
+        "body": "and I'll set you up personally with a simple checklist in your DM."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a pair of hands clutching a chrome magnifying glass over an open spread of matte ivory city map sheets dotted with tiny pins; beside them a matte‑black laptop emits a blue glow from its dark screen. the hands and map fill the upper 55% of the frame, seen from eye‑level view, while the lower 45% fades into a dark area. natural daylight streams from a left window, casting warm shadows, and the laptop’s blue light adds a rim glow to the glass. a wooden desk with grain supports the map and laptop, a cityscape beyond. muted neutrals, blue accent, conveying intensity. 50mm lens at f/1.8, shallow depth of field, chrome magnifier and paper texture in detail, dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "An open palm rests on a matte‑black smartphone glowing blue, fingers tapping an empty chat list; the hand fills the upper 55% of the frame, seen from an eye‑level angle so the device hovers above a calm, darkened lower area for text. Warm daylight pours from a left‑hand window, casting amber light and a rim of cool blue around the phone, creating soft shadows. The scene sits on a wooden desk with a white ceramic mug, an open notebook, a potted succulent, and a paper calendar fanned to November dates, all fading into a wall. Warm neutrals with a blue accent convey persistence. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the phone sharp while the desk grain and dust catch the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "A brushed‑aluminum laptop with a dark interface and a faint soft‑blue glow from its keyboard rests on a light wooden desk, hands hovering over the keys as they type; the laptop occupies the upper 55% of the frame, seen from an eye‑level angle, leaving a calm, blurred lower area for text. Daylight streams from a window on the left, casting shadows, while the laptop’s rim light outlines the hands. Behind, a cityscape fades into haze; hovering above the laptop is a translucent soft‑blue holographic lead sheet dotted with map‑pin icons, suggesting daily leads. The palette blends warm wood, brushed metal, and soft blue accent, evoking relief and efficiency. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the hands and laptop crisp, revealing metal texture. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "A matte‑black laptop with brushed‑metal edges and a glowing screen showing glass reflections rests on a wooden desk; a pair of hands type calmly while a holographic timer with a soft‑blue glow hovers above the keyboard, indicating minutes. Camera slightly above eye level places the laptop and hands in the upper 55% and leaves a dark blur. Daylight streams from a left‑hand window, diffused and casting shadows with a blue rim on the device. In the foreground a white ceramic mug, an open notebook with a pen, and a plant add texture; background shows window view. The palette mixes wood, matte black, and a soft‑blue accent, evoking calm. Shot with an 85 mm lens at f/1.8, shallow depth of field keeps the laptop and hands sharp while dust motes glint. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": "showcase",
+  "linkedin_topic": "localsignal:tool-to-platform",
+  "video": {},
+  "factcheck": {
+    "ok": false,
+    "issues": [
+      "Instagram post mentions 'review count' which is not listed in capabilities.",
+      "Both Instagram and Bluesky posts do not mention visiting the website, signing up, and providing profession and client type as required by lead_gen must_cover rules.",
+      "Both posts lack the step-by-step instruction required for LocalSignal (website, sign‑up, profession, client type)."
+    ],
+    "revised": {
+      "instagram": "**FREELANCERS, MAPS PE 4 GHANTE KHOJNE SE BILLABLE GHANTE ZERO**\n\n→ Manual search se billable ghante zero ho jate hain.\n→ **LocalSignal** har roz Google Places se ek ready sheet bhejta hai.\n→ Sheet mein naam, phone, website aur pitch angle hota hai.\n→ Sheet pane ke liye website pe jao, sign‑up karo, apna profession aur client type likho.\n\nComment **LEADS** aur main DM mein checklist bhejunga: pehle 20 business aur pehla message. 🙂\n\n#FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia",
+      "bluesky": "Freelancers, manual Google Maps searches eat your billable time. LocalSignal gives a daily Excel sheet of local businesses from Google Places with contact details and website checks. Visit the website, sign up, tell your profession & client type. DM LEADS for the checklist. #Freelancers"
+    }
+  },
+  "sources": [
+    {
+      "title": "Google Maps Marketing: 15 Strategies That Hold Up",
+      "url": "https://www.maplift.app/blog/google-maps-marketing-guide",
+      "domain": "maplift.app",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Time Tracking System for Indian SMBs That Reveals Hidden Hours ABikram Mondal",
+      "url": "https://abikrammondal.com/news/time-tracking-system-for-indian-smbs",
+      "domain": "abikrammondal.com",
+      "date": "2026-09-25",
+      "provider": "exa"
+    },
+    {
+      "title": "How To Make Money With Google Maps In 2027: 10 Proven Methods",
+      "url": "https://alidropship.com/how-to-make-money-with-google-maps",
+      "domain": "alidropship.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "The Moment I Stopped Being Busy and Started Being Profitable by TANVEER MUSTAFA Activated Thinker Medium",
+      "url": "https://medium.com/activated-thinker/the-moment-i-stopped-being-busy-and-started-being-profitable-8fcbc49f5fa6",
+      "domain": "medium.com",
+      "date": "2026-04-24",
+      "provider": "exa"
+    },
+    {
+      "title": "How to Make Money with Google Maps? ₹5,000 तक कमाई का तरीका Google Maps Business in Hindi",
+      "url": "https://www.youtube.com/watch?v=4_Gpw6cAD70",
+      "domain": "youtube.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Medium",
+      "url": "https://medium.com/@botsenseseo/the-time-breakdown-visualizationi-tracked-15-small-businesses-in-bhopal-for-6-months-6222e02fedbb",
+      "domain": "medium.com",
+      "date": "2026-01-21",
+      "provider": "exa"
+    },
+    {
+      "title": "How Many Hours in a Work Year: The 2,080-Hour Standard and Why Your Real Number Is Lower",
+      "url": "https://www.yesiknowthat.com/how-many-hours-in-a-work-year-the-2-080-hour-standard-and-why-your-real-number-i-2b3f9a799e4d0bd062bd",
+      "domain": "yesiknowthat.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How Companies Track Time: Data from 84M+ Hours (2026)",
+      "url": "https://hubstaff.com/blog/how-companies-track-time-insights/",
+      "domain": "hubstaff.com",
+      "date": "2026-03-24",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "kept",
+        "ai_before": 5.0,
+        "ai_after": 5.0,
+        "reason": "already reads human to the Critic"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 5,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 368.0,
+        "reach_p50": 751.0,
+        "reach_p90": 1641.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'exclusion', 'severity': 'medium', 'description': 'The post is written primarily in Hindi, which may exclud",
+          "{'category': 'class', 'severity': 'medium', 'description': 'The language suggests that freelancers who rely on manual se",
+          "{'category': 'tone-deafness', 'severity': 'low', 'description': 'The post dismisses manual search methods without acknow"
+        ],
+        "dims": {
+          "humor": 1.0,
+          "curiosity": 4.0,
+          "educational": 5.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 6.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 349,
+            "share": 3,
+            "reply": 6,
+            "like": 2
+          },
+          "engagement_rate": 0.0306,
+          "by_role": {
+            "public": {
+              "n": 11,
+              "avg_sentiment": 0.637,
+              "share_rate": 0.273
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 15,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.6792,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 2.8
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 2.6
+          },
+          {
+            "title": "Make it more 'that's so me'",
+            "lift_pct": 2.5
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 219.0,
+        "reach_p50": 450.0,
+        "reach_p90": 978.0,
+        "risk": "low",
+        "risk_issues": [
+          "{'category': 'disability', 'severity': 'low', 'description': 'The content promotes a daily Excel sheet as the primary de",
+          "{'category': 'class', 'severity': 'low', 'description': 'The message assumes freelancers can afford a paid service and h",
+          "{'category': 'exclusion', 'severity': 'low', 'description': 'The call‑to‑action requires users to “tell your profession "
+        ],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 4.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          },
+          {
+            "title": "Add one concrete detail",
+            "impact": "medium"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 369,
+            "share": 2,
+            "like": 1,
+            "reply": 1,
+            "dislike": 1
+          },
+          "engagement_rate": 0.0134,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.34,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 12,
+          "reach_fraction": 0.019,
+          "r_effective": 0.6,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "comparison",
+          "p_beats_chosen": 0.11,
+          "lift_pct": -1.7,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "value",
+          "p_beats_chosen": 0.13,
+          "lift_pct": -1.0,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Add broad hashtags #FreelanceIndia #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia; sharpen hook to a curiosity gap (e.g., 'Manual Google Maps search eats billable hours — what if qualified leads arrived daily?'); ad",
+      "linkedin: Write a plain-sentence post: hook about lost hours, body describing LOCALSIGNAL sheet generally (local businesses from Google Places with contact details, review counts, website checks, newly opened), DM LEADS CTA, and the same fi",
+      "bluesky: Rewrite hook to avoid generalization (e.g., 'Many freelancers lose billable hours to manual Google Maps searches'); add missing broad hashtags #Freelancers #LeadGeneration #GetClients #SmallBusinessIndia; keep under 260 chars."
+    ],
+    "before": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    },
+    "after": {
+      "instagram": 0.0,
+      "bluesky": 0.0
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "google:gemini-3.8-flash",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8242, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 12.5,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2839, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8396, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5048, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10113, please reduce your message size and try again. Need more tokens? Upgra"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 91.3,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    ]
+  }
+}

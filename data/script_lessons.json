@@ -1366,11 +1366,11 @@
   ]
  },
  "linkedin-numbers": {
-  "count": 1,
+  "count": 2,
   "rule": "Use only numbers that are written in the facts file, and never claim a count of clients or customers.",
   "recent": [
    {
-    "on": "2026-12-10",
+    "on": "2027-01-01",
     "mistake": "linkedin[numbers]: \"many clients\" claims a count of clients or customers that is not in the facts file; remove it"
    }
   ]
@@ -1432,11 +1432,11 @@
   ]
  },
  "linkedin-context": {
-  "count": 1,
+  "count": 2,
   "rule": "Assume the reader has never heard of anything you built: the first time you name it (content system, Lead Finder, LocalSignal, the voice), say in one plain sentence what it is and does, within the first two paragraphs, before the story's point.",
   "recent": [
    {
-    "on": "2026-12-16",
+    "on": "2027-01-01",
     "mistake": "linkedin[context]: the post says \"lead finder\" but never says what it is; a reader who has never heard of it is lost. Within the first two paragraphs add one plain sentence about it, for example: \"A tool that finds local businesses, verifies each lead in sever"
    }
   ]
@@ -1526,20 +1526,20 @@
   ]
  },
  "linkedin-hook": {
-  "count": 6,
+  "count": 9,
   "rule": "The first line must be one curious sentence of 18 words or fewer that starts with a specific true detail, an admission or a real question; never 'Small businesses...' or another generic opener.",
   "recent": [
    {
-    "on": "2026-12-30",
-    "mistake": "linkedin[hook]: the first line is 28 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"You send a website pitch to a shop that already has one. The owner nev...\""
+    "on": "2027-01-01",
+    "mistake": "linkedin[hook]: the first line is 33 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"Your outreach stalls because finding who to contact takes longer than ...\""
    },
    {
-    "on": "2026-12-30",
-    "mistake": "linkedin[hook]: the first line is 29 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"You pitch a website to a shop that already has one. The owner never re...\""
+    "on": "2027-01-01",
+    "mistake": "linkedin[hook]: the first line is 32 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"Your team spends half the morning hunting for business leads instead o...\""
    },
    {
-    "on": "2026-12-30",
-    "mistake": "linkedin[hook]: the first line is 28 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"You pitch a new website to a shop that already has one. The owner glan...\""
+    "on": "2027-01-01",
+    "mistake": "linkedin[hook]: the first line is 27 words; make it one curious sentence of 18 words or fewer (LinkedIn shows only the first lines): \"Every Monday starts with the same chore: searching for new local busin...\""
    }
   ]
  },
@@ -1622,6 +1622,16 @@
    {
     "on": "2026-12-30",
     "mistake": "fix: repeats the rehook beat (same words: action, call, dusri, pehli, reel, teesri); the hook already said that, so this beat must add something NEW: a different fact, the consequence, a number from the proof"
+   }
+  ]
+ },
+ "linkedin-repeat": {
+  "count": 1,
+  "rule": "Never end with the same closing line as a recent post (especially the stock 'If you build things too, I would love to connect'): end with the question, a specific closing thought, or a freshly worded invitation.",
+  "recent": [
+   {
+    "on": "2027-01-01",
+    "mistake": "linkedin[repeat]: the sentence \"localsignal is a platform where someone says what they sell and where \" already appeared in a recent post; say it differently or use another fact"
    }
   ]
  }

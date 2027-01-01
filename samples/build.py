@@ -8,7 +8,6 @@ with the message ready and lets the visitor choose who gets it, so no stranger i
 """
 import json
 import re
-import shutil
 import sys
 import urllib.parse
 import urllib.request
@@ -28,17 +27,16 @@ def main() -> None:
     for page in sorted(SRC.glob("*.html")):
         name = page.stem
         out = DIST / name
-        shutil.rmtree(out / "img", ignore_errors=True) if fetch else None
         out.mkdir(parents=True, exist_ok=True)
 
         def photo(m):
             key, width = m[1], m[2]
             url = f"https://images.unsplash.com/photo-{photos[name][key]}?auto=format&fit=crop&w={width}&q=72"
-            if not fetch:
-                return url
-            (out / "img").mkdir(exist_ok=True)
-            file = out / "img" / f"{key}-{width}.jpg"
+            file = out / "img" / f"{key}-{photos[name][key][:13]}-{width}.jpg"
             if not file.exists():
+                if not fetch:
+                    return url
+                file.parent.mkdir(exist_ok=True)
                 try:
                     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "image/jpeg"})
                     file.write_bytes(urllib.request.urlopen(req, timeout=40).read())
@@ -56,6 +54,9 @@ def main() -> None:
         (out / "index.html").write_text(html)
         if name == "gym":   # the live gym site has always been linked as /gym.html
             (out / "gym.html").write_text(html)
+        for old in (out / "img").glob("*.jpg"):
+            if f"img/{old.name}" not in html:
+                old.unlink()
         print("built", name)
     if failed:
         raise SystemExit("photos that did not download:\n" + "\n".join(failed))

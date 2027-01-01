@@ -17,7 +17,7 @@ h2{font-size:clamp(2.6rem,7vw,5.4rem);letter-spacing:-.035em}
 .dawn .pin{background:#E9A77F}
 .sky{position:absolute;inset:0;background:linear-gradient(#8CC6E4,#E7F3F5);opacity:var(--p,0)}
 .sun{position:absolute;left:62%;top:calc(66% - var(--p,0) * 50%);width:clamp(90px,14vw,180px);aspect-ratio:1;border-radius:99px;background:#FFE3A3;box-shadow:0 0 90px 40px rgb(255 214 140/.65)}
-.ridge{position:absolute;left:-2%;width:104%;bottom:0;height:62%;transform:translateY(calc((1 - var(--p,0)) * var(--d) * 1px))}
+.ridge{position:absolute;left:-2%;width:104%;max-width:none;bottom:0;height:62%;transform:translateY(calc((1 - var(--p,0)) * var(--d) * 1px))}
 .dawn .copy{position:absolute;inset:14svh 22px auto;text-align:center;color:#16283A;z-index:2}
 .dawn h1{font-size:clamp(3rem,10vw,8rem);letter-spacing:-.045em;line-height:.95}
 .dawn .copy p{font-size:1.15rem;max-width:34ch;margin:20px auto 26px;font-weight:700}
@@ -62,9 +62,9 @@ footer{background:var(--deodar);color:var(--snow)}
 <section class="scene dawn" data-scene>
   <div class="pin">
     <div class="sky"></div><div class="sun"></div>
-    <svg class="ridge" style="--d:60" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500V260L130 150 230 230 380 60 520 210 640 130 790 250 930 90 1060 220 1200 140V500Z" fill="#7C97AC"/><path d="M380 60l48 54-30-10-20 22-18-24-28 14zM930 90l44 44-28-8-18 20-18-22-22 10z" fill="#FAFBF8"/></svg>
-    <svg class="ridge" style="--d:170" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500V330L170 240 330 330 500 220 690 350 860 260 1040 340 1200 270V500Z" fill="#46684F"/></svg>
-    <svg class="ridge" style="--d:300" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500V410C150 350 250 370 380 400S620 430 760 390 1040 350 1200 400V500Z" fill="#1E3A2C"/><g fill="#12271D"><path d="M110 395l26-80 26 80zM150 400l20-60 20 60zM1000 385l30-95 30 95zM1052 390l20-62 20 62z"/></g><path d="M560 420v-46l44-32 44 32v46z" fill="#F4E6D2"/><path d="M548 378l56-42 56 42z" fill="#B8571F"/><rect x="592" y="388" width="24" height="32" fill="#FFC45C"/></svg>
+    <svg class="ridge" style="--d:60" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 500V260L130 150 230 230 380 60 520 210 640 130 790 250 930 90 1060 220 1200 140V500Z" fill="#7C97AC"/><path d="M380 60l48 54-30-10-20 22-18-24-28 14zM930 90l44 44-28-8-18 20-18-22-22 10z" fill="#FAFBF8"/></svg>
+    <svg class="ridge" style="--d:170" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 500V330L170 240 330 330 500 220 690 350 860 260 1040 340 1200 270V500Z" fill="#46684F"/></svg>
+    <svg class="ridge" style="--d:300" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 500V410C150 350 250 370 380 400S620 430 760 390 1040 350 1200 400V500Z" fill="#1E3A2C"/><g fill="#12271D"><path d="M110 395l26-80 26 80zM150 400l20-60 20 60zM1000 385l30-95 30 95zM1052 390l20-62 20 62z"/></g><path d="M560 420v-46l44-32 44 32v46z" fill="#F4E6D2"/><path d="M548 378l56-42 56 42z" fill="#B8571F"/><rect x="592" y="388" width="24" height="32" fill="#FFC45C"/></svg>
     <div class="copy"><h1>Wake up to the mountains</h1><p>A family homestay in the hills above Dehradun. Your room, our kitchen, no agent in between.</p><a class="btn" href="#rooms">Book your stay</a></div>
   </div>
 </section>

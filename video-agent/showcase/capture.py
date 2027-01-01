@@ -19,8 +19,8 @@ SITES = {   # url, the heading that starts the price list, the heading that star
     "resort": ("https://luxuryresort-anmolrattan.netlify.app/", "Choose Your Retreat", "Contact Us"),
 }
 SHOTS = Path(__file__).resolve().parent / "shots"
-PHONE = dict(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
-DESK = dict(viewport={"width": 1280, "height": 800}, device_scale_factor=1.5)
+PHONE = dict(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True, reduced_motion="reduce")
+DESK = dict(viewport={"width": 1280, "height": 800}, device_scale_factor=1.5, reduced_motion="reduce")
 STRIP = {"list": 1700, "contact": 1100}          # CSS pixels photographed from that heading down; the reel scrolls inside them
 REVEAL = "[data-aos],.reveal,.fade-in,.fade-up,.animate-on-scroll{opacity:1!important;transform:none!important;visibility:visible!important}html{scroll-behavior:auto!important}"
 TOP = """t => { const e = [...document.querySelectorAll('h1,h2,h3')].find(h => h.innerText.trim().replace(/\\s+/g, ' ').toLowerCase() === t.toLowerCase());

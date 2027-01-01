@@ -1,6 +1,6 @@
 """Make (and optionally post) one showcase reel: real pictures of a live sample site, moved by a fixed, hand-built layout, with a Sarvam voice.
 
-    python -m showcase.make                      # render, sent to Telegram, nothing posted (voice on Mon-Wed, off from Thu)
+    python -m showcase.make                      # render, sent to Telegram, nothing posted (with voice, except every second Thursday)
     python -m showcase.make --post               # also posted to the connected channels (agent/reel_post.py)
     python -m showcase.make --voice off --concept gym --stills 1,9  # offline design check
 """

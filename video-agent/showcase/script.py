@@ -49,8 +49,8 @@ def pick(day) -> str:
 
 
 def voiced(day) -> bool:
-    """A running test: voice early in the week, motion graphics only from Thursday. The weekly report compares the two."""
-    return day.weekday() < 3
+    """Voice comes first. Only every second Thursday (even ISO weeks) runs motion graphics only, as a small test the weekly report compares."""
+    return not (day.weekday() == 3 and day.isocalendar()[1] % 2 == 0)
 
 
 def timeline(beats: list[dict], samples: list[int]) -> tuple[list[float], float]:

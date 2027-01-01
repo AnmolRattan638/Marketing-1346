@@ -40,7 +40,9 @@ def test_a_long_line_stretches_its_beat():
 
 def test_rotation_and_voice():
     tue, thu = dt.date(2027, 1, 5), dt.date(2027, 1, 7)
-    assert script.voiced(tue) and not script.voiced(thu)
+    assert script.voiced(tue) and script.voiced(thu) and not script.voiced(thu + dt.timedelta(weeks=1))
+    days = [tue + dt.timedelta(weeks=w, days=d) for w in range(8) for d in (0, 2)]          # Tuesdays and Thursdays
+    assert sum(not script.voiced(d) for d in days) == len(days) // 4                          # voice comes first
     for offset in (0, 2):
         assert {script.pick(tue + dt.timedelta(days=offset, weeks=w)) for w in range(3)} == set(script.ORDER)
 

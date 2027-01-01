@@ -1,7 +1,7 @@
 """Opens every built sample in a phone and a desktop browser: saves screenshots at several scroll depths and lists faults."""
 import sys
 from pathlib import Path
-from PIL import Image, ImageDraw
+from PIL import Image
 from playwright.sync_api import sync_playwright
 
 DIST = Path(__file__).resolve().parent.parent / "dist"

@@ -1,5 +1,5 @@
 """Downloads candidate Unsplash photos and builds one labelled contact sheet per business, so they can be looked at before use."""
-import io, json, sys, urllib.request
+import io, sys, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageOps
 

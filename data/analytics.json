@@ -33,17 +33,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 28,
+        "impressions": 30,
         "reach": 22,
-        "views": 28,
+        "views": 30,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 2,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 68,
-        "avg_watch_s": 3.585,
+        "skip_rate": 69.2,
+        "avg_watch_s": 3.527,
         "duration_s": 12
       },
       "matched": null
@@ -3590,35 +3590,6 @@
       }
     },
     {
-      "platform": "instagram",
-      "id": "18118418069470173",
-      "url": "https://www.instagram.com/p/DfMcgZQgkzm/",
-      "published_at": "2026-11-01T09:48:08.000Z",
-      "text": "𝗦𝗘𝗔𝗥𝗖𝗛𝗜𝗡𝗚 𝗖𝗢𝗡𝗧𝗔𝗖𝗧𝗦 𝗜𝗦 𝗡𝗢𝗧 𝗕𝗜𝗟𝗟𝗔𝗕𝗟𝗘 𝗖𝗟𝗜𝗘𝗡𝗧 𝗪𝗢𝗥𝗞.\n\n→ Freelancers, agencies: manual hunting par 𝗕𝗜𝗟𝗟𝗔𝗕𝗟𝗘 time waste mat karo.\n→ Sheet data: business name, direct p",
-      "format": "carousel",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 27,
-        "reach": 6,
-        "views": 27,
-        "likes": 2,
-        "comments": 1,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-11-01",
-        "service": "lead_gen",
-        "hook_style": "comparison",
-        "topic": "The mistake of treating lead sourcing as part of your billable day."
-      }
-    },
-    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3mz5wvzd5n32g",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3mz5wvzd5n32g",
@@ -3828,7 +3799,7 @@
       "username": "ardesignstech"
     },
     "linkedin": {
-      "followers": 113,
+      "followers": 115,
       "username": "Anmol Rattan"
     },
     "bluesky": {
@@ -4503,9 +4474,17 @@
         "linkedin": 113,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2027-01-01",
+      "followers": {
+        "instagram": 10,
+        "linkedin": 115,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2026-12-31T19:52:42+00:00"
+  "updated_at": "2027-01-01T06:57:29+00:00"
 }

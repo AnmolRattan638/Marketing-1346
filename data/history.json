@@ -509,5 +509,12 @@
     "topic": "Myth: You have to manually ask for a customer's name and number to keep the conversation 'personal'.",
     "hook_style": "myth",
     "status": "rejected"
+  },
+  {
+    "date": "2027-01-01",
+    "service": "lead_gen",
+    "topic": "POV: You think spending 4 hours on Google Maps is 'productive work,' but your actual billable hours for the day are still zero.",
+    "hook_style": "pov",
+    "status": "published"
   }
 ]

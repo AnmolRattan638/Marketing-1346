@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PrinceRest Heaven Homestay (sample)</title>
+<meta name="description" content="A sample homestay website: rooms, home-cooked meals and direct booking on WhatsApp with no commission.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<style>{{css}}
+:root{--deodar:#1E3A2C;--snow:#FAFBF8;--apricot:#E88C52;--slate:#2F4A5A;--sky:#BFE0EF;--accent:var(--apricot);--accent-ink:#23130A;--bar-bg:#1E3A2C;--bar-ink:#FAFBF8;--rule:rgb(30 58 44/.2)}
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:var(--snow);color:var(--deodar)}
+h1,h2,h3,.brand,.rate{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800}
+h2{font-size:clamp(2.6rem,7vw,5.4rem);letter-spacing:-.035em}
+.brand{font-size:1.35rem}
+.dawn{height:300vh}
+.dawn .pin{background:#E9A77F}
+.sky{position:absolute;inset:0;background:linear-gradient(#8CC6E4,#E7F3F5);opacity:var(--p,0)}
+.sun{position:absolute;left:62%;top:calc(66% - var(--p,0) * 50%);width:clamp(90px,14vw,180px);aspect-ratio:1;border-radius:99px;background:#FFE3A3;box-shadow:0 0 90px 40px rgb(255 214 140/.65)}
+.ridge{position:absolute;left:-2%;width:104%;bottom:0;height:62%;transform:translateY(calc((1 - var(--p,0)) * var(--d) * 1px))}
+.dawn .copy{position:absolute;inset:14svh 22px auto;text-align:center;color:#16283A;z-index:2}
+.dawn h1{font-size:clamp(3rem,10vw,8rem);letter-spacing:-.045em;line-height:.95}
+.dawn .copy p{font-size:1.15rem;max-width:34ch;margin:20px auto 26px;font-weight:700}
+.rooms h2{max-width:12ch;margin-bottom:50px}
+.stay{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center;margin-bottom:clamp(50px,9vw,110px)}
+.stay figure{grid-column:1/8;aspect-ratio:3/2;overflow:hidden;border-radius:22px}
+.stay img{width:100%;height:100%;object-fit:cover}
+.stay>div{grid-column:9/13}
+.stay:nth-of-type(even) figure{grid-column:6/13;order:2}.stay:nth-of-type(even)>div{grid-column:1/5;grid-row:1}
+.stay h3{font-size:2.2rem}.rate{font-size:1.7rem;color:#B8571F;margin:8px 0}.stay p{margin-bottom:20px}
+@media(max-width:820px){.stay figure,.stay:nth-of-type(even) figure{grid-column:1/13;grid-row:auto;order:0}.stay>div,.stay:nth-of-type(even)>div{grid-column:1/13;grid-row:auto}}
+.food{background:var(--deodar);color:var(--snow)}
+.food .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.food figure{aspect-ratio:1;border-radius:999px;overflow:hidden}
+.food img{width:100%;height:100%;object-fit:cover;transform:rotate(calc(var(--p,0) * 90deg)) scale(1.06)}
+.food ul{list-style:none;margin-top:28px}.food li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid rgb(250 251 248/.2)}
+@media(max-width:820px){.food .wrap{grid-template-columns:1fr}}
+.view{height:min(80svh,700px);overflow:hidden;position:relative}
+.view img{position:absolute;width:100%;height:135%;object-fit:cover;top:calc(var(--p,0) * -35%)}
+.way ol{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:46px}
+.way li{counter-increment:s;border-top:4px solid var(--apricot);padding-top:20px}
+.way li::before{content:counter(s);font:800 3rem/1 'Bricolage Grotesque',sans-serif}
+.way h3{font-size:1.5rem;margin:10px 0 6px}
+@media(max-width:760px){.way ol{grid-template-columns:1fr}}
+.contact{background:var(--sky)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;--field:#fff}
+.contact p{margin:20px 0 28px;max-width:38ch;font-size:1.1rem}
+.contact form .btn{background:var(--deodar);color:var(--snow)}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+footer{background:var(--deodar);color:var(--snow)}
+@media(prefers-reduced-motion:reduce){.dawn .pin{height:100vh;overflow:hidden;position:relative}}
+</style>
+</head>
+<body>
+<div class="progress"></div>
+<header class="bar">
+  <a class="brand" href="#top">PrinceRest Heaven</a>
+  <ul><li><a href="#rooms">Rooms</a></li><li><a href="#food">Meals</a></li><li><a href="#way">Getting here</a></li><li><a href="#contact">Contact</a></li></ul>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+<main id="top">
+<section class="scene dawn" data-scene>
+  <div class="pin">
+    <div class="sky"></div><div class="sun"></div>
+    <svg class="ridge" style="--d:60" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500V260L130 150 230 230 380 60 520 210 640 130 790 250 930 90 1060 220 1200 140V500Z" fill="#7C97AC"/><path d="M380 60l48 54-30-10-20 22-18-24-28 14zM930 90l44 44-28-8-18 20-18-22-22 10z" fill="#FAFBF8"/></svg>
+    <svg class="ridge" style="--d:170" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500V330L170 240 330 330 500 220 690 350 860 260 1040 340 1200 270V500Z" fill="#46684F"/></svg>
+    <svg class="ridge" style="--d:300" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500V410C150 350 250 370 380 400S620 430 760 390 1040 350 1200 400V500Z" fill="#1E3A2C"/><g fill="#12271D"><path d="M110 395l26-80 26 80zM150 400l20-60 20 60zM1000 385l30-95 30 95zM1052 390l20-62 20 62z"/></g><path d="M560 420v-46l44-32 44 32v46z" fill="#F4E6D2"/><path d="M548 378l56-42 56 42z" fill="#B8571F"/><rect x="592" y="388" width="24" height="32" fill="#FFC45C"/></svg>
+    <div class="copy"><h1>Wake up to the mountains</h1><p>A family homestay in the hills above Dehradun. Your room, our kitchen, no agent in between.</p><a class="btn" href="#rooms">Book your stay</a></div>
+  </div>
+</section>
+
+<section class="band rooms" id="rooms">
+  <div class="wrap">
+    <h2 data-split>Stay with our family</h2>
+    <article class="stay"><figure data-wipe><img loading="lazy" src="{{img:h1:1100}}" alt="Mountain room"></figure><div><h3>Mountain room</h3><p class="rate">₹1,800 a night</p><p>A double bed, a warm quilt and a window that faces the ridge.</p><a class="btn" href="{{wa:Hi, is the Mountain room free at PrinceRest Heaven?}}">Ask for dates</a></div></article>
+    <article class="stay"><figure data-wipe><img loading="lazy" src="{{img:h2:1100}}" alt="Family room"></figure><div><h3>Family room</h3><p class="rate">₹3,000 a night</p><p>Sleeps four, with an attached bathroom and hot water all day.</p><a class="btn" href="{{wa:Hi, is the Family room free at PrinceRest Heaven?}}">Ask for dates</a></div></article>
+    <article class="stay"><figure data-wipe><img loading="lazy" src="{{img:h3:1100}}" alt="The whole house"></figure><div><h3>The whole house</h3><p class="rate">₹6,500 a night</p><p>Three rooms, the veranda and the fire pit, all yours.</p><a class="btn" href="{{wa:Hi, I want the whole house at PrinceRest Heaven}}">Ask for dates</a></div></article>
+  </div>
+</section>
+
+<section class="band food" id="food">
+  <div class="wrap">
+    <div><h2>Food from our own kitchen</h2><ul><li><strong>Breakfast</strong><span>Parathas, curd and tea</span></li><li><strong>Lunch</strong><span>Rajma, rice and salad</span></li><li><strong>Dinner</strong><span>Pahadi dal, sabzi and rotis</span></li></ul></div>
+    <figure data-view><img loading="lazy" src="{{img:meal:900}}" alt="Home-cooked curry"></figure>
+  </div>
+</section>
+
+<div class="view" data-view><img loading="lazy" src="{{img:view:1800}}" alt="Snow on a Himalayan ridge"></div>
+
+<section class="band way" id="way">
+  <div class="wrap">
+    <h2 data-split>Getting here is easy</h2>
+    <ol>
+      <li><h3>Message us</h3><p>Tell us your dates and how many of you are coming.</p></li>
+      <li><h3>Get the map pin</h3><p>We share the exact location and the last turn to watch for.</p></li>
+      <li><h3>Park and walk in</h3><p>Tea is usually ready before your bags are out.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div><h2>Contact us</h2><p>Book directly with the family. No booking site, no commission. Mussoorie road, Uttarakhand (sample address).</p><a class="btn" href="{{wa:Hi, I want to ask about a stay at PrinceRest Heaven}}">Chat on WhatsApp</a></div>
+    <form data-wa="Stay request for PrinceRest Heaven">
+      <label>Your name<input name="Name" autocomplete="name" required></label>
+      <div class="two"><label>Check in<input name="Check in" type="date" required></label><label>Check out<input name="Check out" type="date" required></label></div>
+      <label>Room<select name="Room"><option>Mountain room</option><option>Family room</option><option>The whole house</option></select></label>
+      <button class="btn">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><strong class="brand">PrinceRest Heaven</strong><p class="note">This is a sample website by AR Designs. The homestay, its address and its rates are made up to show what yours could look like.</p></div></footer>
+<a class="made" href="https://anmolrattan.netlify.app/">Sample website by AR Designs</a>
+<script>{{js}}</script>
+</body>
+</html>

@@ -32,7 +32,18 @@ def second_reel(brand: dict) -> bool:
     return _ig(brand).get("second_reel", True) is not False
 
 
+STORIES = config.ROOT / "video-agent" / "showcase" / "stories.json"
+
+
+def planned_story(day: dt.date | None = None) -> str:
+    """The hand-written showcase story booked for this date ('' = none). A booked day belongs to it: no other reel is made."""
+    wanted = (day or dt.date.today()).isoformat()
+    return next((n for n, s in config.load_json(STORIES, {}).items() if s.get("date") == wanted), "")
+
+
 def reel_day(brand: dict, day: dt.date | None = None) -> bool:
+    if planned_story(day):
+        return False
     days = _ig(brand).get("reel_weekdays")
     return True if not days else (day or dt.date.today()).weekday() in days
 
@@ -50,4 +61,6 @@ if __name__ == "__main__":
     if cmd == "reel-workflow":
         print(reel_workflow(config.services()))
         raise SystemExit(0)
+    if cmd == "story-today":
+        raise SystemExit(0 if planned_story() else 1)
     raise SystemExit(0 if cmd == "reel-today" and reel_day(config.services()) else 1)

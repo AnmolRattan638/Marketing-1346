@@ -1,0 +1,32 @@
+{
+ "cow": {"date": "2027-01-02", "concept": "cafe", "bubbles": ["Menu bhejo", "Price kya hai?", "Aaj open ho?", "Photo saaf nahi hai"],
+  "caption": ["Is gaay ko bhi menu chahiye 🐄", "Roz wahi sawaal: menu bhejo, price kya hai? Ek link bhejo jisme sab ho.", "#cafe"],
+  "beats": [
+   {"id": "hook", "head": "Is *gaay* ko | bhi menu chahiye", "say": "इस गाय को भी menu चाहिए।", "pal": "Menu milega?", "min": 2.6},
+   {"id": "pain", "head": "Aur aap din bhar | *photo* bhej rahe ho", "say": "और आप दिन भर menu की photo भेजते रहते हो।", "pal": "Bhejo na.", "min": 3.4},
+   {"id": "first", "head": "Ab bas | *ek link* bhejo", "say": "अब बस एक link भेजो।", "pal": "Ooh.", "min": 2.6},
+   {"id": "list", "head": "Poora menu, | *daam ke saath*", "say": "पूरा menu, दाम के साथ।", "pal": "Yeh wala!", "min": 4.0},
+   {"id": "contact", "head": "Order seedha | *WhatsApp* pe", "say": "और order सीधा WhatsApp पर।", "pal": "Done!", "min": 3.2},
+   {"id": "cta", "head": "Gaay ka ho gaya. | Aap? Likho *SITE*", "say": "गाय का तो हो गया। आप भी SITE लिखिए।", "pal": "Moo.", "min": 3.4}
+  ]},
+ "samosa": {"date": "2027-01-03", "concept": "gym", "bubbles": ["Bhaiya fees?", "Timing kya hai?", "Monthly kitna?", "Trial milega?"],
+  "caption": ["Ye samosa gym join karne aaya hai 🏋️", "Har naya banda pehle fees poochta hai. Plans aur daam pehle se likh do.", "#gym"],
+  "beats": [
+   {"id": "hook", "head": "Ye *samosa* | gym join karega", "say": "ये samosa gym join करने आया है।", "pal": "Bhaiya, fees?", "min": 2.6},
+   {"id": "pain", "head": "Sabka pehla sawaal: | *fees kya hai?*", "say": "और सबका पहला सवाल वही, fees क्या है?", "pal": "Batao na.", "min": 3.4},
+   {"id": "first", "head": "Jawab pehle se | *website pe*", "say": "जवाब पहले से website पर रखो।", "pal": "Ooh.", "min": 2.6},
+   {"id": "list", "head": "Har plan, | *daam ke saath*", "say": "हर plan, दाम के साथ।", "pal": "Pro wala!", "min": 4.0},
+   {"id": "contact", "head": "Serious banda seedha | *WhatsApp* karega", "say": "जो serious है, वो सीधा WhatsApp करेगा।", "pal": "Main?", "min": 3.2},
+   {"id": "cta", "head": "Samosa serious nahi. | Aap ho? Likho *SITE*", "say": "Samosa तो serious नहीं है। आप हो? तो SITE लिखिए।", "pal": "Kal se pakka.", "min": 3.6}
+  ]},
+ "monkey": {"date": "2027-01-04", "concept": "resort", "bubbles": ["Room milega?", "Rate kya hai?", "Photos bhejo", "Hello??"],
+  "caption": ["Is bandar ko room chahiye 🐒", "Guest raat ko poochta hai, aap so rahe hote ho. Rooms aur rate website pe rakho.", "#resort"],
+  "beats": [
+   {"id": "hook", "head": "Is *bandar* ko | room chahiye", "say": "इस बंदर को room चाहिए।", "pal": "Balcony wala!", "min": 2.6},
+   {"id": "pain", "head": "Raat 11 baje guest | pooch raha hai. *Aap?*", "say": "रात ग्यारह बजे guest पूछ रहा है, और आप सो रहे हो।", "pal": "Hello??", "min": 3.6},
+   {"id": "first", "head": "Aapki website | *jaag rahi hai*", "say": "पर आपकी website जाग रही है।", "pal": "Ooh.", "min": 2.6},
+   {"id": "list", "head": "Har room, | *rate ke saath*", "say": "हर room, rate के साथ।", "pal": "Deluxe!", "min": 4.0},
+   {"id": "contact", "head": "Pasand aaya? | Seedha *WhatsApp*", "say": "पसंद आया तो सीधा WhatsApp।", "pal": "Typing...", "min": 3.2},
+   {"id": "cta", "head": "Bandar ko mana kiya. | Aap? Likho *SITE*", "say": "बंदर को तो मना कर दिया। आप SITE लिखिए।", "pal": "Rude.", "min": 3.4}
+  ]}
+}

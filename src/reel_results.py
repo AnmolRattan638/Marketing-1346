@@ -5,12 +5,12 @@ import statistics
 
 from . import config
 
-MARK, NO_VOICE = "Sample website by AR Designs", "(no voice)"      # written by video-agent/showcase/script.py
+MARK, NO_VOICE, FUNNY = "Sample website by AR Designs", "(no voice)", "(funny)"      # written by video-agent/showcase/script.py
 NEEDED = 4            # fewer reels than this in a group is noise, so no verdict is given
 
 
 def groups(posts, now, days=60, settle_hours=48):
-    out = {"Older reels": [], "New design, with voice": [], "New design, no voice": []}
+    out = {"Older reels": [], "New design, with voice": [], "New design, no voice": [], "New design, funny story": []}
     for p in posts:
         text = p.get("text") or ""
         new = MARK in text
@@ -22,7 +22,8 @@ def groups(posts, now, days=60, settle_hours=48):
             continue
         if not dt.timedelta(hours=settle_hours) <= age <= dt.timedelta(days=days):
             continue          # a reel is still collecting views in its first two days
-        name = "Older reels" if not new else "New design, no voice" if NO_VOICE in text else "New design, with voice"
+        name = ("Older reels" if not new else "New design, funny story" if FUNNY in text else
+                "New design, no voice" if NO_VOICE in text else "New design, with voice")
         out[name].append(p.get("metrics") or {})
     return out
 

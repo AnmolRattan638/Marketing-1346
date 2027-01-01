@@ -17,6 +17,7 @@ def beats(c: dict) -> list[dict]:
 
 MARK = "Sample website by AR Designs"      # second line of every caption: analytics keeps only the first 160 characters, and the results report finds these reels by it
 NO_VOICE = "(no voice)"
+FUNNY = "(funny)"          # a story with the one illogical character
 RATE = 44100
 
 
@@ -25,6 +26,19 @@ def post_caption(c: dict, voiced: bool = True) -> str:
     return (f"Make your {k} website look like this 👇\n{MARK}{'' if voiced else ' ' + NO_VOICE}, not a client project.\n\n"
             f"• A clear first screen\n• {c['list_word']} with prices\n• One tap to WhatsApp\n• Works on phone and laptop\n\n"
             f"Apne {k} ke liye aisi website chahiye? Comment SITE.\n\n#websitedesign #{k} #smallbusiness #dehradun #webdesign")
+
+
+def story_caption(story: dict, c: dict) -> str:
+    title, body, tag = story["caption"]
+    return (f"{title}\n{MARK} {FUNNY}, not a client project.\n\n{body}\n\nApne {c['kind']} ke liye chahiye? Comment SITE.\n\n"
+            f"#websitedesign {tag} #smallbusiness #dehradun #webdesign")
+
+
+def planned(now: dt.datetime, plan: dict) -> str:
+    """The story to post now: today's, and only between 10:00 and 23:00 IST, so a very late start never posts the next day's reel at midnight."""
+    if not 10 <= now.hour < 23:
+        return ""
+    return next((n for n, s in plan.items() if s["date"] == now.date().isoformat()), "")
 
 
 def pick(day) -> str:

@@ -112,6 +112,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REEL2_WITH_REEL1: ${{ vars.REEL2_WITH_REEL1 }}      # set the repository variable to 0 to start reel 2 only from its own timer
         run: |
+          if python -m src.channels story-today; then gh workflow run showcase-reel.yml -R "$GITHUB_REPOSITORY" -f scheduled=true; exit 0; fi
           python -m src.channels reel-today || { echo "rest day: no reel"; exit 0; }     # days with no master script used to slip past the reel-day cap here
           wf=$(python -m src.channels reel-workflow)
           if [ "$wf" = showcase-reel.yml ]; then gh workflow run "$wf" -R "$GITHUB_REPOSITORY" -f post=true; exit 0; fi

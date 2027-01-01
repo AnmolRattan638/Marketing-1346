@@ -70,6 +70,14 @@ def soundtrack(beats, starts, total, lines, path: Path) -> None:
     at = dict(zip((b["id"] for b in beats), starts))
     for k in (at["first"] + 1.4, at["contact"] + 1.8, at["cta"] + 2.3):
         add(k, click, .3)
+    if "pain" in at:                                   # a story: a boing when the character turns up, a pop for each message
+        b = np.arange(int(.3 * RATE)) / RATE
+        boing = np.sin(2 * np.pi * (220 * b + 70 * np.sin(2 * np.pi * 7 * b) / 7 + 500 * b * b)) * np.exp(-b * 9)
+        pop = np.sin(2 * np.pi * (620 * c + 1900 * c * c)) * np.exp(-c * 55)
+        for k in (.05, at["cta"] + .1):
+            add(k, boing, .22)
+        for n in range(4):
+            add(at["pain"] + .15 + n * .5, pop, .25)
     for line, s in zip(lines, starts):
         add(s + .08, line)
     with wave.open(str(path), "wb") as w:
@@ -106,14 +114,21 @@ def render(concept: dict, beats, starts, total, out: Path, audio: Path | None = 
         browser.close()
 
 
-def post(cfg: dict, video: Path, concept: dict, key_name: str, voiced: bool) -> dict | None:
+def post(cfg: dict, video: Path, concept: dict, key_name: str, voiced: bool, caption: str, hook: str) -> dict | None:
     s, key = reel_post.settings(cfg), os.getenv("ZERNIO_API_KEY")
     if not s or not key:
         return None
     import requests
-    hook = f"Make your {concept['kind']} website look like this"
-    return reel_post.post_all(requests, key, video, script.post_caption(concept, voiced), hook, "Comment SITE to get yours.", s["platforms"],
-                              f"{today().isoformat()}|showcase|{key_name}", dry=os.getenv("REEL_POST") == "dry", ai_label=s["ai_label"] and voiced)
+    return reel_post.post_all(requests, key, video, caption, hook, "Comment SITE to get yours.", s["platforms"],
+                              run_key(key_name), dry=os.getenv("REEL_POST") == "dry", ai_label=s["ai_label"] and voiced)
+
+
+def run_key(name: str) -> str:
+    return f"{today().isoformat()}|showcase|{name}"
+
+
+def stories() -> dict:
+    return json.loads((HERE / "stories.json").read_text(encoding="utf-8"))
 
 
 def today() -> dt.date:
@@ -125,15 +140,28 @@ def main() -> None:
     a.add_argument("--concept", default="", choices=["", *script.ORDER])
     a.add_argument("--voice", default="auto", choices=["auto", "on", "off"])
     a.add_argument("--post", action="store_true")
+    a.add_argument("--story", default="", help="a name from stories.json")
+    a.add_argument("--scheduled", action="store_true", help="post today's planned story, or do nothing")
     a.add_argument("--stills", default="")
     args = a.parse_args()
+    if args.scheduled:
+        args.story = script.planned(dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30), stories())
+        if not args.story or reel_post.already(reel_post.STATE, run_key(args.story)):
+            log("showcase: nothing to post now")
+            return
+        args.post = True
     OUT.mkdir(parents=True, exist_ok=True)
     cfg = load_config()
     concepts = json.loads((HERE / "concepts.json").read_text(encoding="utf-8"))
-    name = args.concept or script.pick(today())
-    voiced = script.voiced(today()) if args.voice == "auto" else args.voice == "on"
-    c = concepts[name]
-    beats = script.beats(c)
+    story = stories()[args.story] if args.story else None
+    name = args.story or args.concept or script.pick(today())
+    voiced = (story is not None or script.voiced(today())) if args.voice == "auto" else args.voice == "on"
+    c = concepts[story["concept"] if story else name]
+    if story:
+        c = {**c, "story": {"name": name, "bubbles": story["bubbles"]}}
+    beats = story["beats"] if story else script.beats(c)
+    caption = script.story_caption(story, c) if story else script.post_caption(c, voiced)
+    hook = story["caption"][0] if story else f"Make your {c['kind']} website look like this"
     lines = voice(beats, cfg, silent=not voiced)
     starts, total = script.timeline(beats, [len(x) for x in lines])
     log(f"showcase: {name}, {'voice' if voiced else 'no voice'}, {total:.1f}s, beats at {starts}")
@@ -144,14 +172,14 @@ def main() -> None:
     soundtrack(beats, starts, total, lines, OUT / "sound.wav")
     render(c, beats, starts, total, video, audio=OUT / "sound.wav")
     finish.normalize(video)
-    result = post(cfg, video, c, name, voiced) if args.post else None
+    result = post(cfg, video, c, name, voiced, caption, hook) if args.post else None
     report = "\n".join(f"- {p}: {v}" for p, v in (result or {}).items())
     if args.post and not reel_post.needs_manual(result):
         notify.send_message(f"Showcase reel ({name}) posted:\n{report}\nReply to every SITE comment today.")
         return
     why = f"Not everything was posted, check before posting it yourself:\n{report}" if args.post else "Test run: nothing was posted."
     notify.send_video(video, f"Showcase reel ({name}, {'voice' if voiced else 'no voice'}). {why}")
-    notify.send_message(script.post_caption(c, voiced))
+    notify.send_message(caption)
 
 
 if __name__ == "__main__":

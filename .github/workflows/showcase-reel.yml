@@ -3,6 +3,9 @@ name: Showcase reel
 # Reels of the real sample sites (video-agent/showcase/; pictures come from the Showcase capture workflow). Run by hand it posts nothing and sends the video to Telegram.
 # The daily draft starts it with post=true only on the days listed in config/services.json instagram.showcase_weekdays (none until Anmol turns it on).
 on:
+  schedule:                       # only does something on a date booked in video-agent/showcase/stories.json; GitHub often starts these hours late
+    - cron: "30 7 * * *"          # 13:00 IST
+    - cron: "30 11 * * *"         # 17:00 IST, in case the first never started
   workflow_dispatch:
     inputs:
       concept:
@@ -14,6 +17,14 @@ on:
         type: choice
         options: [auto, "on", "off"]
         default: auto
+      story:
+        description: "cow / samosa / monkey (blank = the normal showcase reel)"
+        required: false
+        default: ""
+      scheduled:
+        description: "Post the story booked for today, or do nothing"
+        type: boolean
+        default: false
       post:
         description: "Post to the connected channels"
         type: boolean
@@ -63,10 +74,14 @@ jobs:
           CONCEPT: ${{ inputs.concept }}
           VOICE: ${{ inputs.voice }}
           POST: ${{ inputs.post }}
+          STORY: ${{ inputs.story }}
+          SCHEDULED: ${{ github.event_name == 'schedule' || inputs.scheduled }}
         run: |
           args=(--voice "${VOICE:-auto}")
           if [ -n "$CONCEPT" ]; then args+=(--concept "$CONCEPT"); fi
           if [ "$POST" = "true" ]; then args+=(--post); fi
+          if [ -n "$STORY" ]; then args+=(--story "$STORY"); fi
+          if [ "$SCHEDULED" = "true" ]; then args+=(--scheduled); fi
           python -m showcase.make "${args[@]}"
       - name: Tell me on Telegram when the reel did not finish
         if: failure() || cancelled()

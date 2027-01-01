@@ -63,11 +63,28 @@ def test_results_compare_like_with_like():
     data = {"posts": [post("old one", 5, 10), post("old two", 6, 30), post(f"x\n{script.MARK}.", 7, 90, "video"),
                       post(f"x\n{script.MARK} {script.NO_VOICE}.", 8, 40), post("too fresh", 19, 999), post("carousel", 5, 5, "carousel")]}
     g = reel_results.groups(data["posts"], now)
-    assert [len(v) for v in g.values()] == [2, 1, 1]
+    assert [len(v) for v in g.values()] == [2, 1, 1, 0]
     text = reel_results.report(data, now)
     assert "Older reels: 2 reels, typical 20 views, 60% skip early, too few to judge" in text
     assert "with voice: 1 reels, typical 90 views" in text
     assert "none yet" in reel_results.report({}, now)
+
+
+def test_booked_stories():
+    stories = json.loads((ROOT / "video-agent" / "showcase" / "stories.json").read_text(encoding="utf-8"))
+    concepts = json.loads((ROOT / "video-agent" / "showcase" / "concepts.json").read_text(encoding="utf-8"))
+    pals = (ROOT / "video-agent" / "showcase" / "pals.js").read_text(encoding="utf-8")
+    assert len({s["date"] for s in stories.values()}) == len(stories)
+    for name, s in stories.items():
+        assert f"\n{name}:`" in pals and [b["id"] for b in s["beats"]] == ["hook", "pain", "first", "list", "contact", "cta"]
+        assert script.timeline(s["beats"], [0] * 6)[1] <= 35 and "SITE" in s["beats"][-1]["head"]
+        first = script.story_caption(s, concepts[s["concept"]])[:160]
+        assert script.MARK in first and script.FUNNY in first
+        day = dt.date.fromisoformat(s["date"])
+        assert channels.planned_story(day) == name and not channels.reel_day({}, day)          # the usual reel stays off that day
+    assert reel_results.FUNNY == script.FUNNY
+    assert script.planned(dt.datetime(2027, 1, 3, 13), stories) == "samosa"
+    assert script.planned(dt.datetime(2027, 1, 3, 23, 30), stories) == "" and script.planned(dt.datetime(2027, 1, 9, 13), stories) == ""
 
 
 if __name__ == "__main__":

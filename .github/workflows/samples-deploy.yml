@@ -1,0 +1,39 @@
+name: samples-deploy
+# Puts samples/dist/<name> live on Netlify. Run by hand. Needs the repository secret NETLIFY_AUTH_TOKEN.
+on:
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: "all, or names separated by spaces: cafe resort gym homestay restaurant yoga"
+        default: all
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          WANTED: ${{ inputs.sites }}
+        run: |
+          set -euo pipefail
+          [ -n "$TOKEN" ] || { echo "Add the NETLIFY_AUTH_TOKEN secret first"; exit 1; }
+          declare -A site=([cafe]=cozycafe-anmolrattan [resort]=luxuryresort-anmolrattan [gym]=ironforge-gym-anmolrattan
+            [homestay]=princerest-heaven-anmolrattan [restaurant]=swad-anmolrattan [yoga]=prana-yoga-anmolrattan)
+          [ "$WANTED" = all ] && WANTED="cafe resort gym homestay restaurant yoga"
+          api() { curl -fsS -H "Authorization: Bearer $TOKEN" "$@"; }
+          for key in $WANTED; do
+            name=${site[$key]:?unknown sample $key}
+            id=$(api "https://api.netlify.com/api/v1/sites?name=$name&filter=all" | jq -r --arg n "$name" '[.[] | select(.name == $n)][0].id // empty')
+            if [ -z "$id" ]; then
+              # only the two new samples may be created: a missing old one means the token is from another account
+              case $key in
+                restaurant|yoga) id=$(api -X POST -H "Content-Type: application/json" -d "{\"name\":\"$name\"}" https://api.netlify.com/api/v1/sites | jq -r .id) ;;
+                *) echo "$name is not in this Netlify account"; exit 1 ;;
+              esac
+            fi
+            (cd samples/dist/$key && zip -qr /tmp/$key.zip .)
+            api -X POST -H "Content-Type: application/zip" --data-binary @/tmp/$key.zip "https://api.netlify.com/api/v1/sites/$id/deploys" | jq -r '"\(.name): \(.ssl_url)"'
+          done

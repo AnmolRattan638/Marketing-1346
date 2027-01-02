@@ -1,26 +1,26 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stage": "brand new under 100 followers",
   "followers": 10,
-  "summary": "Reels lose 75% viewers in first 3s across 29 reels. Instagram bio violates rules: targets niches/region, claims 24hr delivery, offers free site check outside website posts.",
-  "guidance": "- Use comparison or myth-bust hooks for reels; pause top3 hooks (weak signal shows contrast outperforms).\n- Lead gen carousels outperform video per reach; favor carousel format.\n- Avoid repeating \"Myth:\" phrasing across consecutive posts; rotate angle types (mistake, how-to).\n- Posts must read as a developer sharing real work, never as an ad.",
+  "summary": "Instagram reels lose 75% viewers in first 3 seconds; video format earns 0% vs carousel. Bio violates rules: niche/region targeting, promised timeframe, permanent free offer. Website posts perform 1.3x median but need stronger hooks.",
+  "guidance": "- Hook: use comparison or myth-bust (top performers with n≥8); avoid question hooks (16% of contrast).\n- Format: prioritize carousels over reels; if video, use rehook-only structure (1.25x, n=4).\n- Angle: mistake or myth_bust angles outperform; keep business type generic (none 1.25x).\n- Image: desk-glow or bright-desk styles.\n- Never read like an ad; show developer's real work, no demos/samples claimed.",
   "instructions": {
-    "research": "Find 3 common lead-gen pain points freelancers/agencies mention in Indian LinkedIn groups (not niche-specific).",
-    "analysis": "Compare last 5 lead-gen post metrics (reach, engagement) to identify which hook style drove most DMs.",
-    "writer": "Draft a comparison-style carousel post: morning manual Maps search vs. ready-to-pitch sheet, using 'Freelancers' opener, no niche examples.",
-    "image": "Create a 5-slide carousel with desk-glow style: problem slide, signal slide, sheet example (blurred), pay-after-approval note, DM CTA.",
-    "video": "Skip reel today; carousel format earns more per reach for lead gen. If making reel later, use rehook-only structure (1.25x)."
+    "research": "Find 3 common website mistakes Indian small businesses make (slow load, no WhatsApp click, missing prices) — no niche focus.",
+    "analysis": "Compare last 2 website posts (Dec 19 question, Dec 26 value) — note which hook style got more saves/shares per reach.",
+    "writer": "Write a carousel post: myth-bust hook ('Myth: A Facebook page replaces a website'), 3 slides showing the gap, end with 'pay after approval' + DM for honest fit check.",
+    "image": "Design 3-slide carousel in bright-desk style: slide 1 myth text, slide 2 side-by-side comparison (FB page vs site), slide 3 simple checklist. No client logos.",
+    "video": "Skip reel today; carousel format earns infinitely more per reach. If filming B-roll, capture desk-glow workspace for future rehook-only reel."
   },
   "manual_tips": [
-    "Update Instagram bio to: 'Websites, chatbots, animated ads & lead sheets for small businesses across India. Pay after approval. DM for honest advice.' (remove niche, region, timeframe, free offer).",
-    "Comment thoughtfully on 5 posts by Indian freelancers/agencies discussing client acquisition (no self-promo).",
-    "Reply to any existing DMs/comments within 2 hours to boost algorithm signals."
+    "Update Instagram bio: remove niches, region, price, timeframe, and free offer. Use: 'Websites for small businesses across India. Pay after approval. DM for honest advice.'",
+    "Comment on 5 posts from Indian freelancers/agencies discussing client acquisition — add genuine insight, no self-promo.",
+    "Reply to any story mentions or tags from the last week; keep it conversational, not sales."
   ],
   "weak_signals": [
     {
       "id": "high_skip_rate",
       "platform": "instagram",
-      "detail": "reels lose 75% of viewers in the first 3 seconds across 29 reels: the hook is not stopping the scroll"
+      "detail": "reels lose 75% of viewers in the first 3 seconds across 28 reels: the hook is not stopping the scroll"
     },
     {
       "id": "weak_service",
@@ -30,7 +30,7 @@
     {
       "id": "weak_hook_style",
       "platform": "instagram",
-      "detail": "by hook style, 'top3' earns 0% of what 'contrast' earns per person reached"
+      "detail": "by hook style, 'question' earns 16% of what 'contrast' earns per person reached"
     },
     {
       "id": "weak_format",

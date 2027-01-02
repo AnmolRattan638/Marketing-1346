@@ -1,4 +1,5 @@
-- Use comparison or myth-bust hooks for reels; pause top3 hooks (weak signal shows contrast outperforms).
-- Lead gen carousels outperform video per reach; favor carousel format.
-- Avoid repeating "Myth:" phrasing across consecutive posts; rotate angle types (mistake, how-to).
-- Posts must read as a developer sharing real work, never as an ad.
+- Hook: use comparison or myth-bust (top performers with n≥8); avoid question hooks (16% of contrast).
+- Format: prioritize carousels over reels; if video, use rehook-only structure (1.25x, n=4).
+- Angle: mistake or myth_bust angles outperform; keep business type generic (none 1.25x).
+- Image: desk-glow or bright-desk styles.
+- Never read like an ad; show developer's real work, no demos/samples claimed.

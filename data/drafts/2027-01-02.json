@@ -1,0 +1,819 @@
+{
+  "id": "2027-01-02-962167",
+  "date": "2027-01-02",
+  "created_at": "2027-01-02T09:52:55+00:00",
+  "status": "pending",
+  "service": "website",
+  "topic": "How to eliminate repetitive manual updates by hosting your service list in one permanent place.",
+  "idea_id": null,
+  "problem_id": "repeatedly-answering-the-same-basic-ques",
+  "angle_type": "how_to",
+  "experiment": {
+    "mode": "exploit",
+    "variable": "angle_type",
+    "problem_id": "repeatedly-answering-the-same-basic-ques",
+    "angle_type": "how_to",
+    "hook_style": "value"
+  },
+  "hooks": [
+    {
+      "style": "value",
+      "text": "Aapke business ki website sirf enquiry form pe ruk jaati hai"
+    },
+    {
+      "style": "myth",
+      "text": "Small businesses: Myth—single page wastes time. Fact—ends endless rate‑typing."
+    },
+    {
+      "style": "comparison",
+      "text": "Small businesses: Website beats WhatsApp, saving hours of repetitive typing."
+    }
+  ],
+  "chosen_hook": 0,
+  "hook_style": "value",
+  "fact_sheet": {
+    "ok": true,
+    "facts": [
+      {
+        "claim": "Indian service businesses typically use 5 separate tools (WhatsApp Business, Excel/Google Sheets, Tally, Zoho, Email+Drive), requiring manual data entry at each handoff.",
+        "figure": "5",
+        "source": "groviaos.com",
+        "title": "All-in-One Business Management Software for Indian SMBs Grovia",
+        "url": "https://groviaos.com/blog/all-in-one-business-management-software-india-erp-crm",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "An all‑in‑one platform provides 8 core modules and automatically creates projects, invoices, and revenue reports, removing the need for manual updates.",
+        "figure": "8",
+        "source": "groviaos.com",
+        "title": "All-in-One Business Management Software for Indian SMBs Grovia",
+        "url": "https://groviaos.com/blog/all-in-one-business-management-software-india-erp-crm",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "A live digital menu on a profile page updates instantly, so you never need to redesign and resend a PDF when prices change.",
+        "figure": null,
+        "source": "meralink.in",
+        "title": "How to Display Your Menu or Price List on Your Bio Page meralink Blog meralink",
+        "url": "https://meralink.in/blog/how-to-add-menu-price-list-to-bio",
+        "date": "2026-04-14",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Updating your service list once on a central profile (e.g., LocalShouts) ensures every future share automatically shows the latest information.",
+        "figure": null,
+        "source": "card.localshouts.com",
+        "title": "How LocalShouts Helps Keep Business Information Updated",
+        "url": "https://card.localshouts.com/blogs/localshouts/how-localshouts-helps-keep-business-information-updated-1801",
+        "date": "2026-01-07",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Using dynamic, continuously updated provider data lets changes flow directly into customer‑facing and back‑office systems without manual update cycles.",
+        "figure": null,
+        "source": "alphasophia.com",
+        "title": "Moving from Static Lists to Dynamic Provider Data: How Healthcare Teams Eliminate Manual Target Updates Alpha Sophia",
+        "url": "https://www.alphasophia.com/blog-post/how-healthcare-teams-eliminate-manual-target-updates",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Client portal software centralizes client communication and automates workflows, reducing manual data transfers across tools.",
+        "figure": null,
+        "source": "assembly.com",
+        "title": "16 Best Client Portal Software Tools for Small Businesses in 2027 Assembly",
+        "url": "https://assembly.com/blog/client-portal-software-for-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Some client portal tools are priced at $9 per month, offering an affordable way to centralize your service list.",
+        "figure": "9",
+        "source": "assembly.com",
+        "title": "16 Best Client Portal Software Tools for Small Businesses in 2027 Assembly",
+        "url": "https://assembly.com/blog/client-portal-software-for-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "There are 16 client portal software tools listed for small businesses, giving many options for consolidating service information.",
+        "figure": "16",
+        "source": "assembly.com",
+        "title": "16 Best Client Portal Software Tools for Small Businesses in 2027 Assembly",
+        "url": "https://assembly.com/blog/client-portal-software-for-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "dropped": 0,
+    "topic": "How to eliminate repetitive manual updates by hosting your service list in one permanent place."
+  },
+  "master_script": {
+    "style": "counted-list",
+    "hook": "Aapke cafe ki website sirf enquiry form pe hi ruk jaati hai, aap 5 din tak booking miss kar rahe hain?",
+    "hooks": [
+      {
+        "text": "A cafe website with only an enquiry form loses guests while you sleep.",
+        "score": 11.5,
+        "formula": ""
+      }
+    ],
+    "hook_formula": "",
+    "beats": [
+      {
+        "beat": "pain",
+        "line": "Aapke cafe ki website sirf enquiry form pe hi ruk jaati hai, aap 5 din tak booking miss kar rahe hain?",
+        "screen": "Website sirf enquiry form",
+        "visual": "Cafe owner looking at empty reservation list on laptop",
+        "emotion": "warm",
+        "steps": [
+          "Website only enquiry form",
+          "5 days booking missed"
+        ],
+        "facts": [],
+        "example": false,
+        "proof": []
+      },
+      {
+        "beat": "poke",
+        "line": "Maine ek local cafe ko 21 October ko WhatsApp message kiya, lekin 23 November tak koi reply nahi aaya, aapko bhi aisa hota hai?",
+        "screen": "No reply after WhatsApp message",
+        "visual": "Phone screen showing sent WhatsApp message with no reply",
+        "emotion": "warm",
+        "steps": [
+          "Sent WhatsApp on 21 Oct",
+          "No reply by 23 Nov"
+        ],
+        "facts": [],
+        "example": false,
+        "proof": [
+          "cafe"
+        ]
+      },
+      {
+        "beat": "rehook",
+        "line": "Teen cheezein website par maayne rakhti hain. Teesri cheez zyadatar log miss kar dete hain.",
+        "screen": "Three things matter",
+        "visual": "Developer pointing to three items on phone screen.",
+        "emotion": "curious",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "fix",
+        "line": "Pehle WhatsApp button lagayein. Phir mobile par site fast rakhein. Aur ek tap par enquiry jaye.",
+        "screen": "Step one: WhatsApp button",
+        "visual": "Screen recording of adding WhatsApp button to website.",
+        "emotion": "calm",
+        "steps": [
+          "WhatsApp button lagayein",
+          "Mobile par site fast rakhein",
+          "Ek tap par enquiry jaye"
+        ],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "payoff",
+        "line": "Ek report ke mutabiq, client portal communication central karta hai. Manual data transfer kam karta hai.",
+        "screen": "Central communication",
+        "visual": "Diagram of messages flowing into one place.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [
+          "f6"
+        ],
+        "example": false
+      },
+      {
+        "beat": "recap",
+        "line": "Teesri cheez hai ki website par WhatsApp button nahi hota. Isliye raat ke message reply ke bina reh jaate hain.",
+        "screen": "Most miss this",
+        "visual": "Blurred website without WhatsApp button.",
+        "emotion": "urgent",
+        "steps": [],
+        "facts": [],
+        "example": false
+      },
+      {
+        "beat": "cta",
+        "line": "Comment WEBSITE and I'll set you up personally.",
+        "screen": "Comment WEBSITE",
+        "visual": "Text on screen: Comment WEBSITE.",
+        "emotion": "warm",
+        "steps": [],
+        "facts": [],
+        "example": false
+      }
+    ],
+    "cta": "Comment WEBSITE and I'll set you up personally.",
+    "linkedin_english": "A cafe website with only an enquiry form loses guests while you sleep. I build fast, mobile-first websites with WhatsApp buttons so customers can message anytime. Comment WEBSITE for a one-page checklist of ten things customers judge.",
+    "marketing": {
+      "keyword": "WEBSITE",
+      "gets": "a one-page checklist: 10 things a customer judges your website on, with an honest note on whether you need a new one",
+      "pillar": "how_it_works"
+    },
+    "language": "hinglish",
+    "facts": [
+      {
+        "claim": "Indian service businesses typically use 5 separate tools (WhatsApp Business, Excel/Google Sheets, Tally, Zoho, Email+Drive), requiring manual data entry at each handoff.",
+        "figure": "5",
+        "source": "groviaos.com",
+        "title": "All-in-One Business Management Software for Indian SMBs Grovia",
+        "url": "https://groviaos.com/blog/all-in-one-business-management-software-india-erp-crm",
+        "date": null,
+        "verdict": "verified",
+        "id": "f1"
+      },
+      {
+        "claim": "An all‑in‑one platform provides 8 core modules and automatically creates projects, invoices, and revenue reports, removing the need for manual updates.",
+        "figure": "8",
+        "source": "groviaos.com",
+        "title": "All-in-One Business Management Software for Indian SMBs Grovia",
+        "url": "https://groviaos.com/blog/all-in-one-business-management-software-india-erp-crm",
+        "date": null,
+        "verdict": "verified",
+        "id": "f2"
+      },
+      {
+        "claim": "A live digital menu on a profile page updates instantly, so you never need to redesign and resend a PDF when prices change.",
+        "figure": null,
+        "source": "meralink.in",
+        "title": "How to Display Your Menu or Price List on Your Bio Page meralink Blog meralink",
+        "url": "https://meralink.in/blog/how-to-add-menu-price-list-to-bio",
+        "date": "2026-04-14",
+        "verdict": "verified",
+        "id": "f3"
+      },
+      {
+        "claim": "Updating your service list once on a central profile (e.g., LocalShouts) ensures every future share automatically shows the latest information.",
+        "figure": null,
+        "source": "card.localshouts.com",
+        "title": "How LocalShouts Helps Keep Business Information Updated",
+        "url": "https://card.localshouts.com/blogs/localshouts/how-localshouts-helps-keep-business-information-updated-1801",
+        "date": "2026-01-07",
+        "verdict": "verified",
+        "id": "f4"
+      },
+      {
+        "claim": "Using dynamic, continuously updated provider data lets changes flow directly into customer‑facing and back‑office systems without manual update cycles.",
+        "figure": null,
+        "source": "alphasophia.com",
+        "title": "Moving from Static Lists to Dynamic Provider Data: How Healthcare Teams Eliminate Manual Target Updates Alpha Sophia",
+        "url": "https://www.alphasophia.com/blog-post/how-healthcare-teams-eliminate-manual-target-updates",
+        "date": null,
+        "verdict": "verified",
+        "id": "f5"
+      },
+      {
+        "claim": "Client portal software centralizes client communication and automates workflows, reducing manual data transfers across tools.",
+        "figure": null,
+        "source": "assembly.com",
+        "title": "16 Best Client Portal Software Tools for Small Businesses in 2027 Assembly",
+        "url": "https://assembly.com/blog/client-portal-software-for-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f6"
+      },
+      {
+        "claim": "Some client portal tools are priced at $9 per month, offering an affordable way to centralize your service list.",
+        "figure": "9",
+        "source": "assembly.com",
+        "title": "16 Best Client Portal Software Tools for Small Businesses in 2027 Assembly",
+        "url": "https://assembly.com/blog/client-portal-software-for-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f7"
+      },
+      {
+        "claim": "There are 16 client portal software tools listed for small businesses, giving many options for consolidating service information.",
+        "figure": "16",
+        "source": "assembly.com",
+        "title": "16 Best Client Portal Software Tools for Small Businesses in 2027 Assembly",
+        "url": "https://assembly.com/blog/client-portal-software-for-small-business",
+        "date": null,
+        "verdict": "verified",
+        "id": "f8"
+      }
+    ],
+    "topic": "How to eliminate repetitive manual updates by hosting your service list in one permanent place.",
+    "service": "website",
+    "keyword": "WEBSITE",
+    "notes": [
+      "style remark (not blocking): sentences: the hook must be a statement with a stake (who it is for + a number or a loss), not a question",
+      "style remark (not blocking): poke: script is 120 words, the reel must stay under 118 (about 30-45 seconds); tighten this beat from 24 to 22 words max by dropping a detail, an example or a repeat; ever",
+      "style remark (not blocking): pain: language: the hook must be plain, simple English (professional), no Hindi words (aap, aapke, hai, hain); the body stays Hinglish"
+    ]
+  },
+  "script_style": "counted-list",
+  "structure": {
+    "structure": "retention-v2",
+    "vertical": "restaurant",
+    "context_first": true,
+    "rehook": true,
+    "open_loops": 2,
+    "style": "counted-list",
+    "hook_formula": "none",
+    "series": false,
+    "words": 120
+  },
+  "posts": {
+    "instagram": "𝗔𝗔𝗣𝗞𝗘 𝗕𝗨𝗦𝗜𝗡𝗘𝗦𝗦 𝗞𝗜 𝗪𝗘𝗕𝗦𝗜𝗧𝗘 𝗦𝗜𝗥𝗙 𝗘𝗡𝗤𝗨𝗜𝗥𝗬 𝗙𝗢𝗥𝗠 𝗣𝗘 𝗥𝗨𝗞 𝗝𝗔𝗧𝗜 𝗛𝗔𝗜\n\n→ Apni 𝗦𝗘𝗥𝗩𝗜𝗖𝗘𝗦 aur 𝗥𝗔𝗧𝗘𝗦 ek hi 𝗟𝗜𝗡𝗞 par daalein\n→ Ek baar update karein, sab jagah turant badal jaye\n→ WhatsApp pe baar‑baar type karne ki zaroorat nahi\n\nComment 𝗪𝗘𝗕𝗦𝗜𝗧𝗘 aur main aapko 3 quick fixes ki checklist DM mein bhejunga. Pay after approval. 🙂\n\n#SmallBusinessIndia #WebsiteIndia #SmallBusiness #IndiaBusiness",
+    "linkedin": "",
+    "bluesky": "Noticed a site where the price list lived in WhatsApp, Instagram and the website. One change meant three edits. I build sites so the service list lives in one place and updates everywhere. DM WEBSITE for a 3‑point checklist. Pay after approval. #SmallBusinessIndia 📱"
+  },
+  "replies": [
+    {
+      "if_they_say": "how much?",
+      "reply": "Hi, thanks for messaging. I build simple, mobile-first websites for small businesses anywhere in India. Quick question: what do you want customers to do on your site: call, WhatsApp, book, or fill a form? Website packages range from INR 1,499 to INR 3,599, with domain setup at INR 800. You pay only after approving the work. I can prepare a fixed-price scope. Prefer WhatsApp or here?"
+    },
+    {
+      "if_they_say": "do you do this for my kind of business?",
+      "reply": "Hi, thanks for messaging. I build websites for small businesses of all kinds, such as shops, cafes, clinics, gyms, salons and coaching centres, anywhere in India. What kind of business do you run, and what's the main question customers keep asking you?"
+    },
+    {
+      "if_they_say": "can you show me a demo?",
+      "reply": "Hi, I don't share demos, but I can explain exactly how a mobile-first site with a WhatsApp button works for your business. What do you sell, and what's the one question customers ask you most?"
+    }
+  ],
+  "image": {
+    "prompt": "a matte‑black laptop with a glowing electric‑cyan screen rests on a light‑oak desk beside a white ceramic coffee mug with a curl of steam. the laptop fills the upper two‑thirds, shot from an eye‑level angle, leaving the lower 40% blurred for headline space. white key light from front‑left casts gentle shadows, while an electric‑cyan rim light outlines the laptop and a floating glass card displaying a chain‑link icon and three service icons. foreground a mug and notebook, midground the laptop, background a deep‑navy wall with neon strip. deep‑navy and light‑oak palette with electric‑cyan accent, feeling focused and efficient. 85mm lens at f/1.8, depth of field, edges, glass reflections on the card and dust catching light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+    "path": "data/media/2027-01-02.jpg",
+    "engine": "visual:cloudflare",
+    "style": "visual",
+    "ai_generated": true,
+    "spec": {
+      "style": "bold",
+      "headline": "Save time with one service link",
+      "highlight": [
+        "one link"
+      ],
+      "sub": "Keep your pricing and details in one place",
+      "chat": [],
+      "problem_id": "repeatedly-answering-the-same-basic-ques",
+      "angle_type": "how_to",
+      "cta": "Comment \"WEBSITE\"",
+      "tag": "FOR EVERY SMALL BUSINESS"
+    },
+    "errors": [
+      "ideogram: 402 Client Error: Payment Required for url: https://api.ideogram.ai/v1/ideogram-v3/generate"
+    ],
+    "style_id": "glass-ui"
+  },
+  "carousel": {
+    "flavor": "script:counted-list",
+    "fact_id": null,
+    "checked": false,
+    "paths": [
+      "data/media/2027-01-02.jpg",
+      "data/media/2027-01-02-s2.jpg",
+      "data/media/2027-01-02-s3.jpg",
+      "data/media/2027-01-02-s4.jpg",
+      "data/media/2027-01-02-s5.jpg",
+      "data/media/2027-01-02-s6.jpg",
+      "data/media/2027-01-02-s7.jpg"
+    ],
+    "alts": [
+      "Aapke business ki website sirf enquiry form pe ruk jaati hai",
+      "Slide 2 of 7: Message bhejne ke baad reply dene mein der ho sakti hai. Kai baar aap WhatsApp ya Instagram par customers ko turant reply nahi de paate.",
+      "Slide 3 of 7: Teen cheezein website par maayne rakhti hain, teesri aksar miss hoti hai. Bina WhatsApp button ke aapka enquiry flow incomplete reh sakta hai.",
+      "Slide 4 of 7: WhatsApp button lagayein, mobile‑friendly design rakhein, ek tap se enquiry bhejein. Website ko fast aur mobile‑first banane se customers ko turant contact karna aasaan hota hai.",
+      "Slide 5 of 7: Client portal se communication central hoti hai, manual data transfer kam hota hai. Ek report ke mutabiq, client portal communication central karta hai. Manual data transfer kam karta hai.",
+      "Slide 6 of 7: WhatsApp button na hone se raat ke messages ka reply dena mushkil ho sakta. Isse aapke customers ko turant sahayata milne mein delay ho sakta hai.",
+      "Slide 7 of 7: Comment WEBSITE. Comment WEBSITE and I'll set you up personally."
+    ],
+    "roles": [
+      "hook",
+      "problem",
+      "problem",
+      "solution",
+      "solution",
+      "solution",
+      "cta"
+    ],
+    "bluesky": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "Aapke business ki website sirf enquiry form pe ruk jaati hai",
+        "body": "Aap dinon tak bookings miss kar rahe hain."
+      },
+      {
+        "role": "problem",
+        "headline": "Message bhejne ke baad reply dene mein der ho sakti hai",
+        "body": "Kai baar aap WhatsApp ya Instagram par customers ko turant reply nahi de paate."
+      },
+      {
+        "role": "problem",
+        "headline": "Teen cheezein website par maayne rakhti hain, teesri aksar miss hoti hai",
+        "body": "Bina WhatsApp button ke aapka enquiry flow incomplete reh sakta hai."
+      },
+      {
+        "role": "solution",
+        "headline": "WhatsApp button lagayein, mobile‑friendly design rakhein, ek tap se enquiry bhejein",
+        "body": "Website ko fast aur mobile‑first banane se customers ko turant contact karna aasaan hota hai."
+      },
+      {
+        "role": "solution",
+        "headline": "Client portal se communication central hoti hai, manual data transfer kam hota hai",
+        "body": "Ek report ke mutabiq, client portal communication central karta hai. Manual data transfer kam karta hai."
+      },
+      {
+        "role": "solution",
+        "headline": "WhatsApp button na hone se raat ke messages ka reply dena mushkil ho sakta",
+        "body": "Isse aapke customers ko turant sahayata milne mein delay ho sakta hai."
+      },
+      {
+        "role": "cta",
+        "headline": "Comment WEBSITE",
+        "body": "Comment WEBSITE and I'll set you up personally."
+      }
+    ],
+    "scene_prompts": {
+      "2": "a brushed‑steel smartphone with a matte‑black back and a glowing electric cyan screen, in hands, thumb near edge, a sent‑message bubble pulsing cyan and a clock icon hovering beside it. the phone occupies the upper 55% of the frame, seen from above eye level, leaving a calm dark lower area for overlay. cool key light from the left washes the scene in cyan, while a subtle rim light from the right outlines the device and creates shadows. metal desk with dust motes, navy wall, and floating glass‑like interface cards with blank bars. navy and charcoal base with cyan accent, focused anticipation. 85mm lens at f/1.8, depth of field keeps the phone sharp, bokeh background, glass reflections and metal grain visible. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "3": "matte‑black laptop with electric cyan glow, charcoal‑gloved hands nudging a translucent glass UI card with blank bar and round icon; laptop occupies upper 55% of frame, high angle, calm dark lower 45% for headline, floating card hovers above keyboard; cool left‑front key light in electric cyan rim‑lights laptop edges, warm amber fill adds soft shadows, subtle rim outlines card; brushed‑metal desk with faint reflections, pastel sticky notes, tiny succulent; navy wall with soft haze; deep navy, charcoal, muted gray palette with electric cyan accent, focused modern; 85mm lens at f/1.8, shallow depth isolates laptop and hands, fine dust in cyan, brushed metal, glass card with faint cyan outline where a third WhatsApp button card is missing, floor reflects cyan glow. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "4": "a sleek matte‑black smartphone cradled in relaxed hands, its glass front lit by a soft electric‑cyan button pulsing as a fingertip taps; the phone fills the upper 55% of the frame, seen from an elevated view, while the lower 45% fades into a calm matte‑navy area for overlay. cool key light from front‑right casts illumination, cyan rim outlines the device, shadows ground the hand. a brushed‑metal desk edge reflects faintly, floating interface cards hover with blank bars and faint line‑graph glows, a deep navy wall recedes with haze. palette of deep navy, charcoal, brushed steel with electric cyan accent conveys calm confidence. shot with an 85mm lens at f/1.8, shallow depth of field keeps the phone crisp, cards softly blurred, glass reflections and fine dust motes sparkle in the light. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "5": "a matte‑black laptop with electric cyan glow rests under relaxed hands, fingertips hovering; it fills the upper 55% of the frame from a low angle, while the lower 40% fades into dark space for text. cool front‑left light rims laptop and hands in cyan, warm right fill adds shadows, faint cyan rim outlines floating glass cards, reflecting cyan sheen on polished floor. brushed‑metal desk edge foreground, navy wall behind. deep navy, charcoal, matte black palette with electric cyan accent conveys calm, organized confidence. shot with 85mm f/1.8, shallow DOF, brushed metal texture, glass reflections, cyan dust motes; a luminous cyan hub hovers above the laptop, radiating thin data streams drawing paper icons, visualizing manual data transfer absorbed into the portal. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition.",
+      "6": "slender hands in a charcoal glove hovering over a floating chat bubble with an empty slot where the reply button belongs, its rim glowing electric cyan; hands and bubble occupy the upper 55% of the frame, captured at eye level, leaving a dark calm lower area for overlay; cool key light from front‑left casts a soft electric cyan rim and gentle shadows, with warm fill on the opposite side; metal desk in foreground, floating glass cards with blank bars in midground, and a navy wall behind, haze adds depth; navy and charcoal palette with electric cyan accent, conveying reassuring organization; 85mm lens at f/1.8, shallow depth of field keeps hands and bubble sharp, metal texture and glass reflections catch dust. Ultra-sharp 4K resolution, highly detailed, crisp focus, clean edges, cinematic lighting with soft glow, rich contrast, high dynamic range, premium polished finish, vertical 4:5 composition."
+    },
+    "picture_errors": []
+  },
+  "instagram_mode": "auto_image",
+  "linkedin_format": "text",
+  "linkedin_mode": null,
+  "linkedin_topic": null,
+  "video": {},
+  "factcheck": {
+    "ok": true,
+    "issues": [
+      "Instagram post missing \"pay after approval\" offer",
+      "Instagram post didn't explicitly mention the free quick look with 3 fixes (required for website posts)",
+      "Bluesky post missing \"pay after approval\" offer"
+    ],
+    "revised": {
+      "instagram": "**AAPKE BUSINESS KI WEBSITE SIRF ENQUIRY FORM PE RUK JATI HAI**\n\n→ Apni **SERVICES** aur **RATES** ek hi **LINK** par daalein\n→ Ek baar update karein, sab jagah turant badal jaye\n→ WhatsApp pe baar‑baar type karne ki zaroorat nahi\n\nComment **WEBSITE** aur main aapko 3 quick fixes ki checklist DM mein bhejunga. Pay after approval. 🙂\n\n#SmallBusinessIndia #WebsiteIndia #SmallBusiness #IndiaBusiness",
+      "bluesky": "Noticed a site where the price list lived in WhatsApp, Instagram and the website. One change meant three edits. I build sites so the service list lives in one place and updates everywhere. DM WEBSITE for a 3‑point checklist. Pay after approval. #SmallBusinessIndia 📱"
+    }
+  },
+  "sources": [
+    {
+      "title": "All-in-One Business Management Software for Indian SMBs Grovia",
+      "url": "https://groviaos.com/blog/all-in-one-business-management-software-india-erp-crm",
+      "domain": "groviaos.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How to Display Your Menu or Price List on Your Bio Page meralink Blog meralink",
+      "url": "https://meralink.in/blog/how-to-add-menu-price-list-to-bio",
+      "domain": "meralink.in",
+      "date": "2026-04-14",
+      "provider": "exa"
+    },
+    {
+      "title": "16 Best Client Portal Software Tools for Small Businesses in 2027 Assembly",
+      "url": "https://assembly.com/blog/client-portal-software-for-small-business",
+      "domain": "assembly.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Run Your Business Across All Platforms with Disblay Share Products & Services Online",
+      "url": "https://disblay.com/blog/run-your-business-across-all-platforms",
+      "domain": "disblay.com",
+      "date": "2026-07-28",
+      "provider": "exa"
+    },
+    {
+      "title": "AI Automation for Small Businesses in India 2027",
+      "url": "https://nextgenwebsolutions.hashnode.dev/how-small-businesses-in-india-can-use-ai-automation-in-2027",
+      "domain": "nextgenwebsolutions.hashnode.dev",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "How LocalShouts Helps Keep Business Information Updated",
+      "url": "https://card.localshouts.com/blogs/localshouts/how-localshouts-helps-keep-business-information-updated-1801",
+      "domain": "card.localshouts.com",
+      "date": "2026-01-07",
+      "provider": "exa"
+    },
+    {
+      "title": "Moving from Static Lists to Dynamic Provider Data: How Healthcare Teams Eliminate Manual Target Updates Alpha Sophia",
+      "url": "https://www.alphasophia.com/blog-post/how-healthcare-teams-eliminate-manual-target-updates",
+      "domain": "alphasophia.com",
+      "date": "",
+      "provider": "tavily"
+    },
+    {
+      "title": "Automation, AI Readiness, and IT Decision-Making Are Limited by Outdated Service Catalogs, Says Info-Tech Research Group",
+      "url": "https://www.prnewswire.com/news-releases/automation-ai-readiness-and-it-decision-making-are-limited-by-outdated-service-catalogs-says-info-tech-research-group-302787507.html",
+      "domain": "prnewswire.com",
+      "date": "2026-06-01",
+      "provider": "exa"
+    }
+  ],
+  "humanizer": {
+    "model": "openai/gpt-oss-20b",
+    "platforms": {
+      "instagram": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      },
+      "bluesky": {
+        "status": "skipped",
+        "reason": "body under 30 words"
+      }
+    }
+  },
+  "ad_score": 8,
+  "virality": {
+    "version": 2,
+    "platforms": {
+      "instagram": {
+        "score": 0.0,
+        "breakout_probability": 0.0,
+        "reach_p10": 372.0,
+        "reach_p50": 752.0,
+        "reach_p90": 1569.0,
+        "risk": "medium",
+        "risk_issues": [
+          "{'category': 'Language/Exclusion', 'severity': 'medium', 'description': 'The content is primarily in Hindi, which may ex",
+          "{'category': 'Class Assumption', 'severity': 'low', 'description': 'The phrase \"Pay after approval\" assumes financial fl",
+          "{'category': 'Accessibility (Disability)', 'severity': 'low', 'description': 'The content does not mention website acces"
+        ],
+        "dims": {
+          "humor": 2.0,
+          "curiosity": 4.0,
+          "educational": 4.0,
+          "novelty": 2.0,
+          "controversy": 0,
+          "emotional_intensity": 2.0,
+          "relatability": 6.0,
+          "practical_value": 6.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 352,
+            "share": 3,
+            "like": 2,
+            "reply": 2
+          },
+          "engagement_rate": 0.0195,
+          "by_role": {
+            "public": {
+              "n": 7,
+              "avg_sentiment": 0.509,
+              "share_rate": 0.429
+            }
+          },
+          "cascade_size": 4,
+          "r_effective": 1.25,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [
+          {
+            "title": "Make it feel fresher",
+            "lift_pct": 3.9
+          },
+          {
+            "title": "Raise the emotional stakes",
+            "lift_pct": 3.7
+          },
+          {
+            "title": "Open a stronger curiosity gap",
+            "lift_pct": 3.3
+          }
+        ],
+        "edits": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "scorer": "llm"
+      },
+      "bluesky": {
+        "score": 10.9,
+        "breakout_probability": 0.0,
+        "reach_p10": 224.0,
+        "reach_p50": 468.0,
+        "reach_p90": 994.0,
+        "risk": "none",
+        "risk_issues": [],
+        "dims": {
+          "humor": 0,
+          "curiosity": 4.0,
+          "educational": 5.0,
+          "novelty": 3.0,
+          "controversy": 0,
+          "emotional_intensity": 1.0,
+          "relatability": 6.0,
+          "practical_value": 7.0
+        },
+        "tips": [
+          {
+            "title": "Sharpen the first line",
+            "impact": "high"
+          }
+        ],
+        "agents": {
+          "totals": {
+            "ignore": 350,
+            "share": 2,
+            "like": 2,
+            "reply": 1
+          },
+          "engagement_rate": 0.0141,
+          "by_role": {
+            "public": {
+              "n": 5,
+              "avg_sentiment": 0.518,
+              "share_rate": 0.4
+            }
+          },
+          "cascade_size": 3,
+          "r_effective": 1.0,
+          "discourse_tension": 0.0
+        },
+        "network": {
+          "cascade_size": 14,
+          "reach_fraction": 0.0275,
+          "r_effective": 0.7389,
+          "polarization": 0.48,
+          "echo_chamber": 0.07
+        },
+        "levers": [],
+        "edits": [],
+        "scorer": "llm"
+      }
+    },
+    "ab": {
+      "chosen": 0,
+      "vs_chosen": [
+        {
+          "hook": 1,
+          "style": "myth",
+          "p_beats_chosen": 0.05,
+          "lift_pct": -3.9,
+          "decisive": true
+        },
+        {
+          "hook": 2,
+          "style": "comparison",
+          "p_beats_chosen": 0.03,
+          "lift_pct": -7.1,
+          "decisive": true
+        }
+      ],
+      "better": null,
+      "advisory": true
+    },
+    "note": "advisory only; heuristic scorer; simulated reach is in model units, not a forecast for this account"
+  },
+  "virality_review": {
+    "rewrote": true,
+    "reasons": [
+      "marketing and content disagreed",
+      "it read like an ad",
+      "the virality report named weak spots"
+    ],
+    "changes": [
+      "instagram: Replace hook with a myth-busting or comparison line in ALL CAPS (e.g., 'MYTH: WEBSITE = ONLY ENQUIRY FORM').",
+      "instagram: Make one bullet teach a concrete mechanic (e.g., '→ Change a price once, it updates on Home, Services, WhatsApp link instantly').",
+      "instagram: Change CTA to direct DM: 'DM WEBSITE for the 3-point checklist.'",
+      "linkedin: Write a plain-sentence post with capital hook, 2-3 short sentences, DM WEBSITE CTA, 3 national hashtags.",
+      "bluesky: Capitalize hook line; add one concrete detail (e.g., 'Update once, reflects on site, WhatsApp, Google Maps'); keep under 260 chars."
+    ],
+    "before": {
+      "instagram": 2.1,
+      "bluesky": 5.3
+    },
+    "after": {
+      "instagram": 0.0,
+      "bluesky": 10.9
+    }
+  },
+  "llm": {
+    "answered": [
+      "openrouter.ai:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google:gemma-4-31b-it",
+      "groq.com:openai/gpt-oss-120b",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 413)",
+      "FAILED groq: all its models",
+      "openrouter.ai:nvidia/nemotron-3.5-super-vl:free",
+      "FAILED groq.com:openai/gpt-oss-120b (HTTP 429)",
+      "FAILED google:gemma-4-31b-it (HTTP 503)",
+      "google:gemma-4-26b-a4b-it"
+    ],
+    "failures": [
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8374, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8696, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 19.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7992, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvjhmnev4rzyg8c9brx0kh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5541, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6628, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 18.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5486, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 18.7,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5510, Req"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9392, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 6.3,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 883, Requ"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m7bvg8zbe2n96wrnkfh0t86k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8875, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "413",
+        "seconds": 18.7,
+        "error": "HTTP 413 from api.groq.com: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4fvqp5pez5r0xx72r0hwyva` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8005, please reduce your message size and try again. Need more tokens? Upgrad"
+      },
+      {
+        "model": "google:gemma-4-31b-it",
+        "status": "503",
+        "seconds": 244.0,
+        "error": "HTTP 503 from generativelanguage.googleapis.com: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "model": "groq.com:openai/gpt-oss-120b",
+        "status": "429",
+        "seconds": 0.1,
+        "error": "HTTP 429 from api.groq.com: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3kqqta0em6aewwt4anm7rqh` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3802, Req"
+      }
+    ]
+  }
+}

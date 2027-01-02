@@ -2,7 +2,7 @@
   "platforms": {
     "instagram": {
       "n": 54,
-      "spearman": 0.37,
+      "spearman": 0.36,
       "p_value": 0.01,
       "score_spread": 13.6,
       "llm_scored": 40,

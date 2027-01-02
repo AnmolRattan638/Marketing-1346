@@ -1,0 +1,40 @@
+{
+ "restaurant": {
+  "butter": {
+   "prompt": "Indian butter chicken in a round hammered copper kadai bowl with cream swirl and coriander, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "tikka": {
+   "prompt": "paneer tikka cubes with charred peppers on a round black iron sizzler plate, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "tandoori": {
+   "prompt": "tandoori chicken legs with onion rings and lemon on a round dark ceramic plate, top down view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "dal": {
+   "prompt": "dal makhani in a round brass handi with butter, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "naan": {
+   "prompt": "stack of garlic butter naan with coriander in a round woven basket, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "jamun": {
+   "prompt": "gulab jamun in a small round brass bowl with pistachio, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "lassi": {
+   "prompt": "tall brass tumbler of mango lassi with saffron, front view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "thali": {
+   "prompt": "full north indian thali with six small bowls, rice and roti on a round steel plate, top down view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "chilli": {
+   "prompt": "one single fresh red chilli, top down, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "mint": {
+   "prompt": "small sprig of fresh mint leaves, top down, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "spices": {
+   "prompt": "star anise, cardamom pods and cinnamon sticks small cluster, top down, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  },
+  "lemon": {
+   "prompt": "one fresh lemon wedge, top down, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  }
+ }
+}

@@ -4,19 +4,21 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "candidates | build"
+        description: "candidates | build | art"
         default: build
 permissions:
   contents: write
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install pillow playwright && python -m playwright install --with-deps chromium
+      - if: inputs.task == 'art'
+        run: pip install "rembg[cpu]" && mkdir -p samples/review && python samples/tools/art.py
       - if: inputs.task == 'candidates'
         run: python samples/tools/candidates.py samples/review
       - if: inputs.task == 'build'

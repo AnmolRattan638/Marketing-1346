@@ -1,40 +1,64 @@
 {
  "restaurant": {
-  "butter": {
-   "prompt": "Indian butter chicken in a round hammered copper kadai bowl with cream swirl and coriander, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p00": {
+   "photo": "1599487488170-d11ec9c172f0"
   },
-  "tikka": {
-   "prompt": "paneer tikka cubes with charred peppers on a round black iron sizzler plate, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p01": {
+   "photo": "1603894584373-5ac82b2ae398"
   },
-  "tandoori": {
-   "prompt": "tandoori chicken legs with onion rings and lemon on a round dark ceramic plate, top down view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p02": {
+   "photo": "1631452180519-c014fe946bc7"
   },
-  "dal": {
-   "prompt": "dal makhani in a round brass handi with butter, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p03": {
+   "photo": "1567188040759-fb8a883dc6d8"
   },
-  "naan": {
-   "prompt": "stack of garlic butter naan with coriander in a round woven basket, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p04": {
+   "photo": "1601050690597-df0568f70950"
   },
-  "jamun": {
-   "prompt": "gulab jamun in a small round brass bowl with pistachio, three quarter view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p05": {
+   "photo": "1596797038530-2c107229654b"
   },
-  "lassi": {
-   "prompt": "tall brass tumbler of mango lassi with saffron, front view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p06": {
+   "photo": "1565557623262-b51c2513a641"
   },
-  "thali": {
-   "prompt": "full north indian thali with six small bowls, rice and roti on a round steel plate, top down view, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p07": {
+   "photo": "1585937421612-70a008356fbe"
   },
-  "chilli": {
-   "prompt": "one single fresh red chilli, top down, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p08": {
+   "photo": "1610192244261-3f33de3f55e4"
   },
-  "mint": {
-   "prompt": "small sprig of fresh mint leaves, top down, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p09": {
+   "photo": "1589301760014-d929f3979dbc"
   },
-  "spices": {
-   "prompt": "star anise, cardamom pods and cinnamon sticks small cluster, top down, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p10": {
+   "photo": "1588166524941-3bf61a9c41db"
   },
-  "lemon": {
-   "prompt": "one fresh lemon wedge, top down, professional food advertising photograph, single dish centered, whole dish visible with margin, plain seamless light grey studio background, soft warm studio light, appetising, ultra detailed"
+  "p11": {
+   "photo": "1574484284002-952d92456975"
+  },
+  "p12": {
+   "photo": "1505253758473-96b7015fcd40"
+  },
+  "p13": {
+   "photo": "1546833999-b9f581a1996d"
+  },
+  "p14": {
+   "photo": "1596560548464-f010549b84d7"
+  },
+  "p15": {
+   "photo": "1617692855027-33b14f061079"
+  },
+  "p16": {
+   "photo": "1613292443284-8d10ef9383fe"
+  },
+  "p17": {
+   "photo": "1626082927389-6cd097cdc6ec"
+  },
+  "p18": {
+   "photo": "1610057099443-fde8c4d50f91"
+  },
+  "p19": {
+   "photo": "1633945274405-b6c8069047b0"
   }
  }
 }

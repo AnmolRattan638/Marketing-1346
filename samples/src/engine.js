@@ -44,10 +44,38 @@
   $$('.bar ul a').forEach(a => a.addEventListener('click', shut));
   addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
 
+  // A floating total that follows the visitor until they reach the booking section.
+  window.sampleTray = (text, target, label) => {
+    let el = document.querySelector('.tray');
+    if (!el) {
+      el = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'tray' }));
+      el.innerHTML = '<span></span><a class="btn"></a>';
+      addEventListener('scroll', () => el.classList.toggle('near', document.querySelector(el.lastChild.getAttribute('href')).getBoundingClientRect().top < innerHeight * .65), { passive: true });
+    }
+    el.firstChild.textContent = text; el.lastChild.textContent = label || 'Book now'; el.lastChild.href = target;
+    el.classList.toggle('show', !!text);
+  };
+  window.rupees = n => '₹' + n.toLocaleString('en-IN');
+  // Stay calculator: a room price and per-night extras, times the number of nights.
+  $$('form[data-stay]').forEach(f => {
+    const nights = f.querySelector('[name=Nights]'), out = f.querySelector('[data-total]');
+    const draw = () => {
+      const n = Math.max(1, +nights.value || 1);
+      const a = [...f.querySelectorAll('input:checked[data-price]')].reduce((s, i) => s + +i.dataset.price, 0);
+      out.value = window.rupees(a * n);
+      f.querySelector('[data-nights]').textContent = `${n} ${n === 1 ? 'night' : 'nights'}`;
+    };
+    f.addEventListener('input', draw);
+    f.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => { nights.value = Math.min(14, Math.max(1, +nights.value + +b.dataset.step)); draw(); }));
+    draw();
+  });
+
   // Forms hand the request to WhatsApp as a readable message: a static site has no server to receive it.
   $$('form[data-wa]').forEach(f => f.addEventListener('submit', e => {
     e.preventDefault();
     const lines = [...new FormData(f)].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+    const total = f.querySelector('[data-total]');
+    if (total) lines.push(`Estimate: ${total.value}`);
     open(window.WA + encodeURIComponent(`${f.dataset.wa}\n${lines.join('\n')}`), '_blank', 'noopener');
   }));
 })();

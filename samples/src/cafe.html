@@ -17,22 +17,31 @@ h2{font-size:clamp(2.4rem,7vw,5rem);letter-spacing:-.025em}
 .hero .wrap{align-self:center;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,70px);align-items:center;padding-block:20px 60px}
 .hero h1{font-size:clamp(3.3rem,10vw,8.4rem);line-height:.94;letter-spacing:-.04em}
 .hero p{max-width:40ch;margin:26px 0 34px;font-size:1.15rem;opacity:.85}
-.arch{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;position:relative}
-.arch img{width:100%;height:118%;object-fit:cover;transform:translateY(calc(var(--p,0) * -15%))}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.arch{aspect-ratio:4/3;border-radius:180px 180px 18px 18px;order:2}}
-.pour{height:330vh;background:var(--roast);color:var(--milk)}
-.pour .pin{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:70px clamp(20px,7vw,100px)}
-.cup{width:min(100%,440px);margin:auto}
-.cup .liquid{transform:translateY(calc((1 - var(--p,0)) * 196px))}
-.cup .crema{opacity:calc((var(--p,0) - .72) * 6)}
-.cup .art{stroke-dasharray:260;stroke-dashoffset:calc(260 - clamp(0, (var(--p,0) - .78) * 5, 1) * 260)}
-.cup .stream{opacity:0}.pouring .cup .stream{opacity:1}
-.steps{position:relative;min-height:260px}
-.step{position:absolute;inset:0;opacity:0;transform:translateY(30px);transition:.5s}
-.step.on{opacity:1;transform:none}
-.step h2{color:var(--crema);margin-bottom:18px}.step p{max-width:34ch;font-size:1.15rem;opacity:.85}
-@media(max-width:820px){.pour .pin{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center}.cup{width:min(72%,300px)}.steps{min-height:200px;text-align:center}.step p{margin-inline:auto}}
-@media(prefers-reduced-motion:reduce){.step{position:static;opacity:1;transform:none;margin-bottom:34px}}
+.plate{position:relative;min-height:min(520px,50svh)}.plate .cup1{position:absolute;inset:0;margin:auto;width:100%;height:100%;object-fit:contain;rotate:calc((var(--p,.5) - .5) * 30deg);animation:bob 6s ease-in-out infinite}
+.bit{position:absolute;width:34%;animation:bob 5s ease-in-out infinite reverse}.b1{left:0;bottom:4%;translate:0 calc(var(--p,0) * -160px)}.b2{right:0;bottom:0;translate:0 calc(var(--p,0) * -260px)}
+@keyframes bob{50%{transform:translateY(-14px)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.plate{min-height:38svh}}
+.pour{height:420vh;color:#FFF6E9;background:#5A2E17}
+.pour .pin{transition:background .8s}.pour .pin[data-i="1"]{background:#A86A2D}.pour .pin[data-i="2"]{background:#14332B}.pour .pin[data-i="3"]{background:#7A2F42}
+.drink{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;padding:80px clamp(22px,7vw,100px) 60px;visibility:hidden;transition:visibility 0s .8s}
+.drink.on{visibility:visible;transition:none}
+.drink img{justify-self:center;max-height:64svh;width:min(100%,520px);object-fit:contain;opacity:0;translate:0 80vh;rotate:-40deg;transition:.85s cubic-bezier(.2,.8,.2,1)}
+.drink.on img{opacity:1;translate:none;rotate:none}.drink.gone img{translate:0 -80vh;rotate:40deg}
+.drink .words{opacity:0;transition:.5s}.drink.on .words{opacity:1;transition-delay:.25s}
+.drink .ghost{opacity:0;transition:opacity .5s}.drink.on .ghost{opacity:.1}
+.drink h2{margin-bottom:14px}.drink p{max-width:32ch;font-size:1.15rem}.drink b{display:block;font:600 2.6rem Fraunces,serif;margin:14px 0}
+@media(max-width:820px){.drink{grid-template-columns:1fr;grid-template-rows:1fr auto;text-align:center;padding:76px 22px 70px}.drink img{max-height:44svh}.drink .words{order:2}.drink p{margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){.drink{position:static;visibility:visible;min-height:90vh}.drink img,.drink .words{opacity:1;translate:none;rotate:none}}
+.make{background:#EADFCB}.make .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.glass{position:sticky;top:90px;width:min(100%,380px);margin:auto}
+.glass rect.l{transition:y .6s cubic-bezier(.3,1.4,.4,1),height .6s cubic-bezier(.3,1.4,.4,1),fill .4s}
+@media(max-width:820px){.make .wrap{grid-template-columns:1fr}.glass{position:static;width:min(70%,260px)}}
+.add{display:grid;justify-items:start;gap:8px}
+.bakes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px;margin-top:10px}
+.card{background:#fff;border-radius:26px;padding:18px;text-align:center;border:2px solid transparent;transition:.3s}
+.card:hover{transform:translateY(-6px)}.card:hover img{rotate:8deg;scale:1.08}
+.card img{height:170px;width:100%;object-fit:contain;transition:.5s}
+.card h3{font-size:1.35rem;margin:10px 0 2px}.card b{color:var(--berry);font-size:1.2rem}.card .btn{display:flex;width:max-content;margin:12px auto 0;min-height:46px}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:56px}
 .head p{max-width:36ch;font-size:1.08rem}
 .menu{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
@@ -63,7 +72,7 @@ footer{background:#0E251F;color:var(--milk)}
 <div class="progress"></div>
 <header class="bar">
   <a class="brand" href="#top">Brew &amp; Bloom</a>
-  <ul><li><a href="#pour">The pour</a></li><li><a href="#menu">Menu</a></li><li><a href="#gallery">Inside</a></li><li><a href="#visit">Visit</a></li></ul>
+  <ul><li><a href="#pour">Drinks</a></li><li><a href="#make">Make yours</a></li><li><a href="#menu">Menu</a></li><li><a href="#gallery">Inside</a></li><li><a href="#visit">Visit</a></li></ul>
   <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </header>
 <main id="top">
@@ -74,40 +83,42 @@ footer{background:#0E251F;color:var(--milk)}
       <p>Fresh roasts, warm bakes and a corner table on Rajpur Road that is yours for as long as the cup lasts.</p>
       <a class="btn" href="#menu">Order now</a>
     </div>
-    <div class="arch"><img src="{{img:hero:1000}}" alt="Inside the cafe"></div>
+    <div class="plate"><img class="cut cup1" src="{{art:cappuccino}}" alt="Cappuccino with latte art"><img class="cut bit b1" src="{{art:croissant}}" alt=""><img class="cut bit b2" src="{{art:toast}}" alt=""></div>
   </div>
 </section>
 
 <section class="scene pour" id="pour" data-scene>
-  <div class="pin">
-    <svg class="cup" viewBox="0 0 320 340" role="img" aria-label="A cup filling with coffee">
-      <defs><clipPath id="in"><path d="M62 92h196v96c0 60-40 100-98 100s-98-40-98-100z"/></clipPath></defs>
-      <rect class="stream" x="155" y="0" width="10" height="240" rx="5" fill="#C08552"/>
-      <g clip-path="url(#in)"><rect x="50" y="80" width="220" height="220" fill="#2A160C"/></g>
-      <g clip-path="url(#in)"><g class="liquid"><rect x="50" y="98" width="220" height="220" fill="#7A4A2A"/><rect class="crema" x="50" y="98" width="220" height="26" fill="#E2A65C"/></g></g>
-      <path d="M62 92h196v96c0 60-40 100-98 100s-98-40-98-100z" fill="none" stroke="#F7F2E9" stroke-width="7"/>
-      <path d="M258 122h14c52 0 44 82-26 86" fill="none" stroke="#F7F2E9" stroke-width="7" stroke-linecap="round"/>
-      <path d="M30 316h260" stroke="#F7F2E9" stroke-width="7" stroke-linecap="round"/>
-      <path class="art" d="M160 134c-26-26-62 4 0 34 62-30 26-60 0-34z" fill="none" stroke="#F7F2E9" stroke-width="6" stroke-linecap="round"/>
-    </svg>
-    <div class="steps">
-      <div class="step on"><h2>Roasted in small batches</h2><p>Beans from South Indian estates, roasted a little at a time so nothing sits on a shelf.</p></div>
-      <div class="step"><h2>Pulled when you order</h2><p>The shot is ground and pulled only after you ask for it. It takes two minutes and it shows.</p></div>
-      <div class="step"><h2>Poured the way you like</h2><p>Oat milk, less sugar, extra hot. Tell us once and we remember.</p></div>
+  <div class="pin" data-i="0">
+    <article class="drink on"><div class="words"><h2>Velvet cappuccino</h2><p>Double shot under silky steamed milk.</p><b>₹160</b><button class="btn" data-buy="Velvet cappuccino" data-cost="160">Add to order</button></div><img class="cut" src="{{art:cappuccino}}" alt="Velvet cappuccino"><span class="ghost" style="z-index:-1;font-family:Fraunces,serif">Velvet</span></article>
+    <article class="drink"><div class="words"><h2>Caramel latte</h2><p>Espresso, warm milk and golden caramel.</p><b>₹190</b><button class="btn" data-buy="Caramel latte" data-cost="190">Add to order</button></div><img class="cut" src="{{art:latte}}" alt="Caramel latte"><span class="ghost" style="z-index:-1;font-family:Fraunces,serif">Caramel</span></article>
+    <article class="drink"><div class="words"><h2>Cold brew</h2><p>Steeped 18 hours, smooth and bold.</p><b>₹170</b><button class="btn" data-buy="Cold brew" data-cost="170">Add to order</button></div><img class="cut" src="{{art:coldbrew}}" alt="Cold brew"><span class="ghost" style="z-index:-1;font-family:Fraunces,serif">Chilled</span></article>
+    <article class="drink"><div class="words"><h2>Pour over</h2><p>One cup, brewed slowly at your table.</p><b>₹220</b><button class="btn" data-buy="Pour over" data-cost="220">Add to order</button></div><img class="cut" src="{{art:pourover}}" alt="Pour over"><span class="ghost" style="z-index:-1;font-family:Fraunces,serif">Slow</span></article>
+  </div>
+</section>
+
+<section class="band make" id="make">
+  <div class="wrap">
+    <svg class="glass" viewBox="0 0 300 380" role="img" aria-label="Your cup, layer by layer"><defs><clipPath id="g"><path d="M52 40h196l-24 290c-2 18-14 30-32 30H108c-18 0-30-12-32-30z"/></clipPath></defs><g clip-path="url(#g)"><rect width="300" height="380" fill="#fff"/><rect class="l" id="l1" x="0" width="300" fill="#3B1F10"/><rect class="l" id="l2" x="0" width="300" fill="#C79A6B"/><rect class="l" id="l3" x="0" width="300" fill="#F6E8D2"/></g><path d="M52 40h196l-24 290c-2 18-14 30-32 30H108c-18 0-30-12-32-30z" fill="none" stroke="#3B2317" stroke-width="7"/></svg>
+    <div>
+      <h2>Make yours</h2>
+      <form id="cup" style="margin-top:28px">
+        <fieldset><legend>Size</legend><div class="chips"><label><input type="radio" name="size" value="Small" data-cost="0" checked>Small</label><label><input type="radio" name="size" value="Regular" data-cost="40">Regular +₹40</label><label><input type="radio" name="size" value="Large" data-cost="70">Large +₹70</label></div></fieldset>
+        <fieldset><legend>Milk</legend><div class="chips"><label><input type="radio" name="milk" value="No milk" data-cost="0" data-c="#3B1F10">None</label><label><input type="radio" name="milk" value="Dairy" data-cost="20" data-c="#C79A6B" checked>Dairy +₹20</label><label><input type="radio" name="milk" value="Oat" data-cost="50" data-c="#D9BE8F">Oat +₹50</label></div></fieldset>
+        <fieldset><legend>Extras</legend><div class="chips"><label><input type="checkbox" name="x" value="extra shot" data-cost="40">Extra shot +₹40</label><label><input type="checkbox" name="x" value="foam" data-cost="20" checked>Foam +₹20</label><label><input type="checkbox" name="x" value="caramel" data-cost="30">Caramel +₹30</label></div></fieldset>
+        <div class="add"><output class="sum" id="price" style="font-family:Fraunces,serif"></output><button class="btn">Add this cup</button></div>
+      </form>
     </div>
   </div>
 </section>
 
 <section class="band" id="menu">
   <div class="wrap">
-    <div class="head"><h2 data-split>Our menu</h2><p>Every price on the page, so nobody has to ask for a photo of the menu card.</p></div>
-    <div class="menu">
-      <article class="item"><figure data-wipe><img loading="lazy" src="{{img:m1:300}}" alt="Cappuccino"></figure><div><div class="top"><h3>Velvet cappuccino</h3><span class="dots"></span><span class="price">₹160</span></div><p>Double shot under silky steamed milk.</p></div></article>
-      <article class="item"><figure data-wipe><img loading="lazy" src="{{img:m2:300}}" alt="Latte"></figure><div><div class="top"><h3>Caramel latte</h3><span class="dots"></span><span class="price">₹190</span></div><p>Espresso, warm milk, golden caramel.</p></div></article>
-      <article class="item"><figure data-wipe><img loading="lazy" src="{{img:m3:300}}" alt="Cold brew"></figure><div><div class="top"><h3>Cold brew</h3><span class="dots"></span><span class="price">₹170</span></div><p>Steeped 18 hours, smooth and bold.</p></div></article>
-      <article class="item"><figure data-wipe><img loading="lazy" src="{{img:m4:300}}" alt="Croissant"></figure><div><div class="top"><h3>Butter croissant</h3><span class="dots"></span><span class="price">₹120</span></div><p>Flaky layers, baked every morning.</p></div></article>
-      <article class="item"><figure data-wipe><img loading="lazy" src="{{img:m5:300}}" alt="French toast"></figure><div><div class="top"><h3>French toast</h3><span class="dots"></span><span class="price">₹280</span></div><p>Thick-cut, with banana and blueberries.</p></div></article>
-      <article class="item"><figure data-wipe><img loading="lazy" src="{{img:m6:300}}" alt="Pour over coffee"></figure><div><div class="top"><h3>Pour over</h3><span class="dots"></span><span class="price">₹220</span></div><p>One cup, brewed slowly at your table.</p></div></article>
+    <div class="head"><h2 data-split>Our menu</h2><p>Tap to add. Your order goes to us on WhatsApp.</p></div>
+    <div class="bakes">
+      <article class="card"><img class="cut" loading="lazy" src="{{art:croissant}}" alt="Butter croissant"><h3>Butter croissant</h3><b>₹120</b><button class="btn" data-buy="Butter croissant" data-cost="120">Add to order</button></article>
+      <article class="card"><img class="cut" loading="lazy" src="{{art:toast}}" alt="French toast"><h3>French toast</h3><b>₹280</b><button class="btn" data-buy="French toast" data-cost="280">Add to order</button></article>
+      <article class="card"><img class="cut" loading="lazy" src="{{art:coldbrew}}" alt="Cold brew"><h3>Cold brew</h3><b>₹170</b><button class="btn" data-buy="Cold brew" data-cost="170">Add to order</button></article>
+      <article class="card"><img class="cut" loading="lazy" src="{{art:cappuccino}}" alt="Velvet cappuccino"><h3>Velvet cappuccino</h3><b>₹160</b><button class="btn" data-buy="Velvet cappuccino" data-cost="160">Add to order</button></article>
     </div>
   </div>
 </section>
@@ -134,10 +145,11 @@ footer{background:#0E251F;color:var(--milk)}
       </dl>
       <a class="btn" href="{{wa:Hi, I would like to order from Brew & Bloom}}">Chat on WhatsApp</a>
     </div>
-    <form data-wa="Table request for Brew &amp; Bloom">
+    <form id="visitform" data-wa="Order or table request for Brew &amp; Bloom">
       <label>Your name<input name="Name" autocomplete="name" required></label>
       <div class="two"><label>Date<input name="Date" type="date" required></label><label>Time<input name="Time" type="time" required></label></div>
       <label>How many of you<select name="Guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 or more</option></select></label>
+      <label>Your order<textarea name="Order" id="orderbox" rows="3" placeholder="Nothing added yet"></textarea></label>
       <button class="btn">Send on WhatsApp</button>
     </form>
   </div>
@@ -147,8 +159,27 @@ footer{background:#0E251F;color:var(--milk)}
 <a class="made" href="https://anmolrattan.netlify.app/">Sample website by AR Designs</a>
 <script>{{js}}</script>
 <script>
-const pour=document.querySelector('.pour'),steps=[...pour.querySelectorAll('.step')];
-pour.addEventListener('p',e=>{const i=Math.min(2,Math.floor(e.detail*3));steps.forEach((s,n)=>s.classList.toggle('on',n===i));pour.classList.toggle('pouring',e.detail>.02&&e.detail<.86)});
+const pin=document.querySelector('.pour .pin'),drinks=[...pin.children];
+document.getElementById('pour').addEventListener('p',e=>{const i=Math.min(drinks.length-1,Math.floor(e.detail*drinks.length));pin.dataset.i=i;drinks.forEach((d,n)=>{d.classList.toggle('on',n===i);d.classList.toggle('gone',n<i)})});
+const cart=[],$=id=>document.getElementById(id);
+function add(name,cost){
+  cart.push([name,cost]);
+  const total=cart.reduce((s,c)=>s+c[1],0);
+  $('orderbox').value=cart.map(c=>c[0]).join(', ')+`. Total ${rupees(total)}`;
+  sampleTray(`${cart.length} ${cart.length===1?'item':'items'}, ${rupees(total)}`,'#visit','Order now');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-buy]');if(!b)return;add(b.dataset.buy,+b.dataset.cost);b.textContent='Added';setTimeout(()=>b.textContent='Add to order',900)});
+const cup=$('cup'),picked=()=>[...cup.querySelectorAll('input:checked')];
+function pourCup(){
+  const on=picked(),size=on.find(i=>i.name==='size').value,milk=on.find(i=>i.name==='milk'),extras=on.filter(i=>i.name==='x').map(i=>i.value);
+  const scale={Small:.6,Regular:.78,Large:.95}[size];
+  const coffee=(extras.includes('extra shot')?120:80)*scale,white=(milk.value==='No milk'?0:130)*scale,foam=(extras.includes('foam')?55:0)*scale;
+  [['l1',coffee,360-coffee],['l2',white,360-coffee-white],['l3',foam,360-coffee-white-foam]].forEach(([id,h,y])=>{$(id).setAttribute('y',y);$(id).setAttribute('height',h);$(id).style.height=h+'px';$(id).style.y=y+'px'});
+  $('l2').style.fill=milk.dataset.c;$('l3').style.fill=extras.includes('caramel')?'#E2A65C':'#F6E8D2';
+  $('price').value=rupees(120+on.reduce((s,i)=>s+ +i.dataset.cost,0));
+}
+cup.addEventListener('input',pourCup);pourCup();
+cup.addEventListener('submit',e=>{e.preventDefault();const on=picked();add(`${on[0].value} coffee (${on.slice(1).map(i=>i.value.toLowerCase()).join(', ')})`,120+on.reduce((s,i)=>s+ +i.dataset.cost,0))});
 </script>
 </body>
 </html>

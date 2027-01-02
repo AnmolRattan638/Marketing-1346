@@ -31,13 +31,21 @@ h2{font-size:clamp(2.8rem,8vw,6rem);letter-spacing:-.01em}
 .room ul{list-style:none}.room li{padding:9px 0;border-top:1px solid rgb(233 237 232/.18)}
 .room .btn{align-self:start}
 @media(max-width:820px){.room{grid-template-columns:1fr;grid-template-rows:34svh auto;min-height:0;top:calc(72px + var(--n) * 12px);margin-bottom:30vh}.room>div{padding:22px;gap:10px}.room li{padding:5px 0;font-size:.95rem}}
-.wide{height:min(86svh,760px);overflow:hidden;position:relative}
-.wide img{position:absolute;width:100%;height:135%;object-fit:cover;top:calc(var(--p,0) * -35%)}
-.perks{display:grid;grid-template-columns:1fr 1fr;column-gap:70px;margin-top:50px}
-.perks div{padding:26px 0;border-top:1px solid var(--rule)}.perks h3{font-size:2rem}
-@media(max-width:700px){.perks{grid-template-columns:1fr}}
+.day{height:440vh;color:#fff;background:#0E2627}
+.day img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(calc(1 + var(--p,0) * .22))}
+.tint{position:absolute;inset:0;transition:background 1s;background:linear-gradient(rgb(255 190 120/.35),rgb(30 20 20/.55))}
+.day .pin[data-i="1"] .tint{background:linear-gradient(rgb(120 190 255/.08),rgb(6 30 30/.5))}
+.day .pin[data-i="2"] .tint{background:linear-gradient(rgb(255 110 40/.55),rgb(60 14 30/.7))}
+.day .pin[data-i="3"] .tint{background:linear-gradient(rgb(6 12 40/.9),rgb(4 8 22/.86))}
+.stars{position:absolute;inset:0 0 45% 0;opacity:0;transition:opacity 1.2s;background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 60% 10%,#fff,transparent),radial-gradient(2px 2px at 80% 45%,#fff,transparent),radial-gradient(1px 1px at 35% 70%,#fff,transparent),radial-gradient(1.5px 1.5px at 90% 80%,#fff,transparent);background-size:230px 190px}
+.day .pin[data-i="3"] .stars{opacity:1}
+.moment{position:absolute;inset:auto 0 13svh;padding:0 22px;text-align:center;opacity:0;translate:0 40px;transition:.6s}
+.moment.on{opacity:1;translate:none}.moment time{font:600 1.1rem Jost,sans-serif;color:var(--brass)}
+.moment h2{margin:6px 0 10px}.moment p{max-width:36ch;margin:auto;font-size:1.2rem}
+@media(prefers-reduced-motion:reduce){.moment{position:static;opacity:1;translate:none;padding-block:30px}.day .pin{min-height:100vh;background:#0E2627}.day img,.tint{display:none}}
 .contact{background:var(--pine);color:var(--mist);--rule:rgb(233 237 232/.25)}
-.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start}
+.contact .sum{color:var(--brass);font-family:'Cormorant Garamond',serif}
 .contact p{margin:22px 0 30px;max-width:38ch}
 @media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
 footer{background:#081819;color:var(--mist)}
@@ -48,7 +56,7 @@ footer{background:#081819;color:var(--mist)}
 <div class="progress"></div>
 <header class="bar">
   <a class="brand" href="#top">The Grand Aurélia</a>
-  <ul><li><a href="#stay">The house</a></li><li><a href="#rooms">Rooms</a></li><li><a href="#perks">Your days</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#stay">The house</a></li><li><a href="#rooms">Rooms</a></li><li><a href="#perks">A day here</a></li><li><a href="#contact">Contact</a></li></ul>
   <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </header>
 <main id="top">
@@ -71,27 +79,25 @@ footer{background:#081819;color:var(--mist)}
   </div>
 </section>
 
-<div class="wide" data-view><img loading="lazy" src="{{img:wide:1800}}" alt="Mountain view"></div>
-
-<section class="band" id="perks">
-  <div class="wrap">
-    <h2 data-split>Your days here</h2>
-    <div class="perks">
-      <div><h3>Breakfast on the deck</h3><p>Hot parathas, local honey and tea while the valley clears.</p></div>
-      <div><h3>Walks from the gate</h3><p>Forest trails and village paths. We point you the right way.</p></div>
-      <div><h3>Garhwali dinners</h3><p>Home-style food made with what the hills are growing this week.</p></div>
-      <div><h3>Fire after dark</h3><p>Bonfire, blankets and a sky you cannot see from town.</p></div>
-    </div>
+<section class="scene day" id="perks" data-scene>
+  <div class="pin" data-i="0">
+    <img loading="lazy" src="{{img:wide:1800}}" alt="Mountain view"><div class="tint"></div><div class="stars"></div>
+    <div class="moment on"><time>7:00 AM</time><h2>Mist in the valley</h2><p>Tea on the veranda before anyone else is up.</p></div>
+    <div class="moment"><time>1:00 PM</time><h2>Walk from the gate</h2><p>Forest trails and village paths, no car needed.</p></div>
+    <div class="moment"><time>6:00 PM</time><h2>The ridge turns gold</h2><p>Bring a shawl and find your chair.</p></div>
+    <div class="moment"><time>10:00 PM</time><h2>Fire and stars</h2><p>Bonfire, blankets and a sky you cannot see from town.</p></div>
   </div>
 </section>
 
 <section class="band contact" id="contact">
   <div class="wrap">
     <div><h2 data-split>Contact us</h2><p>Book directly with us on WhatsApp. No booking site in the middle, no commission.<br>Mussoorie road, Dehradun (sample address)</p><a class="btn" href="{{wa:Hi, I want to ask about a stay at The Grand Aurelia}}">Chat on WhatsApp</a></div>
-    <form data-wa="Stay request for The Grand Aurelia">
-      <label>Your name<input name="Name" autocomplete="name" required></label>
-      <div class="two"><label>Check in<input name="Check in" type="date" required></label><label>Check out<input name="Check out" type="date" required></label></div>
-      <label>Room<select name="Room"><option>Classic room</option><option>Valley suite</option><option>Family villa</option></select></label>
+    <form data-wa="Stay request for The Grand Aurelia" data-stay>
+      <fieldset><legend>Your room</legend><div class="chips"><label><input type="radio" name="Room" value="Classic room" data-price="4500" checked>Classic room, ₹4,500</label><label><input type="radio" name="Room" value="Valley suite" data-price="7500">Valley suite, ₹7,500</label><label><input type="radio" name="Room" value="Family villa" data-price="14000">Family villa, ₹14,000</label></div></fieldset>
+      <fieldset><legend>Add each night</legend><div class="chips"><label><input type="checkbox" name="Extra" value="Dinner by the fire" data-price="1200">Dinner by the fire +₹1,200</label><label><input type="checkbox" name="Extra" value="Guided walk" data-price="800">Guided walk +₹800</label><label><input type="checkbox" name="Extra" value="Airport drop" data-price="1800">Airport drop +₹1,800</label></div></fieldset>
+      <div class="stepper"><button type="button" data-step="-1" aria-label="One night less">−</button><span data-nights aria-live="polite"></span><button type="button" data-step="1" aria-label="One night more">+</button><input type="hidden" name="Nights" value="2"></div>
+      <output class="sum" data-total></output>
+      <div class="two"><label>Your name<input name="Name" autocomplete="name" required></label><label>Check in<input name="Check in" type="date" required></label></div>
       <button class="btn">Send on WhatsApp</button>
     </form>
   </div>
@@ -106,6 +112,8 @@ intro.innerHTML=intro.textContent.trim().split(/\s+/).map(w=>`<span>${w}</span>`
 const words=[...intro.children];
 const light=()=>{const r=intro.getBoundingClientRect(),n=sampleStill?words.length:Math.round((innerHeight*.9-r.top)/(r.height+innerHeight*.35)*words.length);words.forEach((w,i)=>w.classList.toggle('lit',i<n))};
 addEventListener('scroll',light,{passive:true});light();
+const day=document.querySelector('.day .pin'),moments=[...day.querySelectorAll('.moment')];
+document.getElementById('perks').addEventListener('p',e=>{const i=Math.min(3,Math.floor(e.detail*4));day.dataset.i=i;moments.forEach((m,n)=>m.classList.toggle('on',n===i))});
 </script>
 </body>
 </html>

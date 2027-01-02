@@ -43,10 +43,12 @@ h2{font-size:clamp(2.6rem,7vw,5.4rem);letter-spacing:-.035em}
 .way li::before{content:counter(s);font:800 3rem/1 'Bricolage Grotesque',sans-serif}
 .way h3{font-size:1.5rem;margin:10px 0 6px}
 @media(max-width:760px){.way ol{grid-template-columns:1fr}}
-.contact{background:var(--sky)}
-.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;--field:#fff}
+.contact{position:relative;overflow:hidden;background:#111B33;color:#F4F1E8;--rule:rgb(244 241 232/.3)}
+.contact::before{content:"";position:absolute;inset:0;opacity:.8;animation:twinkle 4s ease-in-out infinite alternate;background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 60% 10%,#fff,transparent),radial-gradient(2px 2px at 80% 45%,#fff,transparent),radial-gradient(1px 1px at 35% 70%,#fff,transparent);background-size:240px 200px}
+@keyframes twinkle{to{opacity:.3}}
+.contact .wrap{position:relative}.contact .sum{color:#FFC45C}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
 .contact p{margin:20px 0 28px;max-width:38ch;font-size:1.1rem}
-.contact form .btn{background:var(--deodar);color:var(--snow)}
 @media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
 footer{background:var(--deodar);color:var(--snow)}
 @media(prefers-reduced-motion:reduce){.dawn .pin{height:100vh;overflow:hidden;position:relative}}
@@ -102,10 +104,12 @@ footer{background:var(--deodar);color:var(--snow)}
 <section class="band contact" id="contact">
   <div class="wrap">
     <div><h2>Contact us</h2><p>Book directly with the family. No booking site, no commission. Mussoorie road, Uttarakhand (sample address).</p><a class="btn" href="{{wa:Hi, I want to ask about a stay at PrinceRest Heaven}}">Chat on WhatsApp</a></div>
-    <form data-wa="Stay request for PrinceRest Heaven">
-      <label>Your name<input name="Name" autocomplete="name" required></label>
-      <div class="two"><label>Check in<input name="Check in" type="date" required></label><label>Check out<input name="Check out" type="date" required></label></div>
-      <label>Room<select name="Room"><option>Mountain room</option><option>Family room</option><option>The whole house</option></select></label>
+    <form data-wa="Stay request for PrinceRest Heaven" data-stay>
+      <fieldset><legend>Your room</legend><div class="chips"><label><input type="radio" name="Room" value="Mountain room" data-price="1800" checked>Mountain room, ₹1,800</label><label><input type="radio" name="Room" value="Family room" data-price="3000">Family room, ₹3,000</label><label><input type="radio" name="Room" value="The whole house" data-price="6500">The whole house, ₹6,500</label></div></fieldset>
+      <fieldset><legend>Add each night</legend><div class="chips"><label><input type="checkbox" name="Extra" value="All meals" data-price="700">All meals +₹700</label><label><input type="checkbox" name="Extra" value="Bonfire" data-price="400">Bonfire +₹400</label><label><input type="checkbox" name="Extra" value="Village walk" data-price="300">Village walk +₹300</label></div></fieldset>
+      <div class="stepper"><button type="button" data-step="-1" aria-label="One night less">−</button><span data-nights aria-live="polite"></span><button type="button" data-step="1" aria-label="One night more">+</button><input type="hidden" name="Nights" value="2"></div>
+      <output class="sum" data-total></output>
+      <div class="two"><label>Your name<input name="Name" autocomplete="name" required></label><label>Check in<input name="Check in" type="date" required></label></div>
       <button class="btn">Send on WhatsApp</button>
     </form>
   </div>

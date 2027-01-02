@@ -22,7 +22,7 @@ jobs:
       - if: inputs.task == 'candidates'
         run: python samples/tools/candidates.py samples/review
       - if: inputs.task == 'build'
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && python samples/build.py --fetch && python samples/tools/shoot.py samples/review && python samples/tools/record.py restaurant samples/review
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && python samples/build.py --fetch && python samples/tools/shoot.py samples/review && for s in restaurant cafe resort gym homestay yoga; do python samples/tools/record.py $s samples/review || exit 1; done
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"

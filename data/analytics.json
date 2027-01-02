@@ -9,9 +9,9 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 1,
+        "impressions": 2,
         "reach": null,
-        "views": 1,
+        "views": 2,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -19,7 +19,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": null,
-        "avg_watch_s": 14.504,
+        "avg_watch_s": 7.271,
         "duration_s": 37
       },
       "matched": {
@@ -62,17 +62,17 @@
       "format": "reel",
       "source": "zernio",
       "metrics": {
-        "impressions": 30,
+        "impressions": 31,
         "reach": 22,
-        "views": 30,
+        "views": 31,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 2,
         "clicks": 0,
         "reposts": null,
-        "skip_rate": 69.2,
-        "avg_watch_s": 3.527,
+        "skip_rate": 66.7,
+        "avg_watch_s": 3.487,
         "duration_s": 12
       },
       "matched": null
@@ -96,7 +96,7 @@
         "clicks": 0,
         "reposts": null,
         "skip_rate": 81.8,
-        "avg_watch_s": 4.643,
+        "avg_watch_s": 4.667,
         "duration_s": 32
       },
       "matched": null
@@ -3532,35 +3532,6 @@
       }
     },
     {
-      "platform": "instagram",
-      "id": "18098556053533108",
-      "url": "https://www.instagram.com/p/DfPFT8riK5h/",
-      "published_at": "2026-11-02T10:23:07.000Z",
-      "text": "𝗠𝗬𝗧𝗛: 𝗧𝗨𝗥𝗔𝗡𝗧 𝗝𝗔𝗪𝗔𝗕 𝗞𝗘 𝗟𝗜𝗬𝗘 𝗧𝗘𝗔𝗠 𝗖𝗛𝗔𝗛𝗜𝗬𝗘\n→ Peak hours mein 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 pe walk-ins ko serve karna zaroori hai.\n→ AI bot common questions ka jawab deta hai: location",
-      "format": "carousel",
-      "source": "zernio",
-      "metrics": {
-        "impressions": 14,
-        "reach": 5,
-        "views": 14,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "clicks": 0,
-        "reposts": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "duration_s": null
-      },
-      "matched": {
-        "date": "2026-11-02",
-        "service": "chatbot",
-        "hook_style": "question",
-        "topic": "What happens to your WhatsApp enquiries when you're busy serving the customer standing right in front of you?"
-      }
-    },
-    {
       "platform": "bluesky",
       "id": "at://did:plc:ihkbbelxo655qh3kmk4tzvor/app.bsky.feed.post/3mzd462bf5d2k",
       "url": "https://bsky.app/profile/anmolrattan852.bsky.social/post/3mzd462bf5d2k",
@@ -4511,9 +4482,17 @@
         "linkedin": 115,
         "bluesky": 3
       }
+    },
+    {
+      "date": "2027-01-02",
+      "followers": {
+        "instagram": 10,
+        "linkedin": 115,
+        "bluesky": 3
+      }
     }
   ],
   "ig_token": {},
   "alerts": {},
-  "updated_at": "2027-01-01T19:53:40+00:00"
+  "updated_at": "2027-01-02T06:20:40+00:00"
 }

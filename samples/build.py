@@ -45,7 +45,17 @@ def main() -> None:
                     return url
             return f"img/{file.name}"
 
+        def art(m):
+            source = HERE / "art" / name / f"{m[1]}.webp"
+            if not source.exists():
+                failed.append(f"{name}/{m[1]}: art not generated")
+                return ""
+            (out / "img").mkdir(exist_ok=True)
+            (out / "img" / source.name).write_bytes(source.read_bytes())
+            return f"img/{source.name}"
+
         html = page.read_text()
+        html = re.sub(r"\{\{art:([a-z0-9_]+)\}\}", art, html)
         html = re.sub(r"\{\{img:([a-z0-9_]+):(\d+)\}\}", photo, html)
         html = html.replace("{{css}}", css).replace("{{js}}", f"window.WA={json.dumps(wa)};\n{js}")
         html = re.sub(r'href="\{\{wa:([^}]*)\}\}"', lambda m: f'href="{wa}{urllib.parse.quote(m[1])}" target="_blank" rel="noopener"', html)
@@ -54,7 +64,7 @@ def main() -> None:
         (out / "index.html").write_text(html)
         if name == "gym":   # the live gym site has always been linked as /gym.html
             (out / "gym.html").write_text(html)
-        for old in (out / "img").glob("*.jpg"):
+        for old in (out / "img").glob("*.*"):
             if f"img/{old.name}" not in html:
                 old.unlink()
         print("built", name)

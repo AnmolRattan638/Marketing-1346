@@ -33,7 +33,7 @@ def should_skip(path, force):
     if status == "publishing":      # an earlier run died while posting: do NOT make a new draft until the owner has checked the accounts
         return True, ("Today's draft was being published when a run stopped, so it may already be live. Check Instagram, LinkedIn and Bluesky first. "
                       "If nothing was posted, run Daily draft and tick 'Redo today's draft'.")
-    if status in ("pending", "published", "partial"):
+    if status in ("pending", "published", "partial", "nothing_to_post"):
         return True, (f"Today's draft already exists (status: {status}), so I did not create another. "
                       + ("Find its message above and tap Approve or Reject. " if status == "pending" else "")
                       + "To make a new one, run Daily draft and tick 'Redo today's draft'.")
@@ -80,6 +80,8 @@ def hand_off_to_video(master, focus) -> bool:
     Saves the script to the repo, then starts the video workflow. Only inside GitHub Actions; any failure just means the old path (start after the draft) runs. -> True if started."""
     token = os.getenv("GITHUB_TOKEN")
     if not master or os.getenv("GITHUB_ACTIONS") != "true" or not token:
+        return False
+    if channels.planned_story():                          # a booked story day is not a rest day: the "Start today's reel" step posts the booked story
         return False
     if not channels.reel_day(config.services()):         # a rest day (config/services.json instagram.reel_weekdays): no reel is rendered, and the later "start the reel" step is skipped too
         if os.getenv("GITHUB_OUTPUT"):
@@ -417,7 +419,13 @@ def main():
         tg.send("[REPLY DRAFTS]\n" + "\n\n".join(f"If: {r['if_they_say']}\n-> {r['reply']}" for r in draft["replies"]))
     if not (car_data and "diagram" in car_data["roles"]):          # a carousel with the diagram slide already shows it
         stage("explainer", lambda: send_explainer(focus), fallback={})
-    where = " and ".join(x for x, on in (("Instagram", ig_mode != "manual_reel" and channels.feed_posts(brand)), ("LinkedIn", not LI.get("res", {}).get("skipped")), ("Bluesky", not channels.paused(brand, "bluesky"))) if on)
+    where = " and ".join(x for x, on in (("Instagram", ig_mode != "manual_reel" and channels.feed_posts(brand)), ("LinkedIn", bool(posts.get("linkedin"))), ("Bluesky", not channels.paused(brand, "bluesky"))) if on)
+    if not where:
+        draft["status"] = "nothing_to_post"
+        config.save_json(path, draft)
+        booked = channels.planned_story()
+        tg.send("Nothing to approve today: no post is due." + (f" The booked '{booked}' reel posts by itself." if booked else ""))
+        return
     tg.send((f"Approve posting to {where}?" + (" (Instagram is your manual reel today.)" if ig_mode == "manual_reel" else "")) + " It posts within seconds of your tap. Want your own image (e.g. from Adobe Express)? Send it to this chat as a photo first; add the caption 'ai' if it is AI-made.",
             buttons=[{"text": "Approve", "callback_data": f"approve:{draft['id']}"},
                      {"text": "Reject", "callback_data": f"reject:{draft['id']}"}])

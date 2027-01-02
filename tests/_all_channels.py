@@ -5,4 +5,5 @@ channels.paused = lambda brand, platform: False
 channels.feed_posts = lambda brand: True
 channels.second_reel = lambda brand: True
 channels.reel_day = lambda brand, day=None: True
+channels.planned_story = lambda day=None: ""          # a booked story day must not change what the other tests see
 ALL_ON = True

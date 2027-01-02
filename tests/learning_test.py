@@ -190,6 +190,7 @@ tg.send_photo = lambda path, caption="": events.append(("photo", caption))
 tg.chat_id = lambda: "1"
 import src.agents.image as image_mod
 image_mod.run = lambda plan, focus, date, guidance="": {"prompt": "p", "path": None}
+import _all_channels; assert _all_channels.ALL_ON  # the run must have something to approve, whatever day the test runs
 from src import run_daily
 run_daily.pick_focus = lambda brand, history: next(s for s in brand["services"] if s["id"] == "lead_gen")
 run_daily.main()

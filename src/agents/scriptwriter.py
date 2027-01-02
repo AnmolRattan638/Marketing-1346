@@ -7,7 +7,7 @@ import os
 import re
 import datetime
 from pathlib import Path
-from .. import aboutme, config, contentskills, llm, marketingskills, pronounce, scriptlessons
+from .. import aboutme, config, contentskills, llm, marketingskills, pronounce, scriptlessons, taste
 from .. import hooks as hooks_mod, proof_facts, verticals
 
 STYLES = [
@@ -846,7 +846,7 @@ source is named in words when a figure is spoken; no invented clients, results o
 and cut filler. Also give 5 alternative first lines using 5 different hook formulas (question, number, myth, scene, bold claim).
 Return JSON: {{"hooks": ["...x5"], "beats": [{{"beat": "pain", "line": "spoken", "screen": "<=8 words on screen", "visual": "what is shown", "emotion": "empathetic", "steps": ["only for the fix beat"], "facts": ["f1"], "example": "true only for an EXAMPLE beat"}}], "cta": "the one ask", "linkedin_english": "2-3 plain English sentences of the same idea"}}
 {hooks_mod.block(str(focus.get('id') or focus.get('name') or ''), datetime.date.fromisoformat(str(today)[:10]), int(os.getenv('REEL_SLOT') or 1) - 1)}
-{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{COUNTED if style['id'] == 'counted-list' else ''}{EXAMPLE_RULE}{WRITING_RULES}{walkthrough_block(focus, style)}{fixes}"""
+{marketingskills.block('script', focus, today)}{contentskills.block('script')}{scriptlessons.prompt_block()}{voice_block()}{taste.block()}{COUNTED if style['id'] == 'counted-list' else ''}{EXAMPLE_RULE}{WRITING_RULES}{walkthrough_block(focus, style)}{fixes}"""
         data = llm.ask_json(ask, prompt, SYS)
         if not isinstance(data, dict):
             continue

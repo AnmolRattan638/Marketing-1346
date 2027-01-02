@@ -56,6 +56,21 @@ footer{padding:56px 0 110px;font-size:.92rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end}
 .note{opacity:.75;max-width:52ch}
 .made{position:fixed;left:12px;bottom:12px;z-index:40;font:600 12px/1 system-ui,sans-serif;background:#fff;color:#161616;border-radius:99px;padding:10px 14px;box-shadow:0 6px 20px rgb(0 0 0/.25)}
+/* tray, choice chips and steppers shared by the builders */
+.tray{position:fixed;left:50%;bottom:58px;translate:-50% 170px;visibility:hidden;z-index:45;display:flex;align-items:center;gap:14px;background:var(--bar-bg);color:var(--bar-ink);border:1px solid var(--accent);border-radius:99px;padding:8px 8px 8px 22px;white-space:nowrap;font-weight:700;box-shadow:0 18px 40px rgb(0 0 0/.35);transition:translate .45s cubic-bezier(.2,.9,.3,1.2),visibility .45s}
+.tray.show{translate:-50% 0;visibility:visible}.tray.show.near{translate:-50% 170px;visibility:hidden}
+.tray .btn{min-height:44px;padding:8px 20px}
+fieldset{border:0;display:grid;gap:10px}legend{font-weight:700;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;display:block;border:2px solid var(--rule);border-radius:var(--radius,99px);padding:11px 18px;cursor:pointer;transition:.25s;font-size:1rem}
+.chips input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.chips label:has(:checked){background:var(--accent);border-color:var(--accent);color:var(--accent-ink);transform:translateY(-3px)}
+.chips label:has(:focus-visible){outline:3px solid currentColor;outline-offset:3px}
+.stepper{display:flex;align-items:center;gap:16px;font-weight:700}
+.stepper button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:none;color:inherit;font:700 1.4rem/1 system-ui;cursor:pointer}
+.sum{display:block;font-size:clamp(2.6rem,8vw,4.4rem);line-height:1.1;font-variant-numeric:tabular-nums}
+.cut{filter:drop-shadow(0 30px 26px rgb(0 0 0/.35));pointer-events:none;user-select:none}
+.ghost{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(8rem,34vw,28rem);line-height:1;opacity:.1;white-space:nowrap;pointer-events:none}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{transition:none!important;animation:none!important}
@@ -92,6 +107,11 @@ h2{font-size:clamp(3rem,11vw,8.5rem);line-height:.98}
 .stage{min-height:120px;text-align:center;max-width:44ch}
 .stage h3{font-size:2rem;color:var(--signal);margin-bottom:8px}
 @media(prefers-reduced-motion:reduce){.plate{opacity:1;transform:none!important}}
+.week{background:var(--steel);text-align:center}.week .chips{justify-content:center;margin:34px 0}
+.week .chips label{min-width:76px;font:1.5rem Anton,sans-serif;text-transform:uppercase}
+.rack{width:min(900px,100%);margin:auto}.rack g{transition:transform .45s cubic-bezier(.2,.9,.25,1.3),opacity .2s;opacity:0}.rack g.l{transform:translateX(-120px)}.rack g.r{transform:translateX(120px)}.rack g.on{opacity:1;transform:none}
+.verdict{font:clamp(2rem,6vw,4rem)/1.1 Anton,sans-serif;text-transform:uppercase;margin:20px 0}
+.verdict em{display:block;font-style:normal;color:var(--signal)}
 .plans h2{margin-bottom:12px}.lede{max-width:44ch;font-size:1.15rem;margin-bottom:44px;opacity:.8}
 .plan{display:grid;grid-template-columns:1.1fr 1.6fr auto;gap:28px;align-items:center;padding:34px 24px;border-top:2px solid var(--rule);transition:background .3s,color .3s}
 .plan:hover,.plan.hot{background:var(--signal);color:var(--black)}
@@ -119,7 +139,7 @@ h2{font-size:clamp(3rem,11vw,8.5rem);line-height:.98}
 <div class="progress"></div>
 <header class="bar">
   <a class="brand" href="#top">IronForge</a>
-  <ul><li><a href="#load">Your first year</a></li><li><a href="#plans">Plans</a></li><li><a href="#classes">Classes</a></li><li><a href="#touch">Contact</a></li></ul>
+  <ul><li><a href="#load">Your first year</a></li><li><a href="#week">Your week</a></li><li><a href="#plans">Plans</a></li><li><a href="#classes">Classes</a></li><li><a href="#touch">Contact</a></li></ul>
   <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </header>
 <main id="top">
@@ -143,13 +163,24 @@ h2{font-size:clamp(3rem,11vw,8.5rem);line-height:.98}
   </div>
 </section>
 
+<section class="band week" id="week">
+  <div class="wrap">
+    <h2>Build your week</h2>
+    <p>Tap the days you can train.</p>
+    <form id="days"><div class="chips"><label><input type="checkbox" value="Mon">Mon</label><label><input type="checkbox" value="Tue">Tue</label><label><input type="checkbox" value="Wed">Wed</label><label><input type="checkbox" value="Thu">Thu</label><label><input type="checkbox" value="Fri">Fri</label><label><input type="checkbox" value="Sat">Sat</label><label><input type="checkbox" value="Sun">Sun</label></div></form>
+    <svg class="rack" viewBox="0 0 900 260" aria-hidden="true"><rect x="40" y="123" width="820" height="14" rx="7" fill="#9B9B94"/><g class="l" data-n="1"><rect x="236" y="26.0" width="22" height="208" rx="5" fill="#FFD400"/></g><g class="r" data-n="1"><rect x="642" y="26.0" width="22" height="208" rx="5" fill="#FFD400"/></g><g class="l" data-n="2"><rect x="210" y="37.0" width="22" height="186" rx="5" fill="#F1EFE8"/></g><g class="r" data-n="2"><rect x="668" y="37.0" width="22" height="186" rx="5" fill="#F1EFE8"/></g><g class="l" data-n="3"><rect x="184" y="48.0" width="22" height="164" rx="5" fill="#FFD400"/></g><g class="r" data-n="3"><rect x="694" y="48.0" width="22" height="164" rx="5" fill="#FFD400"/></g><g class="l" data-n="4"><rect x="158" y="59.0" width="22" height="142" rx="5" fill="#F1EFE8"/></g><g class="r" data-n="4"><rect x="720" y="59.0" width="22" height="142" rx="5" fill="#F1EFE8"/></g><g class="l" data-n="5"><rect x="132" y="70.0" width="22" height="120" rx="5" fill="#FFD400"/></g><g class="r" data-n="5"><rect x="746" y="70.0" width="22" height="120" rx="5" fill="#FFD400"/></g><g class="l" data-n="6"><rect x="106" y="81.0" width="22" height="98" rx="5" fill="#F1EFE8"/></g><g class="r" data-n="6"><rect x="772" y="81.0" width="22" height="98" rx="5" fill="#F1EFE8"/></g><g class="l" data-n="7"><rect x="80" y="92.0" width="22" height="76" rx="5" fill="#FFD400"/></g><g class="r" data-n="7"><rect x="798" y="92.0" width="22" height="76" rx="5" fill="#FFD400"/></g></svg>
+    <p class="verdict" id="verdict" aria-live="polite">Your bar is empty<em>Pick a day</em></p>
+    <a class="btn" id="trial" href="https://wa.me/919816483799?text=Hi%20IronForge%2C%20can%20I%20book%20a%20free%20trial%3F" target="_blank" rel="noopener">Book a free trial</a>
+  </div>
+</section>
+
 <section class="band plans" id="plans">
   <div class="wrap">
     <h2>Choose your plan</h2>
     <p class="lede">Monthly fees, written down. No asking at the desk.</p>
-    <div class="plan"><div><h3>Basic</h3><p class="fee">₹1,200 <small>a month</small></p></div><ul><li>Full gym floor</li><li>Lockers and showers</li><li>2 classes a week</li><li>Free Wi-Fi</li></ul><a class="btn" href="https://wa.me/?text=Hi%20IronForge%2C%20I%20want%20the%20Basic%20plan" target="_blank" rel="noopener">Join now</a></div>
-    <div class="plan hot"><div><h3>Pro</h3><p class="fee">₹2,000 <small>a month</small></p></div><ul><li>Everything in Basic</li><li>Unlimited classes</li><li>1 coaching session a month</li><li>Diet check-in</li></ul><a class="btn" href="https://wa.me/?text=Hi%20IronForge%2C%20I%20want%20the%20Pro%20plan" target="_blank" rel="noopener">Join now</a></div>
-    <div class="plan"><div><h3>Elite</h3><p class="fee">₹3,500 <small>a month</small></p></div><ul><li>Everything in Pro</li><li>4 coaching sessions</li><li>Personal programme</li><li>Bring a friend twice</li></ul><a class="btn" href="https://wa.me/?text=Hi%20IronForge%2C%20I%20want%20the%20Elite%20plan" target="_blank" rel="noopener">Join now</a></div>
+    <div class="plan"><div><h3>Basic</h3><p class="fee">₹1,200 <small>a month</small></p></div><ul><li>Full gym floor</li><li>Lockers and showers</li><li>2 classes a week</li><li>Free Wi-Fi</li></ul><a class="btn" href="https://wa.me/919816483799?text=Hi%20IronForge%2C%20I%20want%20the%20Basic%20plan" target="_blank" rel="noopener">Join now</a></div>
+    <div class="plan hot"><div><h3>Pro</h3><p class="fee">₹2,000 <small>a month</small></p></div><ul><li>Everything in Basic</li><li>Unlimited classes</li><li>1 coaching session a month</li><li>Diet check-in</li></ul><a class="btn" href="https://wa.me/919816483799?text=Hi%20IronForge%2C%20I%20want%20the%20Pro%20plan" target="_blank" rel="noopener">Join now</a></div>
+    <div class="plan"><div><h3>Elite</h3><p class="fee">₹3,500 <small>a month</small></p></div><ul><li>Everything in Pro</li><li>4 coaching sessions</li><li>Personal programme</li><li>Bring a friend twice</li></ul><a class="btn" href="https://wa.me/919816483799?text=Hi%20IronForge%2C%20I%20want%20the%20Elite%20plan" target="_blank" rel="noopener">Join now</a></div>
   </div>
 </section>
 
@@ -161,7 +192,7 @@ h2{font-size:clamp(3rem,11vw,8.5rem);line-height:.98}
 
 <section class="band touch" id="touch">
   <div class="wrap">
-    <div><h2>Get in touch</h2><p>Ask for a free trial session. Rajpur Road, Dehradun (sample address). Open 5 am to 10 pm.</p><a class="btn" href="https://wa.me/?text=Hi%20IronForge%2C%20can%20I%20book%20a%20free%20trial%3F" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    <div><h2>Get in touch</h2><p>Ask for a free trial session. Rajpur Road, Dehradun (sample address). Open 5 am to 10 pm.</p><a class="btn" href="https://wa.me/919816483799?text=Hi%20IronForge%2C%20can%20I%20book%20a%20free%20trial%3F" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
     <form data-wa="Free trial request for IronForge">
       <label>Your name<input name="Name" autocomplete="name" required></label>
       <label>What do you want<select name="Goal"><option>Build muscle</option><option>Lose fat</option><option>Get stronger</option><option>Just get moving</option></select></label>
@@ -173,7 +204,7 @@ h2{font-size:clamp(3rem,11vw,8.5rem);line-height:.98}
 </main>
 <footer><div class="wrap"><strong class="brand">IronForge</strong><p class="note">This is a sample website by AR Designs. The gym, its address, fees and timings are made up to show what yours could look like.</p></div></footer>
 <a class="made" href="https://anmolrattan.netlify.app/">Sample website by AR Designs</a>
-<script>window.WA="https://wa.me/?text=";
+<script>window.WA="https://wa.me/919816483799?text=";
 (() => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const clamp = n => Math.min(1, Math.max(0, n));
@@ -220,10 +251,38 @@ h2{font-size:clamp(3rem,11vw,8.5rem);line-height:.98}
   $$('.bar ul a').forEach(a => a.addEventListener('click', shut));
   addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
 
+  // A floating total that follows the visitor until they reach the booking section.
+  window.sampleTray = (text, target, label) => {
+    let el = document.querySelector('.tray');
+    if (!el) {
+      el = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'tray' }));
+      el.innerHTML = '<span></span><a class="btn"></a>';
+      addEventListener('scroll', () => el.classList.toggle('near', document.querySelector(el.lastChild.getAttribute('href')).getBoundingClientRect().top < innerHeight * .65), { passive: true });
+    }
+    el.firstChild.textContent = text; el.lastChild.textContent = label || 'Book now'; el.lastChild.href = target;
+    el.classList.toggle('show', !!text);
+  };
+  window.rupees = n => '₹' + n.toLocaleString('en-IN');
+  // Stay calculator: a room price and per-night extras, times the number of nights.
+  $$('form[data-stay]').forEach(f => {
+    const nights = f.querySelector('[name=Nights]'), out = f.querySelector('[data-total]');
+    const draw = () => {
+      const n = Math.max(1, +nights.value || 1);
+      const a = [...f.querySelectorAll('input:checked[data-price]')].reduce((s, i) => s + +i.dataset.price, 0);
+      out.value = window.rupees(a * n);
+      f.querySelector('[data-nights]').textContent = `${n} ${n === 1 ? 'night' : 'nights'}`;
+    };
+    f.addEventListener('input', draw);
+    f.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => { nights.value = Math.min(14, Math.max(1, +nights.value + +b.dataset.step)); draw(); }));
+    draw();
+  });
+
   // Forms hand the request to WhatsApp as a readable message: a static site has no server to receive it.
   $$('form[data-wa]').forEach(f => f.addEventListener('submit', e => {
     e.preventDefault();
     const lines = [...new FormData(f)].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+    const total = f.querySelector('[data-total]');
+    if (total) lines.push(`Estimate: ${total.value}`);
     open(window.WA + encodeURIComponent(`${f.dataset.wa}\n${lines.join('\n')}`), '_blank', 'noopener');
   }));
 })();
@@ -233,6 +292,15 @@ const stages=[['Day one','Just the bar. A coach watches how you move before any 
 const load=document.getElementById('load'),plates=[...load.querySelectorAll('.plate')],kg=document.getElementById('kg'),stage=document.getElementById('stage');
 let at=-1;
 load.addEventListener('p',e=>{const i=Math.min(3,Math.floor(e.detail*4));if(i===at)return;at=i;plates.forEach(p=>p.classList.toggle('on',+p.dataset.at<=i));kg.textContent=[20,60,90,110][i];stage.innerHTML=`<h3>${stages[i][0]}</h3><p>${stages[i][1]}</p>`});
+const days=document.getElementById('days'),plans=[...document.querySelectorAll('.plan')],verdict=document.getElementById('verdict');
+days.addEventListener('input',()=>{
+  const picked=[...days.querySelectorAll(':checked')].map(i=>i.value),n=picked.length;
+  document.querySelectorAll('.rack g').forEach(g=>g.classList.toggle('on',+g.dataset.n<=n));
+  const plan=n<=2?['Basic',1200,0]:n<=5?['Pro',2000,1]:['Elite',3500,2];
+  plans.forEach((p,i)=>p.classList.toggle('hot',n>0&&i===plan[2]));
+  verdict.innerHTML=n?`${n} ${n===1?'day':'days'} a week<em>${plan[0]} plan, ${rupees(plan[1])} a month</em>`:'Your bar is empty<em>Pick a day</em>';
+  document.getElementById('trial').href=WA+encodeURIComponent(n?`Hi IronForge, I can train on ${picked.join(', ')}. Can I try the ${plan[0]} plan?`:'Hi IronForge, can I book a free trial?');
+});
 </script>
 </body>
 </html>

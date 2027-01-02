@@ -56,6 +56,21 @@ footer{padding:56px 0 110px;font-size:.92rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end}
 .note{opacity:.75;max-width:52ch}
 .made{position:fixed;left:12px;bottom:12px;z-index:40;font:600 12px/1 system-ui,sans-serif;background:#fff;color:#161616;border-radius:99px;padding:10px 14px;box-shadow:0 6px 20px rgb(0 0 0/.25)}
+/* tray, choice chips and steppers shared by the builders */
+.tray{position:fixed;left:50%;bottom:58px;translate:-50% 170px;visibility:hidden;z-index:45;display:flex;align-items:center;gap:14px;background:var(--bar-bg);color:var(--bar-ink);border:1px solid var(--accent);border-radius:99px;padding:8px 8px 8px 22px;white-space:nowrap;font-weight:700;box-shadow:0 18px 40px rgb(0 0 0/.35);transition:translate .45s cubic-bezier(.2,.9,.3,1.2),visibility .45s}
+.tray.show{translate:-50% 0;visibility:visible}.tray.show.near{translate:-50% 170px;visibility:hidden}
+.tray .btn{min-height:44px;padding:8px 20px}
+fieldset{border:0;display:grid;gap:10px}legend{font-weight:700;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;display:block;border:2px solid var(--rule);border-radius:var(--radius,99px);padding:11px 18px;cursor:pointer;transition:.25s;font-size:1rem}
+.chips input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.chips label:has(:checked){background:var(--accent);border-color:var(--accent);color:var(--accent-ink);transform:translateY(-3px)}
+.chips label:has(:focus-visible){outline:3px solid currentColor;outline-offset:3px}
+.stepper{display:flex;align-items:center;gap:16px;font-weight:700}
+.stepper button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:none;color:inherit;font:700 1.4rem/1 system-ui;cursor:pointer}
+.sum{display:block;font-size:clamp(2.6rem,8vw,4.4rem);line-height:1.1;font-variant-numeric:tabular-nums}
+.cut{filter:drop-shadow(0 30px 26px rgb(0 0 0/.35));pointer-events:none;user-select:none}
+.ghost{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(8rem,34vw,28rem);line-height:1;opacity:.1;white-space:nowrap;pointer-events:none}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{transition:none!important;animation:none!important}
@@ -202,7 +217,7 @@ footer{border-top:1px solid var(--rule)}
 <div class="order" id="order"><span id="total"></span><a class="btn" href="#book">Book with this</a></div>
 <footer><div class="wrap"><strong class="brand">Swad</strong><p class="note">This is a sample website by AR Designs. The restaurant, its address and prices are made up, and the food pictures are stock photographs.</p></div></footer>
 <a class="made" href="https://anmolrattan.netlify.app/">Sample website by AR Designs</a>
-<script>window.WA="https://wa.me/?text=";
+<script>window.WA="https://wa.me/919816483799?text=";
 (() => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const clamp = n => Math.min(1, Math.max(0, n));
@@ -249,10 +264,38 @@ footer{border-top:1px solid var(--rule)}
   $$('.bar ul a').forEach(a => a.addEventListener('click', shut));
   addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
 
+  // A floating total that follows the visitor until they reach the booking section.
+  window.sampleTray = (text, target, label) => {
+    let el = document.querySelector('.tray');
+    if (!el) {
+      el = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'tray' }));
+      el.innerHTML = '<span></span><a class="btn"></a>';
+      addEventListener('scroll', () => el.classList.toggle('near', document.querySelector(el.lastChild.getAttribute('href')).getBoundingClientRect().top < innerHeight * .65), { passive: true });
+    }
+    el.firstChild.textContent = text; el.lastChild.textContent = label || 'Book now'; el.lastChild.href = target;
+    el.classList.toggle('show', !!text);
+  };
+  window.rupees = n => '₹' + n.toLocaleString('en-IN');
+  // Stay calculator: a room price and per-night extras, times the number of nights.
+  $$('form[data-stay]').forEach(f => {
+    const nights = f.querySelector('[name=Nights]'), out = f.querySelector('[data-total]');
+    const draw = () => {
+      const n = Math.max(1, +nights.value || 1);
+      const a = [...f.querySelectorAll('input:checked[data-price]')].reduce((s, i) => s + +i.dataset.price, 0);
+      out.value = window.rupees(a * n);
+      f.querySelector('[data-nights]').textContent = `${n} ${n === 1 ? 'night' : 'nights'}`;
+    };
+    f.addEventListener('input', draw);
+    f.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => { nights.value = Math.min(14, Math.max(1, +nights.value + +b.dataset.step)); draw(); }));
+    draw();
+  });
+
   // Forms hand the request to WhatsApp as a readable message: a static site has no server to receive it.
   $$('form[data-wa]').forEach(f => f.addEventListener('submit', e => {
     e.preventDefault();
     const lines = [...new FormData(f)].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+    const total = f.querySelector('[data-total]');
+    if (total) lines.push(`Estimate: ${total.value}`);
     open(window.WA + encodeURIComponent(`${f.dataset.wa}\n${lines.join('\n')}`), '_blank', 'noopener');
   }));
 })();

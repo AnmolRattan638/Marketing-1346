@@ -56,6 +56,21 @@ footer{padding:56px 0 110px;font-size:.92rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end}
 .note{opacity:.75;max-width:52ch}
 .made{position:fixed;left:12px;bottom:12px;z-index:40;font:600 12px/1 system-ui,sans-serif;background:#fff;color:#161616;border-radius:99px;padding:10px 14px;box-shadow:0 6px 20px rgb(0 0 0/.25)}
+/* tray, choice chips and steppers shared by the builders */
+.tray{position:fixed;left:50%;bottom:58px;translate:-50% 170px;visibility:hidden;z-index:45;display:flex;align-items:center;gap:14px;background:var(--bar-bg);color:var(--bar-ink);border:1px solid var(--accent);border-radius:99px;padding:8px 8px 8px 22px;white-space:nowrap;font-weight:700;box-shadow:0 18px 40px rgb(0 0 0/.35);transition:translate .45s cubic-bezier(.2,.9,.3,1.2),visibility .45s}
+.tray.show{translate:-50% 0;visibility:visible}.tray.show.near{translate:-50% 170px;visibility:hidden}
+.tray .btn{min-height:44px;padding:8px 20px}
+fieldset{border:0;display:grid;gap:10px}legend{font-weight:700;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;display:block;border:2px solid var(--rule);border-radius:var(--radius,99px);padding:11px 18px;cursor:pointer;transition:.25s;font-size:1rem}
+.chips input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.chips label:has(:checked){background:var(--accent);border-color:var(--accent);color:var(--accent-ink);transform:translateY(-3px)}
+.chips label:has(:focus-visible){outline:3px solid currentColor;outline-offset:3px}
+.stepper{display:flex;align-items:center;gap:16px;font-weight:700}
+.stepper button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:none;color:inherit;font:700 1.4rem/1 system-ui;cursor:pointer}
+.sum{display:block;font-size:clamp(2.6rem,8vw,4.4rem);line-height:1.1;font-variant-numeric:tabular-nums}
+.cut{filter:drop-shadow(0 30px 26px rgb(0 0 0/.35));pointer-events:none;user-select:none}
+.ghost{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(8rem,34vw,28rem);line-height:1;opacity:.1;white-space:nowrap;pointer-events:none}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{transition:none!important;animation:none!important}
@@ -100,10 +115,12 @@ h2{font-size:clamp(2.6rem,7vw,5.4rem);letter-spacing:-.035em}
 .way li::before{content:counter(s);font:800 3rem/1 'Bricolage Grotesque',sans-serif}
 .way h3{font-size:1.5rem;margin:10px 0 6px}
 @media(max-width:760px){.way ol{grid-template-columns:1fr}}
-.contact{background:var(--sky)}
-.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;--field:#fff}
+.contact{position:relative;overflow:hidden;background:#111B33;color:#F4F1E8;--rule:rgb(244 241 232/.3)}
+.contact::before{content:"";position:absolute;inset:0;opacity:.8;animation:twinkle 4s ease-in-out infinite alternate;background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 60% 10%,#fff,transparent),radial-gradient(2px 2px at 80% 45%,#fff,transparent),radial-gradient(1px 1px at 35% 70%,#fff,transparent);background-size:240px 200px}
+@keyframes twinkle{to{opacity:.3}}
+.contact .wrap{position:relative}.contact .sum{color:#FFC45C}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
 .contact p{margin:20px 0 28px;max-width:38ch;font-size:1.1rem}
-.contact form .btn{background:var(--deodar);color:var(--snow)}
 @media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
 footer{background:var(--deodar);color:var(--snow)}
 @media(prefers-reduced-motion:reduce){.dawn .pin{height:100vh;overflow:hidden;position:relative}}
@@ -130,9 +147,9 @@ footer{background:var(--deodar);color:var(--snow)}
 <section class="band rooms" id="rooms">
   <div class="wrap">
     <h2 data-split>Stay with our family</h2>
-    <article class="stay"><figure data-wipe><img loading="lazy" src="img/h1-1586105251261-1100.jpg" alt="Mountain room"></figure><div><h3>Mountain room</h3><p class="rate">₹1,800 a night</p><p>A double bed, a warm quilt and a window that faces the ridge.</p><a class="btn" href="https://wa.me/?text=Hi%2C%20is%20the%20Mountain%20room%20free%20at%20PrinceRest%20Heaven%3F" target="_blank" rel="noopener">Ask for dates</a></div></article>
-    <article class="stay"><figure data-wipe><img loading="lazy" src="img/h2-1505693416388-1100.jpg" alt="Family room"></figure><div><h3>Family room</h3><p class="rate">₹3,000 a night</p><p>Sleeps four, with an attached bathroom and hot water all day.</p><a class="btn" href="https://wa.me/?text=Hi%2C%20is%20the%20Family%20room%20free%20at%20PrinceRest%20Heaven%3F" target="_blank" rel="noopener">Ask for dates</a></div></article>
-    <article class="stay"><figure data-wipe><img loading="lazy" src="img/h3-1510798831971-1100.jpg" alt="The whole house"></figure><div><h3>The whole house</h3><p class="rate">₹6,500 a night</p><p>Three rooms, the veranda and the fire pit, all yours.</p><a class="btn" href="https://wa.me/?text=Hi%2C%20I%20want%20the%20whole%20house%20at%20PrinceRest%20Heaven" target="_blank" rel="noopener">Ask for dates</a></div></article>
+    <article class="stay"><figure data-wipe><img loading="lazy" src="img/h1-1586105251261-1100.jpg" alt="Mountain room"></figure><div><h3>Mountain room</h3><p class="rate">₹1,800 a night</p><p>A double bed, a warm quilt and a window that faces the ridge.</p><a class="btn" href="https://wa.me/919816483799?text=Hi%2C%20is%20the%20Mountain%20room%20free%20at%20PrinceRest%20Heaven%3F" target="_blank" rel="noopener">Ask for dates</a></div></article>
+    <article class="stay"><figure data-wipe><img loading="lazy" src="img/h2-1505693416388-1100.jpg" alt="Family room"></figure><div><h3>Family room</h3><p class="rate">₹3,000 a night</p><p>Sleeps four, with an attached bathroom and hot water all day.</p><a class="btn" href="https://wa.me/919816483799?text=Hi%2C%20is%20the%20Family%20room%20free%20at%20PrinceRest%20Heaven%3F" target="_blank" rel="noopener">Ask for dates</a></div></article>
+    <article class="stay"><figure data-wipe><img loading="lazy" src="img/h3-1510798831971-1100.jpg" alt="The whole house"></figure><div><h3>The whole house</h3><p class="rate">₹6,500 a night</p><p>Three rooms, the veranda and the fire pit, all yours.</p><a class="btn" href="https://wa.me/919816483799?text=Hi%2C%20I%20want%20the%20whole%20house%20at%20PrinceRest%20Heaven" target="_blank" rel="noopener">Ask for dates</a></div></article>
   </div>
 </section>
 
@@ -158,11 +175,13 @@ footer{background:var(--deodar);color:var(--snow)}
 
 <section class="band contact" id="contact">
   <div class="wrap">
-    <div><h2>Contact us</h2><p>Book directly with the family. No booking site, no commission. Mussoorie road, Uttarakhand (sample address).</p><a class="btn" href="https://wa.me/?text=Hi%2C%20I%20want%20to%20ask%20about%20a%20stay%20at%20PrinceRest%20Heaven" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
-    <form data-wa="Stay request for PrinceRest Heaven">
-      <label>Your name<input name="Name" autocomplete="name" required></label>
-      <div class="two"><label>Check in<input name="Check in" type="date" required></label><label>Check out<input name="Check out" type="date" required></label></div>
-      <label>Room<select name="Room"><option>Mountain room</option><option>Family room</option><option>The whole house</option></select></label>
+    <div><h2>Contact us</h2><p>Book directly with the family. No booking site, no commission. Mussoorie road, Uttarakhand (sample address).</p><a class="btn" href="https://wa.me/919816483799?text=Hi%2C%20I%20want%20to%20ask%20about%20a%20stay%20at%20PrinceRest%20Heaven" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    <form data-wa="Stay request for PrinceRest Heaven" data-stay>
+      <fieldset><legend>Your room</legend><div class="chips"><label><input type="radio" name="Room" value="Mountain room" data-price="1800" checked>Mountain room, ₹1,800</label><label><input type="radio" name="Room" value="Family room" data-price="3000">Family room, ₹3,000</label><label><input type="radio" name="Room" value="The whole house" data-price="6500">The whole house, ₹6,500</label></div></fieldset>
+      <fieldset><legend>Add each night</legend><div class="chips"><label><input type="checkbox" name="Extra" value="All meals" data-price="700">All meals +₹700</label><label><input type="checkbox" name="Extra" value="Bonfire" data-price="400">Bonfire +₹400</label><label><input type="checkbox" name="Extra" value="Village walk" data-price="300">Village walk +₹300</label></div></fieldset>
+      <div class="stepper"><button type="button" data-step="-1" aria-label="One night less">−</button><span data-nights aria-live="polite"></span><button type="button" data-step="1" aria-label="One night more">+</button><input type="hidden" name="Nights" value="2"></div>
+      <output class="sum" data-total></output>
+      <div class="two"><label>Your name<input name="Name" autocomplete="name" required></label><label>Check in<input name="Check in" type="date" required></label></div>
       <button class="btn">Send on WhatsApp</button>
     </form>
   </div>
@@ -170,7 +189,7 @@ footer{background:var(--deodar);color:var(--snow)}
 </main>
 <footer><div class="wrap"><strong class="brand">PrinceRest Heaven</strong><p class="note">This is a sample website by AR Designs. The homestay, its address and its rates are made up to show what yours could look like.</p></div></footer>
 <a class="made" href="https://anmolrattan.netlify.app/">Sample website by AR Designs</a>
-<script>window.WA="https://wa.me/?text=";
+<script>window.WA="https://wa.me/919816483799?text=";
 (() => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const clamp = n => Math.min(1, Math.max(0, n));
@@ -217,10 +236,38 @@ footer{background:var(--deodar);color:var(--snow)}
   $$('.bar ul a').forEach(a => a.addEventListener('click', shut));
   addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
 
+  // A floating total that follows the visitor until they reach the booking section.
+  window.sampleTray = (text, target, label) => {
+    let el = document.querySelector('.tray');
+    if (!el) {
+      el = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'tray' }));
+      el.innerHTML = '<span></span><a class="btn"></a>';
+      addEventListener('scroll', () => el.classList.toggle('near', document.querySelector(el.lastChild.getAttribute('href')).getBoundingClientRect().top < innerHeight * .65), { passive: true });
+    }
+    el.firstChild.textContent = text; el.lastChild.textContent = label || 'Book now'; el.lastChild.href = target;
+    el.classList.toggle('show', !!text);
+  };
+  window.rupees = n => '₹' + n.toLocaleString('en-IN');
+  // Stay calculator: a room price and per-night extras, times the number of nights.
+  $$('form[data-stay]').forEach(f => {
+    const nights = f.querySelector('[name=Nights]'), out = f.querySelector('[data-total]');
+    const draw = () => {
+      const n = Math.max(1, +nights.value || 1);
+      const a = [...f.querySelectorAll('input:checked[data-price]')].reduce((s, i) => s + +i.dataset.price, 0);
+      out.value = window.rupees(a * n);
+      f.querySelector('[data-nights]').textContent = `${n} ${n === 1 ? 'night' : 'nights'}`;
+    };
+    f.addEventListener('input', draw);
+    f.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => { nights.value = Math.min(14, Math.max(1, +nights.value + +b.dataset.step)); draw(); }));
+    draw();
+  });
+
   // Forms hand the request to WhatsApp as a readable message: a static site has no server to receive it.
   $$('form[data-wa]').forEach(f => f.addEventListener('submit', e => {
     e.preventDefault();
     const lines = [...new FormData(f)].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+    const total = f.querySelector('[data-total]');
+    if (total) lines.push(`Estimate: ${total.value}`);
     open(window.WA + encodeURIComponent(`${f.dataset.wa}\n${lines.join('\n')}`), '_blank', 'noopener');
   }));
 })();

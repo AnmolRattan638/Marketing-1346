@@ -1,5 +1,5 @@
 """Makes the food art for a sample site: generates each picture, then cuts the food out of its background."""
-import io, json, sys, time, urllib.parse, urllib.request
+import io, json, time, urllib.parse, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw
 from rembg import new_session, remove
